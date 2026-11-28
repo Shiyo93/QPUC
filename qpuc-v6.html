@@ -2887,7 +2887,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (cur.length) out.push(cur);
     return out;
   }
-  function dcChunks(list) { return dcGroups(list).map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(dcLine).join("\n"); }); }
+  function dcEmojis(list) {
+    var dc = S.dc; if (!dc || dc.list !== list || S.dcEm === false || !dc.res) return "";
+    var any = false, e = list.map(function (q, k) { var v = dc.res[k]; if (v === 1 || v === 0) any = true; return v === 1 ? "✅" : v === 0 ? "❌" : "⬜"; });
+    return any ? e.join("") : "";
+  }
+  function dcChunks(list) { var g = dcGroups(list), em = dcEmojis(list); return g.map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(dcLine).join("\n") + (em && i === dcLastIdx(list) ? "\n" + em : ""); }); }
+  function dcLastIdx(list) { return dcGroups(list).length - 1; }
   // questions déjà copiées (mémorisées par série, sur cet appareil)
   function dcSeen() { var d = S.deck; if (!d) return {}; if (!S.dcSeenM || S.dcSeenM.id !== d.id) { var o = {}; try { o = JSON.parse(lsGet(K3 + "dcs-" + d.id) || "{}") || {}; } catch (e) {} S.dcSeenM = { id: d.id, m: o }; } return S.dcSeenM.m; }
   function dcMark(qs) { var m = dcSeen(); qs.forEach(function (q) { m[qKey(q)] = 1; }); lsSet(K3 + "dcs-" + S.deck.id, JSON.stringify(m)); }
@@ -2929,7 +2935,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       list = pq(page); theme = blocks ? blocks[page].t : "";
     }
     if (!list.length) return;
-    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" && !q4 ? poff / n : page, off: poff, np: from === "play" && !q4 ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" && !q4 ? null : secs, allq: from === "play" && !q4 ? null : allq, q4: q4 }; S.view = "discord"; render(); window.scrollTo(0, 0);
+    var res = {};
+    if (from === "play") list.forEach(function (q, k) { var pos = S.queue.indexOf(q, S.i) - S.i; if (pos >= 0 && pos < pageSize() && S.bm[pos] != null && (S.sess && (S.sess.m || 1) > 1)) res[k] = S.bm[pos] ? 1 : 0; });
+    S.dc = { res: res, from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" && !q4 ? poff / n : page, off: poff, np: from === "play" && !q4 ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" && !q4 ? null : secs, allq: from === "play" && !q4 ? null : allq, q4: q4 }; S.view = "discord"; render(); window.scrollTo(0, 0);
   }
   function dcSec(k) { S.dcSec = k; S.dc.keep = false; dcOpen("setup"); }
   function dcGo(p) {
@@ -2961,7 +2969,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     dc.out = dc.out || [];
     var pool = (dc.from === "play" ? S.queue.slice(S.i + (dc.off || 0) + dc.list.length) : setupList()).filter(function (q) { return dc.list.indexOf(q) < 0 && dc.out.indexOf(q) < 0; });
     if (!pool.length) { dc.msg = "Plus d'autre question disponible dans cette sélection."; render(); return; }
-    dc.out.push(dc.list[k]);
+    dc.out.push(dc.list[k]); if (dc.res) delete dc.res[k];
     dc.list[k] = pool[Math.floor(Math.random() * pool.length)];
     delete dc.done[k]; dc.all = false; dc.msg = null;
     render();
@@ -2984,11 +2992,12 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (dc.secs && dc.secs.length > 1) { var sn0 = dcSeen(); h += '<div class="row" style="flex-wrap:wrap">' + dc.secs.map(function (k) { var qs = dc.allq.filter(function (q) { return q.s === k; }), c0 = qs.filter(function (q) { return sn0[qKey(q)]; }).length; return '<button class="small ' + (k === S.dcSec ? "primary" : "quiet") + '" data-act="dc-sec" data-k="' + esc(k) + '">' + esc(secLabel(k)) + " (" + c0 + "/" + qs.length + ")</button>"; }).join("") + "</div>"; }
     if (dc.np && !dc.full) h += '<p class="lead">Page ' + (dc.page + 1) + " / " + dc.np + " (dans l’ordre de la partie en cours).</p>";
     if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">' + (dc.blocks ? "Thème " : "Page ") + (dc.page + 1) + " / " + dc.np + (dc.blocks ? " · <b>" + esc(dc.theme) + "</b>" : "") + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette manche. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
+    h += '<label class="chip"><input type="checkbox" id="dc-em"' + (S.dcEm !== false ? " checked" : "") + '><span class="lbl">Ajouter la ligne ✅❌ de mes résultats à la fin du texte copié<small>Touche ✅ ou ❌ sur chaque question ; en partie à plusieurs questions, tes réponses y sont reprises</small></span></label>';
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
     if (!dc.blocks) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
     h += '<div class="list">' + dc.list.map(function (q, k) {
-      return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + esc(dcLine(q)) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
+      return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + esc(dcLine(q)) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
     }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
@@ -3229,6 +3238,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "dc-play") { dcOpen("play"); }
     else if (act === "dc-back") { var fr = S.dc && S.dc.from; S.dc = null; S.view = fr === "play" && S.sess && S.queue.length ? "play" : "setup"; if (S.view === "setup") openSetup(S.deck); else render(); window.scrollTo(0, 0); }
     else if (act === "dc-swap") { dcSwap(+b.getAttribute("data-k")); }
+    else if (act === "dc-res") { var rk = +b.getAttribute("data-k"), rv = +b.getAttribute("data-v"); S.dc.res = S.dc.res || {}; if (S.dc.res[rk] === rv) delete S.dc.res[rk]; else S.dc.res[rk] = rv; S.dc.all = false; render(); }
     else if (act === "dc-one") { var dk = +b.getAttribute("data-k"); dcCopy(dcLine(S.dc.list[dk]), dk); }
     else if (act === "dc-next") { var nk = dcNext(); if (nk >= 0) dcCopy(dcLine(S.dc.list[nk]), nk); }
     else if (act === "dc-all") { var dci = +b.getAttribute("data-c") || 0; dcCopy(dcChunks(S.dc.list)[dci], dcChunks(S.dc.list).length === 1 ? "all" : "c" + dci); }
@@ -3278,6 +3288,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       t.value = ""; if (fl) pickImage(+ps[0], ps[1], fl);
     }
     else if (t.getAttribute && t.getAttribute("data-cs")) { var csk = t.getAttribute("data-cs"); COPEN = true; if (csk === "opt-d") { COPT.d = t.checked; render(); } else if (csk === "opt-f") { COPT.f = t.checked; render(); } else CSEL[csk] = t.checked; }
+    else if (t.id === "dc-em") { S.dcEm = !!t.checked; render(); }
     else if (t.id === "az-t") { S.az = !!t.checked; if (S.az) S.or = false; render(); }
     else if (t.id === "or-t") { S.or = !!t.checked; if (S.or) S.az = false; render(); }
     else if (t.id === "au-q") { lsSet(K3 + "aq", String(+t.value || 8)); render(); }
