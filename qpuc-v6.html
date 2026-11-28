@@ -2901,16 +2901,23 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (from === "play") list = S.queue.slice(S.i, S.i + n).filter(function (q, i, a) { return a.indexOf(q) === i; });
     var full = null, page = 0;
     if (from !== "play") {
-      full = setupList(); if (!full.length) return;
-      var seen = dcSeen(), pages = Math.ceil(full.length / n);
+      var allq = setupList(); if (!allq.length) return;
+      var seen = dcSeen(), secs = [];
+      allq.forEach(function (q) { if (secs.indexOf(q.s) < 0) secs.push(q.s); });
+      var sec = secs.indexOf(S.dcSec) >= 0 ? S.dcSec : "";
+      if (!sec) { sec = secs[0]; for (var si = 0; si < secs.length; si++) { if (allq.some(function (q) { return q.s === secs[si] && !seen[qKey(q)]; })) { sec = secs[si]; break; } } }
+      S.dcSec = sec;
+      full = allq.filter(function (q) { return q.s === sec; });
+      var pages = Math.ceil(full.length / n);
       page = S.dc && S.dc.from === "setup" && S.dc.keep ? S.dc.page : 0;
       if (!(S.dc && S.dc.keep)) { for (var pg = 0; pg < pages; pg++) { if (full.slice(pg * n, pg * n + n).some(function (q) { return !seen[qKey(q)]; })) { page = pg; break; } } }
       page = Math.max(0, Math.min(pages - 1, page));
       list = full.slice(page * n, page * n + n);
     }
     if (!list.length) return;
-    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: page }; S.view = "discord"; render(); window.scrollTo(0, 0);
+    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: page, secs: from === "play" ? null : secs, allq: from === "play" ? null : allq }; S.view = "discord"; render(); window.scrollTo(0, 0);
   }
+  function dcSec(k) { S.dcSec = k; S.dc.keep = false; dcOpen("setup"); }
   function dcGo(p) { if (!S.dc || !S.dc.full) return; S.dc.page = p; S.dc.keep = true; dcOpen("setup"); S.dc.keep = false; }
   function dcCopy(txt, key) {
     function ok() {
@@ -2951,7 +2958,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       (nx >= 0 ? '<button class="primary" data-act="dc-next">Copier la question ' + (nx + 1) + " / " + dc.list.length + "</button>" : '<p class="lead"><b>Les ' + dc.list.length + ' questions ont été copiées.</b></p>') +
       (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + "Tout copier en un seul message</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) +
       (dc.full ? '<div class="row"><button class="primary" data-act="dc-page" data-d="1"' + (dc.page + 1 >= Math.ceil(dc.full.length / dc.n) ? " disabled" : "") + '>Page suivante ›</button><button class="quiet" data-act="dc-page" data-d="-1"' + (dc.page ? "" : " disabled") + '>‹ Précédente</button></div>' : "") + "</div>";
-    if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">Page ' + (dc.page + 1) + " / " + Math.ceil(dc.full.length / dc.n) + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette sélection. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
+    if (dc.secs && dc.secs.length > 1) { var sn0 = dcSeen(); h += '<div class="row" style="flex-wrap:wrap">' + dc.secs.map(function (k) { var qs = dc.allq.filter(function (q) { return q.s === k; }), c0 = qs.filter(function (q) { return sn0[qKey(q)]; }).length; return '<button class="small ' + (k === S.dcSec ? "primary" : "quiet") + '" data-act="dc-sec" data-k="' + esc(k) + '">' + esc(secLabel(k)) + " (" + c0 + "/" + qs.length + ")</button>"; }).join("") + "</div>"; }
+    if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">Page ' + (dc.page + 1) + " / " + Math.ceil(dc.full.length / dc.n) + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette manche. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
     h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
@@ -3200,6 +3208,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "dc-one") { var dk = +b.getAttribute("data-k"); dcCopy(dcLine(S.dc.list[dk]), dk); }
     else if (act === "dc-next") { var nk = dcNext(); if (nk >= 0) dcCopy(dcLine(S.dc.list[nk]), nk); }
     else if (act === "dc-all") { var dci = +b.getAttribute("data-c") || 0; dcCopy(dcChunks(S.dc.list)[dci], dcChunks(S.dc.list).length === 1 ? "all" : "c" + dci); }
+    else if (act === "dc-sec") { dcSec(b.getAttribute("data-k")); }
     else if (act === "dc-page") { dcGo(S.dc.page + (+b.getAttribute("data-d"))); }
     else if (act === "dc-reset") { if (confirm("Remettre toutes les questions de cette série à « pas encore copiées » ?")) { S.dcSeenM = null; lsSet(K3 + "dcs-" + S.deck.id, "{}"); S.dc.done = {}; render(); } }
     else if (act === "dc-new") { dcOpen("setup"); }
