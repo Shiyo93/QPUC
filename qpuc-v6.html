@@ -2898,7 +2898,12 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function dcOpen(from) {
     var n = S.dcN || 10, list;
     if (from === "play" && S.sess && (S.sess.m || 1) > 1) n = pageSize() || n;      // mode multi : exactement les questions affichées
-    if (from === "play") list = S.queue.slice(S.i, S.i + n).filter(function (q, i, a) { return a.indexOf(q) === i; });
+    var poff = 0, pnp = 0;
+    if (from === "play") {
+      poff = S.dc && S.dc.from === "play" && S.dc.keep ? S.dc.off : 0;
+      pnp = Math.max(1, Math.ceil((S.queue.length - S.i) / n)); poff = Math.max(0, Math.min((pnp - 1) * n, poff));
+      list = S.queue.slice(S.i + poff, S.i + poff + n).filter(function (q, i, a) { return a.indexOf(q) === i; });
+    }
     var full = null, page = 0, blocks = null, theme = "";
     if (from !== "play") {
       var allq = setupList(); if (!allq.length) return;
@@ -2921,10 +2926,18 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       list = pq(page); theme = blocks ? blocks[page].t : "";
     }
     if (!list.length) return;
-    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: page, np: full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0, theme: theme, blocks: !!blocks, secs: from === "play" ? null : secs, allq: from === "play" ? null : allq }; S.view = "discord"; render(); window.scrollTo(0, 0);
+    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" ? poff / n : page, off: poff, np: from === "play" ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" ? null : secs, allq: from === "play" ? null : allq }; S.view = "discord"; render(); window.scrollTo(0, 0);
   }
   function dcSec(k) { S.dcSec = k; S.dc.keep = false; dcOpen("setup"); }
-  function dcGo(p) { if (!S.dc || !S.dc.full) return; S.dc.page = p; S.dc.keep = true; dcOpen("setup"); S.dc.keep = false; }
+  function dcGo(p) {
+    if (!S.dc || !S.dc.np) return;
+    S.dc.keep = true;
+    if (S.dc.from === "play") { S.dc.off = p * S.dc.n; dcOpen("play"); } else { S.dc.page = p; dcOpen("setup"); }
+    S.dc.keep = false;
+  }
+  function dcNav(dc, id) {
+    return dc.np ? '<div class="row"' + (id ? ' id="' + id + '"' : "") + '><button class="quiet" data-act="dc-page" data-d="-1"' + (dc.page ? "" : " disabled") + '>‹ Précédente</button><button class="primary" data-act="dc-page" data-d="1"' + (dc.page + 1 >= dc.np ? " disabled" : "") + ">Page suivante ›</button></div>" : "";
+  }
   function dcCopy(txt, key) {
     function ok() {
       if (key === "all") { S.dc.all = true; dcMark(S.dc.list); }
@@ -2943,7 +2956,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var dc = S.dc; if (!dc || !dc.list[k]) return;
     if (dc.blocks) { dc.msg = "Dans « 4 à la suite », le thème reste d’un bloc : impossible de remplacer une seule question."; render(); return; }
     dc.out = dc.out || [];
-    var pool = (dc.from === "play" ? S.queue.slice(S.i + dc.list.length) : setupList()).filter(function (q) { return dc.list.indexOf(q) < 0 && dc.out.indexOf(q) < 0; });
+    var pool = (dc.from === "play" ? S.queue.slice(S.i + (dc.off || 0) + dc.list.length) : setupList()).filter(function (q) { return dc.list.indexOf(q) < 0 && dc.out.indexOf(q) < 0; });
     if (!pool.length) { dc.msg = "Plus d'autre question disponible dans cette sélection."; render(); return; }
     dc.out.push(dc.list[k]);
     dc.list[k] = pool[Math.floor(Math.random() * pool.length)];
@@ -2964,15 +2977,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<div class="stack">' +
       (nx >= 0 ? '<button class="primary" data-act="dc-next">Copier la question ' + (nx + 1) + " / " + dc.list.length + "</button>" : '<p class="lead"><b>Les ' + dc.list.length + ' questions ont été copiées.</b></p>') +
       (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + "Tout copier en un seul message</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) +
-      (dc.full ? '<div class="row"><button class="primary" data-act="dc-page" data-d="1"' + (dc.page + 1 >= dc.np ? " disabled" : "") + '>Page suivante ›</button><button class="quiet" data-act="dc-page" data-d="-1"' + (dc.page ? "" : " disabled") + '>‹ Précédente</button></div>' : "") + "</div>";
+      dcNav(dc) + "</div>";
     if (dc.secs && dc.secs.length > 1) { var sn0 = dcSeen(); h += '<div class="row" style="flex-wrap:wrap">' + dc.secs.map(function (k) { var qs = dc.allq.filter(function (q) { return q.s === k; }), c0 = qs.filter(function (q) { return sn0[qKey(q)]; }).length; return '<button class="small ' + (k === S.dcSec ? "primary" : "quiet") + '" data-act="dc-sec" data-k="' + esc(k) + '">' + esc(secLabel(k)) + " (" + c0 + "/" + qs.length + ")</button>"; }).join("") + "</div>"; }
+    if (dc.np && !dc.full) h += '<p class="lead">Page ' + (dc.page + 1) + " / " + dc.np + " (dans l’ordre de la partie en cours).</p>";
     if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">' + (dc.blocks ? "Thème " : "Page ") + (dc.page + 1) + " / " + dc.np + (dc.blocks ? " · <b>" + esc(dc.theme) + "</b>" : "") + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette manche. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
     if (!dc.blocks) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
     h += '<div class="list">' + dc.list.map(function (q, k) {
       return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + esc(dcLine(q)) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
-    }).join("") + "</div>";
+    }).join("") + "</div>" + dcNav(dc);
     return h;
   }
   /* ---------- Mode défilement : questions et réponses qui s'enchaînent, avec pause ---------- */
