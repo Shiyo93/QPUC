@@ -2979,7 +2979,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="lead">' + plural(dc.list.length, "question", "questions") + ' au format « Question ? ||Réponse|| ». Discord envoie un message par collage : copie une question, colle-la dans Discord, envoie, puis reviens ici pour la suivante.</p>' +
       '<div class="stack">' +
       (nx >= 0 ? '<button class="primary" data-act="dc-next">Copier la question ' + (nx + 1) + " / " + dc.list.length + "</button>" : '<p class="lead"><b>Les ' + dc.list.length + ' questions ont été copiées.</b></p>') +
-      (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + "Tout copier en un seul message</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) +
+      (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) +
       dcNav(dc) + "</div>";
     if (dc.secs && dc.secs.length > 1) { var sn0 = dcSeen(); h += '<div class="row" style="flex-wrap:wrap">' + dc.secs.map(function (k) { var qs = dc.allq.filter(function (q) { return q.s === k; }), c0 = qs.filter(function (q) { return sn0[qKey(q)]; }).length; return '<button class="small ' + (k === S.dcSec ? "primary" : "quiet") + '" data-act="dc-sec" data-k="' + esc(k) + '">' + esc(secLabel(k)) + " (" + c0 + "/" + qs.length + ")</button>"; }).join("") + "</div>"; }
     if (dc.np && !dc.full) h += '<p class="lead">Page ' + (dc.page + 1) + " / " + dc.np + " (dans l’ordre de la partie en cours).</p>";
@@ -2989,7 +2989,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
     h += '<div class="list">' + dc.list.map(function (q, k) {
       return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + esc(dcLine(q)) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
-    }).join("") + "</div>" + dcNav(dc);
+    }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
   /* ---------- Mode défilement : questions et réponses qui s'enchaînent, avec pause ---------- */
