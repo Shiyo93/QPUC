@@ -2899,19 +2899,20 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var n = S.dcN || 10, list;
     if (from === "play" && S.sess && (S.sess.m || 1) > 1) n = pageSize() || n;      // mode multi : exactement les questions affichées
     var poff = 0, pnp = 0;
-    if (from === "play") {
+    var q4 = from === "play" && S.queue[S.i] && S.queue[S.i].s === "quatre";   // « 4 à la suite » en partie : par thème, dans l'ordre du deck
+    if (from === "play" && !q4) {
       poff = S.dc && S.dc.from === "play" && S.dc.keep ? S.dc.off : 0;
       pnp = Math.max(1, Math.ceil((S.queue.length - S.i) / n)); poff = Math.max(0, Math.min((pnp - 1) * n, poff));
       list = S.queue.slice(S.i + poff, S.i + poff + n).filter(function (q, i, a) { return a.indexOf(q) === i; });
     }
     var full = null, page = 0, blocks = null, theme = "";
-    if (from !== "play") {
-      var allq = setupList(); if (!allq.length) return;
+    if (from !== "play" || q4) {
+      var allq = q4 ? S.deck.questions : setupList(); if (!allq.length) return;
       var seen = dcSeen(), secs = [];
       allq.forEach(function (q) { if (secs.indexOf(q.s) < 0) secs.push(q.s); });
-      var sec = secs.indexOf(S.dcSec) >= 0 ? S.dcSec : "";
+      var sec = q4 ? "quatre" : secs.indexOf(S.dcSec) >= 0 ? S.dcSec : "";
       if (!sec) { sec = secs[0]; for (var si = 0; si < secs.length; si++) { if (allq.some(function (q) { return q.s === secs[si] && !seen[qKey(q)]; })) { sec = secs[si]; break; } } }
-      S.dcSec = sec;
+      if (!q4) S.dcSec = sec;
       full = allq.filter(function (q) { return q.s === sec; });
       // « 4 à la suite » : une page = un thème (4 questions, points 1-2-3-4), dans l'ordre du questionnaire
       if (sec === "quatre") {
@@ -2920,19 +2921,20 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       }
       var pages = blocks ? blocks.length : Math.ceil(full.length / n);
       function pq(pg) { return blocks ? blocks[pg].qs : full.slice(pg * n, pg * n + n); }
-      page = S.dc && S.dc.from === "setup" && S.dc.keep ? S.dc.page : 0;
-      if (!(S.dc && S.dc.keep)) { for (var pg = 0; pg < pages; pg++) { if (pq(pg).some(function (q) { return !seen[qKey(q)]; })) { page = pg; break; } } }
+      page = S.dc && S.dc.from === (q4 ? "play" : "setup") && S.dc.keep ? S.dc.page : 0;
+      if (q4 && !(S.dc && S.dc.keep)) { var cq = S.queue[S.i]; for (var pg0 = 0; pg0 < pages; pg0++) { if (pq(pg0).indexOf(cq) >= 0) { page = pg0; break; } } }
+      else if (!(S.dc && S.dc.keep)) { for (var pg = 0; pg < pages; pg++) { if (pq(pg).some(function (q) { return !seen[qKey(q)]; })) { page = pg; break; } } }
       page = Math.max(0, Math.min(pages - 1, page));
       list = pq(page); theme = blocks ? blocks[page].t : "";
     }
     if (!list.length) return;
-    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" ? poff / n : page, off: poff, np: from === "play" ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" ? null : secs, allq: from === "play" ? null : allq }; S.view = "discord"; render(); window.scrollTo(0, 0);
+    S.dc = { from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" && !q4 ? poff / n : page, off: poff, np: from === "play" && !q4 ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" && !q4 ? null : secs, allq: from === "play" && !q4 ? null : allq, q4: q4 }; S.view = "discord"; render(); window.scrollTo(0, 0);
   }
   function dcSec(k) { S.dcSec = k; S.dc.keep = false; dcOpen("setup"); }
   function dcGo(p) {
     if (!S.dc || !S.dc.np) return;
     S.dc.keep = true;
-    if (S.dc.from === "play") { S.dc.off = p * S.dc.n; dcOpen("play"); } else { S.dc.page = p; dcOpen("setup"); }
+    if (S.dc.from === "play" && !S.dc.q4) { S.dc.off = p * S.dc.n; dcOpen("play"); } else if (S.dc.q4) { S.dc.page = p; dcOpen("play"); } else { S.dc.page = p; dcOpen("setup"); }
     S.dc.keep = false;
   }
   function dcNav(dc, id) {
