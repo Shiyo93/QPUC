@@ -2875,7 +2875,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!t && q.qi) t = "[image à envoyer à part]";
     if (!a && q.ai) a = "[image à envoyer à part]";
     var pt = S.dcPts !== false && (q.s === "neuf" || q.s === "quatre") && q.p ? "[" + q.p + " pt" + (q.p > 1 ? "s" : "") + "] " : "";
-    return pt + t + " ||" + a + "||";
+    var em = "";
+    if (S.dc && S.dc.res && S.dcEm !== false) { var ix = S.dc.list.indexOf(q), v = ix >= 0 ? S.dc.res[ix] : -1; em = v === 1 ? " ✅" : v === 0 ? " ❌" : ""; }
+    return pt + t + " ||" + a + "||" + em;
   }
   function dcGroups(list) {
     var out = [], cur = [], len = 0;
@@ -2892,7 +2894,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var any = false, e = list.map(function (q, k) { var v = dc.res[k]; if (v === 1 || v === 0) any = true; return v === 1 ? "✅" : v === 0 ? "❌" : "⬜"; });
     return any ? e.join("") : "";
   }
-  function dcChunks(list) { var g = dcGroups(list), em = dcEmojis(list); return g.map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(dcLine).join("\n") + (em && i === dcLastIdx(list) ? "\n" + em : ""); }); }
+  function dcChunks(list) { var g = dcGroups(list); return g.map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(dcLine).join("\n") + ""; }); }
   function dcShow(q, k) {
     var l = dcLine(q), i = l.lastIndexOf(" ||"), dc = S.dc;
     if (S.dcHide === false || i < 0 || dc.revAll || (dc.rev && dc.rev[k]) || (dc.res && (dc.res[k] === 0 || dc.res[k] === 1))) return esc(l);
@@ -2999,7 +3001,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">' + (dc.blocks ? "Thème " : "Page ") + (dc.page + 1) + " / " + dc.np + (dc.blocks ? " · <b>" + esc(dc.theme) + "</b>" : "") + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette manche. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
     h += '<label class="chip"><input type="checkbox" id="dc-hide"' + (S.dcHide !== false ? " checked" : "") + '><span class="lbl">Masquer les réponses à l’écran<small>Le texte copié garde les réponses en spoiler</small></span></label>';
     if (S.dcHide !== false && !dc.revAll) h += '<div class="stack"><button data-act="dc-revall">Révéler toutes les réponses</button></div>';
-    h += '<label class="chip"><input type="checkbox" id="dc-em"' + (S.dcEm !== false ? " checked" : "") + '><span class="lbl">Ajouter la ligne ✅❌ de mes résultats à la fin du texte copié<small>Touche ✅ ou ❌ sur chaque question ; en partie à plusieurs questions, tes réponses y sont reprises</small></span></label>';
+    h += '<label class="chip"><input type="checkbox" id="dc-em"' + (S.dcEm !== false ? " checked" : "") + '><span class="lbl">Ajouter ✅ ou ❌ après chaque réponse dans le texte copié<small>Touche ✅ ou ❌ sur chaque question ; en partie à plusieurs questions, tes réponses y sont reprises</small></span></label>';
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
     if (!dc.blocks) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
