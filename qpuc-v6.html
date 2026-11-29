@@ -885,7 +885,10 @@ function parseSquiz(text, level) {
   var f1 = {}, f2 = {}, s1 = 0, s2 = 0;
   for (i = 0; i < n; i++) { var k1 = body[i * 3 + 1].toLowerCase(), k2 = body[i * 3 + 2].toLowerCase(); f1[k1] = (f1[k1] || 0) + 1; f2[k2] = (f2[k2] || 0) + 1; }
   for (i = 0; i < n; i++) { s1 += f1[body[i * 3 + 1].toLowerCase()]; s2 += f2[body[i * 3 + 2].toLowerCase()]; }
-  var catSecond = s2 > s1;
+  var SQ_THEMES = ["animaux","archéo-civilisations","arts et peintures","astronomie","bd et comics","célébrités","cinéma","culture générale","culture internationale","culture web","dessins animés","économie","énigme","gastronomie","géographie","histoire","humour et comiques","informatique","jeux vidéo","langue française","langues étrangères","littérature","logos et marques","loisirs et jeux","manga et anime","mathématiques","médecine et anatomie","médias traditionnels","mode et design","musique","mythologie et folklore","nature","philosophie","physique chimie","politique","religions","sciences et techniques","séries télévisées","sports","véhicules et transports"];
+  var k1n = 0, k2n = 0;
+  for (i = 0; i < n; i++) { if (SQ_THEMES.indexOf(body[i * 3 + 1].toLowerCase()) >= 0) k1n++; if (SQ_THEMES.indexOf(body[i * 3 + 2].toLowerCase()) >= 0) k2n++; }
+  var catSecond = k1n !== k2n ? k2n > k1n : s2 > s1;   // liste officielle des thèmes sQuiz d'abord, sinon fréquence
   for (i = 0; i < n; i++) {
     var q = body[i * 3], c = sqCat(body[i * 3 + (catSecond ? 2 : 1)]), a = body[i * 3 + (catSecond ? 1 : 2)];
     if (!q || !a) continue;
