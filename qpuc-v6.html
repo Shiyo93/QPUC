@@ -600,6 +600,68 @@ function docxToBlocks(xml) {
   return applyDelimiter(blocks);
 }
 
+/* ---------- Ancien Word (.doc) : conteneur OLE + table des morceaux -> texte ---------- */
+function docToText(buf) {
+  var b = buf instanceof Uint8Array ? buf : new Uint8Array(buf), dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+  if (b.length < 512 || dv.getUint32(0, true) !== 0xE011CFD0) throw new Error("Ce fichier .doc est illisible.");
+  var ss = 1 << dv.getUint16(30, true), mss = 1 << dv.getUint16(32, true);
+  function sec(n) { return (n + 1) * ss; }
+  var difat = [], i;
+  for (i = 0; i < 109; i++) { var v = dv.getUint32(76 + i * 4, true); if (v < 0xFFFFFFFA) difat.push(v); }
+  var nd = dv.getUint32(72, true), dn = dv.getUint32(68, true);
+  while (nd > 0 && dn < 0xFFFFFFFA) { var o = sec(dn); for (i = 0; i < ss / 4 - 1; i++) { var x = dv.getUint32(o + i * 4, true); if (x < 0xFFFFFFFA) difat.push(x); } dn = dv.getUint32(o + ss - 4, true); nd--; }
+  var fat = [];
+  difat.forEach(function (sn) { var o = sec(sn); for (var k = 0; k < ss / 4; k++) fat.push(dv.getUint32(o + k * 4, true)); });
+  function chain(start) { var out = [], n = start, guard = 0; while (n < 0xFFFFFFFA && guard++ < 1e6) { out.push(n); n = fat[n]; } return out; }
+  function readChain(start, size) {
+    var ch = chain(start), out = new Uint8Array(ch.length * ss);
+    ch.forEach(function (sn, k) { out.set(b.subarray(sec(sn), sec(sn) + ss), k * ss); });
+    return size != null ? out.subarray(0, size) : out;
+  }
+  var dir = readChain(dv.getUint32(48, true)), ddv = new DataView(dir.buffer, dir.byteOffset, dir.byteLength), ents = [];
+  for (i = 0; i + 128 <= dir.length; i += 128) {
+    var nl = ddv.getUint16(i + 64, true), nm = "";
+    for (var c = 0; c + 2 <= nl - 2; c += 2) nm += String.fromCharCode(ddv.getUint16(i + c, true));
+    ents.push({ name: nm, type: dir[i + 66], start: ddv.getUint32(i + 116, true), size: ddv.getUint32(i + 120, true) });
+  }
+  var root = ents[0], cutoff = dv.getUint32(56, true);
+  var mini = null, minifat = null;
+  function stream(nm) {
+    var e = null; ents.forEach(function (x) { if (x.type === 2 && x.name === nm) e = x; });
+    if (!e) return null;
+    if (e.size >= cutoff) return readChain(e.start, e.size);
+    if (!mini) {
+      mini = readChain(root.start, root.size);
+      var mf = readChain(dv.getUint32(60, true)), mdv = new DataView(mf.buffer, mf.byteOffset, mf.byteLength);
+      minifat = []; for (var k = 0; k + 4 <= mf.length; k += 4) minifat.push(mdv.getUint32(k, true));
+    }
+    var out = new Uint8Array(e.size), n = e.start, pos = 0, g = 0;
+    while (n < 0xFFFFFFFA && pos < e.size && g++ < 1e6) { var chunk = mini.subarray(n * mss, n * mss + mss); out.set(chunk.subarray(0, Math.min(mss, e.size - pos)), pos); pos += mss; n = minifat[n]; }
+    return out;
+  }
+  var wd = stream("WordDocument");
+  if (!wd) throw new Error("Ce fichier n'est pas un document Word.");
+  var wdv = new DataView(wd.buffer, wd.byteOffset, wd.byteLength);
+  if (wdv.getUint16(0, true) !== 0xA5EC) throw new Error("Ce fichier n'est pas un document Word.");
+  var tbl = stream((wdv.getUint16(10, true) & 0x200) ? "1Table" : "0Table");
+  if (!tbl) throw new Error("Table de ce document Word introuvable.");
+  var tdv = new DataView(tbl.buffer, tbl.byteOffset, tbl.byteLength);
+  var ccpText = wdv.getInt32(0x4C, true), fcClx = wdv.getUint32(0x1A2, true), lcbClx = wdv.getUint32(0x1A6, true);
+  var p = fcClx, end = fcClx + lcbClx;
+  while (p < end && tbl[p] === 1) p += 3 + tdv.getUint16(p + 1, true);
+  if (tbl[p] !== 2) throw new Error("Ce fichier Word est d'un format trop ancien.");
+  var lcb = tdv.getUint32(p + 1, true), pl = p + 5, n = Math.floor((lcb - 4) / 12), text = "";
+  for (i = 0; i < n; i++) {
+    var cp0 = tdv.getUint32(pl + i * 4, true), cp1 = tdv.getUint32(pl + (i + 1) * 4, true);
+    if (cp0 >= ccpText) break;
+    cp1 = Math.min(cp1, ccpText);
+    var fc = tdv.getUint32(pl + (n + 1) * 4 + i * 8 + 2, true), len = cp1 - cp0;
+    if (fc & 0x40000000) { var off = (fc & 0x3FFFFFFF) / 2; text += new TextDecoder("windows-1252").decode(wd.subarray(off, off + len)); }
+    else { text += new TextDecoder("utf-16le").decode(wd.subarray(fc, fc + len * 2)); }
+  }
+  return text.replace(/\x13[^\x14\x15]*\x14?/g, "").replace(/\x15/g, "").replace(/\x07\x07/g, "\n").replace(/\x07/g, "\t").replace(/[\r\x0B\x0C]/g, "\n").replace(/[\x00-\x08\x0E-\x1F]/g, "").replace(/[  ]/g, " ");
+}
+
 /* ---------- OpenDocument (.odt) -> blocs ---------- */
 function odtToBlocks(xml) {
   var TX = "urn:oasis:names:tc:opendocument:xmlns:text:1.0", TB = "urn:oasis:names:tc:opendocument:xmlns:table:1.0";
@@ -2127,6 +2189,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       return { qs: toQs(g.questions), diag: g.diag };
     });
   }
+  function readDoc(file) {
+    return file.arrayBuffer().then(function (buf) {
+      var txt = docToText(buf);
+      var g = parseBlocks(textToBlocks(txt));
+      return { qs: toQs(g.questions), diag: g.diag };
+    });
+  }
   function readOdt(file) {
     if (!window.JSZip) { return Promise.reject(problem("La lecture des fichiers n'a pas pu se charger. Vérifie ta connexion et recharge la page.")); }
     return file.arrayBuffer().then(function (buf) { return JSZip.loadAsync(buf); }).then(function (zip) {
@@ -2152,6 +2221,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }
     if (ext === "docx" || type.indexOf("wordprocessingml") >= 0) return readDocx(file);
     if (ext === "odt" || type.indexOf("opendocument.text") >= 0) return readOdt(file);
+    if (ext === "doc" || type === "application/msword") return readDoc(file);
     if (ext === "apkg") return readAnkiDeck(file);
     if (OLD_EXT[ext]) return Promise.reject(problem(OLD_EXT[ext]));
     if (TEXT_EXT[ext] || /^text\//.test(type) || ext === "") {
@@ -2160,7 +2230,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         return { qs: toQs(g.questions), diag: g.diag };
       });
     }
-    return Promise.reject(problem("Ce format n'est pas lu. Formats pris en charge : PDF, Word (.docx), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg)."));
+    return Promise.reject(problem("Ce format n'est pas lu. Formats pris en charge : PDF, Word (.docx ou ancien .doc), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg)."));
   }
 
   /* ---------- Decks Anki (.apkg) ---------- */
@@ -2766,7 +2836,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="lead">Dépose un PDF, un document Word ou un fichier texte contenant des questions et leurs réponses. Les questions sont lues sur ton appareil, mélangées, puis posées une par une avec leurs points et leur thème.</p>';
     var ls = latestSession();
     if (ls) h += resumeCard(ls, "Partie en cours");
-    h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
+    h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx ou ancien .doc), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
       '<input type="file" id="file" multiple' + (S.busy ? " disabled" : "") + '></label>';
     h += syncBar();
     if (S.msg) {
