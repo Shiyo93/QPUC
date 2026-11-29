@@ -3098,9 +3098,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       sec4 = sec === "quatre";
       full = allq.filter(function (q) { return q.s === sec; });
       // « 4 à la suite » : une page = un thème (4 questions, points 1-2-3-4), dans l'ordre du questionnaire
-      if (sec === "quatre" && S.dcTh) {
+      if (sec === "quatre" && S.dcTh !== false) {
         blocks = []; var cb = null, lp = 99;
-        full.forEach(function (q) { if (!cb || cb.t !== q.t || (q.p || 0) <= lp || cb.qs.length >= 4) { cb = { t: q.t || "", qs: [] }; blocks.push(cb); } cb.qs.push(q); lp = q.p || 0; });
+        full.forEach(function (q) { if (!cb || cb.t !== q.t) { cb = { t: q.t || "", qs: [] }; blocks.push(cb); } cb.qs.push(q); });   // un thème = toutes ses questions consécutives (8, 10, 12…)
       }
       var pages = blocks ? blocks.length : Math.ceil(full.length / n);
       function pq(pg) { return blocks ? blocks[pg].qs : full.slice(pg * n, pg * n + n); }
@@ -3172,10 +3172,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (S.dcHide !== false && !dc.revAll) h += '<div class="stack"><button data-act="dc-revall">Révéler toutes les réponses</button></div>';
     h += '<label class="chip"><input type="checkbox" id="dc-em"' + (S.dcEm !== false ? " checked" : "") + '><span class="lbl">Ajouter ✅ ou ❌ après chaque réponse dans le texte copié<small>Touche ✅ ou ❌ sur chaque question ; en partie à plusieurs questions, tes réponses y sont reprises</small></span></label>';
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
-    if (!dc.blocks || dc.sec4) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + (dc.sec4 ? '<option value="t"' + (dc.blocks ? " selected" : "") + ">Un thème à la fois (4 questions)</option>" : "") + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m && !dc.blocks ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
+    if (!dc.blocks || dc.sec4) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + (dc.sec4 ? '<option value="t"' + (dc.blocks ? " selected" : "") + ">Un thème entier à la fois (toutes ses questions)</option>" : "") + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m && !dc.blocks ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
     h += '<div class="list">' + dc.list.map(function (q, k) {
-      return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
+      var th = q.s === "quatre" && q.t && (k === 0 || dc.list[k - 1].t !== q.t) ? '<div class="lead" style="margin:10px 0 2px"><b>' + esc(q.t) + "</b></div>" : "";
+      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
     }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
