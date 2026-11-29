@@ -600,6 +600,65 @@ function docxToBlocks(xml) {
   return applyDelimiter(blocks);
 }
 
+/* ---------- OpenDocument (.odt) -> blocs ---------- */
+function odtToBlocks(xml) {
+  var TX = "urn:oasis:names:tc:opendocument:xmlns:text:1.0", TB = "urn:oasis:names:tc:opendocument:xmlns:table:1.0";
+  var doc = new DOMParser().parseFromString(xml, "application/xml");
+  var body = doc.getElementsByTagNameNS("urn:oasis:names:tc:opendocument:xmlns:office:1.0", "text")[0];
+  var blocks = [];
+  if (!body) return blocks;
+  function ptext(p) {
+    var s = "";
+    (function walk(n) {
+      for (var c = n.firstChild; c; c = c.nextSibling) {
+        if (c.nodeType === 3) { s += c.nodeValue; continue; }
+        if (c.nodeType !== 1) continue;
+        var ln = c.localName;
+        if (ln === "s") s += new Array((+c.getAttributeNS(TX, "c") || 1) + 1).join(" ");
+        else if (ln === "tab") s += "\t";
+        else if (ln === "line-break") s += "\n";
+        else if (ln === "note" || ln === "annotation") continue;
+        else walk(c);
+      }
+    })(p);
+    return s.replace(/[  ]/g, " ");
+  }
+  function cellText(tc) {
+    var parts = [];
+    for (var c = tc.firstChild; c; c = c.nextSibling) {
+      if (c.nodeType !== 1) continue;
+      if (c.localName === "p" || c.localName === "h") parts.push(ptext(c).split("\n").map(function (x) { return x.trim(); }).filter(Boolean).join("\n"));
+      else if (c.localName === "list") parts.push(ptext(c));
+    }
+    return parts.filter(Boolean).join("\n");
+  }
+  function rowsOf(tbl) {
+    var rows = [];
+    (function walk(n) {
+      for (var tr = n.firstChild; tr; tr = tr.nextSibling) {
+        if (tr.nodeType !== 1) continue;
+        if (tr.localName === "table-row") {
+          var cells = [];
+          for (var tc = tr.firstChild; tc; tc = tc.nextSibling) if (tc.nodeType === 1 && tc.localName === "table-cell") cells.push(cellText(tc));
+          rows.push(cells);
+        } else if (tr.localName === "table-row-group" || tr.localName === "table-header-rows" || tr.localName === "table-rows") walk(tr);
+      }
+    })(tbl);
+    return rows;
+  }
+  function walkBlock(n) {
+    for (var c = n.firstChild; c; c = c.nextSibling) {
+      if (c.nodeType !== 1) continue;
+      var ln = c.localName;
+      if (ln === "p" || ln === "h") ptext(c).split("\n").forEach(function (s) { s = s.trim(); if (s) blocks.push({ t: "p", s: s }); });
+      else if (ln === "table") rowsOf(c).forEach(function (r) { if (r.some(Boolean)) blocks.push({ t: "r", c: r }); });
+      else if (ln === "list" || ln === "list-item" || ln === "section") walkBlock(c);
+    }
+  }
+  walkBlock(body);
+  return applyDelimiter(blocks);
+}
+
 /* ---------- Repli PDF : lignes + colonnes -> blocs ---------- */
 function pagesToBlocks(pages) {
   var blocks = [];
@@ -1066,7 +1125,6 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   var K3 = "qpuc-v3-", K2 = "qpuc-entrainement-v2", K1 = "qpuc-entrainement-series-v1";
   var TEXT_EXT = { txt: 1, csv: 1, tsv: 1, md: 1, text: 1, list: 1 };
   var OLD_EXT = { doc: "Les anciens fichiers Word (.doc) ne sont pas lisibles ici. Dans Word, choisis Enregistrer sous, puis le format .docx (ou PDF).",
-    odt: "Les fichiers .odt ne sont pas lisibles ici. Enregistre-les en .docx ou en PDF.",
     rtf: "Les fichiers .rtf ne sont pas lisibles ici. Enregistre-les en .docx ou en PDF.",
     pages: "Les fichiers Pages ne sont pas lisibles ici. Exporte-les en PDF ou en Word.",
     xlsx: "Les tableurs ne sont pas lus directement. Enregistre la feuille en .csv, puis charge ce fichier.",
@@ -2069,6 +2127,17 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       return { qs: toQs(g.questions), diag: g.diag };
     });
   }
+  function readOdt(file) {
+    if (!window.JSZip) { return Promise.reject(problem("La lecture des fichiers n'a pas pu se charger. Vérifie ta connexion et recharge la page.")); }
+    return file.arrayBuffer().then(function (buf) { return JSZip.loadAsync(buf); }).then(function (zip) {
+      var f = zip.file("content.xml");
+      if (!f) throw problem("Ce fichier .odt est illisible (content.xml introuvable).");
+      return f.async("string");
+    }).then(function (xml) {
+      var g = parseBlocks(odtToBlocks(xml));
+      return { qs: toQs(g.questions), diag: g.diag };
+    });
+  }
   // -> { qs, diag }
   function readQuestions(file) {
     var ext = extOf(file.name), type = file.type || "";
@@ -2082,6 +2151,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       });
     }
     if (ext === "docx" || type.indexOf("wordprocessingml") >= 0) return readDocx(file);
+    if (ext === "odt" || type.indexOf("opendocument.text") >= 0) return readOdt(file);
     if (ext === "apkg") return readAnkiDeck(file);
     if (OLD_EXT[ext]) return Promise.reject(problem(OLD_EXT[ext]));
     if (TEXT_EXT[ext] || /^text\//.test(type) || ext === "") {
@@ -2090,7 +2160,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         return { qs: toQs(g.questions), diag: g.diag };
       });
     }
-    return Promise.reject(problem("Ce format n'est pas lu. Formats pris en charge : PDF, Word (.docx), texte (.txt, .csv), deck Anki (.apkg)."));
+    return Promise.reject(problem("Ce format n'est pas lu. Formats pris en charge : PDF, Word (.docx), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg)."));
   }
 
   /* ---------- Decks Anki (.apkg) ---------- */
@@ -2696,7 +2766,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="lead">Dépose un PDF, un document Word ou un fichier texte contenant des questions et leurs réponses. Les questions sont lues sur ton appareil, mélangées, puis posées une par une avec leurs points et leur thème.</p>';
     var ls = latestSession();
     if (ls) h += resumeCard(ls, "Partie en cours");
-    h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
+    h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
       '<input type="file" id="file" multiple' + (S.busy ? " disabled" : "") + '></label>';
     h += syncBar();
     if (S.msg) {
