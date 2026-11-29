@@ -1271,7 +1271,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function ghReq(tok, method, path, body) {
     var opts = { method: method, cache: "no-cache", headers: { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json" } };
     if (body) { opts.body = JSON.stringify(body); opts.headers["Content-Type"] = "application/json"; }
+    var ac = typeof AbortController === "function" ? new AbortController() : null, to = null;
+    if (ac) { opts.signal = ac.signal; to = setTimeout(function () { ac.abort(); }, 30000); }   // une requête qui ne répond pas ne bloque plus tout
     return fetch("https://api.github.com" + path, opts).then(function (r) {
+      clearTimeout(to);
       if (!r.ok) {
         var ra = parseInt(r.headers.get("retry-after"), 10), rs = parseInt(r.headers.get("x-ratelimit-reset"), 10), w = 0;
         if (ra > 0) w = ra * 1000; else if (r.headers.get("x-ratelimit-remaining") === "0" && rs > 0) w = Math.max(0, rs * 1000 - Date.now());
@@ -1281,7 +1284,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         });
       }
       return r.status === 204 ? null : r.json();
-    }, function () { var e = new Error("réseau"); e.code = "unavailable"; throw e; });
+    }, function () { clearTimeout(to); var e = new Error("réseau ou délai dépassé"); e.code = "unavailable"; throw e; });
   }
   function ghFindGist(tok, page) {
     return ghReq(tok, "GET", "/gists?per_page=100&page=" + page).then(function (list) {
@@ -1355,7 +1358,17 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       function done() { winflight--; wseq++; schedule(1500); }
       function attempt(n) {
         return paced(function () { return ghReq(tok, "PATCH", "/gists/" + gid, { files: files }); }).then(null, function (e) {
-          if (e && e.code === "resource_exhausted" && n < WAITS.length) return new Promise(function (r) { setTimeout(r, Math.max(WAITS[n], window.__ghGap != null ? 0 : (e.wait || 0) + 2000)); }).then(function () { return attempt(n + 1); });
+          if (e && e.code === "unavailable" && n < 2) return new Promise(function (r) { setTimeout(r, 2000); }).then(function () { return attempt(n + 1); });
+          if (e && e.code === "resource_exhausted" && n < WAITS.length) {
+            var wt = Math.max(WAITS[n], window.__ghGap != null ? 0 : (e.wait || 0) + 2000);
+            if (window.__ghGap == null) {
+              var msg = "GitHub demande de patienter (" + (e.detail || "trop d’envois") + "). Nouvel essai dans " + Math.round(wt / 1000) + " s (" + (n + 1) + "/" + WAITS.length + ").";
+              S.sync = { state: "saving", note: "", prog: msg };
+              if (S.ed && S.ed.st && S.ed.st.busy) S.ed.st = { t: msg, busy: true };
+              render();
+            }
+            return new Promise(function (r) { setTimeout(r, wt); }).then(function () { return attempt(n + 1); });
+          }
           throw e;
         });
       }
