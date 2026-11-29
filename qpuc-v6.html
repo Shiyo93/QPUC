@@ -3061,7 +3061,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var any = false, e = list.map(function (q, k) { var v = dc.res[k]; if (v === 1 || v === 0) any = true; return v === 1 ? "✅" : v === 0 ? "❌" : "⬜"; });
     return any ? e.join("") : "";
   }
-  function dcChunks(list) { var g = dcGroups(list); return g.map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(dcLine).join("\n") + ""; }); }
+  function dcChunks(list) { var g = dcGroups(list); var hd = S.dc && S.dc.list === list && S.dc.hdr, lastT = null; return g.map(function (g, i) { return (i === 0 && S.dc && S.dc.theme && S.dc.list === list ? "**" + S.dc.theme + "**\n" : "") + g.map(function (q) { var h0 = ""; if (hd && q.s === "quatre" && q.t && q.t !== lastT) h0 = "**" + q.t + "**\n"; if (q.s === "quatre") lastT = q.t; return h0 + dcLine(q); }).join("\n"); }); }
   function dcShow(q, k) {
     var l = dcLine(q), i = l.lastIndexOf(" ||"), dc = S.dc;
     if (S.dcHide === false || i < 0 || dc.revAll || (dc.rev && dc.rev[k]) || (dc.res && (dc.res[k] === 0 || dc.res[k] === 1))) return esc(l);
@@ -3081,12 +3081,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (from === "play" && S.sess && (S.sess.m || 1) > 1) n = pageSize() || n;      // mode multi : exactement les questions affichées
     var poff = 0, pnp = 0;
     var q4 = from === "play" && S.queue[S.i] && S.queue[S.i].s === "quatre";   // « 4 à la suite » en partie : par thème, dans l'ordre du deck
+    if (q4) n = S.dcN || 10;
     if (from === "play" && !q4) {
       poff = S.dc && S.dc.from === "play" && S.dc.keep ? S.dc.off : 0;
       pnp = Math.max(1, Math.ceil((S.queue.length - S.i) / n)); poff = Math.max(0, Math.min((pnp - 1) * n, poff));
       list = S.queue.slice(S.i + poff, S.i + poff + n).filter(function (q, i, a) { return a.indexOf(q) === i; });
     }
-    var full = null, page = 0, blocks = null, theme = "";
+    var full = null, page = 0, blocks = null, theme = "", sec4 = false;
     if (from !== "play" || q4) {
       var allq = q4 ? S.deck.questions : setupList(); if (!allq.length) return;
       var seen = dcSeen(), secs = [];
@@ -3094,9 +3095,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var sec = q4 ? "quatre" : secs.indexOf(S.dcSec) >= 0 ? S.dcSec : "";
       if (!sec) { sec = secs[0]; for (var si = 0; si < secs.length; si++) { if (allq.some(function (q) { return q.s === secs[si] && !seen[qKey(q)]; })) { sec = secs[si]; break; } } }
       if (!q4) S.dcSec = sec;
+      sec4 = sec === "quatre";
       full = allq.filter(function (q) { return q.s === sec; });
       // « 4 à la suite » : une page = un thème (4 questions, points 1-2-3-4), dans l'ordre du questionnaire
-      if (sec === "quatre") {
+      if (sec === "quatre" && S.dcTh) {
         blocks = []; var cb = null, lp = 99;
         full.forEach(function (q) { if (!cb || cb.t !== q.t || (q.p || 0) <= lp || cb.qs.length >= 4) { cb = { t: q.t || "", qs: [] }; blocks.push(cb); } cb.qs.push(q); lp = q.p || 0; });
       }
@@ -3111,7 +3113,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!list.length) return;
     var res = {};
     if (from === "play") list.forEach(function (q, k) { var pos = S.queue.indexOf(q, S.i) - S.i; if (pos >= 0 && pos < pageSize() && S.bm[pos] != null && (S.sess && (S.sess.m || 1) > 1)) res[k] = S.bm[pos] ? 1 : 0; });
-    S.dc = { res: res, from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" && !q4 ? poff / n : page, off: poff, np: from === "play" && !q4 ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, secs: from === "play" && !q4 ? null : secs, allq: from === "play" && !q4 ? null : allq, q4: q4 }; S.view = "discord"; render(); window.scrollTo(0, 0);
+    S.dc = { res: res, from: from, list: list, done: {}, all: false, n: n, full: full, page: from === "play" && !q4 ? poff / n : page, off: poff, np: from === "play" && !q4 ? pnp : (full ? (blocks ? blocks.length : Math.ceil(full.length / n)) : 0), theme: theme, blocks: !!blocks, sec4: sec4, hdr: sec4 && !blocks, secs: from === "play" && !q4 ? null : secs, allq: from === "play" && !q4 ? null : allq, q4: q4 }; S.view = "discord"; render(); window.scrollTo(0, 0);
   }
   function dcSec(k) { S.dcSec = k; S.dc.keep = false; dcOpen("setup"); }
   function dcGo(p) {
@@ -3170,7 +3172,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (S.dcHide !== false && !dc.revAll) h += '<div class="stack"><button data-act="dc-revall">Révéler toutes les réponses</button></div>';
     h += '<label class="chip"><input type="checkbox" id="dc-em"' + (S.dcEm !== false ? " checked" : "") + '><span class="lbl">Ajouter ✅ ou ❌ après chaque réponse dans le texte copié<small>Touche ✅ ou ❌ sur chaque question ; en partie à plusieurs questions, tes réponses y sont reprises</small></span></label>';
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
-    if (!dc.blocks) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
+    if (!dc.blocks || dc.sec4) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + (dc.sec4 ? '<option value="t"' + (dc.blocks ? " selected" : "") + ">Un thème à la fois (4 questions)</option>" : "") + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m && !dc.blocks ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
     h += '<div class="list">' + dc.list.map(function (q, k) {
       return '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
@@ -3473,7 +3475,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "au-q") { lsSet(K3 + "aq", String(+t.value || 8)); render(); }
     else if (t.id === "au-a") { lsSet(K3 + "aa", String(+t.value || 5)); render(); }
     else if (t.id === "dc-pts") { S.dcPts = !!t.checked; render(); }
-    else if (t.id === "dc-n") { S.dcN = +t.value || 10; if (S.dc) dcOpen(S.dc.from); }
+    else if (t.id === "dc-n") { S.dcTh = t.value === "t"; if (!S.dcTh) S.dcN = +t.value || 10; if (S.dc) { S.dc.keep = false; dcOpen(S.dc.from); } }
     else if (t.id === "nf-sel") { S.nf = t.value; render(); }
     else if (t.id === "multi-n") { S.multi = +t.value || 1; lsSet(K3 + "multi", String(S.multi)); }
     else if (t.id === "ed-folder" && S.ed) {
