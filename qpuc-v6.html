@@ -1279,8 +1279,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         var ra = parseInt(r.headers.get("retry-after"), 10), rs = parseInt(r.headers.get("x-ratelimit-reset"), 10), w = 0;
         if (ra > 0) w = ra * 1000; else if (r.headers.get("x-ratelimit-remaining") === "0" && rs > 0) w = Math.max(0, rs * 1000 - Date.now());
         return r.text().then(function (txt) {
-          var m = ""; try { m = JSON.parse(txt).message || ""; } catch (e) {}
-          var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 140); throw er;
+          var m = ""; try { var jj = JSON.parse(txt); m = jj.message || ""; if (jj.errors && jj.errors.length) m += " " + jj.errors.map(function (x) { return typeof x === "string" ? x : (x.field || "") + " " + (x.code || "") + " " + (x.message || ""); }).join("; "); } catch (e) {}
+          var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 220); throw er;
         });
       }
       return r.status === 204 ? null : r.json();
@@ -1384,7 +1384,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         var name = id + ".json";
         return {
           set: function (data) { return write(name, JSON.stringify(data)); },
-          delete: function () { return write(name, null).then(null, function (e) { if (e && e.code === "gh_gone") return null; throw e; }); }
+          delete: function () { return write(name, null).then(null, function (e) { if (e && (e.code === "gh_gone" || e.status === 422)) return null; throw e; }); }   // 422 : le fichier n'existe déjà plus
         };
       },
       // plusieurs documents en un seul envoi : items = [{ id, data }]
