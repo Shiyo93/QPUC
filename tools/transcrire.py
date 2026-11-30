@@ -22,6 +22,15 @@ def vid_id(url):
     m = re.findall(r"\d{6,}", url.split("?")[0])
     return m[-1] if m else re.sub(r"\W+", "_", url)[-40:]
 
+MOIS = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
+def find_date(text):
+    """« replay du vendredi 24 novembre 2023 » ou « 24/11/2023 » -> 2023-11-24 (vide si rien)."""
+    m = re.search(r"\b(1er|\d{1,2})\s+(janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\s+(\d{4})", text, re.I)
+    if m: return "%s-%02d-%02d" % (m.group(3), MOIS[m.group(2).lower()], int(m.group(1).replace("er", "")))
+    m = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b", text)
+    if m: return "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1)))
+    return ""
+
 def fmt(t):
     t = int(t); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
 
@@ -50,13 +59,17 @@ for url, label in todo:
         ck = []
         if os.environ.get("FB_COOKIES") and re.search(r"facebook\.com|fb\.watch", url):
             cf = os.path.join(tmp, "cookies.txt"); open(cf, "w").write(os.environ["FB_COOKIES"]); ck = ["--cookies", cf]
-        r = subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "--no-simulate", "-o", os.path.join(tmp, "v.%(ext)s"),
+        r = subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "--no-simulate", "--write-info-json", "-o", os.path.join(tmp, "v.%(ext)s"),
                             "--print", "%(title)s|%(duration)s|%(upload_date)s", url], capture_output=True, text=True)
         print(r.stdout, r.stderr[-1500:], flush=True)
-        files = glob.glob(os.path.join(tmp, "v.*"))
+        files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith(".json")]
         if r.returncode or not files:
             index[vid] = {"url": url, "label": label, "erreur": (r.stderr or "téléchargement impossible")[-300:]}; continue
         video = files[0]; meta = (r.stdout.strip().splitlines() or [""])[0].split("|"); title = meta[0]
+        info = {}
+        try: info = json.load(open(os.path.join(tmp, "v.info.json"), encoding="utf-8"))
+        except Exception: pass
+        edate = find_date(" ".join([info.get("description") or "", info.get("title") or "", label]))   # date de l'émission écrite dans la description
         ud = meta[2] if len(meta) > 2 else ""; mdate = "%s-%s-%s" % (ud[:4], ud[4:6], ud[6:8]) if re.fullmatch(r"\d{8}", ud) else ""   # date de mise en ligne (pas forcément celle de l'émission)
         off = 0
         if TAIL > 0:
@@ -85,17 +98,17 @@ for url, label in todo:
             block = " / ".join(lines)
             if block and block != last: ocr.append({"t": i * step + off, "text": block}); last = block
         print("écran:", len(ocr), "blocs", flush=True)
-        data = {"url": url, "label": label, "titre": title, "mise_en_ligne": mdate, "voix": speech, "ecran": ocr}
+        data = {"url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "voix": speech, "ecran": ocr}
         json.dump(data, open(os.path.join(OUT, vid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         with open(os.path.join(OUT, vid + ".txt"), "w", encoding="utf-8") as f:
-            f.write("%s\n%s\nMise en ligne : %s\n" % (title or label, url, mdate or "inconnue"))
+            f.write("%s\n%s\nDate de l'émission : %s\nMise en ligne : %s\n" % (title or label, url, edate or "inconnue", mdate or "inconnue"))
             if off: f.write("(seules les %d dernières minutes sont transcrites, à partir de %s)\n" % (TAIL, fmt(off)))
             if ocr:
                 f.write("\n=== TEXTE À L'ÉCRAN ===\n")
                 for o in ocr: f.write("[%s] %s\n" % (fmt(o["t"]), o["text"]))
             f.write("\n=== VOIX ===\n")
             for s in speech: f.write("[%s] %s\n" % (fmt(s["t"]), s["text"]))
-        index[vid] = {"url": url, "label": label, "titre": title, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
+        index[vid] = {"url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
         if "facebook" in url: time.sleep(random.randint(20, 60))   # pause entre deux vidéos, pour ne pas ressembler à un robot
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
