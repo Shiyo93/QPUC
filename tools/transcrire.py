@@ -15,7 +15,11 @@ IDX = os.path.join(OUT, "index.json")
 index = json.load(open(IDX)) if os.path.exists(IDX) else {}
 
 def vid_id(url):
-    m = re.findall(r"\d{6,}", url)
+    # l'identifiant de la vidéo, pas celui du groupe (?idorvanity=...) qui est identique pour tous les liens
+    for pat in (r"/(?:videos|reel|reels|video)/(?:[^/?]+/)?(\d{6,})", r"[?&]v=(\d{6,})", r"fb\.watch/(\w+)"):
+        m = re.search(pat, url)
+        if m: return m.group(1)
+    m = re.findall(r"\d{6,}", url.split("?")[0])
     return m[-1] if m else re.sub(r"\W+", "_", url)[-40:]
 
 def fmt(t):
