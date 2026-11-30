@@ -2,6 +2,8 @@
  "url": "https://www.facebook.com/pascal.aubert.3388/videos/1707078234169836/?idorvanity=1544969725524010",
  "label": "",
  "titre": "Facebook",
+ "date_emission": "",
+ "mise_en_ligne": "",
  "voix": [
   {
    "t": 1514,
@@ -21,15 +23,15 @@
   },
   {
    "t": 1551,
-   "text": "Bonjour Félic, bonjour Alexi."
+   "text": "Bonjour Félic, bonjour Alexi. C'est ça."
   },
   {
-   "t": 1555,
+   "t": 1556,
    "text": "Alors je vais choisir Arthur Fiss. Vous l'avez ?"
   },
   {
    "t": 1559,
-   "text": "Au tennis. C'est d'une balle. Bien joué. Là il s'était fait un aducteur."
+   "text": "Otenis. C'est d'une balle. Bien joué. Là il s'était fait un aducteur."
   },
   {
    "t": 1570,
@@ -37,11 +39,11 @@
   },
   {
    "t": 1574,
-   "text": "Céline Boutier, vous l'avez ?"
+   "text": "Céline Boutier. Alors c'est une boutier, vous l'avez ? C'est une boutier ?"
   },
   {
    "t": 1577,
-   "text": "Non. Et bien moi non plus, vous l'avez Sacha ?"
+   "text": "Non. Et ben moi non plus. Vous l'avez Sacha ?"
   },
   {
    "t": 1579,
@@ -53,7 +55,7 @@
   },
   {
    "t": 1586,
-   "text": "Et bah oui."
+   "text": "Et ben oui."
   },
   {
    "t": 1587,
@@ -61,71 +63,83 @@
   },
   {
    "t": 1588,
-   "text": "Ah bah c'est du golf, c'est une balle. Alors c'est d'une balle, non elle pense."
+   "text": "Ah ben c'est du golf. C'est d'une balle. Alors c'est d'une bonne réponse."
   },
   {
    "t": 1591,
+   "text": "Alors c'est du golf."
+  },
+  {
+   "t": 1595,
    "text": "Et elle a 33 ans demain."
   },
   {
-   "t": 1596,
+   "t": 1597,
    "text": "Demain ?"
   },
   {
-   "t": 1597,
-   "text": "Céline Boutier."
-  },
-  {
    "t": 1598,
-   "text": "Ah bah écoutez, non mais on l'a salut."
+   "text": "C'est Céline Boutier."
   },
   {
-   "t": 1600,
-   "text": "Ah bah oui, salut à toi Céline."
+   "t": 1599,
+   "text": "Eh ben écoutez, non mais on l'a salut."
+  },
+  {
+   "t": 1601,
+   "text": "Oui, salut à toi Céline."
   },
   {
    "t": 1602,
-   "text": "C'est Vassien."
+   "text": "C'est Bacien."
   },
   {
    "t": 1603,
    "text": "Ludovic Fabregas."
   },
   {
+   "t": 1604,
+   "text": "Fabregas."
+  },
+  {
    "t": 1605,
-   "text": "Fabregas, on le balle."
+   "text": "Bonne balle."
   },
   {
    "t": 1606,
-   "text": "Andj Bahl, salut Ludo. Et super Ludo."
+   "text": "Andj Bahl. Salut Ludot."
   },
   {
-   "t": 1609,
-   "text": "Alors lui, c'est un déménageur de dingue."
+   "t": 1608,
+   "text": "Super Ludot. Alors lui, c'est un déménageur de dingue."
   },
   {
-   "t": 1613,
-   "text": "En de balle. Donc il a besoin d'une balle."
+   "t": 1612,
+   "text": "And Bahl. Donc il a besoin d'une balle."
   },
   {
-   "t": 1616,
+   "t": 1615,
    "text": "Sacha."
   },
   {
-   "t": 1617,
-   "text": "Oui. Et bah écoutez je vais choisir Grige M-Boc."
+   "t": 1616,
+   "text": "Oui."
   },
   {
-   "t": 1622,
+   "t": 1617,
+   "text": "Et ben écoutez je vais choisir Grige M-Boc."
+  },
+  {
+   "t": 1621,
    "text": "Grige M-Boc."
   },
   {
    "t": 1623,
-   "text": "Oui, Luj M-Boc, yes."
+   "text": "Oui, lui j'aime Boc."
   },
   {
    "t": 1624,
-   "text": "Bah donc des M-Bocs c'est du foot."
+   "text": "Ben donc des M-Boc c'est du foot."
   },
   {
    "t": 1626,
@@ -137,7 +151,7 @@
   },
   {
    "t": 1632,
-   "text": "Effectivement, elle fait partie de l'équipe de France Feminine."
+   "text": "Effectivement elle fait partie de l'équipe de France Feminine."
   },
   {
    "t": 1635,
@@ -145,19 +159,31 @@
   },
   {
    "t": 1637,
-   "text": "Devez-vous voir ? Vas-y, t'as vu que je n'en ai pas."
+   "text": "De me voir. Vas-y."
+  },
+  {
+   "t": 1638,
+   "text": "Oui, oui, oui."
   },
   {
    "t": 1639,
-   "text": "On s'allue l'équipe de France Feminine de football et de rugby."
+   "text": "On s'allue l'équipe de France Feminine de football."
   },
   {
-   "t": 1643,
+   "t": 1642,
+   "text": "Et de rugby."
+  },
+  {
+   "t": 1644,
    "text": "Aurélie."
   },
   {
-   "t": 1645,
-   "text": "Et bien aujourd'hui que je dirais, Thomas Popoff."
+   "t": 1646,
+   "text": "Et bien aujourd'hui que je dirais,"
+  },
+  {
+   "t": 1648,
+   "text": "Thomas Popoff."
   },
   {
    "t": 1649,
@@ -165,7 +191,11 @@
   },
   {
    "t": 1651,
-   "text": "Louis Bielbien et c'est du rugby avec son casque rouge."
+   "text": "Louis Bielbiens."
+  },
+  {
+   "t": 1653,
+   "text": "C'est du rugby avec son casque rouge."
   },
   {
    "t": 1655,
@@ -177,23 +207,15 @@
   },
   {
    "t": 1660,
-   "text": "Oui, Bielbien et Ay-Ay-Ay-Ay-Ay."
+   "text": "Oui, Bielbiens."
   },
   {
-   "t": 1663,
-   "text": "La-la-la-la-la."
+   "t": 1664,
+   "text": "Ah la la la, quand je pense que Thomas Ramos part du Stade Toulouse."
   },
   {
-   "t": 1665,
-   "text": "La-la-la-la-la."
-  },
-  {
-   "t": 1666,
-   "text": "Quand je pense que Thomas Ramos part du Stade Toulouse."
-  },
-  {
-   "t": 1669,
-   "text": "Bon bref, c'est une autre histoire."
+   "t": 1668,
+   "text": "Bon bref c'est une autre histoire."
   },
   {
    "t": 1670,
@@ -201,23 +223,23 @@
   },
   {
    "t": 1672,
-   "text": "Pas de l'inatation."
+   "text": "Pas de l'annotation."
   },
   {
    "t": 1673,
-   "text": "Pas du tout, c'est du badminton."
+   "text": "Pas du tout, c'est du badbinton."
   },
   {
    "t": 1675,
-   "text": "Ah bah dis donc, ça va?"
+   "text": "Ah ben dis donc ça va bon."
   },
   {
    "t": 1677,
-   "text": "Non mais je confondis Alexander Popoff."
+   "text": "Non mais je confondis Alexandre Popoff."
   },
   {
    "t": 1679,
-   "text": "C'est un nageur."
+   "text": "Un nageur."
   },
   {
    "t": 1680,
@@ -225,7 +247,7 @@
   },
   {
    "t": 1682,
-   "text": "Ah mais non non, c'est un grand jour de badminton français."
+   "text": "Ah mais non non non, c'est un grand jour de badbinton français."
   },
   {
    "t": 1685,
@@ -233,91 +255,131 @@
   },
   {
    "t": 1687,
-   "text": "Oh là il faut peut-être en profiter, il a une faiblesse le mec là."
+   "text": "Bravo."
   },
   {
-   "t": 1690,
-   "text": "Aurélie je suis désolé, Louis Bielbiere c'est un homme extraordinaire, je ne sais"
+   "t": 1688,
+   "text": "Oh la la, il faut peut-être en profiter, il a une faiblesse le mec là."
+  },
+  {
+   "t": 1691,
+   "text": "Aurélie, je suis désolé."
+  },
+  {
+   "t": 1693,
+   "text": "Louis Bielbiens, c'est un homme extraordinaire."
   },
   {
    "t": 1696,
-   "text": "même pas si il a été devant Antoine Dupont l'année dernière comme meilleur joueur du top"
+   "text": "Je sais même pas si il a été devant Antoine Dupont l'année dernière."
+  },
+  {
+   "t": 1700,
+   "text": "Comme meilleur joueur du top 14."
   },
   {
    "t": 1703,
-   "text": "14 enfin c'est un super gars c'est un chat."
+   "text": "Enfin c'est un super gars, c'est un chat."
   },
   {
    "t": 1705,
-   "text": "Que je salue bien sûr Aurélie malheureusement vous êtes à l'orange."
+   "text": "Que je salue bien sûr."
   },
   {
-   "t": 1709,
+   "t": 1707,
+   "text": "Aurélie, malheureusement vous êtes à l'orange."
+  },
+  {
+   "t": 1712,
    "text": "Attention la question."
   },
   {
-   "t": 1714,
-   "text": "Oh un homme prénommé Paul."
+   "t": 1715,
+   "text": "Un homme prénommé Paul."
   },
   {
-   "t": 1717,
-   "text": "Ah, joute en face d'un furios."
+   "t": 1720,
+   "text": "Joute en face d'un furios."
   },
   {
    "t": 1722,
-   "text": "Et un écrivain New Yorker, à peint des vaïnés, fut premier ministre de la cinquième République."
+   "text": "Et un écrivain New Yorker."
+  },
+  {
+   "t": 1724,
+   "text": "A peint des vaïnés."
+  },
+  {
+   "t": 1726,
+   "text": "Fus premier ministre de la 5e République."
   },
   {
    "t": 1729,
-   "text": "Et un apôtre du Christ est le cuisinier du siècle chante the sound of silence."
+   "text": "Et un apôtre du Christ."
+  },
+  {
+   "t": 1731,
+   "text": "Et le cuisinier du siècle."
+  },
+  {
+   "t": 1734,
+   "text": "Chante The Sound of Silence."
   },
   {
    "t": 1738,
-   "text": "Oh, c'est Aurélie qui répond avec ses surries, Aurélie."
+   "text": "This is Aurélie, qui répond avec ses furios."
   },
   {
    "t": 1742,
-   "text": "Et bien je dirais et le cuisinier du siècle."
+   "text": "Et bien je dirais..."
+  },
+  {
+   "t": 1744,
+   "text": "Et le cuisinier du siècle."
   },
   {
    "t": 1746,
-   "text": "Vous l'avez? Paul Bocuse."
+   "text": "Paul Bocuse."
   },
   {
    "t": 1748,
-   "text": "Je saurais qu'on applaudisse la France, le cuisinier du siècle, monsieur Paul Bocuse."
+   "text": "Je saurais qu'on applaudisse la France."
   },
   {
-   "t": 1754,
-   "text": "Et nous inquiétez il y a une dizaine d'années maintenant."
+   "t": 1750,
+   "text": "Le cuisinier du siècle, monsieur Paul Bocuse."
   },
   {
-   "t": 1759,
-   "text": "Mais c'est en 2018."
+   "t": 1755,
+   "text": "Et nous inquiétez, il y a une dizaine d'années maintenant."
   },
   {
    "t": 1760,
-   "text": "Et voilà, peut-être dizaine d'années alors merci de cette précision c'est ben."
+   "text": "Mais c'est en 2018."
+  },
+  {
+   "t": 1762,
+   "text": "Voilà, peut-être dizaine d'années."
   },
   {
    "t": 1764,
-   "text": "Joute en face d'un furios, Paul Walker."
+   "text": "Alors merci de cette précision, Seb."
   },
   {
-   "t": 1767,
+   "t": 1766,
+   "text": "Joute en face d'un furios. Paul Walker."
+  },
+  {
+   "t": 1768,
    "text": "Paul Walker."
   },
   {
-   "t": 1769,
+   "t": 1770,
    "text": "Oui, oui."
   },
   {
-   "t": 1773,
-   "text": "Il serait pas mort lui aussi?"
-  },
-  {
    "t": 1774,
-   "text": "En 2013."
+   "text": "Et en 2013."
   },
   {
    "t": 1776,
@@ -325,15 +387,11 @@
   },
   {
    "t": 1778,
-   "text": "Oui, il se rigole fort."
-  },
-  {
-   "t": 1779,
-   "text": "Ah, oui, d'accord."
+   "text": "Oui, ça rigole fort."
   },
   {
    "t": 1780,
-   "text": "Sacha."
+   "text": "D'accord."
   },
   {
    "t": 1782,
@@ -344,35 +402,39 @@
    "text": "Tu vas pas voir que..."
   },
   {
-   "t": 1785,
+   "t": 1786,
    "text": "Il est mort."
   },
   {
-   "t": 1786,
-   "text": "Ah! Encore!"
-  },
-  {
-   "t": 1789,
-   "text": "C'est lui, Paul."
+   "t": 1788,
+   "text": "Encore, c'est lui."
   },
   {
    "t": 1790,
-   "text": "Paul de Tars, ou Saint Paul?"
+   "text": "Paul de Tars."
   },
   {
    "t": 1792,
-   "text": "Non."
+   "text": "Ou Saint Paul."
   },
   {
-   "t": 1793,
-   "text": "Saint Paul de Tars, Aurélie."
+   "t": 1794,
+   "text": "Saint Paul de Tars."
+  },
+  {
+   "t": 1796,
+   "text": "Aurélie."
   },
   {
    "t": 1798,
-   "text": "Et bien je dirais, est-ce un écrivain New Yorker?"
+   "text": "Et bien je dirais..."
   },
   {
-   "t": 1804,
+   "t": 1800,
+   "text": "Et un écrivain New Yorker."
+  },
+  {
+   "t": 1802,
    "text": "Il est mort."
   },
   {
@@ -381,107 +443,103 @@
   },
   {
    "t": 1808,
-   "text": "Il est mort il y a pas très longtemps?"
+   "text": "Il est mort, il y a pas très longtemps."
   },
   {
    "t": 1810,
-   "text": "Ouais, 2024 exactement."
+   "text": "Il y a peut-être deux ans."
   },
   {
    "t": 1812,
-   "text": "Il y a une proposition de mort là, ayant que..."
+   "text": "Il y a une proposition de mort."
   },
   {
-   "t": 1815,
+   "t": 1814,
    "text": "Saletant pour les Poles."
   },
   {
-   "t": 1817,
+   "t": 1816,
    "text": "Saletant pour les..."
   },
   {
-   "t": 1819,
-   "text": "Oh là là là là là, et ben c'était..."
+   "t": 1818,
+   "text": "Oh là là là là là là."
+  },
+  {
+   "t": 1820,
+   "text": "Et bien, c'était..."
   },
   {
    "t": 1822,
    "text": "Il s'appelle comment?"
   },
   {
-   "t": 1823,
+   "t": 1824,
    "text": "Paul Oster."
   },
   {
-   "t": 1824,
-   "text": "D'accord, ok."
+   "t": 1826,
+   "text": "Paul Oster."
   },
   {
-   "t": 1825,
-   "text": "Paul Oster, Paul Oster, Paul Oster."
+   "t": 1828,
+   "text": "En deux mots."
   },
   {
-   "t": 1827,
-   "text": "Paul Oster, en deux mots."
-  },
-  {
-   "t": 1829,
+   "t": 1834,
    "text": "Seb."
   },
   {
-   "t": 1835,
-   "text": "Appin des veïnés, Paul Gauguin."
+   "t": 1836,
+   "text": "Il est mort."
   },
   {
-   "t": 1837,
-   "text": "Il est mort!"
+   "t": 1838,
+   "text": "Mais non."
   },
   {
    "t": 1840,
-   "text": "Mais non!"
+   "text": "Ne vous ai pas voulu le dire Jean-Luc."
   },
   {
-   "t": 1841,
-   "text": "Ne vous ai pas voulu dire, Jean-Luc."
-  },
-  {
-   "t": 1843,
-   "text": "Mais non!"
+   "t": 1842,
+   "text": "Mais non."
   },
   {
    "t": 1844,
-   "text": "Bonne réponse, oui."
+   "text": "Bonne réponse."
   },
   {
-   "t": 1846,
+   "t": 1849,
    "text": "Alors Sacha."
   },
   {
-   "t": 1850,
-   "text": "Je vais choisir, fut premier ministre de la Vème République."
+   "t": 1851,
+   "text": "Je vais choisir."
+  },
+  {
+   "t": 1853,
+   "text": "Fus premier ministre de la 5e République."
   },
   {
    "t": 1855,
-   "text": "Premier ministre, alors lui il est..."
+   "text": "Premier ministre."
   },
   {
    "t": 1857,
-   "text": "Il est..."
+   "text": "Alors lui il est..."
   },
   {
    "t": 1859,
-   "text": "Qu'est-ce qu'il y a?"
+   "text": "Il est... Qu'est-ce qu'il y a?"
   },
   {
-   "t": 1860,
-   "text": "Alors attendez, parce que derrière ça crie là."
+   "t": 1861,
+   "text": "Alors attendez parce que derrière ça crie."
   },
   {
-   "t": 1862,
-   "text": "Qu'est-ce qu'il se passe du côté de Montpell?"
-  },
-  {
-   "t": 1864,
-   "text": "Qu'est-ce qu'il y a à Montpellier Lafrenjine?"
+   "t": 1863,
+   "text": "Qu'est-ce qu'il se passe du côté de Montpellier la frangine?"
   },
   {
    "t": 1865,
@@ -492,55 +550,55 @@
    "text": "Il est trop fort."
   },
   {
-   "t": 1870,
+   "t": 1871,
    "text": "Pas sûr."
   },
   {
-   "t": 1871,
-   "text": "Hein?"
-  },
-  {
-   "t": 1872,
-   "text": "Pas sûr, malheureusement."
-  },
-  {
    "t": 1873,
-   "text": "On n'est pas sûr qu'il soit trop fort sur le plateau, je suis désolé."
+   "text": "Pas sûr malheureusement."
+  },
+  {
+   "t": 1875,
+   "text": "On est pas sûr qu'il soit trop fort sur le plateau."
   },
   {
    "t": 1877,
-   "text": "Oh non!"
+   "text": "Je suis désolé."
   },
   {
    "t": 1879,
-   "text": "Premier ministre de la Vème République."
+   "text": "Oh non!"
   },
   {
    "t": 1881,
-   "text": "On ne voit pas en Paul et il me semble que le Sound of Silence, c'est Paul Simon."
+   "text": "Premier ministre de la 5e République."
+  },
+  {
+   "t": 1883,
+   "text": "On ne voit pas en Paul et il me semble que The Sound of Silence c'est Paul Simon."
   },
   {
    "t": 1885,
    "text": "Exactement."
   },
   {
-   "t": 1886,
-   "text": "Mais attendez, vous voulez dire que c'est le seul vivant en Paul Simon?"
+   "t": 1887,
+   "text": "Mais attendez vous voulez dire que c'est le seul vivant en Paul Simon."
   },
   {
-   "t": 1888,
+   "t": 1889,
    "text": "Il est vivant, il est vivant."
   },
   {
-   "t": 1890,
-   "text": "Il est loup, il y a pour vous qui meurent pas."
+   "t": 1891,
+   "text": "Il est loup, il y a pour vous qui ne meurent pas pendant..."
   },
   {
-   "t": 1892,
-   "text": "Oh non, ce serait ballot."
+   "t": 1893,
+   "text": "Non, non ce serait ballot."
   },
   {
-   "t": 1894,
+   "t": 1895,
    "text": "Parce que s'il meurt entre l'enregistrement de l'émission et la diffusion."
   },
   {
@@ -557,186 +615,198 @@
   },
   {
    "t": 1903,
-   "text": "Ça va, ça va Jean-Luc, je peux rien vous promettre, mais ça va."
+   "text": "Ça va, ça va Jean-Luc."
   },
   {
    "t": 1905,
-   "text": "Premier ministre de la Vème République."
+   "text": "Je peux rien vous promettre mais ça va."
   },
   {
    "t": 1907,
-   "text": "Non, il n'y a pas de Paul."
+   "text": "Premier ministre de la 5e République."
   },
   {
    "t": 1909,
-   "text": "Mauvaise réponse."
+   "text": "Non, il n'y a pas de Paul."
   },
   {
    "t": 1911,
-   "text": "Rappelez-vous Paul Simon, avec Art Garfunkel chanter ça."
+   "text": "Mauvaise réponse."
+  },
+  {
+   "t": 1913,
+   "text": "Rappelez-vous Paul Simon"
+  },
+  {
+   "t": 1915,
+   "text": "avec Art Garfunkel"
   },
   {
    "t": 1917,
-   "text": "La question suivante, on se retrouve évidemment,"
+   "text": "chanter ça."
   },
   {
-   "t": 1920,
-   "text": "après quelques petits messages,"
-  },
-  {
-   "t": 1922,
-   "text": "histoire de se remettre de nos émotions."
+   "t": 1923,
+   "text": "La question suivante on se retrouve"
   },
   {
    "t": 1925,
-   "text": "J'espère que ça va bien pour vous."
+   "text": "évidemment après quelques petits messages."
   },
   {
    "t": 1927,
-   "text": "Elle est venue avec sa maman,"
+   "text": "Histoire de se remettre de nos émotions."
   },
   {
    "t": 1929,
-   "text": "elle est célibataire depuis pas très longtemps."
+   "text": "J'espère que ça va bien pour vous."
   },
   {
    "t": 1931,
-   "text": "Victoria!"
+   "text": "Elle est venue avec sa maman."
   },
   {
    "t": 1947,
-   "text": "À côté d'elle, il est célibataire également."
+   "text": "Elle est célibataire depuis pas très longtemps."
   },
   {
    "t": 1949,
-   "text": "Il est beau, il est jeune, il est dynamique,"
+   "text": "Victoria!"
   },
   {
    "t": 1951,
-   "text": "mais il vient de passer à l'orange."
+   "text": "À côté d'elle il est célibataire."
   },
   {
    "t": 1955,
-   "text": "Sacha!"
+   "text": "Il est beau, il est jeune, il est dynamique."
   },
   {
    "t": 1957,
-   "text": "Puis elle est à l'orange, elle s'envoie."
+   "text": "Mais il vient de passer à l'orange."
   },
   {
    "t": 1959,
-   "text": "Et puis elle est à l'orange,"
+   "text": "Sacha!"
   },
   {
    "t": 1961,
-   "text": "elle s'appelle Aurélie célibataire."
+   "text": "Puis elle est à l'orange, elle s'appelle Aurélie."
   },
   {
    "t": 1965,
-   "text": "Et il y a un nid."
+   "text": "C'est célibataire."
   },
   {
    "t": 1967,
-   "text": "Et puis Seb, il est tout bien,"
+   "text": "Il y a un nid."
   },
   {
    "t": 1969,
-   "text": "il est tout content."
+   "text": "Et puis Seb, il est tout bien."
   },
   {
    "t": 1971,
-   "text": "Effectivement, c'est bien, si vous avez bien compris."
+   "text": "Il est tout content."
   },
   {
    "t": 1973,
+   "text": "Effectivement, Sebastien, vous l'avez bien compris."
+  },
+  {
+   "t": 1975,
    "text": "Sacha est à l'orange."
   },
   {
-   "t": 1977,
-   "text": "Mais joie est guettée,"
-  },
-  {
    "t": 1979,
-   "text": "il y a un nouveau cadeau dans l'étoile."
+   "text": "Mais joie est guettée."
   },
   {
    "t": 1981,
-   "text": "On a été livrés d'une voiture."
+   "text": "Il y a un nouveau cadeau dans l'étoile."
   },
   {
    "t": 1983,
-   "text": "Mais oui, il se fait polyvalor avec Rotterie-Bried."
+   "text": "On a été livrés d'une voiture."
   },
   {
    "t": 1985,
-   "text": "Une Suzuki Vitarra,"
+   "text": "Mais oui, il suivait Polyvalor avec Poteur Ibride."
   },
   {
    "t": 1987,
-   "text": "gestion automatique des feux de croisement."
+   "text": "Une Suzuki Vitarra."
   },
   {
    "t": 1989,
-   "text": "Toi ouvrant panorama,"
+   "text": "Gestion automatique"
   },
   {
    "t": 1991,
-   "text": "système multimédia,"
+   "text": "défeuille de croisement."
   },
   {
    "t": 1993,
-   "text": "avec écran tactile,"
+   "text": "Toi ouvrant panoramique."
   },
   {
    "t": 1995,
-   "text": "sévélis, cuir synthétique,"
+   "text": "Système multimédia avec écran tactile."
   },
   {
    "t": 1997,
-   "text": "et microfibre, peinture métallisée."
+   "text": "Célérique cuir synthétique."
   },
   {
    "t": 1999,
-   "text": "Mais plein, plein, plein d'autres choses."
+   "text": "Peinture métallisée."
   },
   {
    "t": 2001,
-   "text": "Valeur de la voiture, 31 740 euros."
+   "text": "Plus plein de choses."
   },
   {
    "t": 2003,
-   "text": "Excellent d'ici."
+   "text": "Valeur de la voiture."
   },
   {
    "t": 2005,
-   "text": "Mais maintenant attention,"
+   "text": "31 740 euros."
   },
   {
    "t": 2007,
-   "text": "peut-être une question qui va vous parler."
+   "text": "Excellent d'ici."
   },
   {
    "t": 2009,
-   "text": "Qui a dont son nom?"
+   "text": "Mais maintenant attention."
   },
   {
    "t": 2011,
-   "text": "Celui d'une pâtisserie."
+   "text": "Peut-être une question qui va vous parler."
   },
   {
    "t": 2013,
-   "text": "C'est fin, c'est très fin."
+   "text": "Qui a dont son nom?"
   },
   {
    "t": 2015,
-   "text": "Ça se mange sans fin."
+   "text": "Celui d'une pâtisserie."
   },
   {
    "t": 2017,
-   "text": "Emmanuel Macaron."
+   "text": "C'est fin, c'est très fin."
+  },
+  {
+   "t": 2019,
+   "text": "Ça se mange sans fin."
   },
   {
    "t": 2021,
+   "text": "Emmanuel Macaron."
+  },
+  {
+   "t": 2023,
    "text": "Farah Gozette."
   },
   {
@@ -745,199 +815,215 @@
   },
   {
    "t": 2027,
-   "text": "Jean-Pierre Mochi."
+   "text": "Jean-Pierre Mochil."
   },
   {
    "t": 2029,
    "text": "Steve McQueen."
   },
   {
-   "t": 2033,
-   "text": "Olivier Barhouse."
-  },
-  {
-   "t": 2035,
-   "text": "Glancor Malade."
-  },
-  {
-   "t": 2039,
-   "text": "Ça va leur faire plaisir."
-  },
-  {
-   "t": 2045,
-   "text": "Je n'en doute pas."
-  },
-  {
-   "t": 2047,
-   "text": "Tasha."
-  },
-  {
-   "t": 2049,
-   "text": "Je dirais Emmanuel Macaron."
-  },
-  {
-   "t": 2051,
-   "text": "Macaron."
-  },
-  {
-   "t": 2053,
-   "text": "Attendez, il y a de votre sœur."
-  },
-  {
-   "t": 2055,
-   "text": "J'entends pas sa sœur."
-  },
-  {
-   "t": 2057,
-   "text": "J'ai eu nous en réagi, mais apparemment ils ont l'air d'accord."
-  },
-  {
-   "t": 2059,
-   "text": "Qu'est-ce que vous voulez dire?"
-  },
-  {
-   "t": 2061,
-   "text": "Je crois que là pour le coup, il a raison."
-  },
-  {
-   "t": 2063,
-   "text": "Il a raison."
-  },
-  {
-   "t": 2065,
-   "text": "Pour le coup, il a raison."
-  },
-  {
-   "t": 2067,
-   "text": "Macaron."
-  },
-  {
-   "t": 2069,
-   "text": "Évidemment, c'est une bonne réponse."
-  },
-  {
-   "t": 2071,
-   "text": "Franchement."
-  },
-  {
-   "t": 2073,
-   "text": "Avec plaisir, Sacha."
-  },
-  {
-   "t": 2075,
-   "text": "Quelle mamanie."
-  },
-  {
-   "t": 2077,
-   "text": "Aurélai, Aurélai."
-  },
-  {
-   "t": 2079,
-   "text": "Et bien, allons-y pour le Glancor Malade."
-  },
-  {
-   "t": 2081,
-   "text": "Ça va lui faire plaisir."
-  },
-  {
-   "t": 2083,
-   "text": "Mais oui, après le Macaron,"
-  },
-  {
-   "t": 2085,
-   "text": "un glanc, c'est marqué."
-  },
-  {
-   "t": 2087,
-   "text": "Le chougarni de crème pâtissière à la vanille."
-  },
-  {
-   "t": 2089,
-   "text": "Il peut être vert."
-  },
-  {
-   "t": 2091,
-   "text": "Ah oui, c'est vrai."
-  },
-  {
-   "t": 2093,
-   "text": "Seb."
-  },
-  {
-   "t": 2095,
-   "text": "Jean-Pierre Mochi."
-  },
-  {
-   "t": 2097,
-   "text": "Oh, un mochi."
-  },
-  {
-   "t": 2099,
-   "text": "La pâtisserie japonaise."
-  },
-  {
-   "t": 2101,
-   "text": "Pour le mochi."
-  },
-  {
-   "t": 2103,
-   "text": "Tévisse."
-  },
-  {
-   "t": 2105,
-   "text": "Sacha, attention, il y a votre sœur."
-  },
-  {
-   "t": 2107,
-   "text": "Grand-mère derrière à Montpell."
-  },
-  {
-   "t": 2109,
-   "text": "Je pense que Olivier Barous,"
-  },
-  {
-   "t": 2112,
-   "text": "c'est une bonne réponse."
-  },
-  {
-   "t": 2114,
+   "t": 2031,
    "text": "Olivier Barous."
   },
   {
+   "t": 2033,
+   "text": "Glancor Malade."
+  },
+  {
+   "t": 2035,
+   "text": "Ça va leur faire plaisir."
+  },
+  {
+   "t": 2037,
+   "text": "Je n'en doute pas."
+  },
+  {
+   "t": 2039,
+   "text": "Tasha."
+  },
+  {
+   "t": 2042,
+   "text": "Je dirais Emmanuel Macaron."
+  },
+  {
+   "t": 2044,
+   "text": "Macaron?"
+  },
+  {
+   "t": 2046,
+   "text": "Attendez, il y a de votre sœur."
+  },
+  {
+   "t": 2048,
+   "text": "J'entends pas sa sœur."
+  },
+  {
+   "t": 2050,
+   "text": "C'est chez nous en réagit."
+  },
+  {
+   "t": 2052,
+   "text": "Mais apparemment, ils ont l'air d'actualiser."
+  },
+  {
+   "t": 2054,
+   "text": "Je suis un peu d'hier."
+  },
+  {
+   "t": 2056,
+   "text": "Mais c'est chez nous en réagit."
+  },
+  {
+   "t": 2058,
+   "text": "Mais apparemment, ils ont l'air d'accord."
+  },
+  {
+   "t": 2060,
+   "text": "Qu'est-ce que vous voulez dire?"
+  },
+  {
+   "t": 2062,
+   "text": "Je crois que là pour le coup, il a raison."
+  },
+  {
+   "t": 2064,
+   "text": "Pour le coup, il a raison."
+  },
+  {
+   "t": 2066,
+   "text": "Macaron."
+  },
+  {
+   "t": 2068,
+   "text": "Évidemment, c'est une bonne réponse."
+  },
+  {
+   "t": 2070,
+   "text": "Franchement."
+  },
+  {
+   "t": 2072,
+   "text": "Avec plaisir, Sacha."
+  },
+  {
+   "t": 2074,
+   "text": "Quelle maman."
+  },
+  {
+   "t": 2076,
+   "text": "Aurélai, Aurélai."
+  },
+  {
+   "t": 2078,
+   "text": "Eh bien, allons-y pour le Glancor Malade."
+  },
+  {
+   "t": 2080,
+   "text": "Ça va lui faire plaisir."
+  },
+  {
+   "t": 2082,
+   "text": "Mais oui, après le Macaron,"
+  },
+  {
+   "t": 2084,
+   "text": "un glanc, c'est-à-dire."
+  },
+  {
+   "t": 2086,
+   "text": "Le sous-garni de crème pâtissière à la vanille."
+  },
+  {
+   "t": 2088,
+   "text": "Il peut être vert."
+  },
+  {
+   "t": 2090,
+   "text": "Ah oui. C'est vrai."
+  },
+  {
+   "t": 2092,
+   "text": "Seb."
+  },
+  {
+   "t": 2094,
+   "text": "Jean-Pierre Moshi."
+  },
+  {
+   "t": 2096,
+   "text": "Oh, un Moshi."
+  },
+  {
+   "t": 2098,
+   "text": "La pâtisserie japonaise."
+  },
+  {
+   "t": 2100,
+   "text": "Pour le Moshi."
+  },
+  {
+   "t": 2102,
+   "text": "Sacha, attention."
+  },
+  {
+   "t": 2104,
+   "text": "Il y a votre sœur."
+  },
+  {
+   "t": 2106,
+   "text": "Il y a votre maman. Il y a votre grand-mère derrière à Montpell."
+  },
+  {
+   "t": 2108,
+   "text": "Je pense"
+  },
+  {
+   "t": 2110,
+   "text": "que Olivier Barou, c'est une bonne réponse."
+  },
+  {
+   "t": 2112,
+   "text": "Olivier Barou"
+  },
+  {
+   "t": 2114,
+   "text": "Olivier Barou"
+  },
+  {
    "t": 2116,
-   "text": "Olivier Barous est une mauvaise âme."
+   "text": "est une"
   },
   {
    "t": 2118,
-   "text": "Non."
+   "text": "maman-vallésa."
   },
   {
    "t": 2120,
-   "text": "Oh là là."
+   "text": "Non."
   },
   {
    "t": 2122,
-   "text": "Un fromage des hautes pirenées."
+   "text": "Un fromage des hautes pyrénées."
   },
   {
    "t": 2124,
-   "text": "Le brebis ou de vache d'ailleurs."
+   "text": "De brebis ou de vaches, d'ailleurs."
   },
   {
    "t": 2126,
-   "text": "Barous? Je salue Olivier Barous."
+   "text": "Barou? Je salue Olivier Barou."
   },
   {
    "t": 2128,
-   "text": "Alors McQueen, c'est McQueenaman."
+   "text": "McQueen, c'est McQueen."
   },
   {
    "t": 2130,
-   "text": "Ah oui, la grillage Breton pour le mardi gras."
+   "text": "La brioche Bretonne pour le mardi gras."
   },
   {
    "t": 2132,
-   "text": "Oh, le mardi très très gras."
+   "text": "Le mardi très très gras."
   },
   {
    "t": 2134,
@@ -945,118 +1031,134 @@
   },
   {
    "t": 2136,
-   "text": "Mouna Liza Z."
+   "text": "Mouna Lisa Z."
   },
   {
-   "t": 2139,
+   "t": 2138,
    "text": "C'est une brioche, c'est délicieux."
   },
   {
-   "t": 2141,
-   "text": "Ça vient de la cuisine de pied noir algérien."
+   "t": 2140,
+   "text": "Ça vient de la cuisine,"
   },
   {
-   "t": 2143,
-   "text": "C'est un petit peu à la flore d'oranger."
+   "t": 2142,
+   "text": "de pied noir et algérien."
   },
   {
-   "t": 2145,
+   "t": 2144,
+   "text": "C'est un petit peu à la fleur d'oranger."
+  },
+  {
+   "t": 2146,
    "text": "C'est très gourmand."
   },
   {
-   "t": 2147,
-   "text": "Et Farah Gauzette."
+   "t": 2148,
+   "text": "Et Farah Gauzette?"
   },
   {
-   "t": 2149,
-   "text": "Gauzette, c'est un chausson aux fruits qu'on trouve en Belgique."
+   "t": 2150,
+   "text": "Gauzette, juste un chausson au fruit qu'on trouve en Belgique."
   },
   {
-   "t": 2151,
+   "t": 2152,
    "text": "La gauzette de forme semi-circulaire."
   },
   {
-   "t": 2153,
-   "text": "Ah, pas mal chausson."
+   "t": 2154,
+   "text": "Ah, pas ma chausson."
   },
   {
-   "t": 2155,
-   "text": "Eh bien circulaire, il n'y a rien à voir."
+   "t": 2156,
+   "text": "Eh bien, circulaire, il n'y a rien à voir."
   },
   {
-   "t": 2157,
+   "t": 2158,
    "text": "Sacha est au rouge."
   },
   {
-   "t": 2159,
-   "text": "Oh, et qu'il est rouge."
+   "t": 2160,
+   "text": "Oh, et quidi rouge."
   },
   {
-   "t": 2161,
+   "t": 2162,
    "text": "Eh ben oui, vous l'avez bien compris."
   },
   {
-   "t": 2163,
-   "text": "Eh c'est ça qui est un petit peu désagréable."
+   "t": 2164,
+   "text": "Eh, c'est ça qui est un petit peu désagréable."
   },
   {
-   "t": 2165,
+   "t": 2166,
    "text": "Vous imaginez bien quand même."
   },
   {
-   "t": 2167,
-   "text": "Madeleine, ça fait 97 ans qu'elle vous dit qu'il est rouge du duel."
+   "t": 2168,
+   "text": "En cette temps qu'elle vous dit quidi rouge et duel."
   },
   {
-   "t": 2171,
-   "text": "Vous êtes un exemple pour moi Madeleine."
+   "t": 2170,
+   "text": "Vous êtes un exemple pour moi, Madeleine."
   },
   {
-   "t": 2173,
+   "t": 2172,
    "text": "Mais vraiment."
   },
   {
-   "t": 2175,
+   "t": 2174,
    "text": "Mais non, mais merci à vous."
   },
   {
-   "t": 2177,
+   "t": 2176,
    "text": "Alors, alerte pour vous,"
   },
   {
-   "t": 2179,
-   "text": "tchacha entre Aurélie et Sébastien."
+   "t": 2178,
+   "text": "Sacha,"
+  },
+  {
+   "t": 2180,
+   "text": "entre Aurélie et Sébastien."
+  },
+  {
+   "t": 2182,
+   "text": "Ah, ah, ah, ah, ah, ah."
   },
   {
    "t": 2184,
-   "text": "Je vais confronter Aurélie,"
+   "text": "Je vais confronter"
   },
   {
    "t": 2186,
-   "text": "désolé."
+   "text": "Aurélie, désolé."
   },
   {
-   "t": 2189,
-   "text": "Bon, bah Aurélie, y a une déception,"
+   "t": 2188,
+   "text": "Bon, bah Aurélie,"
   },
   {
-   "t": 2191,
-   "text": "Les options, tous vos fils sont dans un état proche de l'Oyau."
+   "t": 2190,
+   "text": "il y a une déception"
   },
   {
-   "t": 2197,
-   "text": "Aurél, tout à l'heure, il y avait l'été en fente douce."
+   "t": 2192,
+   "text": "Tous vos fils sont dans un état"
   },
   {
-   "t": 2200,
-   "text": "Pour l'été en pente douce."
+   "t": 2194,
+   "text": "proche de l'Oaio."
   },
   {
-   "t": 2203,
+   "t": 2196,
+   "text": "Aurélie, tout à l'heure, il y avait l'été en fente douce pour l'été en pente douce."
+  },
+  {
+   "t": 2202,
    "text": "Alors l'été a réussi à Sacha."
   },
   {
-   "t": 2207,
+   "t": 2206,
    "text": "Voilà l'été, il tape sur des bambous maintenant."
   },
   {
@@ -1064,20 +1166,32 @@
    "text": "Où est-ce qu'il y a des fentes ?"
   },
   {
-   "t": 2213,
-   "text": "Je vois qu'il y a une fente dans un parc maître."
+   "t": 2212,
+   "text": "Je vois qu'il y a une fente dans un parc maître,"
   },
   {
-   "t": 2216,
-   "text": "Dans un distributeur de billets."
+   "t": 2215,
+   "text": "dans un distributeur de billets,"
   },
   {
-   "t": 2219,
-   "text": "Peut y avoir une fente dans un flipper ou dans un composteur de billets."
+   "t": 2218,
+   "text": "peut y avoir une fente dans un flipper"
+  },
+  {
+   "t": 2221,
+   "text": "ou dans un composteur de billets."
   },
   {
    "t": 2225,
-   "text": "Aurélie, quelle machine inventée dans les années 30 était réclamée par les commerçants américains qui en voulaient tous ?"
+   "text": "Aurélie, quelle machine inventée dans les années 30"
+  },
+  {
+   "t": 2229,
+   "text": "était réclamée par les commerçants américains"
+  },
+  {
+   "t": 2232,
+   "text": "qui en voulait tous ?"
   },
   {
    "t": 2237,
@@ -1101,7 +1215,7 @@
   },
   {
    "t": 2264,
-   "text": "C'est pas le flipper."
+   "text": "C'était pas le flipper."
   },
   {
    "t": 2270,
@@ -1109,47 +1223,79 @@
   },
   {
    "t": 2272,
-   "text": "Alors, la belle affaire, elle est pour Super Sacha qui continue l'émission."
+   "text": "Alors, la belle affaire, elle est pour Super Sacha"
+  },
+  {
+   "t": 2276,
+   "text": "qui continue l'émission."
   },
   {
    "t": 2278,
    "text": "La famille est en feu derrière."
   },
   {
-   "t": 2280,
+   "t": 2281,
    "text": "Ils sont comme des fous, on les entend au loin."
   },
   {
-   "t": 2285,
-   "text": "Et alors donc, écoutons..."
+   "t": 2284,
+   "text": "Et alors donc, écoutons-vous."
   },
   {
    "t": 2287,
-   "text": "En 1935, un certain Carlton Magie se va confier la tâche de résoudre les problèmes de stationnement dans la ville."
+   "text": "Et bien en 1935, un certain Carlton Magie"
   },
   {
-   "t": 2293,
-   "text": "Il propose cette machine que les commerçants réclament immédiatement"
+   "t": 2290,
+   "text": "se va confier la tâche de résoudre les problèmes"
+  },
+  {
+   "t": 2292,
+   "text": "de stationnement dans la ville."
+  },
+  {
+   "t": 2294,
+   "text": "Il propose cette machine que les commerçants"
+  },
+  {
+   "t": 2296,
+   "text": "réclament immédiatement,"
   },
   {
    "t": 2298,
-   "text": "car grâce à elle, il y a plus d'usagers qui se succèdent devant leur vitrine."
+   "text": "car grâce à elle, il y a plus d'usagers"
+  },
+  {
+   "t": 2300,
+   "text": "qui se succèdent devant leur vitrine,"
   },
   {
    "t": 2302,
-   "text": "Donc beaucoup plus de clients potentiels vu que maintenant le temps est compté."
+   "text": "donc beaucoup plus de clients potentiels"
   },
   {
-   "t": 2305,
+   "t": 2304,
+   "text": "vu que maintenant le temps est compté."
+  },
+  {
+   "t": 2306,
    "text": "Ah, compté, compté."
   },
   {
    "t": 2308,
-   "text": "Aurélie, le temps est compté mais on vous offre ce super cadeau."
+   "text": "Aurélie, le temps est compté,"
   },
   {
-   "t": 2314,
-   "text": "Ça y est, vous faites partie de notre super team à nous, l'équipe de Choc."
+   "t": 2310,
+   "text": "mais on vous offre ce super cadeau."
+  },
+  {
+   "t": 2312,
+   "text": "Ça y est, vous êtes partis de notre super team à nous."
+  },
+  {
+   "t": 2316,
+   "text": "Le petit manou, l'équipe de le choc."
   },
   {
    "t": 2318,
@@ -1157,7 +1303,7 @@
   },
   {
    "t": 2321,
-   "text": "Avec en plus le petit je l'ai brûlé dessus."
+   "text": "Avec en plus le petit loup, grogner dessus."
   },
   {
    "t": 2324,
@@ -1165,27 +1311,39 @@
   },
   {
    "t": 2326,
-   "text": "Sacha va se positionner évidemment face à M. Sébastien."
+   "text": "Sacha va se positionner évidemment face"
+  },
+  {
+   "t": 2328,
+   "text": "à M. Sébastien."
   },
   {
    "t": 2330,
-   "text": "Allez-y, Sacha, car vous êtes en cours fatal."
+   "text": "Allez-y Sacha, car vous êtes en cours fatal."
   },
   {
-   "t": 2334,
-   "text": "M. Mabou le fait très rapidement, la circulation."
+   "t": 2333,
+   "text": "M. Mabou le fait très rapidement."
   },
   {
-   "t": 2337,
-   "text": "Attention, attention, c'est parti."
+   "t": 2335,
+   "text": "La circulation, attention, attention, c'est perdu."
   },
   {
-   "t": 2345,
-   "text": "Avec une casque à dos qui vous êtes offerte sur l'Étoile mystérieuse,"
+   "t": 2344,
+   "text": "Avec une casque à dos qui vous est offerte"
   },
   {
-   "t": 2350,
-   "text": "cette nouvelle étoile, regardons."
+   "t": 2347,
+   "text": "sur l'Étoile mystérieuse,"
+  },
+  {
+   "t": 2349,
+   "text": "cette nouvelle étoile."
+  },
+  {
+   "t": 2352,
+   "text": "Regardons."
   },
   {
    "t": 2354,
@@ -1200,20 +1358,20 @@
    "text": "pour laquelle nous allons jouer."
   },
   {
-   "t": 2361,
+   "t": 2362,
    "text": "C'est en aujourd'hui maintenant,"
   },
   {
-   "t": 2363,
-   "text": "sous les yeux ébailés de notre public,"
+   "t": 2364,
+   "text": "sous les yeux émeillés de notre public,"
   },
   {
-   "t": 2365,
-   "text": "soit en Jopor à Péla."
+   "t": 2366,
+   "text": "soit en jopor à Péla."
   },
   {
    "t": 2368,
-   "text": "Aussi, ça tombe sur ma face en Jopor."
+   "text": "Aussi, ça tombe sur ma face en jopor."
   },
   {
    "t": 2370,
@@ -1221,11 +1379,11 @@
   },
   {
    "t": 2375,
-   "text": "Entre le 6-7 et le tapage de genoux,"
+   "text": "Entre le six, un et le tapage de genoux."
   },
   {
    "t": 2378,
-   "text": "nous jouons aujourd'hui pour la somme du..."
+   "text": "Nous jouons aujourd'hui pour la somme du..."
   },
   {
    "t": 2389,
@@ -1233,7 +1391,11 @@
   },
   {
    "t": 2393,
-   "text": "Nous vous offrons le premier palier sur l'échelle des gains à..."
+   "text": "Nous vous offrons le premier palier"
+  },
+  {
+   "t": 2395,
+   "text": "sur l'échelle des gains à..."
   },
   {
    "t": 2397,
@@ -1241,7 +1403,7 @@
   },
   {
    "t": 2403,
-   "text": "Président Rodolphe Belmer."
+   "text": "Président Rodolphe Belmay."
   },
   {
    "t": 2406,
@@ -1249,19 +1411,27 @@
   },
   {
    "t": 2408,
-   "text": "Seb."
+   "text": "Séb."
   },
   {
    "t": 2410,
-   "text": "Le 19 mai 2018, Kim Meghan Markle a été épousé en grand de pompe."
+   "text": "Le 19 mai 2018,"
+  },
+  {
+   "t": 2412,
+   "text": "Kim Meghan Markle a téléposé en grande pompe."
   },
   {
    "t": 2414,
-   "text": "Ah, ça arrive."
+   "text": "Ah, ça rit."
   },
   {
-   "t": 2418,
-   "text": "Qui est Madalton pour Joe Jaculia mais Avril?"
+   "t": 2415,
+   "text": "Oui, Sacha."
+  },
+  {
+   "t": 2419,
+   "text": "Top! Qui est Madalton pour George-Jacques William et Avrel?"
   },
   {
    "t": 2423,
@@ -1277,11 +1447,15 @@
   },
   {
    "t": 2433,
-   "text": "Elle est à fond derrière vous, elle est mignonne comme tous."
+   "text": "Elle est à fond derrière vous."
   },
   {
-   "t": 2436,
-   "text": "Qu'est-ce qui allait?"
+   "t": 2435,
+   "text": "Elle est mignonne comme tous."
+  },
+  {
+   "t": 2437,
+   "text": "Qu'est-ce qu'il y a, Léa?"
   },
   {
    "t": 2438,
@@ -1292,7 +1466,7 @@
    "text": "C'est vrai que vous êtes hyper fort."
   },
   {
-   "t": 2443,
+   "t": 2444,
    "text": "Regardez votre mère, elle a le coeur qui bat."
   },
   {
@@ -1300,107 +1474,147 @@
    "text": "Elle est extraordinaire, votre mère."
   },
   {
-   "t": 2450,
-   "text": "Ah oui, c'est l'homme."
+   "t": 2449,
+   "text": "Ah oui."
   },
   {
-   "t": 2452,
-   "text": "Mami qui préfère enlever ses lunettes, ça fait plus joli."
+   "t": 2450,
+   "text": "Incroyable."
+  },
+  {
+   "t": 2451,
+   "text": "Mami qui préfère enlever ses lunettes,"
+  },
+  {
+   "t": 2453,
+   "text": "ça fait plus joli, elle a télé."
   },
   {
    "t": 2455,
    "text": "C'est plus sympa."
   },
   {
-   "t": 2457,
-   "text": "C'est pour mieux vous voir Jean-Luc."
+   "t": 2456,
+   "text": "C'est pour mieux vous voir, Jean-Luc."
   },
   {
-   "t": 2459,
-   "text": "Attendez, parce qu'il y a Madeleine, 97 ans, qui veut rajouter quelque chose."
+   "t": 2458,
+   "text": "Oh, attendez,"
   },
   {
-   "t": 2465,
+   "t": 2460,
+   "text": "parce qu'il y a Madeleine, 97 ans,"
+  },
+  {
+   "t": 2463,
+   "text": "qui veut rajouter quelque chose."
+  },
+  {
+   "t": 2464,
    "text": "Oui, je vous écoute, Madeleine."
   },
   {
-   "t": 2467,
-   "text": "Non, je vais pas l'équitice, je vais aller plus rien."
+   "t": 2465,
+   "text": "Non, je vais pas liquiter, je vais aller plus rien."
   },
   {
-   "t": 2469,
+   "t": 2468,
    "text": "Ah oui, d'accord, c'est ça."
   },
   {
-   "t": 2471,
+   "t": 2469,
    "text": "J'ai bien compris."
   },
   {
-   "t": 2473,
+   "t": 2470,
    "text": "Vous avez toujours été aussi coquette dans votre vie?"
   },
   {
-   "t": 2475,
+   "t": 2473,
    "text": "Bien sûr."
   },
   {
-   "t": 2477,
+   "t": 2474,
    "text": "Félicitations."
   },
   {
-   "t": 2479,
-   "text": "Vous nous faites très plaisir en étant ici."
+   "t": 2475,
+   "text": "Vous savez, j'aimais faire plaisir."
   },
   {
-   "t": 2481,
-   "text": "Merci beaucoup Jean-Luc."
+   "t": 2477,
+   "text": "Oui."
+  },
+  {
+   "t": 2478,
+   "text": "Et plaisir à moi-même, aussi."
+  },
+  {
+   "t": 2480,
+   "text": "Et bien, vous nous faites très très plaisir en étant ici, Madeleine."
+  },
+  {
+   "t": 2482,
+   "text": "Merci beaucoup, Jean-Luc."
   },
   {
    "t": 2483,
    "text": "Merci."
   },
   {
-   "t": 2485,
-   "text": "Et c'est à vous Sébastien."
+   "t": 2484,
+   "text": "Oh, non, non, non, non."
   },
   {
-   "t": 2487,
-   "text": "En 2026, sur quel circuit y a eu lieu pour la dernière fois,"
+   "t": 2486,
+   "text": "Et c'est à vous, Sébastien."
   },
   {
    "t": 2490,
-   "text": "le grand prix des pays bas de F1?"
+   "text": "Top!"
   },
   {
-   "t": 2492,
-   "text": "Zandvoort."
+   "t": 2491,
+   "text": "En 2026, sur quel circuit y a eu lieu,"
   },
   {
-   "t": 2494,
-   "text": "Oui, c'est vrai, ça va très vite."
+   "t": 2493,
+   "text": "pour la dernière fois, le grand prix des pays bas de F1?"
   },
   {
    "t": 2496,
-   "text": "Zandvoort, bonne réponse."
+   "text": "Zandvoort."
+  },
+  {
+   "t": 2497,
+   "text": "Oui, là, c'est vrai."
   },
   {
    "t": 2500,
+   "text": "Ça va très très vite."
+  },
+  {
+   "t": 2501,
+   "text": "Zandvoort, bonne réponse."
+  },
+  {
+   "t": 2503,
    "text": "Et Sacha."
   },
   {
-   "t": 2502,
-   "text": "Quel animatrice radio a sorti le livre,"
-  },
-  {
-   "t": 2505,
-   "text": "L'Envers du Micro."
+   "t": 2506,
+   "text": "Top!"
   },
   {
    "t": 2507,
-   "text": "Pass."
+   "text": "Quel animatrice radio a sorti le livre,"
   },
   {
-   "t": 2510,
+   "t": 2509,
+   "text": "L'Envers du micro?"
+  },
+  {
+   "t": 2511,
    "text": "Pass."
   },
   {
@@ -1408,7 +1622,7 @@
    "text": "Marion Gagnot."
   },
   {
-   "t": 2514,
+   "t": 2513,
    "text": "De quel pays les Yankees sont-ils originaires?"
   },
   {
@@ -1432,240 +1646,260 @@
    "text": "Billy."
   },
   {
-   "t": 2528,
-   "text": "Quel film de Pixar sera de retour en 2029"
+   "t": 2527,
+   "text": "Quel film de Pixar sera de retour en 2029,"
   },
   {
-   "t": 2530,
-   "text": "pour la suite des aventures de Miguel"
+   "t": 2529,
+   "text": "pour la suite des aventures de Miguel,"
   },
   {
-   "t": 2532,
+   "t": 2531,
    "text": "au pays des morts?"
+  },
+  {
+   "t": 2533,
+   "text": "Pas..."
   },
   {
    "t": 2534,
    "text": "Pas..."
   },
   {
-   "t": 2536,
-   "text": "Pas..."
+   "t": 2537,
+   "text": "Cocoa!"
   },
   {
-   "t": 2538,
-   "text": "Gokoro."
+   "t": 2539,
+   "text": "Alors, j'ai entendu Cocoa Paco,"
   },
   {
-   "t": 2540,
-   "text": "Alors j'ai entendu Coco Paco,"
+   "t": 2541,
+   "text": "vous êtes..."
   },
   {
    "t": 2542,
-   "text": "il a dit Coco Paco,"
+   "text": "Il a dit Cocoa Paco,"
   },
   {
-   "t": 2544,
+   "t": 2543,
    "text": "moi normalement on prend la première réponse."
   },
   {
-   "t": 2546,
+   "t": 2545,
    "text": "C'est sur le stress, c'est le stress."
   },
   {
-   "t": 2548,
-   "text": "Je l'avais Coco mais ça a un peu..."
+   "t": 2547,
+   "text": "Je l'avais Cocoa, mais ça a un peu..."
   },
   {
    "t": 2550,
    "text": "Qu'est-ce qu'il y a Sébastien?"
   },
   {
-   "t": 2552,
-   "text": "Pour moi on entend Coco au début."
+   "t": 2551,
+   "text": "Pour moi, on entend Cocoa au début."
   },
   {
-   "t": 2554,
-   "text": "Alors c'est vous qui décidez pour ne pas vous favoriser?"
+   "t": 2553,
+   "text": "Alors, c'est vous qui décidez"
+  },
+  {
+   "t": 2555,
+   "text": "pour ne pas vous favoriser?"
   },
   {
    "t": 2556,
-   "text": "Pour moi j'entends Coco au début."
+   "text": "Pour moi, j'entends Cocoa au début."
   },
   {
    "t": 2558,
-   "text": "Et bien écoutez, c'est tout à son honneur."
+   "text": "Eh bien écoutez, c'est tout à son honneur."
   },
   {
-   "t": 2561,
-   "text": "M.Dame, c'est Sébastien qui accepte votre réponse."
+   "t": 2560,
+   "text": "M.Dame, c'est Sébastien"
   },
   {
-   "t": 2566,
-   "text": "Bonseigneur, on applaudit Sébastien"
+   "t": 2562,
+   "text": "qui accepte votre réponse."
+  },
+  {
+   "t": 2565,
+   "text": "Grand Seigneur, on applaudit Sébastien"
   },
   {
    "t": 2568,
    "text": "parce que ça, il est droit dans ses bottes."
   },
   {
-   "t": 2570,
-   "text": "Ça c'est de l'honnêteté."
+   "t": 2571,
+   "text": "Ça, c'est de l'honnêteté."
   },
   {
-   "t": 2574,
-   "text": "C'est tout à votre honneur,"
+   "t": 2575,
+   "text": "Eh c'est tout à votre honneur,"
   },
   {
-   "t": 2576,
-   "text": "sincèrement Sébastien,"
-  },
-  {
-   "t": 2578,
-   "text": "c'est à vous donc."
+   "t": 2577,
+   "text": "sincèrement Sébastien, c'est à vous donc."
   },
   {
    "t": 2580,
    "text": "Top!"
   },
   {
-   "t": 2582,
-   "text": "Comment s'appelle le journaliste incarné"
+   "t": 2581,
+   "text": "Comment s'appelle le journaliste"
+  },
+  {
+   "t": 2583,
+   "text": "incarné par Jean Marais"
   },
   {
    "t": 2584,
-   "text": "par Jean Marais dans Fantomas?"
+   "text": "dans Fantomas?"
   },
   {
-   "t": 2586,
+   "t": 2585,
    "text": "Fandor."
   },
   {
-   "t": 2588,
+   "t": 2586,
    "text": "Fandor Sachard."
   },
   {
-   "t": 2595,
+   "t": 2594,
    "text": "Top!"
+  },
+  {
+   "t": 2595,
+   "text": "Quel procédure est mise en place"
   },
   {
    "t": 2597,
-   "text": "Quelle procédure est mise en place"
+   "text": "quand une société en cessation"
   },
   {
    "t": 2599,
-   "text": "quand une société en cessation de paiement"
+   "text": "de paiement ne peut plus être redressée?"
   },
   {
    "t": 2601,
-   "text": "peut-être redressée?"
-  },
-  {
-   "t": 2603,
    "text": "Passe."
   },
   {
-   "t": 2605,
+   "t": 2602,
    "text": "La liquidation judiciaire."
   },
   {
-   "t": 2607,
-   "text": "Qu'est-ce qui peut être ABS, digestif ou solaire?"
+   "t": 2604,
+   "text": "Qu'est-ce qui peut être ABS,"
   },
   {
-   "t": 2609,
-   "text": "Les lunettes."
+   "t": 2606,
+   "text": "digestif ou solaire?"
   },
   {
-   "t": 2611,
+   "t": 2608,
+   "text": "Euh... les lunettes."
+  },
+  {
+   "t": 2610,
    "text": "Le système."
   },
   {
-   "t": 2613,
-   "text": "Donc elle vit, le petit petit assisté."
+   "t": 2612,
+   "text": "Donc, elle vit, le peut-on assister à un match de foot"
   },
   {
-   "t": 2615,
-   "text": "Un match de foot au stade Jean-Bouin"
+   "t": 2614,
+   "text": "au stade Jean-Bouin"
   },
   {
-   "t": 2617,
-   "text": "près du parc Borrelli."
+   "t": 2616,
+   "text": "près du parc Borrelis."
   },
   {
-   "t": 2619,
+   "t": 2618,
    "text": "Passe."
   },
   {
-   "t": 2621,
+   "t": 2619,
    "text": "Top!"
   },
   {
-   "t": 2623,
-   "text": "Près du parc Borrelli, Jean-Bouin."
+   "t": 2620,
+   "text": "Près du parc Borrelis, Jean-Bouin."
   },
   {
-   "t": 2625,
+   "t": 2623,
    "text": "C'est Marseille."
   },
   {
-   "t": 2627,
+   "t": 2625,
    "text": "Je suis désolé, je continue avec vous."
   },
   {
-   "t": 2629,
+   "t": 2628,
    "text": "Est-ce que vous êtes prêts?"
   },
   {
-   "t": 2631,
+   "t": 2630,
    "text": "Ça marche."
   },
   {
-   "t": 2633,
-   "text": "Top! Quand on fait du feu chez soi par qu'elle conduit"
+   "t": 2631,
+   "text": "Top!"
   },
   {
-   "t": 2635,
+   "t": 2632,
+   "text": "Quand on fait du feu chez soi par qu'elle conduit"
+  },
+  {
+   "t": 2634,
    "text": "il a fumé ses chapeaux tels."
   },
   {
-   "t": 2637,
-   "text": "C'était la cheminée en grande, cheminée"
+   "t": 2636,
+   "text": "C'était la cheminée en grande, cheminée en grande."
   },
   {
-   "t": 2639,
-   "text": "et en grande pompe Sébastien."
+   "t": 2638,
+   "text": "Pomme, Sébastien reviendra demain."
   },
   {
-   "t": 2641,
-   "text": "Reviendra demain."
-  },
-  {
-   "t": 2643,
-   "text": "On sait pas où il va s'arrêter"
+   "t": 2642,
+   "text": "On sait pas où il va s'arrêter."
   },
   {
    "t": 2647,
-   "text": "mais Sacha ne va pas s'en arrêter là"
+   "text": "Bien joué."
   },
   {
-   "t": 2649,
+   "t": 2648,
+   "text": "Mais Sacha ne va pas s'en arrêter là"
+  },
+  {
+   "t": 2650,
    "text": "car il va partir un week-end"
   },
   {
-   "t": 2651,
+   "t": 2652,
    "text": "avec la personne de son choix."
   },
   {
-   "t": 2653,
-   "text": "Trois jours,"
+   "t": 2654,
+   "text": "Trois jours, deux nuits"
   },
   {
-   "t": 2655,
-   "text": "deux nuits pour vous faire faire des papouilles."
+   "t": 2656,
+   "text": "pour vous faire faire des papouilles."
   },
   {
    "t": 2657,
-   "text": "Regardez, la c'est vous."
+   "text": "Regardez, laissez-vous."
   },
   {
    "t": 2659,
@@ -1677,39 +1911,55 @@
   },
   {
    "t": 2663,
-   "text": "C'est cool."
+   "text": "C'est cool, oui."
   },
   {
-   "t": 2665,
+   "t": 2664,
    "text": "Vous choisissez avec qui vous voulez."
   },
   {
+   "t": 2665,
+   "text": "Nous allons choisir de regarder"
+  },
+  {
    "t": 2667,
-   "text": "Nous allons regarder l'étoile mystérieuse."
+   "text": "l'étoile mystérieuse."
+  },
+  {
+   "t": 2670,
+   "text": "Cinq."
   },
   {
    "t": 2673,
-   "text": "Pas beaucoup d'odysse."
+   "text": "Pas beaucoup d'odis, là."
+  },
+  {
+   "t": 2674,
+   "text": "Je sais pas."
   },
   {
    "t": 2675,
-   "text": "Je ne sais pas."
+   "text": "Trois."
+  },
+  {
+   "t": 2676,
+   "text": "Je vois que vous êtes..."
   },
   {
    "t": 2677,
    "text": "Vous avez les yeux arrivés."
   },
   {
-   "t": 2679,
-   "text": "Ça y est, l'imaginaire fait son petit parcours"
+   "t": 2678,
+   "text": "Ça y est, l'imaginaire"
   },
   {
-   "t": 2681,
-   "text": "dans votre tête."
+   "t": 2680,
+   "text": "fait son petit parcours dans votre tête."
   },
   {
-   "t": 2683,
-   "text": "Moi je me suis régalé avec vous tous."
+   "t": 2682,
+   "text": "Moi, je me suis régalé avec vous tous."
   },
   {
    "t": 2685,
@@ -1725,31 +1975,31 @@
   },
   {
    "t": 2694,
-   "text": "Et cette émission évidemment éleignée."
+   "text": "Et cette émission, évidemment,"
   },
   {
    "t": 2696,
-   "text": "Ah, Madeleine!"
-  },
-  {
-   "t": 2698,
-   "text": "Merci, Madeleine."
+   "text": "est lignée à Madeleine."
   },
   {
    "t": 2702,
+   "text": "Merci, Madeleine."
+  },
+  {
+   "t": 2703,
    "text": "Vous venez de dire que..."
   },
   {
    "t": 2704,
-   "text": "Que Maman est 97 ans."
+   "text": "Que Maman, avec 97 ans."
   },
   {
    "t": 2706,
    "text": "97 ans."
   },
   {
-   "t": 2708,
-   "text": "Elle a 8 enfants en plus."
+   "t": 2707,
+   "text": "Elle a huit enfants, en plus."
   },
   {
    "t": 2709,
@@ -1757,7 +2007,7 @@
   },
   {
    "t": 2710,
-   "text": "Elle aimerait être comme ça 97 ans."
+   "text": "Elle aimerait être comme ça, 97 ans."
   }
  ],
  "ecran": []
