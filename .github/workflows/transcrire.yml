@@ -7,8 +7,14 @@ on:
       refaire:
         description: "Refaire même les vidéos déjà traitées (oui/non)"
         default: "non"
+      max:
+        description: "Nombre de vidéos à traiter dans ce lancement"
+        default: "12"
 permissions:
   contents: write
+concurrency:
+  group: transcrire
+  cancel-in-progress: false
 jobs:
   transcrire:
     runs-on: ubuntu-latest
@@ -25,9 +31,11 @@ jobs:
       - name: Traiter les vidéos
         env:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
+          MAX_VIDEOS: ${{ github.event.inputs.max || '12' }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
         run: python tools/transcrire.py
       - name: Enregistrer les résultats
+        if: always()
         run: |
           git config user.name "transcription-bot"
           git config user.email "bot@users.noreply.github.com"

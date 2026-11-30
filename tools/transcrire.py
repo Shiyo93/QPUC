@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Télécharge les vidéos listées dans videos.txt, les transcrit (voix) et lit le texte affiché à l'écran (OCR).
 Écrit transcriptions/<id>.txt et <id>.json, et tient à jour transcriptions/index.json."""
-import json, os, re, subprocess, sys, glob, tempfile, shutil
+import json, os, re, subprocess, sys, glob, tempfile, shutil, time
+T0 = time.time()
+MAX = int(os.environ.get('MAX_VIDEOS') or 12)        # vidéos traitées par lancement
+BUDGET = int(os.environ.get('BUDGET_MIN') or 250) * 60   # on s'arrête avant la limite de GitHub (6 h)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "transcriptions")
@@ -21,7 +24,8 @@ for line in open(os.path.join(ROOT, "videos.txt"), encoding="utf-8"):
     line = line.strip()
     if not line or line.startswith("#"): continue
     url, _, label = line.partition(" ")
-    if "fichier" in index.get(vid_id(url), {}) and not os.environ.get("FORCE"): continue
+    e = index.get(vid_id(url), {})
+    if ("fichier" in e or "erreur" in e) and not os.environ.get("FORCE"): continue   # déjà fait, ou déjà en échec (FORCE=oui pour refaire)
     todo.append((url, label.strip()))
 if not todo:
     print("Rien de nouveau."); sys.exit(0)
@@ -29,7 +33,11 @@ if not todo:
 from faster_whisper import WhisperModel
 model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
 
+print("%d vidéo(s) à traiter, %d lancées maintenant." % (len(todo), min(len(todo), MAX)), flush=True)
+done_n = 0
 for url, label in todo:
+    if done_n >= MAX or time.time() - T0 > BUDGET: break
+    done_n += 1
     vid = vid_id(url); tmp = tempfile.mkdtemp()
     print("==>", url, vid, flush=True)
     try:
