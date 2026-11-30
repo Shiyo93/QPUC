@@ -113,3 +113,8 @@ for url, label in todo:
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
         json.dump(index, open(IDX, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        if os.environ.get("GITHUB_ACTIONS"):   # enregistre après chaque vidéo : la page de suivi avance en direct et rien n'est perdu
+            def g(*c): return subprocess.run(["git", "-C", ROOT] + list(c), capture_output=True, text=True)
+            g("config", "user.name", "transcription-bot"); g("config", "user.email", "bot@users.noreply.github.com")
+            g("add", "transcriptions")
+            if g("diff", "--cached", "--quiet").returncode: g("commit", "-m", "Transcription : %s" % vid); g("pull", "--rebase", "-q"); g("push", "-q")
