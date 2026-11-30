@@ -1,5 +1,7 @@
 name: Transcrire les vidéos
 on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"   # 4 fois par jour (heure UTC) : 4 x 10 vidéos = 40 par jour
   push:
     paths: ["videos.txt"]
   workflow_dispatch:
@@ -35,7 +37,7 @@ jobs:
         env:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           TAIL_MIN: ${{ github.event.inputs.fin || '20' }}
-          MAX_VIDEOS: ${{ github.event.inputs.max || '12' }}
+          MAX_VIDEOS: ${{ github.event.inputs.max || '10' }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
         run: python tools/transcrire.py
       - name: Enregistrer les résultats
