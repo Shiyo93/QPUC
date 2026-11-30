@@ -7,6 +7,9 @@ on:
       refaire:
         description: "Refaire même les vidéos déjà traitées (oui/non)"
         default: "non"
+      fin:
+        description: "Ne transcrire que les N dernières minutes de chaque vidéo (0 = entière)"
+        default: "20"
       max:
         description: "Nombre de vidéos à traiter dans ce lancement"
         default: "12"
@@ -31,6 +34,7 @@ jobs:
       - name: Traiter les vidéos
         env:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
+          TAIL_MIN: ${{ github.event.inputs.fin || '20' }}
           MAX_VIDEOS: ${{ github.event.inputs.max || '12' }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
         run: python tools/transcrire.py

@@ -4,6 +4,8 @@
 import json, os, re, subprocess, sys, glob, tempfile, shutil, time
 T0 = time.time()
 MAX = int(os.environ.get('MAX_VIDEOS') or 12)        # vidéos traitées par lancement
+TAIL = int(os.environ.get('TAIL_MIN') or 20)          # ne garder que les N dernières minutes (le coup fatal est à la fin) ; 0 = vidéo entière
+OCR_ON = os.environ.get('OCR') == '1'                      # lecture du texte à l'écran : désactivée par défaut (bruyante et lente)
 BUDGET = int(os.environ.get('BUDGET_MIN') or 250) * 60   # on s'arrête avant la limite de GitHub (6 h)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -51,26 +53,41 @@ for url, label in todo:
         if r.returncode or not files:
             index[vid] = {"url": url, "label": label, "erreur": (r.stderr or "téléchargement impossible")[-300:]}; continue
         video = files[0]; title = (r.stdout.strip().splitlines() or [""])[0].split("|")[0]
+        off = 0
+        if TAIL > 0:
+            try:
+                dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", video], capture_output=True, text=True).stdout.strip())
+            except Exception:
+                dur = 0
+            if dur > TAIL * 60 + 30:
+                off = int(dur - TAIL * 60)
+                cut = os.path.join(tmp, "tail.mp4")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(off), "-i", video, "-c", "copy", cut], check=True)
+                video = cut
+                print("durée %d min : on garde les %d dernières minutes (depuis %s)" % (dur // 60, TAIL, fmt(off)), flush=True)
         wav = os.path.join(tmp, "a.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
         segs, _ = model.transcribe(wav, language="fr", vad_filter=True, beam_size=1)
-        speech = [{"t": round(s.start), "text": s.text.strip()} for s in segs]
+        speech = [{"t": round(s.start) + off, "text": s.text.strip()} for s in segs]
         print("voix:", len(speech), "segments", flush=True)
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
-        step = int(os.environ.get("OCR_STEP", "4"))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf", "fps=1/%d,scale=1280:-1" % step, os.path.join(fr, "%05d.png")], check=True)
         ocr, last = [], ""
+        step = int(os.environ.get("OCR_STEP", "4"))
+        if OCR_ON: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf", "fps=1/%d,scale=1280:-1" % step, os.path.join(fr, "%05d.png")], check=True)
         for i, p in enumerate(sorted(glob.glob(os.path.join(fr, "*.png")))):
             txt = subprocess.run(["tesseract", p, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
             lines = [l.strip() for l in txt.splitlines() if len(re.findall(r"[A-Za-zÀ-ÿ]", l)) >= 8]
             block = " / ".join(lines)
-            if block and block != last: ocr.append({"t": i * step, "text": block}); last = block
+            if block and block != last: ocr.append({"t": i * step + off, "text": block}); last = block
         print("écran:", len(ocr), "blocs", flush=True)
         data = {"url": url, "label": label, "titre": title, "voix": speech, "ecran": ocr}
         json.dump(data, open(os.path.join(OUT, vid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         with open(os.path.join(OUT, vid + ".txt"), "w", encoding="utf-8") as f:
-            f.write("%s\n%s\n\n=== TEXTE À L'ÉCRAN ===\n" % (title or label, url))
-            for o in ocr: f.write("[%s] %s\n" % (fmt(o["t"]), o["text"]))
+            f.write("%s\n%s\n" % (title or label, url))
+            if off: f.write("(seules les %d dernières minutes sont transcrites, à partir de %s)\n" % (TAIL, fmt(off)))
+            if ocr:
+                f.write("\n=== TEXTE À L'ÉCRAN ===\n")
+                for o in ocr: f.write("[%s] %s\n" % (fmt(o["t"]), o["text"]))
             f.write("\n=== VOIX ===\n")
             for s in speech: f.write("[%s] %s\n" % (fmt(s["t"]), s["text"]))
         index[vid] = {"url": url, "label": label, "titre": title, "fichier": vid + ".txt"}
