@@ -286,5 +286,14 @@
   "note": "Ange-Jacques Gabriel",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mx4vp8tg",
+  "at": "2026-12-01T15:55:37.828Z",
+  "q": "Dans la mythologie grecque, quel personnage donne naissance au cheval ailé Pégase ?",
+  "a": "Méduse",
+  "note": "Meduse en mythologie",
+  "frise": false,
+  "etat": "a_traiter"
  }
 ]
