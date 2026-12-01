@@ -61,5 +61,14 @@
   "date_emission": "2026-11-06",
   "mise_en_ligne": "",
   "fichier": "1159300043282870.txt"
+ },
+ "2590991464660260": {
+  "date_diag": "navigateur: titre='Facebook', 205 car., replay=True, date=2026-11-05, extrait='**Le replay du jeudi 05 novembre 2026.**'",
+  "url": "https://www.facebook.com/pascal.aubert.3388/videos/2590991464660260/?idorvanity=1544969725524010",
+  "label": "",
+  "titre": "Facebook",
+  "date_emission": "2026-11-05",
+  "mise_en_ligne": "",
+  "fichier": "2590991464660260.txt"
  }
 }
