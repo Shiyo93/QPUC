@@ -240,7 +240,9 @@ for url, label in todo:
             def g(*c): return subprocess.run(["git", "-C", ROOT] + list(c), capture_output=True, text=True)
             g("config", "user.name", "transcription-bot"); g("config", "user.email", "bot@users.noreply.github.com")
             g("add", "transcriptions", "coup-fatal-brut.csv")
-            if g("diff", "--cached", "--quiet").returncode: g("commit", "-m", "Transcription : %s" % vid)
+            if g("diff", "--cached", "--quiet").returncode:
+                g("commit", "-m", "Transcription : %s" % vid)
                 for _ in range(3):
-                    if g("pull", "--rebase", "-X", "theirs", "-q").returncode: g("rebase", "--abort"); time.sleep(3); continue
+                    if g("pull", "--rebase", "-X", "theirs", "-q").returncode:
+                        g("rebase", "--abort"); time.sleep(3); continue
                     if g("push", "-q").returncode == 0: break
