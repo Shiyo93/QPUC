@@ -124,5 +124,14 @@
   "label": "",
   "titre": "Facebook",
   "ignoree": "durée 0 min : pas une émission entière"
+ },
+ "1937212259624094": {
+  "date_diag": "navigateur: titre='Facebook', 198 car., replay=False, date=, extrait='\\xa0\\nTrouver vos ami(e)s\\nNouvelle notification dans les paramètres\\nFans des maitres de midi en plus rig' | mbasic.facebook.com: 5304 o, replay=False, date=; m.facebook.com: HTTP Error 400: Bad Request; www.facebook.com: HTTP Error 400: Bad Request; www.facebook.com: HTTP Error 400: Bad Request",
+  "url": "https://www.facebook.com/jm.dec/videos/1937212259624094/?idorvanity=1544969725524010",
+  "label": "",
+  "titre": "Facebook",
+  "date_emission": "",
+  "mise_en_ligne": "",
+  "fichier": "1937212259624094.txt"
  }
 }
