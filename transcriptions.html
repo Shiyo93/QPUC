@@ -44,5 +44,6 @@ button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--ln
  $("list").addEventListener("toggle",function(ev){var d=ev.target;if(!d.open||!d.dataset.id||cache[d.dataset.id]!=null)return;var e=idx[d.dataset.id];if(!e.fichier)return;
   get("transcriptions/"+e.fichier).then(function(t){cache[d.dataset.id]=t;d.querySelector("pre").textContent=t}).catch(function(){d.querySelector("pre").textContent="Fichier introuvable."})},true);
  render();
+ setInterval(function(){if(!document.querySelector("details[open]")&&!$("q").value)location.reload()},45000);
 })();
 </script></body></html>
