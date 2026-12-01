@@ -85,6 +85,33 @@ def ignore(vid, url, label, why, title=""):
     index[vid] = {"url": url, "label": label, "titre": title, "ignoree": why}
     print("IGNORÉE :", why, flush=True)
 
+def fetch_date_browser(url, cookies_txt):
+    """Ouvre la page Facebook dans un vrai navigateur (avec la connexion) et lit la phrase « Le replay du … »."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as ex:
+        return "", "playwright absent: %s" % ex
+    ck = []
+    for l in cookies_txt.splitlines():
+        c = l.strip().split("\t")
+        if len(c) >= 7 and not l.startswith("#") and "facebook" in c[0]:
+            ck.append({"name": c[5], "value": c[6], "domain": c[0], "path": c[2] or "/", "secure": c[3].upper() == "TRUE"})
+    clean = re.sub(r"[?&]idorvanity=\d+", "", url)
+    try:
+        with sync_playwright() as pw:
+            br = pw.chromium.launch()
+            ctx = br.new_context(locale="fr-FR", viewport={"width": 1280, "height": 900}, user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+            ctx.add_cookies(ck)
+            pg = ctx.new_page(); pg.goto(clean, wait_until="domcontentloaded", timeout=45000); pg.wait_for_timeout(7000)
+            body = pg.inner_text("body")[:20000]
+            meta = pg.evaluate("() => Array.from(document.querySelectorAll('meta[property=\"og:description\"],meta[name=\"description\"],meta[property=\"og:title\"]')).map(m => m.content).join(' | ')")
+            title = pg.title(); br.close()
+    except Exception as ex:
+        return "", "navigateur: %s" % str(ex)[:120]
+    cands = re.findall(r"[^\n]{0,40}(?:replay|[ée]mission)[^\n]{0,80}", body + " | " + meta, re.I)
+    d = find_date(" ".join(cands[:8])) or find_date(meta)
+    return d, "navigateur: titre=%r, %d car., replay=%s, date=%s, extrait=%r" % (title[:50], len(body), bool(cands), d, (cands[0] if cands else body[:100])[:100])
+
 def fetch_date(url, vid, cookies_txt):
     """Date de l'émission écrite dans la description (« Le replay du vendredi 24 novembre 2023 ») : lecture de la page avec la connexion."""
     import urllib.request, html as H
@@ -129,7 +156,9 @@ for url, label in todo:
         edate = find_date(" ".join([info.get("description") or "", info.get("title") or "", label]))   # date de l'émission écrite dans la description
         diag = ""
         if not edate and ck and re.search(r"facebook\.com", url):
-            edate, diag = fetch_date(url, vid, open(cf).read()); print("date :", edate, diag, flush=True)
+            edate, diag = fetch_date_browser(url, open(cf).read())
+            if not edate: e2, d2 = fetch_date(url, vid, open(cf).read()); edate = e2; diag += " | " + d2
+            print("date :", edate, diag, flush=True)
         try: dur0 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", video], capture_output=True, text=True).stdout.strip())
         except Exception: dur0 = 0
         if dur0 and dur0 < MIN_MIN * 60:
@@ -211,4 +240,7 @@ for url, label in todo:
             def g(*c): return subprocess.run(["git", "-C", ROOT] + list(c), capture_output=True, text=True)
             g("config", "user.name", "transcription-bot"); g("config", "user.email", "bot@users.noreply.github.com")
             g("add", "transcriptions", "coup-fatal-brut.csv")
-            if g("diff", "--cached", "--quiet").returncode: g("commit", "-m", "Transcription : %s" % vid); g("pull", "--rebase", "-q"); g("push", "-q")
+            if g("diff", "--cached", "--quiet").returncode: g("commit", "-m", "Transcription : %s" % vid)
+                for _ in range(3):
+                    if g("pull", "--rebase", "-X", "theirs", "-q").returncode: g("rebase", "--abort"); time.sleep(3); continue
+                    if g("push", "-q").returncode == 0: break
