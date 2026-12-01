@@ -164,15 +164,7 @@ for url, label in todo:
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
         if not cfs and len(fatal) < 3:
             ignore(vid, url, label, "pas de coup fatal dans la vidéo", title); continue
-        # --- début de l'émission : la date est souvent dite à voix haute ---
-        intro = []
-        try:
-            if os.path.exists(video0):
-                w0 = os.path.join(tmp, "i.wav")
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-t", "150", "-i", video0, "-vn", "-ac", "1", "-ar", "16000", w0], check=True)
-                isegs, _ = model.transcribe(w0, language="fr", vad_filter=True, beam_size=1)
-                intro = [{"t": round(x.start), "text": x.text.strip()} for x in isegs]
-        except Exception as ex: print("intro :", ex, flush=True)
+        intro = []   # plus de transcription du début : la date vient de la description de la vidéo
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
         ocr, last = [], ""
         step = int(os.environ.get("OCR_STEP", "4"))
