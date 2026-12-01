@@ -76,6 +76,7 @@ if not todo:
 from faster_whisper import WhisperModel
 model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
 
+if os.environ.get("ORDRE", "fin") == "fin": todo.reverse()   # le fichier va du plus récent (en haut) au plus ancien (en bas) : on commence par le bas
 print("%d vidéo(s) à traiter, %d lancées maintenant." % (len(todo), min(len(todo), MAX)), flush=True)
 done_n = 0; tries = 0
 def ignore(vid, url, label, why, title=""):
