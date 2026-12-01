@@ -6,6 +6,7 @@ T0 = time.time()
 MAX = int(os.environ.get('MAX_VIDEOS') or 12)        # vidéos traitées par lancement
 TAIL = int(os.environ.get('TAIL_MIN') or 20)          # ne garder que les N dernières minutes (le coup fatal est à la fin) ; 0 = vidéo entière
 OCR_ON = os.environ.get('OCR') == '1'                      # lecture du texte à l'écran : désactivée par défaut (bruyante et lente)
+MIN_MIN = int(os.environ.get('MIN_MIN') or 25)            # en dessous, ce n'est pas une émission entière : on ignore
 BUDGET = int(os.environ.get('BUDGET_MIN') or 250) * 60   # on s'arrête avant la limite de GitHub (6 h)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -67,7 +68,7 @@ for line in open(os.path.join(ROOT, "videos.txt"), encoding="utf-8"):
     if not line or line.startswith("#"): continue
     url, _, label = line.partition(" ")
     e = index.get(vid_id(url), {})
-    if ("fichier" in e or "erreur" in e) and not os.environ.get("FORCE"): continue   # déjà fait, ou déjà en échec (FORCE=oui pour refaire)
+    if ("fichier" in e or "erreur" in e or "ignoree" in e) and not os.environ.get("FORCE"): continue   # déjà fait, ou déjà en échec (FORCE=oui pour refaire)
     todo.append((url, label.strip()))
 if not todo:
     print("Rien de nouveau."); sys.exit(0)
@@ -76,10 +77,39 @@ from faster_whisper import WhisperModel
 model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
 
 print("%d vidéo(s) à traiter, %d lancées maintenant." % (len(todo), min(len(todo), MAX)), flush=True)
-done_n = 0
+done_n = 0; tries = 0
+def ignore(vid, url, label, why, title=""):
+    for ext in ("txt", "json"):
+        try: os.remove(os.path.join(OUT, vid + "." + ext))
+        except OSError: pass
+    index[vid] = {"url": url, "label": label, "titre": title, "ignoree": why}
+    print("IGNORÉE :", why, flush=True)
+
+def fetch_date(url, vid, cookies_txt):
+    """Date de l'émission écrite dans la description (« Le replay du vendredi 24 novembre 2023 ») : lecture de la page avec la connexion."""
+    import urllib.request, html as H
+    ck = []
+    for l in cookies_txt.splitlines():
+        c = l.strip().split("\t")
+        if len(c) >= 7 and not l.startswith("#"): ck.append(c[5] + "=" + c[6])
+    hdr = {"User-Agent": "Mozilla/5.0 (Linux; Android 13; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36", "Accept-Language": "fr-FR,fr;q=0.9", "Cookie": "; ".join(ck)}
+    diag = []
+    for u in ("https://mbasic.facebook.com/watch/?v=" + vid, "https://m.facebook.com/watch/?v=" + vid, "https://www.facebook.com/watch/?v=" + vid, re.sub(r"[?&]idorvanity=\d+", "", url)):
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=30).read().decode("utf-8", "replace")
+        except Exception as ex:
+            diag.append("%s: %s" % (u.split("/")[2], str(ex)[:60])); continue
+        raw = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), raw)
+        txt = H.unescape(raw).replace("\\/", "/")
+        m = re.search(r"(?:replay|[ée]mission|midi)[^<>{}\"]{0,60}", txt, re.I)
+        d = find_date(" ".join(re.findall(r"(?:replay|[ée]mission|12 coups)[^<>{}\"]{0,60}", txt, re.I)[:6])) or ""
+        diag.append("%s: %d o, replay=%s, date=%s" % (u.split("/")[2], len(txt), bool(re.search("replay", txt, re.I)), d))
+        if d: return d, "; ".join(diag)
+    return "", "; ".join(diag)
+
 for url, label in todo:
-    if done_n >= MAX or time.time() - T0 > BUDGET: break
-    done_n += 1
+    if done_n >= MAX or tries >= 3 * MAX or time.time() - T0 > BUDGET: break   # MAX = émissions transcrites ; les vidéos ignorées ne comptent pas
+    tries += 1
     vid = vid_id(url); tmp = tempfile.mkdtemp()
     print("==>", url, vid, flush=True)
     try:
@@ -97,6 +127,13 @@ for url, label in todo:
         try: info = json.load(open(os.path.join(tmp, "v.info.json"), encoding="utf-8"))
         except Exception: pass
         edate = find_date(" ".join([info.get("description") or "", info.get("title") or "", label]))   # date de l'émission écrite dans la description
+        diag = ""
+        if not edate and ck and re.search(r"facebook\.com", url):
+            edate, diag = fetch_date(url, vid, open(cf).read()); print("date :", edate, diag, flush=True)
+        try: dur0 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", video], capture_output=True, text=True).stdout.strip())
+        except Exception: dur0 = 0
+        if dur0 and dur0 < MIN_MIN * 60:
+            ignore(vid, url, label, "durée %d min : pas une émission entière" % (dur0 // 60), title); continue
         ud = meta[2] if len(meta) > 2 else ""; mdate = "%s-%s-%s" % (ud[:4], ud[4:6], ud[6:8]) if re.fullmatch(r"\d{8}", ud) else ""   # date de mise en ligne (pas forcément celle de l'émission)
         off = 0; video0 = video
         if TAIL > 0:
@@ -116,7 +153,7 @@ for url, label in todo:
         speech = [{"t": round(s.start) + off, "text": s.text.strip()} for s in segs]
         print("voix:", len(speech), "segments", flush=True)
         # --- coup fatal : on lit le texte affiché à l'écran sur quelques minutes seulement (rapide) ---
-        cfs = [x["t"] for x in speech if re.search(r"coup\s*fatal", x["text"], re.I)]
+        cfs = [x["t"] for x in speech if re.search(r"coup\s*fa[ts]", x["text"], re.I)]
         cf0 = max(off, (cfs[0] if cfs else (off + TAIL * 60 - 600)) - 30)
         fatal = []
         frd = os.path.join(tmp, "cf"); os.makedirs(frd)
@@ -125,6 +162,8 @@ for url, label in todo:
             tt = subprocess.run(["tesseract", pth, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
             for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * 3)
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
+        if not cfs and len(fatal) < 3:
+            ignore(vid, url, label, "pas de coup fatal dans la vidéo", title); continue
         # --- début de l'émission : la date est souvent dite à voix haute ---
         intro = []
         try:
@@ -160,7 +199,8 @@ for url, label in todo:
                 for x in intro: f.write("[%s] %s\n" % (fmt(x["t"]), x["text"]))
             f.write("\n=== VOIX ===\n")
             for s in speech: f.write("[%s] %s\n" % (fmt(s["t"]), s["text"]))
-        index[vid] = {"url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
+        done_n += 1
+        index[vid] = {"date_diag": diag, "url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
         if "facebook" in url: time.sleep(random.randint(20, 60))   # pause entre deux vidéos, pour ne pas ressembler à un robot
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
