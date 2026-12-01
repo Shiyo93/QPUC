@@ -18,7 +18,7 @@ button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--ln
 <div class="card" id="prog">Chargement…</div>
 <div class="card"><b>Coup fatal</b> <span class="mut" id="csvinfo"></span>
 <div id="csv" class="mut" style="margin-top:8px"></div>
-<p><a href="coup-fatal.csv" download>Télécharger coup-fatal.csv</a></p></div>
+<p><a href="coup-fatal.csv" download>Télécharger coup-fatal.csv</a> · <a href="coup-fatal-brut.csv" download>Questions brutes (sans réponses)</a></p></div>
 <div class="card"><input type="search" id="q" placeholder="Chercher une vidéo (date, titre, mot de la transcription chargée)…"><div id="list" style="margin-top:8px"></div></div>
 <p class="mut">Les lancements sont automatiques (4 par jour). <a href="https://github.com/Shiyo93/QPUC/actions/workflows/transcrire.yml">Voir les lancements en cours sur GitHub</a>.</p>
 <script>
@@ -33,13 +33,17 @@ button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--ln
  var ok=ent.filter(function(e){return e.fichier}).length,ko=ent.filter(function(e){return e.erreur}).length,ig=ent.filter(function(e){return e.ignoree}).length,tot=links.length||ent.length;
  var pc=tot?Math.round(ok*1000/tot)/10:0;
  $("prog").innerHTML='<div class="bar"><i style="width:'+pc+'%"></i></div><div class="stats"><div><b>'+ok+'</b><span class="mut">transcrites</span></div><div><b>'+Math.max(0,tot-ok-ko-ig)+'</b><span class="mut">à faire</span></div><div><b class="'+(ko?"ko":"")+'">'+ko+'</b><span class="mut">en échec</span></div><div><b>'+ig+'</b><span class="mut">ignorées</span></div><div><b>'+tot+'</b><span class="mut">liens au total</span></div></div><p class="mut">'+pc+' % · environ 40 vidéos par jour.</p>';
- try{var rows=(await get("coup-fatal.csv")).split("\n").filter(Boolean);$("csvinfo").textContent="· "+rows.length+" question"+(rows.length>1?"s":"");
-  $("csv").innerHTML='<table>'+rows.slice(-10).reverse().map(function(r){var c=r.split(";");return'<tr><td>'+esc(c[0])+'</td><td>'+esc(c[1])+'</td><td><b>'+esc(c.slice(2).join(";"))+'</b></td></tr>'}).join("")+'</table>'+(rows.length>10?'<div class="mut">10 dernières lignes affichées.</div>':"")}catch(e){$("csv").textContent="Pas encore de fichier coup-fatal.csv."}
+ var brut=[],fin=[],cnt={};
+ try{brut=(await get("coup-fatal-brut.csv")).split("\n").filter(Boolean)}catch(e){}
+ try{fin=(await get("coup-fatal.csv")).split("\n").filter(Boolean)}catch(e){}
+ brut.forEach(function(r){var id=r.split(";")[3];cnt[id]=(cnt[id]||0)+1});
+ $("csvinfo").textContent="· "+brut.length+" question"+(brut.length>1?"s":"")+" lue"+(brut.length>1?"s":"")+" à l'écran · "+fin.length+" avec réponse (dans coup-fatal.csv)";
+ $("csv").innerHTML=brut.length?'<table>'+brut.slice(-8).reverse().map(function(r){var c=r.split(";");return'<tr><td>'+esc(c[0])+'</td><td>'+esc(c[1])+'</td></tr>'}).join("")+'</table><div class="mut">Dernières questions lues. Les réponses sont ajoutées quand tu me dis « mets à jour le csv ».</div>':"Pas encore de question.";
  var cache={};
  function render(){var q=$("q").value.toLowerCase().trim();
   var list=ent.slice().sort(function(a,b){return (b.date_emission||"").localeCompare(a.date_emission||"")}).filter(function(e){var t=((e.date_emission||"")+" "+(e.titre||"")+" "+(e.label||"")+" "+(cache[e.id]||"")).toLowerCase();return!q||t.indexOf(q)>=0});
   $("list").innerHTML=list.length?list.map(function(e){var d=e.date_emission?e.date_emission.split("-").reverse().join("/"):"date ?";
-   return'<details class="row" data-id="'+e.id+'"><summary><span class="d">'+d+'</span><span class="'+(e.erreur?"ko":"")+'">'+esc(e.label||e.titre||e.id)+(e.erreur?" — échec":"")+(e.ignoree?" — ignorée":"")+'</span></summary><pre>'+(e.erreur?esc(e.erreur):e.ignoree?esc(e.ignoree):"Chargement…")+'</pre></details>'}).join(""):'<div class="mut">Aucune vidéo.</div>'}
+   return'<details class="row" data-id="'+e.id+'"><summary><span class="d">'+d+'</span><span class="'+(e.erreur?"ko":"")+'">'+esc(e.date_emission?"Émission du "+d:(e.label||e.titre||e.id))+(cnt[e.id]?" — "+cnt[e.id]+" questions":"")+(e.erreur?" — échec":"")+(e.ignoree?" — ignorée":"")+'</span></summary><pre>'+(e.erreur?esc(e.erreur):e.ignoree?esc(e.ignoree):"Chargement…")+'</pre></details>'}).join(""):'<div class="mut">Aucune vidéo.</div>'}
  $("q").addEventListener("input",render);
  $("list").addEventListener("toggle",function(ev){var d=ev.target;if(!d.open||!d.dataset.id||cache[d.dataset.id]!=null)return;var e=idx[d.dataset.id];if(!e.fichier)return;
   get("transcriptions/"+e.fichier).then(function(t){cache[d.dataset.id]=t;d.querySelector("pre").textContent=t}).catch(function(){d.querySelector("pre").textContent="Fichier introuvable."})},true);
