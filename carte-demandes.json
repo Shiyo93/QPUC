@@ -268,5 +268,14 @@
   "note": "Infos sur la chimere",
   "frise": false,
   "etat": "traite"
+ },
+ {
+  "id": "mx4vn529",
+  "at": "2026-12-01T15:53:59.649Z",
+  "q": "Dans quel pays est né l’écrivain Georges Simenon ?",
+  "a": "En Belgique",
+  "note": "Georges Simenon",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
