@@ -76,7 +76,9 @@ if not todo:
 from faster_whisper import WhisperModel
 model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
 
-if os.environ.get("ORDRE", "fin") == "fin": todo.reverse()   # le fichier va du plus récent (en haut) au plus ancien (en bas) : on commence par le bas
+# on commence par les émissions les plus anciennes : date écrite dans videos.txt (document de Flo), sinon bas du fichier
+todo.reverse()
+todo.sort(key=lambda e: find_date(e[1]) or "9999")   # tri stable : les vidéos sans date gardent l'ordre « bas du fichier d'abord » et passent après
 print("%d vidéo(s) à traiter, %d lancées maintenant." % (len(todo), min(len(todo), MAX)), flush=True)
 done_n = 0; tries = 0
 def ignore(vid, url, label, why, title=""):
@@ -154,9 +156,10 @@ for url, label in todo:
         info = {}
         try: info = json.load(open(os.path.join(tmp, "v.info.json"), encoding="utf-8"))
         except Exception: pass
-        edate = find_date(" ".join([info.get("description") or "", info.get("title") or "", label]))   # date de l'émission écrite dans la description
+        ddoc = find_date(label)                                                                        # date du document de Flo (videos.txt)
+        edate = ddoc or find_date(" ".join([info.get("description") or "", info.get("title") or ""]))
         diag = ""
-        if not edate and ck and re.search(r"facebook\.com", url):
+        if not edate and ck and re.search(r"facebook\.com", url):   # pas de date dans videos.txt : on la lit sur la page
             edate, diag = fetch_date_browser(url, open(cf).read())
             if not edate: e2, d2 = fetch_date(url, vid, open(cf).read()); edate = e2; diag += " | " + d2
             print("date :", edate, diag, flush=True)
