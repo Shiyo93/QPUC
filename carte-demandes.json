@@ -277,5 +277,14 @@
   "note": "Georges Simenon",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mx4vo48p",
+  "at": "2026-12-01T15:54:45.241Z",
+  "q": "Quel architecte du 18ème siècle édifia l’Ecole Militaire située sur le Champ de Mars à Paris ?",
+  "a": "Gabriel",
+  "note": "Ange-Jacques Gabriel",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
