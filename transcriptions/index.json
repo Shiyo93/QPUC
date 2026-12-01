@@ -7,5 +7,14 @@
   "date_emission": "2023-04-08",
   "mise_en_ligne": "2023-04-09",
   "fichier": "4575063509637.txt"
+ },
+ "1012791886504135": {
+  "date_diag": "navigateur: titre='Facebook', 203 car., replay=True, date=2023-11-24, extrait='Le replay du vendredi 24 novembre 2023.'",
+  "url": "https://www.facebook.com/reel/1012791886504135/",
+  "label": "test facebook reel",
+  "titre": "Facebook",
+  "date_emission": "2023-11-24",
+  "mise_en_ligne": "",
+  "fichier": "1012791886504135.txt"
  }
 }
