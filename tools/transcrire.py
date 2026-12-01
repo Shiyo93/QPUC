@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Télécharge les vidéos listées dans videos.txt, les transcrit (voix) et lit le texte affiché à l'écran (OCR).
 Écrit transcriptions/<id>.txt et <id>.json, et tient à jour transcriptions/index.json."""
-import random, json, os, re, subprocess, sys, glob, tempfile, shutil, time
+import difflib, random, json, os, re, subprocess, sys, glob, tempfile, shutil, time
 T0 = time.time()
 MAX = int(os.environ.get('MAX_VIDEOS') or 12)        # vidéos traitées par lancement
 TAIL = int(os.environ.get('TAIL_MIN') or 20)          # ne garder que les N dernières minutes (le coup fatal est à la fin) ; 0 = vidéo entière
@@ -30,6 +30,33 @@ def find_date(text):
     m = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b", text)
     if m: return "%s-%02d-%02d" % (m.group(3), int(m.group(2)), int(m.group(1)))
     return ""
+
+QSTART = re.compile(r"\b(Quel(?:le)?s?|Qui|Que|Quoi|Où|Comment|Combien|Pourquoi|Lequel|Laquelle|Dans|À|A|De|Du|En|Sur|Au|Avec|Par|Pour|Sous|Selon|Depuis|Parmi|Si|Lors|Avant|Après|Chez|Entre|Quand|Les|La|Le|Un|Une)\b")
+def clean_questions(block):
+    """Extrait les phrases qui ressemblent à une question dans un texte lu à l'écran (bruit enlevé)."""
+    t = re.sub(r"\s*/\s*", " ", block)
+    t = re.sub(r"[“”]", '"', t)
+    t = re.sub(r"\s[2?7]{1,2}\s*$", " ?", t)           # le « ? » est souvent lu « 2 »
+    t = re.sub(r"\s[^\sA-Za-zÀ-ÿ0-9]+(?=\s)", " ", t)                       # symboles isolés
+    t = re.sub(r"\s(?:[A-Za-zÀ-ÿ][\"'’]|[B-Zb-zÀ-ÿ])(?=\s)", " ", t)       # lettres isolées (bruit)
+    t = re.sub(r"\s+", " ", t)
+    out = []
+    for m in re.finditer(r"([^?]{20,260}\?)", t):
+        q = m.group(1)
+        k = QSTART.search(q)
+        if not k: continue
+        q = q[k.start():].strip()
+        letters = len(re.findall(r"[A-Za-zÀ-ÿ]", q))
+        if len(q) < 25 or letters / len(q) < 0.72: continue
+        out.append(q)
+    return out
+
+def add_question(lst, q, t):
+    for e in lst:
+        if difflib.SequenceMatcher(None, e["q"].lower(), q.lower()).ratio() > 0.8:
+            if len(q) > len(e["q"]) and len(re.findall(r"[a-zà-ÿ]", q)) / len(q) >= len(re.findall(r"[a-zà-ÿ]", e["q"])) / len(e["q"]): e["q"] = q
+            return
+    lst.append({"t": t, "q": q})
 
 def fmt(t):
     t = int(t); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
@@ -71,7 +98,7 @@ for url, label in todo:
         except Exception: pass
         edate = find_date(" ".join([info.get("description") or "", info.get("title") or "", label]))   # date de l'émission écrite dans la description
         ud = meta[2] if len(meta) > 2 else ""; mdate = "%s-%s-%s" % (ud[:4], ud[4:6], ud[6:8]) if re.fullmatch(r"\d{8}", ud) else ""   # date de mise en ligne (pas forcément celle de l'émission)
-        off = 0
+        off = 0; video0 = video
         if TAIL > 0:
             try:
                 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", video], capture_output=True, text=True).stdout.strip())
@@ -88,6 +115,25 @@ for url, label in todo:
         segs, _ = model.transcribe(wav, language="fr", vad_filter=True, beam_size=1)
         speech = [{"t": round(s.start) + off, "text": s.text.strip()} for s in segs]
         print("voix:", len(speech), "segments", flush=True)
+        # --- coup fatal : on lit le texte affiché à l'écran sur quelques minutes seulement (rapide) ---
+        cfs = [x["t"] for x in speech if re.search(r"coup\s*fatal", x["text"], re.I)]
+        cf0 = max(off, (cfs[0] if cfs else (off + TAIL * 60 - 600)) - 30)
+        fatal = []
+        frd = os.path.join(tmp, "cf"); os.makedirs(frd)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, cf0 - off)), "-t", "540", "-i", video, "-vf", "fps=1/3,scale=1280:-1", os.path.join(frd, "%05d.png")], check=False)
+        for i, pth in enumerate(sorted(glob.glob(os.path.join(frd, "*.png")))):
+            tt = subprocess.run(["tesseract", pth, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
+            for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * 3)
+        print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
+        # --- début de l'émission : la date est souvent dite à voix haute ---
+        intro = []
+        try:
+            if os.path.exists(video0):
+                w0 = os.path.join(tmp, "i.wav")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-t", "150", "-i", video0, "-vn", "-ac", "1", "-ar", "16000", w0], check=True)
+                isegs, _ = model.transcribe(w0, language="fr", vad_filter=True, beam_size=1)
+                intro = [{"t": round(x.start), "text": x.text.strip()} for x in isegs]
+        except Exception as ex: print("intro :", ex, flush=True)
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
         ocr, last = [], ""
         step = int(os.environ.get("OCR_STEP", "4"))
@@ -98,7 +144,7 @@ for url, label in todo:
             block = " / ".join(lines)
             if block and block != last: ocr.append({"t": i * step + off, "text": block}); last = block
         print("écran:", len(ocr), "blocs", flush=True)
-        data = {"url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "voix": speech, "ecran": ocr}
+        data = {"coup_fatal": fatal, "intro": intro, "url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "voix": speech, "ecran": ocr}
         json.dump(data, open(os.path.join(OUT, vid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         with open(os.path.join(OUT, vid + ".txt"), "w", encoding="utf-8") as f:
             f.write("%s\n%s\nDate de l'émission : %s\nMise en ligne : %s\n" % (title or label, url, edate or "inconnue", mdate or "inconnue"))
@@ -106,6 +152,12 @@ for url, label in todo:
             if ocr:
                 f.write("\n=== TEXTE À L'ÉCRAN ===\n")
                 for o in ocr: f.write("[%s] %s\n" % (fmt(o["t"]), o["text"]))
+            if fatal:
+                f.write("\n=== COUP FATAL : QUESTIONS LUES À L'ÉCRAN ===\n")
+                for x in fatal: f.write("[%s] %s\n" % (fmt(x["t"]), x["q"]))
+            if intro:
+                f.write("\n=== DÉBUT DE L'ÉMISSION (150 premières secondes) ===\n")
+                for x in intro: f.write("[%s] %s\n" % (fmt(x["t"]), x["text"]))
             f.write("\n=== VOIX ===\n")
             for s in speech: f.write("[%s] %s\n" % (fmt(s["t"]), s["text"]))
         index[vid] = {"url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
@@ -113,8 +165,18 @@ for url, label in todo:
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
         json.dump(index, open(IDX, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        try:   # liste brute des questions du coup fatal : date;question;réponse (à compléter);id
+            rows = []
+            for k, v in sorted(index.items(), key=lambda kv: kv[1].get("date_emission") or "9"):
+                if "fichier" not in v: continue
+                try: dj = json.load(open(os.path.join(OUT, k + ".json"), encoding="utf-8"))
+                except Exception: continue
+                de = v.get("date_emission") or ""; ds = "%s/%s/%s" % (de[8:10], de[5:7], de[:4]) if de else "??/??/????"
+                for x in dj.get("coup_fatal", []): rows.append("%s;%s;;%s" % (ds, x["q"].replace(";", ","), k))
+            open(os.path.join(ROOT, "coup-fatal-brut.csv"), "w", encoding="utf-8").write("\n".join(rows) + ("\n" if rows else ""))
+        except Exception as ex: print("csv brut :", ex, flush=True)
         if os.environ.get("GITHUB_ACTIONS"):   # enregistre après chaque vidéo : la page de suivi avance en direct et rien n'est perdu
             def g(*c): return subprocess.run(["git", "-C", ROOT] + list(c), capture_output=True, text=True)
             g("config", "user.name", "transcription-bot"); g("config", "user.email", "bot@users.noreply.github.com")
-            g("add", "transcriptions")
+            g("add", "transcriptions", "coup-fatal-brut.csv")
             if g("diff", "--cached", "--quiet").returncode: g("commit", "-m", "Transcription : %s" % vid); g("pull", "--rebase", "-q"); g("push", "-q")
