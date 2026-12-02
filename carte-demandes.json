@@ -313,5 +313,14 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mx62mybv",
+  "at": "2026-12-02T11:57:34.411Z",
+  "q": "Dans quelle ville allemande peut-on visiter la maison natale de Ludwig van Beethoven ?",
+  "a": "Bonn",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
