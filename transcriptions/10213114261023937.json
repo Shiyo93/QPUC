@@ -1,68 +1,92 @@
 {
  "coup_fatal": [
   {
-   "t": 1676,
-   "q": "Les —s— \"e EE E. Des jeunes comédiens Des danseurs de flamenco sportifs prometteurs EEE Qui récompense-t-on avec les prix Renaudot et Goncourt ?"
+   "t": 1752,
+   "q": "Dans \"Dora l'exploratrice\", quel animal est Chipeur ?"
   },
   {
-   "t": 1679,
-   "q": "Le F1 17- cfa 13 LUN hu j} rs RONA 4 4 AE Me> Des danseurs de flamenco Des sportifs prometteurs Qui récompense-t-on avec les prix Renaudot et Goncourt ?"
-  },
-  {
-   "t": 1682,
-   "q": "Qui récompense-t-on avec les prix Renaudot et Goncourt ?"
-  },
-  {
-   "t": 1751,
-   "q": "A A 2 Dans \"Dora l'exploratrice\", quel animal est Chipeur ?"
-  },
-  {
-   "t": 1760,
-   "q": "A quel écrivain français le mot \"marivaudage\" fait-il référence ?"
-  },
-  {
-   "t": 1769,
+   "t": 1770,
    "q": "Quel nom porte le serment prêté par les pharmaciens ?"
   },
   {
-   "t": 1778,
+   "t": 1772,
+   "q": "A PARA) Ph, PSN SEE Les RER TETE Quel nom porte le serment prêté par les pharmaciens ?"
+  },
+  {
+   "t": 1774,
    "q": "Quelle crème fouettée doit son nom une ville de l'Oise ?"
   },
   {
-   "t": 1841,
-   "q": "Quel est le contraire d'un muscle fléchisseur ?"
+   "t": 1830,
+   "q": "Quel artiste de rock est surnommé \"iguane\" ?"
   },
   {
-   "t": 1853,
+   "t": 1842,
+   "q": "En ÊES. EX Po Quel est le contraire d'un muscle fléchisseur ?"
+  },
+  {
+   "t": 1854,
    "q": "Qui a écrit \"Vendredi ou la vie sauvage\" ?"
   },
   {
-   "t": 1889,
-   "q": "Le CR CAR ECC Quelle association écologiste a un nom dont la traduction francaise est \"Paix verte!\" ?"
+   "t": 1858,
+   "q": "Où est située la plus grande partie d'un iceberg ?"
+  },
+  {
+   "t": 1876,
+   "q": "A CO 4 Familièrement, quelle céréale est synonyme \"argent\" ?"
+  },
+  {
+   "t": 1886,
+   "q": "Le Quelle association écologiste aunnom dont la traduction francaise est \"Paix verte\" ?"
+  },
+  {
+   "t": 1898,
+   "q": "À CO A P\\_ ES NT Quel empereur romain a vaincu Antoine et Cléopâtre en 31 avant Jésus-Christ ?"
   },
   {
    "t": 1904,
    "q": "Dans quelle série de films retrouve-t-on Jeff, Cathy et Mamie Suze ?"
   },
   {
-   "t": 1916,
-   "q": "Quelle’est la ationalité de Philes F09g; le héros de Jules Verne ?"
+   "t": 1920,
+   "q": "A ER 2° EE Quelle est la nationalité de Phileas Fogg, le héros de Jules Verne ?"
   },
   {
-   "t": 1928,
-   "q": "A CO Len ei, ANSE ee L2ES RCD: af 4 De HMS ER AT MTS En quelle année la pilule contraceptive fut-elle autorisée en France ?"
+   "t": 1930,
+   "q": "En quelle année la pilule contraceptive fut-elle autorisée en France ?"
   },
   {
-   "t": 1997,
-   "q": "A: ERP Quel mot anglais désigne la piste de danse d'une boîte de nuit ?"
+   "t": 1972,
+   "q": "Quelle actrice jouait la mère d'Eminem dans le film \"8 Mile\" ?"
   },
   {
-   "t": 2024,
+   "t": 1988,
+   "q": "Qui a composé la musique du film \"Il était une fois dans l'Ouest\" ?"
+  },
+  {
+   "t": 1998,
+   "q": "Quel mot anglais désigne la piste de danse d'une boîte de nuit ?"
+  },
+  {
+   "t": 2010,
+   "q": "Dans quel pays d'Amérique du Sud trouve-t-on des favelas ?"
+  },
+  {
+   "t": 2026,
    "q": "Dans quel pays est né le footballeur Lionel Messi ?"
   },
   {
-   "t": 2189,
+   "t": 2150,
+   "q": "Dans la mythologie, que font les sirènes pour attirer les marins ?"
+  },
+  {
+   "t": 2184,
    "q": "Quelle mer appelait-on autrefois Pont Euxin ?"
+  },
+  {
+   "t": 2232,
+   "q": "De quel groupe Chester Bennington était-il le chanteur ?"
   }
  ],
  "intro": [],
@@ -82,7 +106,7 @@
   },
   {
    "t": 1392,
-   "text": "Johnny, donc vous êtes à l'orange, allez-y de cette question."
+   "text": "Johnny donc vous êtes à l'orange, allez-y de cette question."
   },
   {
    "t": 1396,
@@ -90,7 +114,7 @@
   },
   {
    "t": 1401,
-   "text": "Chanteurs, vous chanteurs chanteuses, Johnny ?"
+   "text": "Chanteurs vous chanteurs chanteuses Johnny ?"
   },
   {
    "t": 1404,
@@ -102,7 +126,7 @@
   },
   {
    "t": 1410,
-   "text": "Booba ? Booba, j'aime bien."
+   "text": "Booba ? Booba j'aime bien."
   },
   {
    "t": 1411,
@@ -122,7 +146,11 @@
   },
   {
    "t": 1421,
-   "text": "La, vraiment, avec le temps d'idionymètre, Paname, Joli Monde, Camara, de la solitude, c'est extra."
+   "text": "La vraiment, avec le temps d'idionymètre,"
+  },
+  {
+   "t": 1425,
+   "text": "Paname, Jolies Monde, Camara, de la solitude, c'est extra."
   },
   {
    "t": 1428,
@@ -138,7 +166,7 @@
   },
   {
    "t": 1431,
-   "text": "C'est extra, oui !"
+   "text": "C'est extra, oui."
   },
   {
    "t": 1432,
@@ -146,15 +174,23 @@
   },
   {
    "t": 1434,
-   "text": "Un maudit blous qui chante la nuit, comme un Satan de plan de mariée."
+   "text": "Un mot d'hiblose qui chante la nuit"
+  },
+  {
+   "t": 1438,
+   "text": "Comme un Satan de plan de mariée"
   },
   {
    "t": 1442,
-   "text": "Et dans le pan de cette nuit, c'est pour mon frère."
+   "text": "Et dans le pan de cette nuit"
+  },
+  {
+   "t": 1445,
+   "text": "C'est pour mon frère."
   },
   {
    "t": 1446,
-   "text": "Une fille qui tente des vieux nuits."
+   "text": "Une fille qui t'engue et vieux nuits"
   },
   {
    "t": 1449,
@@ -174,7 +210,7 @@
   },
   {
    "t": 1457,
-   "text": "Veeeeeeero."
+   "text": "Veeeeeeerro !"
   },
   {
    "t": 1459,
@@ -182,7 +218,7 @@
   },
   {
    "t": 1460,
-   "text": "Oui."
+   "text": "Oui !"
   },
   {
    "t": 1461,
@@ -194,7 +230,7 @@
   },
   {
    "t": 1465,
-   "text": "Avec le temps va, tout s'en va."
+   "text": "Avec le temps va, tout s'en va"
   },
   {
    "t": 1468,
@@ -202,31 +238,43 @@
   },
   {
    "t": 1469,
-   "text": "On oublie le visage."
+   "text": "On oublie le visage"
   },
   {
    "t": 1471,
-   "text": "Et on oublie la voix."
+   "text": "Et on oublie la voix"
   },
   {
    "t": 1474,
-   "text": "Le coeur, quand ça va plus."
+   "text": "Oh la vie."
+  },
+  {
+   "t": 1475,
+   "text": "Le coeur, quand ça va plus"
   },
   {
    "t": 1477,
-   "text": "J'en ferai un."
+   "text": "Je vois."
   },
   {
-   "t": 1479,
+   "t": 1478,
+   "text": "C'est pas la peine d'aller."
+  },
+  {
+   "t": 1480,
    "text": "Je dirais ni Dieu ni Maître."
   },
   {
    "t": 1482,
-   "text": "Ni Dieu ni Maître est une bonne rêve."
+   "text": "Ni Dieu ni Maître est une bonne réforme."
   },
   {
    "t": 1486,
-   "text": "Et le pire peut-être."
+   "text": "Une belle réperie."
+  },
+  {
+   "t": 1490,
+   "text": "Peut-être."
   },
   {
    "t": 1491,
@@ -245,7 +293,7 @@
    "text": "Jean-Luc, je vais dire Camarad."
   },
   {
-   "t": 1503,
+   "t": 1502,
    "text": "Camarad."
   },
   {
@@ -266,7 +314,7 @@
   },
   {
    "t": 1514,
-   "text": "Ecoutez."
+   "text": "Ecoutez !"
   },
   {
    "t": 1515,
@@ -278,59 +326,59 @@
   },
   {
    "t": 1526,
-   "text": "Ta prairie, ça sent beau."
+   "text": "Ta prairie, ça sent beau"
   },
   {
    "t": 1528,
-   "text": "Faisant dos aux amis."
-  },
-  {
-   "t": 1530,
-   "text": "Joli mom."
+   "text": "faisant dos aux amis joli mom."
   },
   {
    "t": 1531,
-   "text": "Oh là, ça c'est des roses."
+   "text": "Oh la, ça c'est des broses."
   },
   {
    "t": 1533,
-   "text": "T'es qu'une fleur du printemps."
+   "text": "T'es qu'une fleur du printemps"
   },
   {
    "t": 1535,
-   "text": "Qui se fout de l'air et du temps."
+   "text": "qui se fout de la règle du temps."
   },
   {
    "t": 1537,
-   "text": "Une rose éclatée que l'on pose à côté."
+   "text": "T'es qu'une rose éclatée que l'on pose à côté."
   },
   {
    "t": 1540,
-   "text": "Joli mom."
+   "text": "Je suis joli mom."
   },
   {
    "t": 1542,
-   "text": "Paname, c'était également lui au ferret."
+   "text": "Phaname, c'était également lui au ferret."
   },
   {
    "t": 1545,
-   "text": "Paname."
+   "text": "Phaname."
   },
   {
    "t": 1547,
-   "text": "Moi c'était yeux, moi c'était à fond."
+   "text": "Moi c'était zieux, moi c'était faux."
   },
   {
    "t": 1549,
-   "text": "Nanan, vous vous chantez piaf."
+   "text": "Ah non, vous vous chantez piave."
   },
   {
    "t": 1551,
    "text": "Que je veux baiser comme il faut."
   },
   {
-   "t": 1555,
-   "text": "Comme ça vous baisait les chiens de l'eau."
+   "t": 1554,
+   "text": "Comme ça vous baiser les chiens de loup."
+  },
+  {
+   "t": 1557,
+   "text": "Oh la la la la."
   },
   {
    "t": 1558,
@@ -338,11 +386,11 @@
   },
   {
    "t": 1561,
-   "text": "Intervredé aussi par Gilbert Méco."
+   "text": "Intervredé aussi par Gilbert Mecco"
   },
   {
    "t": 1566,
-   "text": "Qui disait la solitude, ça n'existe pas."
+   "text": "qui disait la solitude, ça n'existe pas."
   },
   {
    "t": 1568,
@@ -353,28 +401,32 @@
    "text": "Non, non."
   },
   {
-   "t": 1571,
+   "t": 1572,
+   "text": "Il n'y a pas."
+  },
+  {
+   "t": 1574,
    "text": "C'est pas la même chanson."
   },
   {
-   "t": 1573,
-   "text": "Ecoutez, qu'elle a assez de cul."
+   "t": 1576,
+   "text": "Non, non, non."
   },
   {
-   "t": 1575,
-   "text": "Nan, nan, nan."
+   "t": 1578,
+   "text": "En fait il y avait plein de chansons différentes"
   },
   {
-   "t": 1577,
-   "text": "En fait, il y avait plein de chansons différentes."
+   "t": 1580,
+   "text": "mais malheureusement,"
   },
   {
-   "t": 1579,
-   "text": "Mais malheureusement, Camarad n'a jamais été chanté par les au ferret."
+   "t": 1582,
+   "text": "Camarad n'a jamais été chanté par les au ferret."
   },
   {
    "t": 1584,
-   "text": "Ça a été chanté par Sarlas Amour."
+   "text": "Ca a été chanté par Sarlaz Amour."
   },
   {
    "t": 1586,
@@ -382,58 +434,66 @@
   },
   {
    "t": 1588,
-   "text": "Faisant le bouquet, mais ça, je ne le dis pas."
+   "text": "Pas dans le bouquet mais ça,"
   },
   {
-   "t": 1591,
+   "t": 1590,
+   "text": "j'en ai pas rien à savoir."
+  },
+  {
+   "t": 1592,
    "text": "Tu es des bons deux amis, mon camarad."
   },
   {
    "t": 1594,
-   "text": "Sordelat."
+   "text": "Sort de là."
   },
   {
-   "t": 1595,
+   "t": 1596,
    "text": "Et Johnny, on s'étouffe."
   },
   {
-   "t": 1597,
-   "text": "C'est tout flat."
-  },
-  {
-   "t": 1599,
+   "t": 1598,
    "text": "Parce que vous passez au rouf."
   },
   {
-   "t": 1603,
-   "text": "Ah, qui des rouffes, dis ?"
+   "t": 1600,
+   "text": "Ah, c'est des rouffes !"
   },
   {
-   "t": 1605,
-   "text": "Non, qui des rouffes, dis fouelle."
+   "t": 1604,
+   "text": "Non, qui dis rouffes dis fouelle."
   },
   {
-   "t": 1607,
-   "text": "Alors là, je vous souhaite bonne chance,"
+   "t": 1606,
+   "text": "Alors là, je vous souhaite bonne chance"
   },
   {
-   "t": 1611,
-   "text": "parce qu'il y a, à mon avis, deux bêtes aujourd'hui."
+   "t": 1610,
+   "text": "parce qu'il y a, à mon avis,"
+  },
+  {
+   "t": 1612,
+   "text": "deux bêtes aujourd'hui."
   },
   {
    "t": 1614,
-   "text": "Geoffroy ou Véron."
+   "text": "Geoffroy"
   },
   {
-   "t": 1619,
-   "text": "Moi, je vous souhaite bonne chance."
+   "t": 1616,
+   "text": "ou Vero."
   },
   {
-   "t": 1621,
-   "text": "Je vais choisir Véronique."
+   "t": 1618,
+   "text": "Moi je vous souhaite bonne chance."
   },
   {
-   "t": 1623,
+   "t": 1620,
+   "text": "Je vais choisir Vero Nick."
+  },
+  {
+   "t": 1624,
    "text": "Johnny."
   },
   {
@@ -441,60 +501,92 @@
    "text": "Tante le tout pour le tout."
   },
   {
-   "t": 1631,
-   "text": "Véron, vous connaissez la règle, bien évidemment."
+   "t": 1630,
+   "text": "Vero, vous connaissez la règle bien évidemment."
+  },
+  {
+   "t": 1632,
+   "text": "Très tôt, nous avions Jean Bon"
   },
   {
    "t": 1634,
-   "text": "Tout à l'heure, nous avions jambons de pays."
+   "text": "de pays."
   },
   {
-   "t": 1637,
-   "text": "C'était déjà très beau, le jambon de pays."
+   "t": 1636,
+   "text": "C'était déjà très beau Jean Bon"
+  },
+  {
+   "t": 1638,
+   "text": "de pays."
   },
   {
    "t": 1640,
-   "text": "Les pays ont réussi à Geoffroy."
+   "text": "Les pays"
+  },
+  {
+   "t": 1642,
+   "text": "ont réussi à Geoffroy."
   },
   {
    "t": 1644,
-   "text": "Qui sont ces jambons ?"
+   "text": "Qui sont ces Jean Bon ?"
   },
   {
    "t": 1646,
-   "text": "Nous avons..."
+   "text": "Nous avons"
   },
   {
-   "t": 1649,
-   "text": "De jeunes comédiens, des auteurs de roman,"
+   "t": 1648,
+   "text": "de jeunes comédiens"
+  },
+  {
+   "t": 1650,
+   "text": "des auteurs de roman"
   },
   {
    "t": 1652,
-   "text": "des danseurs de flamengo,"
+   "text": "et danseurs de flamengo."
   },
   {
-   "t": 1655,
-   "text": "des sportifs prometteurs."
+   "t": 1654,
+   "text": "Des sportifs prometteurs."
+  },
+  {
+   "t": 1656,
+   "text": "À votre avis, Vero Nick."
   },
   {
    "t": 1658,
-   "text": "À votre avis, Véronique."
+   "text": "Qui réconcule"
   },
   {
    "t": 1660,
-   "text": "Qui récompense ton avec les prix Renaudot et Goncourt ?"
+   "text": "ce ton avec les prix"
   },
   {
-   "t": 1668,
+   "t": 1662,
+   "text": "Renaudot et Goncourt ?"
+  },
+  {
+   "t": 1664,
    "text": "Des auteurs de roman."
   },
   {
+   "t": 1668,
+   "text": "La réponse est"
+  },
+  {
    "t": 1673,
-   "text": "La réponse est..."
+   "text": "effectivement"
   },
   {
    "t": 1675,
-   "text": "Effectivement Véronique des auteurs de roman."
+   "text": "Vero Nick des auteurs"
+  },
+  {
+   "t": 1677,
+   "text": "de roman."
   },
   {
    "t": 1679,
@@ -506,7 +598,7 @@
   },
   {
    "t": 1684,
-   "text": "à votre soeur et à mon frère,"
+   "text": "à votre soeur et à mon frère"
   },
   {
    "t": 1686,
@@ -514,7 +606,7 @@
   },
   {
    "t": 1688,
-   "text": "Johnny, cadeaux !"
+   "text": "Johnny, cadeau."
   },
   {
    "t": 1690,
@@ -522,7 +614,7 @@
   },
   {
    "t": 1692,
-   "text": "et en profiter immédiatement,"
+   "text": "et en profiter immédiatement"
   },
   {
    "t": 1694,
@@ -546,7 +638,7 @@
   },
   {
    "t": 1704,
-   "text": "Mes amis, je crois que ça va être chaud, chaud, chaud"
+   "text": "Mes amis, je crois que ça va être chaud chaud chaud"
   },
   {
    "t": 1706,
@@ -554,35 +646,35 @@
   },
   {
    "t": 1713,
-   "text": "Kakao !"
+   "text": "Sam du prochain"
   },
   {
    "t": 1715,
-   "text": "Sam du prochain, 5 mai."
+   "text": "5 mai, je n'irai pas partitre"
   },
   {
    "t": 1717,
-   "text": "Je n'irai pas partitre chemement"
+   "text": "chemement ces jours de sélection"
   },
   {
    "t": 1719,
-   "text": "ces jours de sélection à Brest,"
+   "text": "à Brest, à Rouen et à Trois."
   },
   {
    "t": 1721,
-   "text": "à Rouen et à Trois."
-  },
-  {
-   "t": 1723,
    "text": "Vite, venez participer."
   },
   {
+   "t": 1723,
+   "text": "Instruvez-vous 0149 34"
+  },
+  {
    "t": 1725,
-   "text": "Instruvez-vous 0149 34 50 ans."
+   "text": "au 5 ans."
   },
   {
    "t": 1727,
-   "text": "Mais on fait attention !"
+   "text": "Mais on fait attention."
   },
   {
    "t": 1729,
@@ -590,23 +682,23 @@
   },
   {
    "t": 1731,
-   "text": "Vous l'avez senté venir."
+   "text": "Vous l'avez senti venir."
   },
   {
    "t": 1733,
-   "text": "Ah oui, oui, oui."
+   "text": "Ah oui, oui."
   },
   {
    "t": 1735,
-   "text": "Attention, attention, c'est vous qui commencez Véronique."
+   "text": "Attention, attention, c'est vous qui commence"
   },
   {
    "t": 1737,
-   "text": "Pop !"
+   "text": "ces véroniques."
   },
   {
    "t": 1739,
-   "text": "Quel Marx-Broser a déprimé"
+   "text": "Quel Marx-Broser a des presque"
   },
   {
    "t": 1741,
@@ -618,23 +710,23 @@
   },
   {
    "t": 1745,
-   "text": "Vous l'aviez Groucho, Geoffroy ?"
+   "text": "Vous l'aviez Groucho, Geoffroy. Je savais qu'il l'avait."
   },
   {
    "t": 1747,
-   "text": "Je savais qu'il l'avait."
-  },
-  {
-   "t": 1749,
    "text": "Geoffroy."
   },
   {
+   "t": 1749,
+   "text": "Top, dans Dora, l'exploratrice."
+  },
+  {
    "t": 1751,
-   "text": "Pop ! Dans Dora, l'exploratrice."
+   "text": "Quel animal est chipper."
   },
   {
    "t": 1753,
-   "text": "Quel animal est chipper ?"
+   "text": "Un renard."
   },
   {
    "t": 1755,
@@ -646,15 +738,15 @@
   },
   {
    "t": 1759,
-   "text": "Pop ! A quel écrivain français le mot"
+   "text": "Top, à quel écrivain français le mot"
   },
   {
    "t": 1761,
-   "text": "« marivaudage » fait-il référence ?"
+   "text": "marivaudage fait-il référence?"
   },
   {
    "t": 1763,
-   "text": "« marivo »"
+   "text": "Marivo."
   },
   {
    "t": 1765,
@@ -666,15 +758,15 @@
   },
   {
    "t": 1769,
-   "text": "Pop ! Quel nom porte le serment"
+   "text": "Top, quel nom porte le serment"
   },
   {
    "t": 1771,
-   "text": "prêté par les pharmaciens ?"
+   "text": "prêté par les pharmaciens?"
   },
   {
    "t": 1773,
-   "text": "Je passe. Le serment de Gallienne."
+   "text": "Je passe. Le serment de Galliette."
   },
   {
    "t": 1775,
@@ -682,19 +774,19 @@
   },
   {
    "t": 1777,
-   "text": "à une ville de Loise ?"
+   "text": "à une ville de Loise?"
   },
   {
    "t": 1779,
-   "text": "Chantilly. Ah, la crème chantilly !"
+   "text": "Chantilly. Ah la crème chantilly!"
   },
   {
    "t": 1781,
-   "text": "Oh, j'adore"
+   "text": "Ah, j'adore"
   },
   {
    "t": 1783,
-   "text": "quand elle est fouettée."
+   "text": "quand elle est fouetté."
   },
   {
    "t": 1785,
@@ -710,15 +802,15 @@
   },
   {
    "t": 1805,
-   "text": "depuis maintenant"
+   "text": "depuis."
   },
   {
    "t": 1807,
-   "text": "20, 7 jours et 20, 7"
+   "text": "Maintenant 20, 7 jours et 20, 7"
   },
   {
    "t": 1809,
-   "text": "nuits. Elle est face et là,"
+   "text": "nuits, elle est face et là,"
   },
   {
    "t": 1811,
@@ -754,7 +846,7 @@
   },
   {
    "t": 1829,
-   "text": "Quel artiste de rock est surnommé Liguane ?"
+   "text": "Quel artiste de rock est surnommé Liguane?"
   },
   {
    "t": 1831,
@@ -762,11 +854,11 @@
   },
   {
    "t": 1833,
-   "text": "Il y a du niveau de le côté."
+   "text": "Il y a du niveau de le côté"
   },
   {
    "t": 1835,
-   "text": "Vous l'aviez Iggy Pop ?"
+   "text": "là. Vous l'aviez Iggy Pop?"
   },
   {
    "t": 1837,
@@ -774,23 +866,23 @@
   },
   {
    "t": 1839,
-   "text": "Top. Quel est le contraire"
+   "text": "Top, quel est le contraire"
   },
   {
    "t": 1841,
-   "text": "d'un muscle fléchisseur ?"
+   "text": "d'un muscle fléchisseur? Extenseur."
   },
   {
    "t": 1843,
-   "text": "Extenseur. Ah, il est trop fort lui."
+   "text": "Il est trop fort lui."
   },
   {
    "t": 1845,
-   "text": "Mais Véronique ne lâchera rien."
+   "text": "Mais Véronique ne lâchera rien, vous inquiétez pas"
   },
   {
    "t": 1847,
-   "text": "Je la connais bien."
+   "text": "je la connais bien."
   },
   {
    "t": 1849,
@@ -798,7 +890,7 @@
   },
   {
    "t": 1852,
-   "text": "qui a écrit vendredi ou la vie sauvage ?"
+   "text": "qui a écrit vendredi ou la vie sauvage?"
   },
   {
    "t": 1854,
@@ -810,7 +902,7 @@
   },
   {
    "t": 1858,
-   "text": "Où est situé la plus grande partie d'un iceberg ?"
+   "text": "Où est situé la plus grande partie d'un iceberg?"
   },
   {
    "t": 1860,
@@ -822,7 +914,7 @@
   },
   {
    "t": 1864,
-   "text": "Oui, ça, vous ne venez pas."
+   "text": "Non, ça ne vous venez pas."
   },
   {
    "t": 1866,
@@ -830,15 +922,15 @@
   },
   {
    "t": 1868,
-   "text": "Top. Qui chante"
+   "text": "Top, qui chante"
   },
   {
    "t": 1870,
-   "text": "Comte et Partiro sur l'album"
+   "text": "Conte par Tiro sur l'album"
   },
   {
    "t": 1872,
-   "text": "Romensa ?"
+   "text": "Romensa?"
   },
   {
    "t": 1874,
@@ -846,11 +938,11 @@
   },
   {
    "t": 1876,
-   "text": "Familièrement, quel céréale et synonyme"
+   "text": "Familièrement quel céréale et synonyme"
   },
   {
    "t": 1878,
-   "text": "d'argent ?"
+   "text": "d'argent?"
   },
   {
    "t": 1880,
@@ -862,67 +954,67 @@
   },
   {
    "t": 1884,
-   "text": "Top. Quel association écologiste"
+   "text": "Top, quelle association"
   },
   {
    "t": 1886,
-   "text": "à un nom dont la traduction française"
+   "text": "écologiste, un nom dont la traduction"
   },
   {
    "t": 1888,
-   "text": "est Pévert ?"
+   "text": "française est Pévert."
   },
   {
    "t": 1890,
-   "text": "Greenpeace. Oui."
+   "text": "Greenpeace."
   },
   {
    "t": 1892,
-   "text": "Geoffroy."
+   "text": "Oui."
   },
   {
    "t": 1894,
-   "text": "Top. Quel empereur romain a vaincu"
+   "text": "Geoffroy."
   },
   {
    "t": 1898,
-   "text": "Antoine et Cléopâtre en 31 avant Jésus-Christ ?"
+   "text": "Quelle empereur romain a vaincu Antoine"
   },
   {
    "t": 1900,
-   "text": "Je passe. Auguste."
+   "text": "et Cléopâtre en 31 avant Jésus-Christ?"
   },
   {
    "t": 1902,
-   "text": "Dans quelle série de films"
+   "text": "Auguste."
   },
   {
    "t": 1904,
-   "text": "retrouve-t-on Jeff, Cathy et Mamysus ?"
+   "text": "Dans quelle série de films retrouves-t-on"
   },
   {
    "t": 1906,
-   "text": "Et Tuch."
+   "text": "Jeff, Cathy et Mamysus?"
   },
   {
    "t": 1908,
-   "text": "Oh Mamysus."
+   "text": "Et Tuch."
   },
   {
    "t": 1910,
-   "text": "Vous avez vu les Tuches Véron ?"
+   "text": "Oh Mamysus."
   },
   {
    "t": 1912,
-   "text": "Oui. C'est à vous Véron."
+   "text": "Vous avez vu les Tuches Véron? Oui."
   },
   {
    "t": 1914,
-   "text": "Quel est la nationalité de Phileas Fogg,"
+   "text": "Quelle est la nationalité de Phileas Fogg,"
   },
   {
    "t": 1918,
-   "text": "le héros de Jules Verne ?"
+   "text": "le héros de Jules Verne?"
   },
   {
    "t": 1920,
@@ -930,7 +1022,7 @@
   },
   {
    "t": 1922,
-   "text": "Ça marche les deux bien évidemment."
+   "text": "Ça marche, les deux bien évidemment."
   },
   {
    "t": 1924,
@@ -938,11 +1030,11 @@
   },
   {
    "t": 1926,
-   "text": "Top. En quelle année la pilule"
+   "text": "Top, en quelle année la pilule"
   },
   {
    "t": 1928,
-   "text": "le contraceptive fut-elle autorisée en France ?"
+   "text": "le contraceptive fut-elle autorisée en France?"
   },
   {
    "t": 1930,
@@ -950,11 +1042,11 @@
   },
   {
    "t": 1932,
-   "text": "Moi attendez je voudrais quand même"
+   "text": "Moi, attendez, je voudrais quand même"
   },
   {
    "t": 1934,
-   "text": "dire à monsieur."
+   "text": "dire, ah monsieur."
   },
   {
    "t": 1936,
@@ -966,19 +1058,19 @@
   },
   {
    "t": 1940,
-   "text": "Oh là là."
+   "text": "Oh là là, c'est un festival."
   },
   {
    "t": 1944,
-   "text": "C'est un festival."
+   "text": "Il faut rien lâcher du filet."
   },
   {
    "t": 1946,
-   "text": "Il faut rien lâcher du tout. Il faut s'accrocher."
+   "text": "Il faut s'accrocher."
   },
   {
    "t": 1948,
-   "text": "Geoffroy bravo vraiment vraiment vraiment."
+   "text": "Geoffroy, bravo vraiment, vraiment, vraiment."
   },
   {
    "t": 1950,
@@ -986,35 +1078,35 @@
   },
   {
    "t": 1952,
-   "text": "Que de connaissance. Véronique attention."
+   "text": "Que de connaissance."
   },
   {
    "t": 1954,
-   "text": "Top."
+   "text": "Véronique, attention."
   },
   {
    "t": 1956,
-   "text": "A quel DJ français doit-on le tube"
+   "text": "Top."
   },
   {
    "t": 1958,
-   "text": "Love is Gone ?"
+   "text": "À quel DJ français doit-on le tube Love Is Gone?"
   },
   {
    "t": 1960,
-   "text": "Ghetto."
+   "text": "Guetta."
   },
   {
    "t": 1962,
-   "text": "David Ghetto est une"
+   "text": "David Guetta est une bonne réponse."
   },
   {
    "t": 1964,
-   "text": "bonne réponse. Elle est branchée."
+   "text": "Elle est branchée, faites attention."
   },
   {
    "t": 1966,
-   "text": "Faites attention elle est hyper branchée aussi."
+   "text": "Elle est hyper branchée aussi."
   },
   {
    "t": 1968,
@@ -1022,19 +1114,19 @@
   },
   {
    "t": 1971,
-   "text": "Quel actif se jouait la mère"
+   "text": "Quel actif se jouait la mère des minèmes"
   },
   {
    "t": 1973,
-   "text": "d'Éminem dans le film 8 Mile ?"
+   "text": "dans le film Eight Mile?"
   },
   {
    "t": 1975,
-   "text": "Kim Basinger."
+   "text": "Kyle Basinger."
   },
   {
    "t": 1977,
-   "text": "Que mesure ton en degré celsius."
+   "text": "Que mesures-t-on en degré Celsius?"
   },
   {
    "t": 1979,
@@ -1042,51 +1134,51 @@
   },
   {
    "t": 1983,
-   "text": "Oui c'est chaud sur le plateau."
+   "text": "Oui."
   },
   {
    "t": 1985,
-   "text": "Véronique."
+   "text": "Véronique qui a composé"
   },
   {
    "t": 1989,
-   "text": "Qui a composé la musique du film Il était"
+   "text": "la musique du film."
   },
   {
    "t": 1991,
-   "text": "une fois dans l'ouest ?"
+   "text": "Il était une fois dans l'ouest."
   },
   {
    "t": 1993,
-   "text": "Ignor Morricone."
+   "text": "Nia Moricon."
   },
   {
    "t": 1995,
-   "text": "Oui. Geoffroy."
+   "text": "Oui."
   },
   {
    "t": 1997,
-   "text": "Top. Quel mot anglais désigne"
+   "text": "Geoffroy."
   },
   {
    "t": 1999,
-   "text": "la piste de danse d'une boîte de nuit."
+   "text": "Top, quel mot anglais désigne la piste de danse"
   },
   {
    "t": 2001,
-   "text": "Danse floor est une bonne réponse."
+   "text": "d'une boîte de nuit?"
   },
   {
    "t": 2003,
-   "text": "Oui Monsieur Geoffroy."
+   "text": "Le sport."
   },
   {
    "t": 2005,
-   "text": "Véronique."
+   "text": "Dance floor, c'est une bonne réponse."
   },
   {
    "t": 2007,
-   "text": "Top ! Dans quel pays d'Amérique du Sud trouve-t-on des Favelas ?"
+   "text": "Top ! Dans quel pays d'Amérique du Sud trouve-t-on des favelaces ?"
   },
   {
    "t": 2011,
@@ -1098,11 +1190,11 @@
   },
   {
    "t": 2013,
-   "text": "Jauvrois. On ne l'a sur rien, Jauvrois."
+   "text": "Geoffroy. On ne laisse rien Geoffroy."
   },
   {
    "t": 2017,
-   "text": "Top ! En 1977, qui chantait la Chenille ?"
+   "text": "Top ! En 1977 qui chantait la Chenille."
   },
   {
    "t": 2020,
@@ -1114,7 +1206,7 @@
   },
   {
    "t": 2023,
-   "text": "Dans quel pays est né le footballeur de la Bésile ?"
+   "text": "Dans quel pays est né le footballeur du L'Avécille ?"
   },
   {
    "t": 2025,
@@ -1122,27 +1214,23 @@
   },
   {
    "t": 2027,
-   "text": "Oh la la la la la !"
-  },
-  {
-   "t": 2029,
-   "text": "Oh la la la Bonda Basile !"
+   "text": "Oh la la la la la la la la Bonda Basile !"
   },
   {
    "t": 2032,
-   "text": "Poster de psy en Chanda !"
+   "text": "Poster de pied en Chanda."
   },
   {
    "t": 2034,
-   "text": "Véronique, on démarrera demain !"
+   "text": "Véronique, on démarrera demain."
   },
   {
    "t": 2037,
-   "text": "Il était très très très fort !"
+   "text": "Il était très très très fort."
   },
   {
    "t": 2048,
-   "text": "Vous avez été extraordinaire, Jauvrois."
+   "text": "Vous avez été extraordinaire Geoffroy."
   },
   {
    "t": 2050,
@@ -1150,15 +1238,11 @@
   },
   {
    "t": 2051,
-   "text": "Elle a une culture qui est terrain et c'est ce qui lui vaut,"
+   "text": "Elle a une culture tout terrain et c'est ce qui lui vaut effectivement"
   },
   {
-   "t": 2054,
-   "text": "effectivement, d'être ici encore aujourd'hui,"
-  },
-  {
-   "t": 2057,
-   "text": "parce que David Guetta, vers le Grand Téca..."
+   "t": 2055,
+   "text": "d'être ici encore aujourd'hui parce que David Guetta, vers le Grand Équart..."
   },
   {
    "t": 2059,
@@ -1166,39 +1250,31 @@
   },
   {
    "t": 2061,
-   "text": "David Guetta, Marivaux, Véronique,"
+   "text": "David Guetta, Marivaux, Véronique, a une culture extraordinaire."
   },
   {
-   "t": 2064,
-   "text": "a une culture extraordinaire, c'est bien de le reconnaître."
+   "t": 2065,
+   "text": "C'est bien de le reconnaître."
   },
   {
    "t": 2066,
-   "text": "Vous êtes très très très pleine."
-  },
-  {
-   "t": 2068,
-   "text": "Et un jour vous reviendrez au concert télé,"
+   "text": "Vous êtes très très très pleins et un jour vous reviendrez au concert télé."
   },
   {
    "t": 2070,
-   "text": "genre, du Père Zoné."
-  },
-  {
-   "t": 2072,
-   "text": "Bravo à vous."
+   "text": "Genre du Perso, bravo à vous."
   },
   {
    "t": 2073,
-   "text": "Et vraiment de beaux beaux moments avec vos cinq filles."
+   "text": "Et vraiment de bons moments avec vos cinq filles."
   },
   {
    "t": 2077,
-   "text": "Jauvrois pour assurer aujourd'hui le plage et le soleil."
+   "text": "Geoffroy pour assurer aujourd'hui de plages et de soleil."
   },
   {
    "t": 2080,
-   "text": "Nous nous offrons un week-end sur mesure en bord de mer,"
+   "text": "Nous vous offrons un week-end sur mesure en bord de mer"
   },
   {
    "t": 2083,
@@ -1206,27 +1282,23 @@
   },
   {
    "t": 2086,
-   "text": "Oh la la, Tataiojo, on a eu chaud, chaud !"
+   "text": "Oh la la, Tataiojo, on a eu chaud, chaud."
   },
   {
    "t": 2093,
-   "text": "Et on va tenter 20 000 euros !"
+   "text": "Et on va tenter 20 000 euros."
   },
   {
    "t": 2102,
-   "text": "Aujourd'hui, le 1er mai, c'est aujourd'hui,"
+   "text": "Aujourd'hui, le 1er mai."
   },
   {
    "t": 2104,
-   "text": "effectivement le tirage au sort,"
+   "text": "Aujourd'hui, le tirage au sort, juste à la fin de l'émission,"
   },
   {
-   "t": 2106,
-   "text": "juste à la fin de l'émission, comme vous le savez,"
-  },
-  {
-   "t": 2108,
-   "text": "effectivement 4 000 euros par mois, jusqu'au 31 décembre."
+   "t": 2107,
+   "text": "comme vous le savez, effectivement, 4 000 euros par mois jusqu'au 31 décembre."
   },
   {
    "t": 2113,
@@ -1234,135 +1306,107 @@
   },
   {
    "t": 2115,
-   "text": "Lâche pas vraiment qu'il faut se jeter, bien évidemment,"
+   "text": "Lâche pas vraiment qu'il faut se jeter, bien évidemment."
   },
   {
    "t": 2118,
-   "text": "sur vos téléphones, il faut se jeter sur les textos,"
-  },
-  {
-   "t": 2121,
-   "text": "sur les smartphones."
+   "text": "Sur vos téléphones, il faut se jeter sur les textos, sur les smartphones."
   },
   {
    "t": 2122,
-   "text": "36,4 dollars, le mot midi au 7,13."
+   "text": "36, 4 dollars, le mot midi au 7, 13, 13."
   },
   {
    "t": 2125,
-   "text": "C'est aujourd'hui le 1er mai,"
+   "text": "C'est aujourd'hui le 1er mai."
   },
   {
    "t": 2128,
-   "text": "et c'est aujourd'hui cette fête du travail"
+   "text": "Et c'est aujourd'hui cette fête du travail qui va vous permettre"
   },
   {
-   "t": 2130,
-   "text": "qui va vous permettre de voir,"
-  },
-  {
-   "t": 2132,
-   "text": "à cette fin d'année, tout en bleu, tout en rose."
+   "t": 2131,
+   "text": "de voir à cette fin d'année tout en bleu, tout en rose."
   },
   {
    "t": 2135,
-   "text": "36,81, le mot midi au 7,13,13."
+   "text": "36, 80, le mot midi au 7, 13, 13."
   },
   {
    "t": 2141,
-   "text": "Premier question,"
+   "text": "Premier question."
   },
   {
    "t": 2145,
-   "text": "dans la mythologie que font les sirenes"
-  },
-  {
-   "t": 2147,
-   "text": "pour attirer les marins,"
+   "text": "Dans la mythologie que font les sirènes pour attirer les marins."
   },
   {
    "t": 2150,
-   "text": "elle chante,"
-  },
-  {
-   "t": 2153,
-   "text": "elle danse,"
-  },
-  {
-   "t": 2156,
-   "text": "elle, l'autre."
-  },
-  {
-   "t": 2157,
    "text": "Elle chante."
   },
   {
+   "t": 2153,
+   "text": "Elle danse."
+  },
+  {
+   "t": 2156,
+   "text": "Elle...l'autre."
+  },
+  {
    "t": 2158,
+   "text": "Elle chante."
+  },
+  {
+   "t": 2159,
    "text": "Derrière l'autre."
   },
   {
    "t": 2161,
-   "text": "Elle nage,"
+   "text": "Elle nage."
   },
   {
-   "t": 2163,
-   "text": "elle, à la bonne réponse."
+   "t": 2164,
+   "text": "Elle a la bonne réponse."
   },
   {
-   "t": 2165,
+   "t": 2166,
    "text": "20 000 euros, ça peut être 2 tirages aux sortes aujourd'hui."
   },
   {
-   "t": 2172,
+   "t": 2173,
    "text": "Vraiment, il faut vraiment se jeter sur vos téléphones."
   },
   {
-   "t": 2175,
-   "text": "2e question,"
-  },
-  {
    "t": 2176,
-   "text": "quelle mère appellait-on autrefois?"
+   "text": "2e question."
   },
   {
-   "t": 2180,
-   "text": "Ponteuxin."
+   "t": 2177,
+   "text": "Quelle mère appelait-on autrefois?"
   },
   {
-   "t": 2182,
-   "text": "Ça, ça vous parle?"
+   "t": 2181,
+   "text": "Pontoxin."
   },
   {
    "t": 2183,
-   "text": "Oui."
+   "text": "Ça, ça vous parle?"
   },
   {
    "t": 2185,
-   "text": "La mère noire, normalement."
-  },
-  {
-   "t": 2188,
-   "text": "1er impossibilité,"
+   "text": "Oui. La mère noire, normalement."
   },
   {
    "t": 2189,
-   "text": "la mère noire,"
-  },
-  {
-   "t": 2190,
-   "text": "ou alors,"
+   "text": "1er possibilité, la mère noire."
   },
   {
    "t": 2192,
-   "text": "la mère méditerranée,"
-  },
-  {
-   "t": 2193,
-   "text": "ou l'autre."
+   "text": "Ou alors, la mère méditerranée."
   },
   {
    "t": 2194,
-   "text": "Derrière l'autre."
+   "text": "Ou l'autre."
   },
   {
    "t": 2195,
@@ -1373,39 +1417,39 @@
    "text": "Derrière l'autre."
   },
   {
-   "t": 2199,
+   "t": 2198,
    "text": "La mère rouge."
   },
   {
-   "t": 2203,
-   "text": "Ça vient du grec Ponteux,"
+   "t": 2201,
+   "text": "Et..."
   },
   {
-   "t": 2209,
-   "text": "la mère,"
+   "t": 2203,
+   "text": "Ça vient du grec, Pontos, la mère."
   },
   {
    "t": 2210,
-   "text": "et Oixenos, hospitalière."
+   "text": "Et Oixenos, hospitalière."
   },
   {
    "t": 2212,
-   "text": "Et alors là, je vous dis vraiment, bravo."
+   "text": "Et alors là, je vous dis vraiment bravo."
   },
   {
-   "t": 2216,
-   "text": "Parce que les 20 000 euros sont encore"
+   "t": 2215,
+   "text": "Parce que les 20 000 euros sont encore en lisse"
   },
   {
-   "t": 2219,
-   "text": "en lisse pour le tirage aux sortes."
+   "t": 2220,
+   "text": "pour le tirage aux sortes."
   },
   {
    "t": 2222,
    "text": "Le 2e tirage aux sortes de cette fin de matinée."
   },
   {
-   "t": 2226,
+   "t": 2227,
    "text": "De quel groupe?"
   },
   {
@@ -1413,19 +1457,15 @@
    "text": "Pour cette 3e question."
   },
   {
-   "t": 2229,
-   "text": "Chester Bennington,"
-  },
-  {
-   "t": 2231,
-   "text": "était-il le chanteur?"
+   "t": 2230,
+   "text": "Chester Bennington, était-il le chanteur?"
   },
   {
    "t": 2234,
    "text": "Green Day."
   },
   {
-   "t": 2238,
+   "t": 2239,
    "text": "Linking Park."
   },
   {
@@ -1434,43 +1474,43 @@
   },
   {
    "t": 2243,
-   "text": "Je connais pas chanteur, donc je sais pas."
-  },
-  {
-   "t": 2245,
-   "text": "Green Day."
+   "text": "Je connais pas ce chanteur, donc je sais pas."
   },
   {
    "t": 2246,
+   "text": "Green Day."
+  },
+  {
+   "t": 2248,
    "text": "Derrière l'autre."
   },
   {
    "t": 2250,
-   "text": "Il y a système of a down."
+   "text": "Il y a un système de dédouement."
   },
   {
-   "t": 2252,
+   "t": 2253,
    "text": "Et..."
   },
   {
-   "t": 2257,
-   "text": "Et c'était Linking Park."
+   "t": 2256,
+   "text": "Et..."
   },
   {
-   "t": 2259,
-   "text": "Linking Park Z."
+   "t": 2258,
+   "text": "C'était Linking Park, Z..."
   },
   {
-   "t": 2260,
+   "t": 2261,
    "text": "Oui, Linking Park, un groupe de métal américain."
   },
   {
    "t": 2263,
-   "text": "Dans le titre nom, Métain, tu, planétaire."
+   "text": "Donc le titre nomme est un tue planétaire."
   },
   {
-   "t": 2265,
-   "text": "Ecoute-en."
+   "t": 2266,
+   "text": "Ecoute-on."
   },
   {
    "t": 2275,
@@ -1481,7 +1521,7 @@
    "text": "Au 20 000 euros, il reste quand même 2 000 euros en lisse."
   },
   {
-   "t": 2281,
+   "t": 2280,
    "text": "Évidemment, rien à voir avec le superbe tirage aux sortes"
   },
   {
@@ -1493,7 +1533,7 @@
    "text": "Le tirage aux sortes est dans un instant."
   },
   {
-   "t": 2289,
+   "t": 2290,
    "text": "Et c'est jusqu'au mois de décembre."
   },
   {
@@ -1502,55 +1542,59 @@
   },
   {
    "t": 2294,
-   "text": "Christian Sivante, quel auteur américain de Romain Policier"
+   "text": "Question suivante."
   },
   {
-   "t": 2297,
-   "text": "nous raconte les enquêtes d'Ari Boche."
+   "t": 2296,
+   "text": "Quel auteur américain de Romain Policier"
+  },
+  {
+   "t": 2298,
+   "text": "a été élevé par les enquêtes d'Harry Bush?"
   },
   {
    "t": 2301,
    "text": "Joseph Connolly."
   },
   {
-   "t": 2303,
+   "t": 2307,
    "text": "Michael Connelly."
   },
   {
-   "t": 2309,
-   "text": "L'autre."
+   "t": 2310,
+   "text": "Lorde."
   },
   {
-   "t": 2311,
+   "t": 2312,
    "text": "Michael Connelly."
   },
   {
-   "t": 2313,
+   "t": 2316,
    "text": "Derrière l'autre, il y a..."
   },
   {
-   "t": 2317,
+   "t": 2319,
    "text": "Arlan Cobain."
   },
   {
-   "t": 2322,
+   "t": 2325,
    "text": "Et bien, vous avez raison."
   },
   {
-   "t": 2326,
+   "t": 2327,
    "text": "Encore, c'est Michael Connelly Z."
   },
   {
    "t": 2329,
-   "text": "Oui, Michael Connelly qui se lance dans la carrière décrivain en 1992"
+   "text": "Oui, Michael Connelly, qui se lance dans ma carrière décrivant en 1992"
   },
   {
    "t": 2332,
-   "text": "avec les égouts de Los Angeles, son premier polar"
+   "text": "avec les égouts de Los Angeles, son premier polar,"
   },
   {
    "t": 2335,
-   "text": "où l'on découvre le personnage de Harry Boche."
+   "text": "où l'on découvre le personnel de Harry Bush."
   },
   {
    "t": 2338,
@@ -1558,19 +1602,19 @@
   },
   {
    "t": 2340,
-   "text": "Donc 2 000 euros encore au 3680 partagé avec vous également."
+   "text": "Donc 2 000 euros encore au 3680, partagé avec vous,"
   },
   {
-   "t": 2344,
-   "text": "Les SMS et les textos."
+   "t": 2343,
+   "text": "également les SMS et les textos."
   },
   {
    "t": 2346,
-   "text": "Sans compter ce tirage des 4 000 euros par mois jusqu'au 31 décembre."
+   "text": "Sans compter ce tirage des 4 000 euros par mois"
   },
   {
-   "t": 2350,
-   "text": "Pour vous, ne l'oublions pas."
+   "t": 2349,
+   "text": "jusqu'au 31 décembre pour vous, ne l'oublions pas."
   },
   {
    "t": 2352,
@@ -1597,11 +1641,11 @@
    "text": "Ailleurs."
   },
   {
-   "t": 2365,
+   "t": 2369,
    "text": "Je vais dire l'autre. Je sais pas où c'est."
   },
   {
-   "t": 2370,
+   "t": 2371,
    "text": "Derrière l'autre, il y a la Belgique."
   },
   {
@@ -1609,12 +1653,12 @@
    "text": "Les Laurentides."
   },
   {
-   "t": 2380,
+   "t": 2383,
    "text": "C'était le Canada."
   },
   {
-   "t": 2385,
-   "text": "Sarah Vaughan avec le Saint Laurent, ou pas du tout, non?"
+   "t": 2386,
+   "text": "Ça va va avec le Saint Laurent, ou pas du tout, non ?"
   },
   {
    "t": 2389,
@@ -1622,23 +1666,27 @@
   },
   {
    "t": 2392,
-   "text": "qui s'y yonne sa portion nord."
+   "text": "qui sillonne sa portion nord."
   },
   {
    "t": 2394,
-   "text": "Donc les Laurentides, c'est 22 000 km2 de nature au nord de Montréal."
+   "text": "Oui."
   },
   {
-   "t": 2398,
-   "text": "Il y a beaucoup de lacs, c'est extrêmement beau."
+   "t": 2395,
+   "text": "Donc les Laurentides, c'est 22 000 km2 de nature"
+  },
+  {
+   "t": 2397,
+   "text": "au nord de Montréal. Il y a beaucoup de lacs,"
   },
   {
    "t": 2399,
-   "text": "Et c'est vrai que c'est tout près de Montréal."
+   "text": "c'est extrêmement beau et c'est vrai que c'est tout près de Montréal."
   },
   {
    "t": 2401,
-   "text": "Je pensais le Saint Laurent, moi, Laurentide."
+   "text": "Je pensais le Saint Laurent, moi, Laurentides."
   },
   {
    "t": 2403,
@@ -1650,122 +1698,158 @@
   },
   {
    "t": 2407,
-   "text": "Alors on a quand même 200 euros qui reste pour notre spectateur à partager."
+   "text": "Alors on a quand même 200 euros qui reste pour notre spectateur"
   },
   {
-   "t": 2411,
-   "text": "On a surtout 3 cases en volée sur l'étoile mystérieuse."
+   "t": 2410,
+   "text": "à partager. On a surtout 3 cases en volée"
   },
   {
-   "t": 2415,
+   "t": 2412,
+   "text": "sur l'étoile mystérieuse."
+  },
+  {
+   "t": 2414,
    "text": "On est au premier mai."
   },
   {
-   "t": 2423,
+   "t": 2422,
    "text": "Alors là, en ce premier mai, faites du travail."
   },
   {
-   "t": 2425,
+   "t": 2424,
    "text": "Nous vous offrons du Farnier Nte,"
   },
   {
-   "t": 2427,
-   "text": "et comme s'il en pleuvait un week-end par mois,"
+   "t": 2426,
+   "text": "comme s'il en pleuvait un week-end par mois,"
   },
   {
    "t": 2429,
    "text": "pendant un an."
   },
   {
-   "t": 2431,
-   "text": "Ah oui, écoutez bien, vous pouvez choisir un week-end bien-être"
+   "t": 2430,
+   "text": "Quoi ?"
   },
   {
-   "t": 2434,
+   "t": 2431,
+   "text": "Ecoutez bien, vous pouvez choisir un week-end bien-être"
+  },
+  {
+   "t": 2433,
    "text": "dans un hôtel en chanteur avec petit déjeuner,"
   },
   {
-   "t": 2436,
-   "text": "je l'espace des temps, tu passes, on a un âme."
+   "t": 2435,
+   "text": "espace détente, s'il passe, on a un mâme."
   },
   {
-   "t": 2438,
+   "t": 2437,
    "text": "Ou bien un week-end de 3 jours"
   },
   {
-   "t": 2440,
-   "text": "dans des lieux sublimes, telles que maison d'eau,"
+   "t": 2439,
+   "text": "dans des lieux sublimes, tels que maison d'eau,"
   },
   {
-   "t": 2442,
+   "t": 2441,
    "text": "château, manoir, hôtel 4 étoiles."
   },
   {
-   "t": 2444,
+   "t": 2443,
    "text": "Il y a aussi le week-end d'insolite et gourmand,"
   },
   {
-   "t": 2446,
-   "text": "you're, trouelotte, etc."
+   "t": 2445,
+   "text": "jour, trou l'hôte, etc."
   },
   {
-   "t": 2448,
+   "t": 2447,
    "text": "325 séjoues originaux."
   },
   {
+   "t": 2449,
+   "text": "Et la typique."
+  },
+  {
    "t": 2450,
-   "text": "Et la typique, ou bien séjour entre amis,"
+   "text": "Ou bien, séjoues entre amis, on n'escapade"
   },
   {
    "t": 2452,
-   "text": "on n'escape pas pour 3 à 5 personnes."
+   "text": "pour 3 à 5 personnes."
   },
   {
    "t": 2454,
    "text": "Ah c'est génial !"
   },
   {
-   "t": 2456,
+   "t": 2455,
    "text": "Ah oui, c'est génial."
   },
   {
-   "t": 2458,
-   "text": "Il y a aussi un week-end d'une nuit dans un château de rêve."
+   "t": 2456,
+   "text": "Quelle magnifique idée."
+  },
+  {
+   "t": 2457,
+   "text": "Il y a aussi un week-end du nuit"
+  },
+  {
+   "t": 2459,
+   "text": "dans un château de rêve."
+  },
+  {
+   "t": 2460,
+   "text": "Oui."
   },
   {
    "t": 2461,
    "text": "La valeur des week-ends d'exception,"
   },
   {
-   "t": 2463,
-   "text": "puisque c'est quand même 1 par mois pendant 1 an,"
+   "t": 2462,
+   "text": "puisque c'est quand même un par mois,"
+  },
+  {
+   "t": 2464,
+   "text": "pendant un an, 1.551 euros."
   },
   {
    "t": 2466,
+   "text": "Oui, je vois."
+  },
+  {
+   "t": 2467,
    "text": "1.551 euros."
   },
   {
-   "t": 2468,
-   "text": "Moi je vous dis bravo, bravo, bravo, bravo."
+   "t": 2469,
+   "text": "Oui, je vous dis bravo, bravo, bravo, bravo."
   },
   {
    "t": 2471,
-   "text": "Vous imaginez ça, un week-end par mois,"
+   "text": "Vous imaginez ça ?"
   },
   {
    "t": 2473,
-   "text": "vous allez où vous voulez."
+   "text": "Un week-end par mois, vous allez où vous voulez ?"
   },
   {
    "t": 2475,
-   "text": "Alors dans l'étoile, il y a une sélection de CD de jazz,"
+   "text": "Alors, dans l'étoile,"
   },
   {
-   "t": 2478,
+   "t": 2477,
+   "text": "il y a une sélection de CD de jazz,"
+  },
+  {
+   "t": 2479,
    "text": "un lot de livres sur la danse,"
   },
   {
-   "t": 2480,
+   "t": 2481,
    "text": "l'ensemble de périculture, les casques TV sans fil,"
   },
   {
@@ -1774,11 +1858,15 @@
   },
   {
    "t": 2485,
-   "text": "le télévision truc à la patine vignée,"
+   "text": "le télévisoire sur le truc,"
   },
   {
-   "t": 2487,
-   "text": "laissons l'eau de disque, l'ordinateur est à sa coche,"
+   "t": 2486,
+   "text": "la patine vignée, laissons le lot de disques,"
+  },
+  {
+   "t": 2488,
+   "text": "l'ordinateur est à sa coche,"
   },
   {
    "t": 2489,
@@ -1786,7 +1874,11 @@
   },
   {
    "t": 2491,
-   "text": "la table de poker tout équipé et puis la voiture couleur en tracé."
+   "text": "la table de poker tout équipé,"
+  },
+  {
+   "t": 2492,
+   "text": "puis la voiture, couleur en tracie."
   },
   {
    "t": 2494,
@@ -1794,11 +1886,15 @@
   },
   {
    "t": 2495,
-   "text": "29.441 euros, mon vrai."
+   "text": "29.441 euros, mon frère."
   },
   {
    "t": 2498,
-   "text": "Quasiment 30.000 euros de cadeau qui se cache derrière cet étoile."
+   "text": "Quasiment 30.000 euros de cadeau"
+  },
+  {
+   "t": 2501,
+   "text": "qui se cache derrière cet étoile."
   },
   {
    "t": 2506,
@@ -1806,23 +1902,31 @@
   },
   {
    "t": 2509,
-   "text": "On voit des fauteuils, on voit des pâles rouge,"
+   "text": "On voit des fauteuils, on voit des balles rouges,"
   },
   {
    "t": 2512,
-   "text": "on voit un micro, on voit des faisses de disque sort."
+   "text": "on voit un micro, on voit des stènes de dinosaure."
   },
   {
    "t": 2515,
-   "text": "Moi je sais pas, c'est plus matériel de son qu'il y a là, c'est ça."
+   "text": "Je ne sais pas, c'est plus matériel de son"
+  },
+  {
+   "t": 2517,
+   "text": "qu'il y a là, c'est ça ?"
   },
   {
    "t": 2519,
-   "text": "Je comprends rien, Nutt."
+   "text": "Je ne comprends rien, Nut."
   },
   {
    "t": 2520,
-   "text": "On ne comprend rien, mais on tente après avoir proposé hier Marion Caudillard."
+   "text": "On ne comprend rien, mais on tente,"
+  },
+  {
+   "t": 2522,
+   "text": "après avoir proposé hier Marion Caudilla."
   },
   {
    "t": 2524,
@@ -1833,63 +1937,63 @@
    "text": "Eric Cantona."
   },
   {
-   "t": 2529,
-   "text": "Décout."
+   "t": 2528,
+   "text": "Découte."
   },
   {
    "t": 2530,
-   "text": "Cantona."
-  },
-  {
-   "t": 2538,
-   "text": "Ah, j'y ai cru un petit moment."
+   "text": "Cantona, agir, grueur, frit, mort."
   },
   {
    "t": 2543,
-   "text": "Bon, écoutez, on va revenir demain avec bonheur."
+   "text": "Bon, écoutez, on va revenir demain"
   },
   {
-   "t": 2546,
-   "text": "Pour l'heure, ça se passe très très bien."
+   "t": 2545,
+   "text": "avec bonheur pour l'heure."
   },
   {
-   "t": 2548,
-   "text": "Pour Véronique."
+   "t": 2547,
+   "text": "Ça se passe très très bien."
   },
   {
-   "t": 2550,
-   "text": "Votre canyote Véro c'est la vache 138.423 euros."
+   "t": 2549,
+   "text": "Au Véronique."
+  },
+  {
+   "t": 2551,
+   "text": "Notre canyote véros, c'est la base 138.423 euros."
   },
   {
    "t": 2555,
-   "text": "Voilà, je vous l'ai juste encore."
+   "text": "Voilà, je vous l'ai juste encore"
   },
   {
    "t": 2557,
-   "text": "On se dit une très très belle fête du travail."
+   "text": "au Sauté, une très très belle fête du travail."
   },
   {
    "t": 2560,
-   "text": "Bon anniversaire à tous ceux de mon anniversaire."
+   "text": "Bon anniversaire à tous ceux de mon fête"
   },
   {
    "t": 2562,
-   "text": "À vos fères par exemple."
+   "text": "et à mon adversaire, à mon fer par exemple."
   },
   {
    "t": 2564,
-   "text": "Et puis surtout la joie de vous dire à demain."
+   "text": "Et puis surtout la joie de vous dire"
   },
   {
-   "t": 2567,
-   "text": "Mais dis faites attention sur les routes."
+   "t": 2566,
+   "text": "à demain, mais dis faites attention"
   },
   {
-   "t": 2569,
-   "text": "Fais vos hautes sur notre plateau."
+   "t": 2568,
+   "text": "sur les routes, il fait beau sur notre plateau."
   },
   {
-   "t": 2571,
+   "t": 2570,
    "text": "À demain."
   }
  ],
