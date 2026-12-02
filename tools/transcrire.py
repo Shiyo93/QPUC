@@ -186,13 +186,16 @@ for url, label in todo:
         print("voix:", len(speech), "segments", flush=True)
         # --- coup fatal : on lit le texte affiché à l'écran sur quelques minutes seulement (rapide) ---
         cfs = [x["t"] for x in speech if re.search(r"coup\s*fa[ts]", x["text"], re.I)]
-        cf0 = max(off, (cfs[0] if cfs else (off if short else off + TAIL * 60 - 600)) - 30)
+        cf0 = max(off, (cfs[0] if cfs else (off if short else off + TAIL * 60 - 600)) - 10)
+        cms = [x["t"] for x in speech if x["t"] > cf0 + 90 and re.search(r"premi[eè]re\s+question", x["text"], re.I)]   # « première question » = début du coup de maître, qui clôt le coup fatal
+        cf1 = min(cms[0] + 8, cf0 + 900) if cms else cf0 + 540
         fatal = []
         frd = os.path.join(tmp, "cf"); os.makedirs(frd)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, cf0 - off)), "-t", "540", "-i", video, "-vf", "fps=1/3,scale=1280:-1", os.path.join(frd, "%05d.png")], check=False)
+        FS = int(os.environ.get("FATAL_STEP", "2"))   # une image toutes les 2 s sur tout le coup fatal
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, cf0 - off)), "-t", str(cf1 - cf0), "-i", video, "-vf", "fps=1/%d,scale=1280:-1" % FS, os.path.join(frd, "%05d.png")], check=False)
         for i, pth in enumerate(sorted(glob.glob(os.path.join(frd, "*.png")))):
             tt = subprocess.run(["tesseract", pth, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
-            for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * 3)
+            for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * FS)
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
         if not cfs and len(fatal) < 3:
             ignore(vid, url, label, ("durée %d min : pas une émission entière, et pas de coup fatal" % (dur0 // 60)) if short else "pas de coup fatal dans la vidéo", title); continue
