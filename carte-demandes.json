@@ -276,7 +276,7 @@
   "a": "En Belgique",
   "note": "Georges Simenon",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx4vo48p",
@@ -285,7 +285,7 @@
   "a": "Gabriel",
   "note": "Ange-Jacques Gabriel",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx4vp8tg",
@@ -294,7 +294,7 @@
   "a": "Méduse",
   "note": "Meduse en mythologie",
   "frise": false,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx4vtoc6",
@@ -303,6 +303,6 @@
   "a": "Jean-Louis Barrault",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  }
 ]

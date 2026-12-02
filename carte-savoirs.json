@@ -12754,9 +12754,197 @@
      "ref": ""
     }
    ]
+  },
+  {
+   "id": "dm_simenon",
+   "t": "Georges Simenon : écrivain belge",
+   "c": 3,
+   "f": "cel_ecr",
+   "x": 0,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "nix1kpa",
+     "t": "Georges Simenon (1903-1989)",
+     "d": "1903-1989",
+     "s": "Nationalité : belge (né à Liège, installé ensuite en Suisse). Romancier francophone, créateur du commissaire Maigret (75 romans et 28 nouvelles) ; plus de 190 romans sous son nom, l’un des écrivains les plus traduits et adaptés au monde. Œuvres : Pietr le Letton, Le Chien jaune, La Maison du canal, La Veuve Couderc, Lettre à mon juge, Le Chat. Naissance : 13 février 1903, Liège. Mort : 4 septembre 1989, Lausanne.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "j0t9kc5",
+     "t": "Pietr le Letton (Georges Simenon)",
+     "d": "1931",
+     "s": "Premier roman publié du cycle du commissaire Maigret (1931). Maigret : commissaire de la Police judiciaire (quai des Orfèvres), pipe, épouse Louise. Interprètes à l’écran : Jean Gabin, Jean Richard, Bruno Cremer.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "dkcmtt2",
+     "t": "La Veuve Couderc (Georges Simenon)",
+     "d": "1942",
+     "s": "Œuvre ou date clé de Georges Simenon, en 1942. Roman « dur » (hors Maigret), adapté au cinéma en 1971 avec Alain Delon et Simone Signoret.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "qnit60y",
+     "t": "Lettre à mon juge (Georges Simenon)",
+     "d": "1947",
+     "s": "Œuvre ou date clé de Georges Simenon, en 1947. Roman « dur » écrit à la première personne.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "xz3o67d",
+     "t": "Le Chat (Georges Simenon)",
+     "d": "1967",
+     "s": "Œuvre ou date clé de Georges Simenon, en 1967. Adapté au cinéma en 1971 (Jean Gabin et Simone Signoret).",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_gabriel",
+   "t": "Ange-Jacques Gabriel : architecte de l’École militaire",
+   "c": 3,
+   "f": "cel_art",
+   "x": 360,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "4kvj3g5",
+     "t": "Ange-Jacques Gabriel (1698-1782)",
+     "d": "1698-1782",
+     "s": "Nationalité : française. Architecte, premier architecte du roi Louis XV (1742-1775), grand représentant du style classique du XVIIIe siècle. Œuvres : École militaire (Paris), place Louis-XV (actuelle place de la Concorde) avec les hôtels de la Marine et de Crillon, Petit Trianon, Opéra royal de Versailles. Naissance : 23 octobre 1698, Paris. Mort : 4 janvier 1782, Paris.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "pivy4lv",
+     "t": "École militaire (Ange-Jacques Gabriel)",
+     "d": "1751",
+     "s": "Édifiée à partir de 1751 sur le Champ-de-Mars à Paris, voulue par Louis XV pour former de jeunes gentilshommes pauvres au métier d’officier. Napoléon Bonaparte y fut élève en 1784-1785.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "o8cn06z",
+     "t": "Place Louis-XV (Ange-Jacques Gabriel)",
+     "d": "1755",
+     "s": "Aujourd’hui place de la Concorde, aménagée de 1755 à 1775, avec les deux palais de la rue Royale (hôtel de la Marine et hôtel de Crillon).",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "jb9pxnx",
+     "t": "Petit Trianon (Ange-Jacques Gabriel)",
+     "d": "1762",
+     "s": "Construit de 1762 à 1768 dans le parc de Versailles pour Louis XV et Mme de Pompadour ; offert ensuite à Marie-Antoinette.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "nm0w1bl",
+     "t": "Opéra royal de Versailles (Ange-Jacques Gabriel)",
+     "d": "1770",
+     "s": "Inauguré en 1770 à l’occasion du mariage du futur Louis XVI et de Marie-Antoinette.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_meduse",
+   "t": "Méduse (mythologie grecque)",
+   "c": 3,
+   "f": "cult",
+   "x": 720,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "rzc4521",
+     "t": "Méduse (mythologie)",
+     "d": "",
+     "s": "Une des trois Gorgones (avec Sthéno et Euryale), la seule mortelle : chevelure de serpents, regard qui pétrifie. Mère de Pégase et de Chrysaor, nés de son sang quand Persée lui coupe la tête (père : Poséidon).",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "lxny4uu",
+     "t": "Persée",
+     "d": "",
+     "s": "Héros grec, fils de Zeus et de Danaé. Décapite Méduse avec l’aide d’Athéna (bouclier poli servant de miroir) et d’Hermès ; il brandit ensuite sa tête.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "shqj0ib",
+     "t": "Pégase",
+     "d": "",
+     "s": "Cheval ailé né du sang de Méduse ; monté par Bellérophon pour tuer la Chimère.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "91l3try",
+     "t": "Naufrage de la frégate La Méduse (1816)",
+     "d": "1816",
+     "s": "Naufrage au large du Sénégal, à l’origine du tableau Le Radeau de la Méduse de Théodore Géricault (1819, musée du Louvre).",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_barrault",
+   "t": "Jean-Louis Barrault : directeur de l’Odéon en mai 1968",
+   "c": 3,
+   "f": "cel_spe",
+   "x": 1080,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "v8dsg10",
+     "t": "Jean-Louis Barrault (1910-1994)",
+     "d": "1910-1994",
+     "s": "Nationalité : française. Comédien, metteur en scène et mime, directeur de l’Odéon-Théâtre de France (1959-1968), fondateur avec son épouse Madeleine Renaud de la compagnie Renaud-Barrault. Œuvres : Les Enfants du paradis (film de Marcel Carné, 1945, rôle du mime Baptiste), mises en scène de Claudel, Giraudoux, Ionesco. Naissance : 8 septembre 1910, Le Vésinet. Mort : 22 janvier 1994, Paris.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "yzbnnj9",
+     "t": "Les Enfants du paradis (Jean-Louis Barrault)",
+     "d": "1945",
+     "s": "Film de Marcel Carné (1945) : Barrault y joue le mime Baptiste Deburau, aux côtés d’Arletty.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "pj37jxz",
+     "t": "Compagnie Renaud-Barrault (Jean-Louis Barrault)",
+     "d": "1946",
+     "s": "Compagnie fondée en 1946 avec Madeleine Renaud, installée au théâtre Marigny.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "53n7dex",
+     "t": "Occupation de l’Odéon (Jean-Louis Barrault)",
+     "d": "1968",
+     "s": "Le 15 mai 1968, le théâtre de l’Odéon est occupé par des étudiants. Barrault, qui l’avait laissé faire, est limogé par André Malraux, ministre des Affaires culturelles, en juin 1968.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
   }
  ],
- "at": 1795289756098,
+ "at": 1796198147090,
  "quiz": {
   "df0ner1|datesinv": {
    "l": 0,
