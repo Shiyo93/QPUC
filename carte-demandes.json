@@ -304,5 +304,14 @@
   "note": "",
   "frise": true,
   "etat": "traite"
+ },
+ {
+  "id": "mx62kxcf",
+  "at": "2026-12-02T11:55:59.823Z",
+  "q": "De quel pays Tito est-il devenu président de la République en 1953 ?",
+  "a": "La Yougoslavie",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
