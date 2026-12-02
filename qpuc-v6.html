@@ -3571,7 +3571,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if(sha)body.sha=sha;
       var h=hd(c);h['Content-Type']='application/json';
       var w=await fetch(url(c),{method:'PUT',headers:h,body:JSON.stringify(body)});
-      if(w.ok)return arr.length;
+      if(w.ok)return arr.filter(function(x){return x&&x.etat!=='traite'}).length;
       if(w.status!==409&&w.status!==422)throw new Error('GitHub '+w.status);
     }
     throw new Error('conflit, réessaie');

@@ -12942,9 +12942,103 @@
      "ref": ""
     }
    ]
+  },
+  {
+   "id": "dm_tito",
+   "t": "Tito : président de la Yougoslavie",
+   "c": 3,
+   "f": "cel_pol",
+   "x": 1440,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "d6icxh7",
+     "t": "Josip Broz, dit Tito (1892-1980)",
+     "d": "1892-1980",
+     "s": "Nationalité : yougoslave (né en Croatie, alors Autriche-Hongrie). Maréchal, chef des partisans communistes pendant la Seconde Guerre mondiale, chef du gouvernement (1945-1963), président de la République fédérative socialiste de Yougoslavie de 1953 jusqu’à sa mort (président à vie en 1974). Rompt avec Staline en 1948 ; l’un des fondateurs du Mouvement des non-alignés. Naissance : 7 mai 1892, Kumrovec (Croatie). Mort : 4 mai 1980, Ljubljana.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "rk6dur8",
+     "t": "Rupture Tito-Staline (1948)",
+     "d": "1948",
+     "s": "En juin 1948, la Yougoslavie est exclue du Kominform : Tito suit une voie communiste indépendante de Moscou.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "ix2aix2",
+     "t": "Tito président de la Yougoslavie (1953)",
+     "d": "1953",
+     "s": "Élu président de la République en janvier 1953 (après avoir dirigé le gouvernement depuis 1945) ; capitale : Belgrade.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "3sru3gm",
+     "t": "Conférence de Belgrade (1961)",
+     "d": "1961",
+     "s": "Premier sommet des pays non alignés, à l’initiative de Tito, Nasser et Nehru.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "bkde8dr",
+     "t": "Mort de Tito (1980) et fin de la Yougoslavie",
+     "d": "1980",
+     "s": "Tito meurt en 1980 ; la Yougoslavie éclate à partir de 1991 (guerres de Slovénie, de Croatie puis de Bosnie).",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_bonn",
+   "t": "Bonn : ville natale de Beethoven",
+   "c": 3,
+   "f": "geo",
+   "x": 1800,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "mbczx5i",
+     "t": "Bonn (Allemagne)",
+     "d": "",
+     "s": "Ville de Rhénanie-du-Nord–Westphalie, sur le Rhin, ville natale de Ludwig van Beethoven. Capitale de la République fédérale d’Allemagne (RFA) de 1949 à 1990 ; siège de plusieurs ministères encore aujourd’hui.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "f9te2u6",
+     "t": "Naissance de Beethoven à Bonn (1770)",
+     "d": "1770",
+     "s": "Ludwig van Beethoven, baptisé à Bonn le 17 décembre 1770 (naissance supposée le 16 décembre) ; il quitte Bonn pour Vienne en 1792.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "923wcbk",
+     "t": "Beethoven-Haus (maison natale)",
+     "d": "1889",
+     "s": "Maison natale de Beethoven, rue de Bonn (Bonngasse), transformée en musée ; la société Beethoven-Haus est fondée en 1889 et le musée ouvre en 1893.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "177suz8",
+     "t": "Bonn, capitale de la RFA (1949-1990)",
+     "d": "1949",
+     "s": "Capitale provisoire de l’Allemagne de l’Ouest à partir de 1949 (Konrad Adenauer chancelier) ; Berlin redevient capitale après la réunification (1990).",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
   }
  ],
- "at": 1796198147090,
+ "at": 1796212730694,
  "quiz": {
   "df0ner1|datesinv": {
    "l": 0,

@@ -312,7 +312,7 @@
   "a": "La Yougoslavie",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx62mybv",
@@ -321,6 +321,6 @@
   "a": "Bonn",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  }
 ]
