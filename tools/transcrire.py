@@ -165,8 +165,7 @@ for url, label in todo:
             print("date :", edate, diag, flush=True)
         try: dur0 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", video], capture_output=True, text=True).stdout.strip())
         except Exception: dur0 = 0
-        if dur0 and dur0 < MIN_MIN * 60:
-            ignore(vid, url, label, "durée %d min : pas une émission entière" % (dur0 // 60), title); continue
+        short = bool(dur0 and dur0 < MIN_MIN * 60)   # vidéo courte : peut être un extrait du coup fatal, on la garde si on y trouve un coup fatal
         ud = meta[2] if len(meta) > 2 else ""; mdate = "%s-%s-%s" % (ud[:4], ud[4:6], ud[6:8]) if re.fullmatch(r"\d{8}", ud) else ""   # date de mise en ligne (pas forcément celle de l'émission)
         off = 0; video0 = video
         if TAIL > 0:
@@ -187,7 +186,7 @@ for url, label in todo:
         print("voix:", len(speech), "segments", flush=True)
         # --- coup fatal : on lit le texte affiché à l'écran sur quelques minutes seulement (rapide) ---
         cfs = [x["t"] for x in speech if re.search(r"coup\s*fa[ts]", x["text"], re.I)]
-        cf0 = max(off, (cfs[0] if cfs else (off + TAIL * 60 - 600)) - 30)
+        cf0 = max(off, (cfs[0] if cfs else (off if short else off + TAIL * 60 - 600)) - 30)
         fatal = []
         frd = os.path.join(tmp, "cf"); os.makedirs(frd)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(max(0, cf0 - off)), "-t", "540", "-i", video, "-vf", "fps=1/3,scale=1280:-1", os.path.join(frd, "%05d.png")], check=False)
@@ -196,7 +195,7 @@ for url, label in todo:
             for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * 3)
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
         if not cfs and len(fatal) < 3:
-            ignore(vid, url, label, "pas de coup fatal dans la vidéo", title); continue
+            ignore(vid, url, label, ("durée %d min : pas une émission entière, et pas de coup fatal" % (dur0 // 60)) if short else "pas de coup fatal dans la vidéo", title); continue
         intro = []   # plus de transcription du début : la date vient de la description de la vidéo
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
         ocr, last = [], ""
