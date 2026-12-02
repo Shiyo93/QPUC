@@ -69,6 +69,7 @@ for line in open(os.path.join(ROOT, "videos.txt"), encoding="utf-8"):
     url, _, label = line.partition(" ")
     e = index.get(vid_id(url), {})
     if ("fichier" in e or "erreur" in e or "ignoree" in e) and not os.environ.get("FORCE"): continue   # déjà fait, ou déjà en échec (FORCE=oui pour refaire)
+    if os.environ.get("ONLY") and os.environ["ONLY"] not in url: continue   # ONLY = identifiant d'une vidéo précise
     todo.append((url, label.strip()))
 if not todo:
     print("Rien de nouveau."); sys.exit(0)
@@ -197,7 +198,7 @@ for url, label in todo:
             tt = subprocess.run(["tesseract", pth, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
             for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * FS)
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
-        if not cfs and len(fatal) < 3:
+        if not cfs and len(fatal) < 3 and not (short and os.environ.get("ONLY")):
             ignore(vid, url, label, ("durée %d min : pas une émission entière, et pas de coup fatal" % (dur0 // 60)) if short else "pas de coup fatal dans la vidéo", title); continue
         intro = []   # plus de transcription du début : la date vient de la description de la vidéo
         fr = os.path.join(tmp, "f"); os.makedirs(fr)

@@ -12,6 +12,9 @@ on:
       fin:
         description: "Ne transcrire que les N dernières minutes de chaque vidéo (0 = entière)"
         default: "20"
+      video:
+        description: "Identifiant d'une vidéo précise (facultatif)"
+        default: ""
       max:
         description: "Nombre de vidéos à traiter dans ce lancement"
         default: "12"
@@ -39,6 +42,7 @@ jobs:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           TAIL_MIN: ${{ github.event.inputs.fin || '20' }}
           MAX_VIDEOS: ${{ github.event.inputs.max || '10' }}
+          ONLY: ${{ github.event.inputs.video }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
         run: python tools/transcrire.py
       - name: Enregistrer les résultats
