@@ -1,36 +1,104 @@
 {
  "coup_fatal": [
   {
-   "t": 2013,
+   "t": 1736,
+   "q": "A A. l'essence ordinaire Le super sans plomb 22 ee A Quel carburant est une source d'énergie renouvelable ?"
+  },
+  {
+   "t": 1738,
+   "q": "Le super sans plomb le ra ut LS az Sue PA Le gasoil a! Quel carburant est une source d'énergie renouvelable ?"
+  },
+  {
+   "t": 1742,
+   "q": "Le super sans plomb AA ef] Le gasoil 1 [L'huileïvégétale Quel carburant est une source d'énergie renouvelable ?"
+  },
+  {
+   "t": 1760,
+   "q": "Le gasoil man Quel carburant est une source d'énergie renouvelable ?"
+  },
+  {
+   "t": 1864,
+   "q": "Les vw free Li éd fi EE PF ee a Qu'élimine un cosmétique dépilatoire ?"
+  },
+  {
+   "t": 1876,
+   "q": "Avec quelle épice pique-t-on les oignons pour parfumer le pot-au-feu ?"
+  },
+  {
+   "t": 1886,
+   "q": "Dans quel pays peut-on se promener dans les jardins de la Villa d'Hadrien ?"
+  },
+  {
+   "t": 1894,
+   "q": "Quel est le seul signe du Zodiaque représenté par un objet inanimé ?"
+  },
+  {
+   "t": 1900,
+   "q": "Au cinéma, quelle famille a pour devise \"Un pour Tuche, Tuche pour un !\"?"
+  },
+  {
+   "t": 1914,
+   "q": "Qui sont Porthos, Athos et Aramis ?"
+  },
+  {
+   "t": 1928,
+   "q": "Quel agrume jaune nos voisins espagnols appellent-ils \"limon\" ?"
+  },
+  {
+   "t": 1940,
+   "q": "Quel prénom utilise-t-on pour désigner les grands personnages typiques du carnaval de Binche ?"
+  },
+  {
+   "t": 1946,
+   "q": "Dans quel pays se trouve la région du Connemara ?"
+  },
+  {
+   "t": 1954,
+   "q": "A 0) s'appelle le savant inventeur de la zorglonde ?"
+  },
+  {
+   "t": 1956,
+   "q": "Dans les aventures de Spirou et Fantasio, comment s'appelle le savant inventeur de la zorglonde ?"
+  },
+  {
+   "t": 1960,
+   "q": "A EEE EE Que cultive-t-on dans une cressonnière ?"
+  },
+  {
+   "t": 1982,
+   "q": "Le k, FE NES Le) diffé al. ail Lsmini De quel peuple Attila était-il le roi ?"
+  },
+  {
+   "t": 1984,
+   "q": "De quel peuple Attila était-il le roï ?"
+  },
+  {
+   "t": 2014,
    "q": "Quel est le premier pays du monde dans l'ordre alphabétique ?"
   },
   {
-   "t": 2017,
+   "t": 2018,
    "q": "Quel est le prénom de l'artiste nommé Higelin qui nous a quittés cette année ?"
   },
   {
-   "t": 2027,
+   "t": 2028,
    "q": "Quelle est la profession du personnage interprété par Claude Brasseur dans \"la Boum\" ?"
   },
   {
-   "t": 2033,
+   "t": 2034,
    "q": "Quel aliment est le comté ?"
   },
   {
-   "t": 2043,
-   "q": "A FT par l'aéroport Saint-Exupéry ?"
-  },
-  {
-   "t": 2045,
+   "t": 2044,
    "q": "Quelle grande ville de France est desservie par l'aéroport Saint-Exupéry ?"
   },
   {
-   "t": 2055,
+   "t": 2056,
    "q": "Quel mot d'argot synonyme de \"myope\" est aussi le nom d'un peintre espagnol ?"
   },
   {
-   "t": 2067,
-   "q": "A 00:00 1 SHC Le NS un Quel nom spécifique porte une oeuvre peinte formée de deux volets se repliant sur le panneau central ?"
+   "t": 2066,
+   "q": "A mA aLaZaLp—— Quel nom spécifique porte une oeuvre peinte formée de deux volets se repliant sur le panneau central ?"
   }
  ],
  "intro": [],
@@ -262,55 +330,27 @@
   },
   {
    "t": 1515,
-   "text": "La bananeurée."
+   "text": "Meurs pruniez."
   },
   {
    "t": 1518,
-   "text": "Bien évidemment."
+   "text": "Belérique qu'elle termine une plantation bibliothème agricole."
   },
   {
    "t": 1520,
-   "text": "C'est les bananes."
+   "text": "Le banane."
   },
   {
    "t": 1522,
-   "text": "Évrique."
+   "text": "Oui."
   },
   {
    "t": 1524,
-   "text": "Véronique."
-  },
-  {
-   "t": 1526,
-   "text": "Invignoble."
+   "text": "Bien évidemment c'est les bananes."
   },
   {
    "t": 1528,
-   "text": "Invignoble."
-  },
-  {
-   "t": 1533,
-   "text": "Oui c'est le raisin."
-  },
-  {
-   "t": 1535,
-   "text": "Vignoble."
-  },
-  {
-   "t": 1537,
-   "text": "Évrique."
-  },
-  {
-   "t": 1539,
-   "text": "La lavandière."
-  },
-  {
-   "t": 1541,
-   "text": "La lavandière."
-  },
-  {
-   "t": 1543,
-   "text": "Évrique."
+   "text": "Évré."
   },
   {
    "t": 1545,
@@ -530,19 +570,19 @@
   },
   {
    "t": 1736,
-   "text": "est une source d'énergie renouvelable?"
+   "text": "est une source d'énergie renouvelable."
   },
   {
-   "t": 1739,
+   "t": 1740,
    "text": "Vous avez choisi l'huile végétale."
   },
   {
-   "t": 1743,
-   "text": "Est-ce que c'est la bonne réponse?"
+   "t": 1744,
+   "text": "Est-ce que c'est la bonne réponse ?"
   },
   {
    "t": 1746,
-   "text": "Est-ce que vous allez continuer en coût fatal?"
+   "text": "Est-ce que vous allez continuer en coup fatal ?"
   },
   {
    "t": 1751,
@@ -550,11 +590,11 @@
   },
   {
    "t": 1755,
-   "text": "Lui, vous de choix, il sera d'ailleurs le qu'on félicite Emry,"
+   "text": "Lui, vous de choix, il sera d'ailleurs le qu'on félicite Emry."
   },
   {
    "t": 1771,
-   "text": "car il a tenté, il a osé, il a pris un risque."
+   "text": "Car il a tenté, il a osé, il a pris un risque."
   },
   {
    "t": 1774,
@@ -570,7 +610,7 @@
   },
   {
    "t": 1782,
-   "text": "du ménage temps, c'est le cas de le dire,"
+   "text": "du ménageant, c'est le cas de le dire,"
   },
   {
    "t": 1784,
@@ -578,11 +618,11 @@
   },
   {
    "t": 1787,
-   "text": "et pourquoi pas finir en beauté avec ces 30 000 euros?"
+   "text": "et pourquoi pas finir en beauté avec ces 30 000 euros ?"
   },
   {
    "t": 1790,
-   "text": "Explication!"
+   "text": "Explication !"
   },
   {
    "t": 1792,
@@ -630,11 +670,11 @@
   },
   {
    "t": 1817,
-   "text": "avec sa large faillette d'option."
+   "text": "et ça lâche pas l'aide d'option."
   },
   {
    "t": 1819,
-   "text": "Oui, c'est dégout, et en moi c'est tout le gers."
+   "text": "Oui, c'est dégout. Et en moi c'est tout le gers."
   },
   {
    "t": 1822,
@@ -646,7 +686,7 @@
   },
   {
    "t": 1825,
-   "text": "Coût fatal entre 2 femmes fatales,"
+   "text": "Coup fatal entre 2 femmes fatales,"
   },
   {
    "t": 1827,
@@ -674,7 +714,7 @@
   },
   {
    "t": 1844,
-   "text": "si la maître de Midi a t'itut de vous gratou,"
+   "text": "si la maître de Midi a t'itut de vos gratous,"
   },
   {
    "t": 1846,
@@ -682,7 +722,7 @@
   },
   {
    "t": 1847,
-   "text": "inscrivez-vous au 0149 345020,"
+   "text": "inscrivez-vous au 0149 345020"
   },
   {
    "t": 1850,
@@ -694,7 +734,7 @@
   },
   {
    "t": 1854,
-   "text": "qui va peut-être, je dis bien peut-être, détrôner."
+   "text": "qui va peut-être, je dis bien, peut-être détrôner."
   },
   {
    "t": 1858,
@@ -718,7 +758,11 @@
   },
   {
    "t": 1866,
-   "text": "Valérie, avec quel épis se pique-t-on les oignons"
+   "text": "Valérie,"
+  },
+  {
+   "t": 1874,
+   "text": "avec quel épice pique-t-on les oignons"
   },
   {
    "t": 1876,
@@ -733,7 +777,7 @@
    "text": "Tout simplement."
   },
   {
-   "t": 1881,
+   "t": 1882,
    "text": "Véronique."
   },
   {
@@ -766,7 +810,7 @@
   },
   {
    "t": 1899,
-   "text": "Pass."
+   "text": "Passes."
   },
   {
    "t": 1900,
@@ -774,11 +818,11 @@
   },
   {
    "t": 1901,
-   "text": "Au cinéma, quelle famille a pour devise"
+   "text": "Au cinéma, quelle famille a pour devise ?"
   },
   {
    "t": 1903,
-   "text": "un pour tuches, tuches pour un ?"
+   "text": "Un pour tuches, tuches pour un."
   },
   {
    "t": 1905,
@@ -826,7 +870,7 @@
   },
   {
    "t": 1929,
-   "text": "Quelle agrume jaune nos voisins espagnols"
+   "text": "Quelle agrume jaune, nos voisins espagnols,"
   },
   {
    "t": 1931,
@@ -846,15 +890,19 @@
   },
   {
    "t": 1938,
-   "text": "Top, quel prénom utilit-on pour désigner"
+   "text": "Top, quel prénom utilit-on"
   },
   {
    "t": 1940,
-   "text": "les grands personnages typiques du carnaval de Binge ?"
+   "text": "pour désigner les grands personnages"
+  },
+  {
+   "t": 1942,
+   "text": "typiques du carnaval de Binge ?"
   },
   {
    "t": 1944,
-   "text": "Pass."
+   "text": "Passes."
   },
   {
    "t": 1945,
@@ -882,31 +930,23 @@
   },
   {
    "t": 1956,
-   "text": "il y a le savante inventeur de la Zorglonde."
+   "text": "on se appelle le savante inventeur"
   },
   {
-   "t": 1959,
-   "text": "Pass."
+   "t": 1958,
+   "text": "de la Zorglonde."
   },
   {
    "t": 1960,
-   "text": "Zorglub."
-  },
-  {
-   "t": 1961,
-   "text": "Que cultif-t-on dans une cressonnière ?"
+   "text": "Que cultifent-on dans une cressonnière ?"
   },
   {
    "t": 1964,
    "text": "Du croissant."
   },
   {
-   "t": 1965,
+   "t": 1966,
    "text": "Oui, Zorglub."
-  },
-  {
-   "t": 1967,
-   "text": "Zorglub."
   },
   {
    "t": 1968,
@@ -914,7 +954,11 @@
   },
   {
    "t": 1970,
-   "text": "Top, en 1972, qui dansait un slo avec Sophie Domier"
+   "text": "Top, en 1972,"
+  },
+  {
+   "t": 1973,
+   "text": "qui dansait un slo avec Sophie Domier"
   },
   {
    "t": 1975,
@@ -929,16 +973,16 @@
    "text": "Oui."
   },
   {
-   "t": 1979,
+   "t": 1980,
    "text": "Valérie."
   },
   {
    "t": 1981,
-   "text": "Top, de quel peuple a-t-il là,"
+   "text": "Top, de quel peuple a-t-il là ?"
   },
   {
-   "t": 1983,
-   "text": "était-il le roi ?"
+   "t": 1984,
+   "text": "Le roi."
   },
   {
    "t": 1985,
@@ -950,11 +994,11 @@
   },
   {
    "t": 1987,
-   "text": "C'est bien, c'est bien, c'est bien, faites-vous confiance,"
+   "text": "C'est bien, c'est bien, c'est bien, fais-tu confiance,"
   },
   {
    "t": 1989,
-   "text": "y a pas de soucis."
+   "text": "il n'y a pas de soucis."
   },
   {
    "t": 1990,
@@ -962,19 +1006,19 @@
   },
   {
    "t": 1992,
-   "text": "Top, comment s'est appelé le Burkina Faso"
+   "text": "Top, comment s'est appelé"
   },
   {
-   "t": 1995,
-   "text": "jusqu'en 1984 ?"
+   "t": 1994,
+   "text": "le Burkina Faso jusqu'en 1984 ?"
   },
   {
    "t": 1997,
-   "text": "Pass."
+   "text": "Passes."
   },
   {
    "t": 1998,
-   "text": "La Haute Volta."
+   "text": "La haute Volta."
   },
   {
    "t": 1999,
@@ -986,7 +1030,7 @@
   },
   {
    "t": 2002,
-   "text": "La Haute Volta, si vous êtes dans les bonnes conditions psychologiques,"
+   "text": "La haute Volta, si vous êtes dans les bonnes conditions psychologiques,"
   },
   {
    "t": 2007,
@@ -1010,18 +1054,18 @@
   },
   {
    "t": 2014,
-   "text": "dans l'ordre alphabetique ?"
-  },
-  {
-   "t": 2015,
-   "text": "Albanie."
+   "text": "dans l'ordre alphabétique ?"
   },
   {
    "t": 2016,
-   "text": "Afghanistan."
+   "text": "Albanie."
   },
   {
    "t": 2017,
+   "text": "Afghanistan."
+  },
+  {
+   "t": 2018,
    "text": "Quel est le prénom de l'artiste nommé Higelin"
   },
   {
@@ -1029,11 +1073,11 @@
    "text": "qui nous a quitté cette année ?"
   },
   {
-   "t": 2021,
+   "t": 2022,
    "text": "Jacques."
   },
   {
-   "t": 2022,
+   "t": 2023,
    "text": "Oui."
   },
   {
@@ -1042,7 +1086,7 @@
   },
   {
    "t": 2025,
-   "text": "Quelle est la profession du personnage"
+   "text": "Quel est la profession du personnage"
   },
   {
    "t": 2028,
@@ -1053,39 +1097,35 @@
    "text": "Vécérinaire."
   },
   {
-   "t": 2032,
-   "text": "Dentiste."
-  },
-  {
    "t": 2033,
-   "text": "Oui."
+   "text": "Dentiste."
   },
   {
    "t": 2034,
    "text": "Quel aliment est le comté ?"
   },
   {
-   "t": 2035,
+   "t": 2036,
    "text": "Du fromage."
   },
   {
-   "t": 2036,
+   "t": 2037,
    "text": "Oui."
   },
   {
-   "t": 2037,
+   "t": 2040,
    "text": "Valérie."
   },
   {
-   "t": 2040,
-   "text": "Quelle grande ville de France"
+   "t": 2041,
+   "text": "Quelle grande ville de France est décervée"
   },
   {
-   "t": 2044,
-   "text": "est desservie par l'aéroport Saint-Exupéry ?"
+   "t": 2045,
+   "text": "par l'aéroport Saint-Exupéry ?"
   },
   {
-   "t": 2046,
+   "t": 2047,
    "text": "Lyon."
   },
   {
@@ -1102,7 +1142,7 @@
   },
   {
    "t": 2054,
-   "text": "Quel mot d'argot synonyme de Myope"
+   "text": "Quel mot d'arbre au synonyme de Myope"
   },
   {
    "t": 2056,
@@ -1117,28 +1157,28 @@
    "text": "Elle ne lâchera rien non plus."
   },
   {
-   "t": 2062,
+   "t": 2061,
    "text": "Valérie."
   },
   {
-   "t": 2063,
+   "t": 2062,
    "text": "Top."
   },
   {
-   "t": 2064,
+   "t": 2063,
    "text": "Quel nom spécifique"
   },
   {
+   "t": 2064,
+   "text": "porte une oeuvre peinte"
+  },
+  {
    "t": 2065,
-   "text": "portent une oeuvre peinte"
+   "text": "formée de deux lèvres"
   },
   {
    "t": 2066,
-   "text": "formée de doulets"
-  },
-  {
-   "t": 2067,
-   "text": "sur le panneau central ?"
+   "text": "brillants sur le panneau central ?"
   },
   {
    "t": 2068,
@@ -1153,203 +1193,183 @@
    "text": "Il restait 8 secondes à Véronique."
   },
   {
-   "t": 2075,
+   "t": 2074,
    "text": "Qui est sagré aujourd'hui ?"
   },
   {
-   "t": 2078,
+   "t": 2077,
    "text": "Plus grand de maître de midi"
   },
   {
-   "t": 2081,
+   "t": 2079,
    "text": "de tous les temps de l'histoire."
   },
   {
+   "t": 2081,
+   "text": "Les 12 coups de midi."
+  },
+  {
    "t": 2083,
-   "text": "Les douce coups de midi"
+   "text": "La détrone."
   },
   {
-   "t": 2085,
-   "text": "de la détrone."
-  },
-  {
-   "t": 2090,
+   "t": 2084,
    "text": "Lucia."
   },
   {
-   "t": 2091,
+   "t": 2085,
    "text": "Cadeau."
   },
   {
-   "t": 2095,
+   "t": 2090,
    "text": "Cadeau pour Valérie."
   },
   {
-   "t": 2098,
+   "t": 2095,
    "text": "Valérie pour Châtissermes"
   },
   {
-   "t": 2100,
-   "text": "dans l'envie de Plage,"
+   "t": 2097,
+   "text": "d'envie de plage, de soleil."
+  },
+  {
+   "t": 2099,
+   "text": "Nous offrons un week-end sur mesure."
   },
   {
    "t": 2101,
-   "text": "de Soleil."
-  },
-  {
-   "t": 2102,
-   "text": "Nous offrons un week-end"
+   "text": "En bord de mer pour 2, 3"
   },
   {
    "t": 2103,
-   "text": "sur mesure."
-  },
-  {
-   "t": 2104,
-   "text": "En bord de mer"
-  },
-  {
-   "t": 2105,
-   "text": "pour 2, 3"
-  },
-  {
-   "t": 2106,
    "text": "ou 4 personnes."
   },
   {
-   "t": 2107,
-   "text": "Elle vient me dire"
+   "t": 2105,
+   "text": "Elle vient de me dire je reviendrai."
   },
   {
-   "t": 2108,
-   "text": "je reviendrai."
+   "t": 2107,
+   "text": "Et ça fera un grand plaisir que vous revenez."
   },
   {
    "t": 2109,
-   "text": "Et ça fait un grand plaisir"
+   "text": "Tant que la plus véro."
   },
   {
    "t": 2111,
-   "text": "que vous revenez."
-  },
-  {
-   "t": 2112,
-   "text": "Tant que la plus véro."
+   "text": "Quand il n'y aura plus de verro, elle reviendra."
   },
   {
    "t": 2113,
-   "text": "Tant que la plus véro."
-  },
-  {
-   "t": 2114,
-   "text": "Tant que la plus véro."
-  },
-  {
-   "t": 2115,
-   "text": "Voilà."
-  },
-  {
-   "t": 2116,
-   "text": "La plus véro."
-  },
-  {
-   "t": 2117,
-   "text": "Elle reviendra."
-  },
-  {
-   "t": 2118,
    "text": "Allez rejoindre Alain."
   },
   {
+   "t": 2115,
+   "text": "Merci à Dijon d'être venus jusqu'à nous."
+  },
+  {
+   "t": 2117,
+   "text": "Merci à Vaud."
+  },
+  {
    "t": 2119,
-   "text": "Et merci à Dijon"
+   "text": "Et puis alors là,"
   },
   {
-   "t": 2120,
-   "text": "d'être venus jusqu'à nous."
-  },
-  {
-   "t": 2122,
-   "text": "Merci à vous."
+   "t": 2121,
+   "text": "d'une pierre de cour,"
   },
   {
    "t": 2123,
-   "text": "Et puis alors là."
+   "text": "on va peut-être partager 30 000 euros"
   },
   {
    "t": 2125,
-   "text": "D'une pierre de cour."
+   "text": "pour terminer ce week-end."
   },
   {
    "t": 2127,
-   "text": "On va peut-être partager"
+   "text": "En bout."
   },
   {
    "t": 2129,
-   "text": "30 000 euros"
-  },
-  {
-   "t": 2131,
-   "text": "pour terminer ce pise-mise-loin"
-  },
-  {
-   "t": 2133,
-   "text": "en bout."
-  },
-  {
-   "t": 2136,
    "text": "Première question."
   },
   {
-   "t": 2143,
-   "text": "Après le Bada-boom, Bada-boom, Bada-boom, Bada-boom."
-  },
-  {
-   "t": 2148,
+   "t": 2131,
    "text": "Qu'est-ce que les amateurs"
   },
   {
-   "t": 2150,
-   "text": "d'antiquité associent généralement"
+   "t": 2133,
+   "text": "d'antiquité associ généralement à Rod?"
   },
   {
-   "t": 2152,
-   "text": "à rode?"
-  },
-  {
-   "t": 2154,
+   "t": 2135,
    "text": "Le nonos."
   },
   {
-   "t": 2156,
-   "text": "Le colos."
+   "t": 2142,
+   "text": "Le colosse."
   },
   {
-   "t": 2160,
+   "t": 2144,
    "text": "L'ostros."
   },
   {
-   "t": 2162,
-   "text": "Oui, le colos."
+   "t": 2146,
+   "text": "Oui, le colosse."
   },
   {
-   "t": 2163,
+   "t": 2148,
    "text": "Derrière l'autre."
   },
   {
+   "t": 2150,
+   "text": "Il y a le bolosse."
+  },
+  {
+   "t": 2152,
+   "text": "Le bolosse."
+  },
+  {
+   "t": 2154,
+   "text": "Le bolosse."
+  },
+  {
+   "t": 2156,
+   "text": "Le bolosse."
+  },
+  {
+   "t": 2159,
+   "text": "Le bolosse."
+  },
+  {
+   "t": 2161,
+   "text": "Le bolosse."
+  },
+  {
+   "t": 2163,
+   "text": "Le bolosse."
+  },
+  {
    "t": 2165,
-   "text": "Il y a le bolos."
+   "text": "Il y a le bolosse."
+  },
+  {
+   "t": 2167,
+   "text": "Non."
   },
   {
    "t": 2169,
-   "text": "Et"
+   "text": "Et..."
   },
   {
    "t": 2171,
-   "text": "c'est le colos."
+   "text": "C'est le colosse."
   },
   {
-   "t": 2174,
+   "t": 2173,
    "text": "Oui."
   },
   {
@@ -1357,172 +1377,176 @@
    "text": "Deuxième question."
   },
   {
-   "t": 2182,
-   "text": "Un lamentin."
-  },
-  {
-   "t": 2184,
-   "text": "Et"
+   "t": 2183,
+   "text": "Un lamanquin."
   },
   {
    "t": 2185,
-   "text": "un fruit exotique chinois."
+   "text": "Et un fruit exotique chinois."
   },
   {
-   "t": 2190,
+   "t": 2189,
    "text": "Un mammifère marin."
   },
   {
-   "t": 2194,
-   "text": "Hello."
-  },
-  {
-   "t": 2195,
-   "text": "Un mammifère marolle."
-  },
-  {
-   "t": 2197,
-   "text": "Derrière l'autre."
-  },
-  {
-   "t": 2200,
-   "text": "Il y a"
-  },
-  {
-   "t": 2204,
-   "text": "un célibataire"
-  },
-  {
-   "t": 2206,
-   "text": "le 14 février."
-  },
-  {
-   "t": 2208,
-   "text": "C'est"
-  },
-  {
-   "t": 2213,
-   "text": "une bonne réponse."
-  },
-  {
-   "t": 2215,
-   "text": "Là il faut appeler le 3680,"
-  },
-  {
-   "t": 2222,
-   "text": "il faut envoyer les SMS."
-  },
-  {
-   "t": 2224,
-   "text": "Car il y a 30 000 euros."
-  },
-  {
-   "t": 2228,
-   "text": "C'est la plus grosse"
-  },
-  {
-   "t": 2230,
-   "text": "somme"
-  },
-  {
-   "t": 2231,
-   "text": "en cours de maître."
-  },
-  {
-   "t": 2233,
-   "text": "En mathématiques, qu'est-ce qu'une fraction?"
-  },
-  {
-   "t": 2236,
-   "text": "Une multiplication?"
-  },
-  {
-   "t": 2240,
-   "text": "Une soustraction?"
-  },
-  {
-   "t": 2244,
+   "t": 2192,
    "text": "L'autre."
   },
   {
-   "t": 2245,
-   "text": "L'autre, une division?"
+   "t": 2194,
+   "text": "Un mammifère maroille."
   },
   {
-   "t": 2247,
+   "t": 2196,
    "text": "Derrière l'autre."
   },
   {
-   "t": 2250,
-   "text": "Une division."
+   "t": 2199,
+   "text": "Il y a..."
+  },
+  {
+   "t": 2203,
+   "text": "un célibataire"
+  },
+  {
+   "t": 2205,
+   "text": "le 14 février."
+  },
+  {
+   "t": 2207,
+   "text": "C'est..."
+  },
+  {
+   "t": 2212,
+   "text": "une bonne réponse."
+  },
+  {
+   "t": 2214,
+   "text": "Il faut appeler le 3680 et envoyer les SMS."
+  },
+  {
+   "t": 2221,
+   "text": "Il y a 30 000 euros."
+  },
+  {
+   "t": 2223,
+   "text": "C'est la plus grosse somme"
+  },
+  {
+   "t": 2227,
+   "text": "en coûts de mètre."
+  },
+  {
+   "t": 2229,
+   "text": "En mathématiques, qu'est-ce qu'une fraction?"
+  },
+  {
+   "t": 2231,
+   "text": "Une multiplication?"
+  },
+  {
+   "t": 2233,
+   "text": "Une soustraction?"
+  },
+  {
+   "t": 2235,
+   "text": "L'autre."
+  },
+  {
+   "t": 2239,
+   "text": "L'autre, une division?"
+  },
+  {
+   "t": 2242,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2244,
+   "text": "Le plus grand."
+  },
+  {
+   "t": 2246,
+   "text": "L'autre, une division?"
+  },
+  {
+   "t": 2248,
+   "text": "Derrière l'autre."
   },
   {
    "t": 2251,
-   "text": "Ça continue de marcher."
+   "text": "Une division."
   },
   {
    "t": 2253,
-   "text": "C'est très, très, très, très, très, très, très, très bon."
+   "text": "Ça continue de marcher."
   },
   {
-   "t": 2256,
+   "t": 2255,
+   "text": "C'est très très très très très très très très très bon."
+  },
+  {
+   "t": 2261,
    "text": "Avant dernière question"
   },
   {
-   "t": 2262,
+   "t": 2263,
    "text": "pour 30 000 euros."
   },
   {
-   "t": 2264,
+   "t": 2265,
    "text": "Dans quel pays?"
   },
   {
-   "t": 2266,
+   "t": 2267,
    "text": "Mère Theresa, c'était-elle"
   },
   {
-   "t": 2268,
+   "t": 2269,
    "text": "installée dès 1929?"
   },
   {
    "t": 2271,
-   "text": "En Inde."
+   "text": "En Inde?"
   },
   {
-   "t": 2275,
-   "text": "En Thaïlande."
+   "t": 2274,
+   "text": "En Thaïlande?"
   },
   {
-   "t": 2278,
+   "t": 2276,
    "text": "Ailleurs."
   },
   {
-   "t": 2280,
-   "text": "J'irai en Inde."
+   "t": 2278,
+   "text": "Je dirais en Inde?"
   },
   {
-   "t": 2281,
+   "t": 2280,
    "text": "Derrière l'autre."
   },
   {
-   "t": 2288,
+   "t": 2285,
    "text": "Il y a en Chine."
   },
   {
    "t": 2289,
-   "text": "Derrière la bonne réponse"
+   "text": "Derrière la bonne réponse."
   },
   {
-   "t": 2292,
-   "text": "se trouve."
+   "t": 2291,
+   "text": "Ça se trouve."
+  },
+  {
+   "t": 2293,
+   "text": "L'Inte."
   },
   {
    "t": 2295,
-   "text": "Y a un terme."
+   "text": "C'est excellent."
   },
   {
    "t": 2299,
-   "text": "C'est excellent."
+   "text": "Excellent."
   },
   {
    "t": 2301,
@@ -1530,71 +1554,103 @@
   },
   {
    "t": 2303,
-   "text": "l'un,"
+   "text": "l'Inte."
   },
   {
    "t": 2305,
-   "text": "il y a 30 000 euros."
+   "text": "Il y a 30 000 euros."
   },
   {
    "t": 2307,
-   "text": "Vous allez peut-être pouvoir partir en vacances, vous faire plaisir."
+   "text": "Vous allez peut-être pouvoir partir en vacances,"
   },
   {
    "t": 2309,
-   "text": "15 000 euros pour vous."
+   "text": "vous faire plaisir."
   },
   {
    "t": 2311,
-   "text": "15 000 euros peut-être pour Véronique."
+   "text": "15 000 euros pour vous."
+  },
+  {
+   "t": 2313,
+   "text": "15 000 euros peut-être pour"
   },
   {
    "t": 2315,
-   "text": "Quelles artistes de scène"
+   "text": "vous."
+  },
+  {
+   "t": 2317,
+   "text": "Quels artistes de scène?"
   },
   {
    "t": 2319,
-   "text": "ont fait la réputation des spectacles présentés chez Michou à Montmartre?"
+   "text": "On fait la réputation"
+  },
+  {
+   "t": 2321,
+   "text": "des spectacles présentés chez Michou"
   },
   {
    "t": 2323,
-   "text": "Michou, né à 18-20."
+   "text": "à Montmartre."
   },
   {
    "t": 2325,
-   "text": "Ah, d'accord."
+   "text": "Michou nait un 18 juin."
   },
   {
    "t": 2327,
+   "text": "D'accord."
+  },
+  {
+   "t": 2330,
    "text": "Acrobat."
   },
   {
-   "t": 2331,
-   "text": "Magiciens."
-  },
-  {
-   "t": 2333,
-   "text": "L'autre."
+   "t": 2332,
+   "text": "Magicien."
   },
   {
    "t": 2334,
+   "text": "L'autre."
+  },
+  {
+   "t": 2336,
    "text": "L'autre, les transformistes."
   },
   {
-   "t": 2337,
+   "t": 2338,
    "text": "Derrière l'autre."
   },
   {
-   "t": 2339,
-   "text": "Il y a les transformistes."
+   "t": 2340,
+   "text": "Il y a"
   },
   {
-   "t": 2343,
-   "text": "Et pour 30 000 euros le jour de votre sacre"
+   "t": 2342,
+   "text": "les transformistes"
   },
   {
-   "t": 2349,
-   "text": "en tant que meilleur maître de midi"
+   "t": 2344,
+   "text": "qui ont fait 30 000 euros"
+  },
+  {
+   "t": 2346,
+   "text": "le jour"
+  },
+  {
+   "t": 2348,
+   "text": "de votre sacre"
+  },
+  {
+   "t": 2350,
+   "text": "en tant que"
+  },
+  {
+   "t": 2352,
+   "text": "meilleur maître de midi"
   },
   {
    "t": 2354,
@@ -1610,23 +1666,35 @@
   },
   {
    "t": 2381,
-   "text": "Car c'est la peine aujourd'hui du téléphone et la peine du SMS."
+   "text": "Car"
+  },
+  {
+   "t": 2383,
+   "text": "c'est la peine aujourd'hui"
+  },
+  {
+   "t": 2385,
+   "text": "du téléphone et la peine du sms."
   },
   {
    "t": 2387,
-   "text": "Grâce à Véronique et à ses connaissances,"
+   "text": "Grâce à les redis qui a"
   },
   {
-   "t": 2390,
+   "t": 2389,
+   "text": "ces connaissances,"
+  },
+  {
+   "t": 2391,
    "text": "vous allez pouvoir partir en vacances."
   },
   {
    "t": 2393,
-   "text": "36-40."
+   "text": "Vous n'êtes pas pas"
   },
   {
    "t": 2395,
-   "text": "Je sors dans un coin instant."
+   "text": "dans un coin instant."
   },
   {
    "t": 2397,
@@ -1634,51 +1702,63 @@
   },
   {
    "t": 2399,
-   "text": "Le mot midi au 7-13-13."
+   "text": "Le mot midi"
+  },
+  {
+   "t": 2401,
+   "text": "au 7"
   },
   {
    "t": 2403,
-   "text": "Je suis très heureux."
+   "text": "13."
   },
   {
    "t": 2405,
-   "text": "Votre cognac ne fait que grimper sans cesse."
+   "text": "J'ai de l'heur."
+  },
+  {
+   "t": 2409,
+   "text": "Votre cognac ne fait que grimper"
   },
   {
    "t": 2411,
-   "text": "Aujourd'hui, vous allez être à 365-1056 euros."
+   "text": "son cesse et encore et encore."
   },
   {
-   "t": 2416,
-   "text": "C'est une histoire de fou."
+   "t": 2413,
+   "text": "Aujourd'hui, vous allez être"
   },
   {
-   "t": 2418,
+   "t": 2415,
+   "text": "à 365"
+  },
+  {
+   "t": 2417,
+   "text": "1056 euros."
+  },
+  {
+   "t": 2419,
    "text": "C'est l'histoire des 12 coups de midi"
   },
   {
-   "t": 2420,
-   "text": "avec 5 cases en volée sur l'étoile."
+   "t": 2421,
+   "text": "avec cinq cases envolés sur l'étoile."
   },
   {
-   "t": 2422,
-   "text": "Ça va?"
-  },
-  {
-   "t": 2428,
-   "text": "Ça va?"
+   "t": 2423,
+   "text": "Ça va ? Ça va ?"
   },
   {
    "t": 2429,
-   "text": "Vous êtes la plus grande bête dominée?"
+   "text": "Vous êtes la plus grande bête dominée ?"
   },
   {
    "t": 2431,
-   "text": "Vous l'imaginez?"
+   "text": "Vous l'imaginez ?"
   },
   {
    "t": 2433,
-   "text": "Vous le sentez arriver au bout d'un moment?"
+   "text": "Vous le sentez arriver au bout d'un moment ?"
   },
   {
    "t": 2435,
@@ -1686,15 +1766,19 @@
   },
   {
    "t": 2437,
-   "text": "Là, nous, on va se projeter pour vacances."
+   "text": "Écoutez, là nous on va se projeter."
   },
   {
-   "t": 2441,
-   "text": "Pour se détendre, format XXXL."
+   "t": 2440,
+   "text": "On va cons."
+  },
+  {
+   "t": 2442,
+   "text": "Pour se détendre, format XXXL,"
   },
   {
    "t": 2444,
-   "text": "Voici un pouf d'intérieur géant"
+   "text": "voici un pouve d'intérieur géant"
   },
   {
    "t": 2446,
@@ -1702,99 +1786,111 @@
   },
   {
    "t": 2448,
-   "text": "Ouvrez au sable pour un lavage facile."
+   "text": "Ouvrez au sable pour un lavage facile,"
   },
   {
    "t": 2451,
-   "text": "Un simple coup d'éponge permet de nettoyer."
+   "text": "un simple coudé-ponge permet de nettoyer,"
   },
   {
    "t": 2453,
-   "text": "Et en plus, il est résistant à l'eau."
+   "text": "et en plus il est résistant à l'eau."
   },
   {
    "t": 2455,
-   "text": "Du génial pouf-pou-lou, 399 euros."
+   "text": "Alors du génial pouf,"
+  },
+  {
+   "t": 2457,
+   "text": "399 euros."
   },
   {
    "t": 2459,
-   "text": "Il est résistant à l'eau?"
+   "text": "Il est résistant à l'eau ?"
   },
   {
    "t": 2461,
-   "text": "On va pouvoir le mettre dans le jardin."
+   "text": "On va pouvoir le mettre dans le jardin ?"
   },
   {
    "t": 2463,
-   "text": "C'est sûr."
+   "text": "C'est ça."
   },
   {
    "t": 2465,
-   "text": "Vous voyez?"
+   "text": "C'est top."
   },
   {
    "t": 2467,
-   "text": "Mais ça, c'est du pouf, ma zette."
+   "text": "Mais ça c'est du pouf ma zette."
   },
   {
    "t": 2469,
-   "text": "Oh le pouf!"
+   "text": "Oh le pouf."
   },
   {
    "t": 2471,
-   "text": "Dans l'étoile, on a les cadeaux de la fête d'épeil."
+   "text": "Oh la la la la."
   },
   {
-   "t": 2476,
-   "text": "Il est mis que d'autre journée avec la chaine finieuse,"
+   "t": 2473,
+   "text": "Dans l'étoile,"
+  },
+  {
+   "t": 2475,
+   "text": "on a les cadeaux de la fête d'épeil."
+  },
+  {
+   "t": 2477,
+   "text": "Il n'est plus que de joie avec la chaine finieuse"
   },
   {
    "t": 2479,
    "text": "qui est électrique."
   },
   {
-   "t": 2480,
+   "t": 2481,
    "text": "Le séjour dans un parc d'attractions,"
   },
   {
-   "t": 2482,
-   "text": "l'aspirateur, les raquettes de tennis,"
+   "t": 2483,
+   "text": "le miracle de tennis,"
   },
   {
-   "t": 2484,
+   "t": 2485,
    "text": "les gages et les ballons, le drone,"
   },
   {
-   "t": 2486,
-   "text": "le vélo électrique, la téléquatre-câ,"
+   "t": 2487,
+   "text": "le vélo électrique, la télé 4K,"
   },
   {
-   "t": 2488,
-   "text": "l'assistant d'aide à la conduite et la voiture."
+   "t": 2489,
+   "text": "la assistante en aide à la conduite,"
   },
   {
    "t": 2491,
-   "text": "À l'heure de l'étoile,"
+   "text": "et la voiture."
   },
   {
    "t": 2493,
-   "text": "il est mis 29'613 euros."
+   "text": "À l'heure de l'étoile."
   },
   {
    "t": 2495,
-   "text": "Ah c'est bon."
+   "text": "19 613 euros."
   },
   {
    "t": 2497,
-   "text": "Il se sent bien?"
+   "text": "On va y s'envient."
   },
   {
    "t": 2499,
-   "text": "Il se sent pas mal."
+   "text": "Il se tente pas mal."
   },
   {
    "t": 2501,
-   "text": "Parlez-moi encore."
+   "text": "Parlez-moi."
   },
   {
    "t": 2503,
@@ -1814,7 +1910,7 @@
   },
   {
    "t": 2513,
-   "text": "Là, on envoie un petit peu plus."
+   "text": "On en voit un petit peu plus."
   },
   {
    "t": 2515,
@@ -1822,51 +1918,55 @@
   },
   {
    "t": 2517,
-   "text": "Qu'est-ce que vous nous dites aujourd'hui?"
+   "text": "Qu'est-ce que vous nous dites aujourd'hui ?"
   },
   {
    "t": 2519,
-   "text": "Yves Montant."
+   "text": "Yves Montan."
   },
   {
    "t": 2521,
-   "text": "Rien à voir, mais je ne sais plus quoi dire."
+   "text": "Rien à voir mais je ne sais plus quoi dire."
   },
   {
-   "t": 2524,
-   "text": "Yves Montant."
+   "t": 2523,
+   "text": "Yves Montan."
   },
   {
-   "t": 2526,
-   "text": "T'écends."
+   "t": 2525,
+   "text": "Oui."
   },
   {
-   "t": 2528,
-   "text": "Est-ce que"
+   "t": 2527,
+   "text": "T'es con."
   },
   {
-   "t": 2538,
-   "text": "l'étoile se rallume?"
+   "t": 2537,
+   "text": "Est-ce que l'étoile se rallume ?"
+  },
+  {
+   "t": 2539,
+   "text": "Yves Montan."
   },
   {
    "t": 2541,
-   "text": "Yves Montant, est-ce qu'il a déjà été"
+   "text": "Est-ce qu'il a déjà été dans mes idées ?"
   },
   {
    "t": 2543,
-   "text": "dans mes idées?"
-  },
-  {
-   "t": 2545,
    "text": "Et ça ne marche pas."
   },
   {
+   "t": 2545,
+   "text": "Mais vous êtes"
+  },
+  {
    "t": 2547,
-   "text": "Mais vous êtes désormais"
+   "text": "désormais la plus grande"
   },
   {
    "t": 2549,
-   "text": "la plus grande maître de l'histoire"
+   "text": "maître de l'histoire"
   },
   {
    "t": 2551,
@@ -1874,55 +1974,63 @@
   },
   {
    "t": 2553,
-   "text": "La cocañote, c'est la la 375.000."
+   "text": "La cocañote Leroy"
   },
   {
-   "t": 2558,
-   "text": "La cocañote, c'est la 375.000."
+   "t": 2555,
+   "text": "qui est la la droite"
+  },
+  {
+   "t": 2557,
+   "text": "161 156 euros."
+  },
+  {
+   "t": 2559,
+   "text": "La raccordiste"
   },
   {
    "t": 2561,
-   "text": "Mais la cocañote, c'est la 375.000."
+   "text": "Veronica."
   },
   {
-   "t": 2564,
+   "t": 2563,
    "text": "Elle a détourné Lucia aujourd'hui."
   },
   {
-   "t": 2566,
+   "t": 2565,
    "text": "C'est merveilleux."
   },
   {
-   "t": 2568,
+   "t": 2567,
    "text": "Surtout, profitez de ce sacre"
   },
   {
+   "t": 2569,
+   "text": "et de ses instants 12 minutes."
+  },
+  {
    "t": 2571,
-   "text": "et de ces instants."
+   "text": "Sira je sors dans 12 minutes"
   },
   {
    "t": 2573,
-   "text": "Sira, je sors dans 12 minutes"
-  },
-  {
-   "t": 2576,
    "text": "pour les 30 000 euros partagés avec vous."
   },
   {
-   "t": 2578,
-   "text": "Le téléphone, les SMS."
+   "t": 2575,
+   "text": "Le téléphone,"
   },
   {
-   "t": 2580,
-   "text": "15 000 euros pour vous."
+   "t": 2577,
+   "text": "l'ASMS"
   },
   {
-   "t": 2582,
-   "text": "Pour les vacances."
+   "t": 2579,
+   "text": "et 15 000 euros pour vous"
   },
   {
-   "t": 2584,
-   "text": "C'est bon ?"
+   "t": 2581,
+   "text": "pour des vacances."
   }
  ],
  "ecran": []
