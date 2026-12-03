@@ -1386,11 +1386,11 @@
   },
   {
    "t": 2100,
-   "text": "Elle chante un boys boys boys."
+   "text": "C'était un boy's boy's boy's."
   },
   {
    "t": 2102,
-   "text": "Boys boys boys."
+   "text": "Boy's boy's boy's."
   },
   {
    "t": 2106,
@@ -1398,159 +1398,359 @@
   },
   {
    "t": 2109,
-   "text": "C'est une bonne autre."
+   "text": "Et c'est une bonne excuse pour rappel."
   },
   {
    "t": 2119,
-   "text": "Quels substances de vérité ou physiologique ?"
+   "text": "Question suivante."
   },
   {
-   "t": 2130,
-   "text": "Le venin, le vaccin, l'autre ?"
+   "t": 2124,
+   "text": "Quelles substances peut-être de vérité ou physiologique ?"
+  },
+  {
+   "t": 2129,
+   "text": "Le venin."
+  },
+  {
+   "t": 2132,
+   "text": "Le vaccin."
+  },
+  {
+   "t": 2134,
+   "text": "L'autre ?"
   },
   {
    "t": 2136,
-   "text": "L'autre, le sérum."
+   "text": "Le serum."
   },
   {
-   "t": 2138,
+   "t": 2137,
    "text": "Derrière l'autre ?"
   },
   {
-   "t": 2141,
-   "text": "le sérum et c'est le sérum. Ça va bien aller plus que deux réponses à trouver pour les 10 000 euros"
+   "t": 2138,
+   "text": "Il y a le serum."
   },
   {
-   "t": 2154,
-   "text": "de cette journée de la fête des papas. Quel est le premier pays à avoir imposé la plaque"
+   "t": 2142,
+   "text": "et c'est le Céron."
   },
   {
-   "t": 2160,
-   "text": "d'immatriculation aux automobiles ? La France et le Royaume-Uni ou un autre pays ? Je veux dire"
+   "t": 2146,
+   "text": "Ça va bien aller plus que deux réponses à trouver"
   },
   {
-   "t": 2173,
-   "text": "l'autre peut-être les États-Unis. On regarde la proposition masquée idéale l'Allemagne. C'est la"
+   "t": 2152,
+   "text": "pour les 10 000 euros de cette journée de la fête des papas."
+  },
+  {
+   "t": 2156,
+   "text": "Quel est le premier pays à avoir imposé la plaque d'immatriculation aux automobiles ?"
+  },
+  {
+   "t": 2162,
+   "text": "La France et le Royaume-Uni ou un autre pays ?"
+  },
+  {
+   "t": 2172,
+   "text": "Je veux dire l'autre, peut-être les États-Unis ?"
+  },
+  {
+   "t": 2178,
+   "text": "On regarde la proposition masquée idéale l'Allemagne."
+  },
+  {
+   "t": 2185,
+   "text": "C'est la France, on ne savait pas."
   },
   {
    "t": 2191,
-   "text": "France et ça dépend. Et oui c'est nous, c'est nous les plaques d'immatriculation, c'est nous. En fait l'arrivée"
+   "text": "C'est nous, les plaques d'immatriculation, c'est nous."
   },
   {
-   "t": 2196,
-   "text": "des premiers véhicules à moteur à la fin du 19e siècle a conduit la préfecture de police de"
+   "t": 2195,
+   "text": "L'arrivée des premiers véhicules à moteur à la fin du XIXe siècle"
   },
   {
-   "t": 2201,
-   "text": "paris a publié une ordonnance le 14 août 1893 qui disait tout véhicule à moteur mécanique"
+   "t": 2199,
+   "text": "a conduit la préfecture de police de Paris à publier une ordonnance"
+  },
+  {
+   "t": 2202,
+   "text": "Le 14 août 1893 disait, tout véhicule à moteur mécanique"
   },
   {
    "t": 2206,
-   "text": "portera sur une plaque métallique en caractère apparent élysible le nom et le domicile de son"
+   "text": "portera sur une plaque métallique en caractère apparent élysible"
   },
   {
-   "t": 2212,
-   "text": "propriétaire. Il y avait le nom et le domicile. Donc ça marche moins bien on va continuer bien"
+   "t": 2210,
+   "text": "le nom et le domicile de son propriétaire."
+  },
+  {
+   "t": 2213,
+   "text": "Il y avait le nom et le domicile."
+  },
+  {
+   "t": 2215,
+   "text": "Donc ça marche moins bien, on va continuer bien évidemment"
   },
   {
    "t": 2220,
-   "text": "évidemment pour les mille euros restants et puis vous rappelez que ces téléphones et SMS marchent"
+   "text": "pour les 1000 euros restants"
   },
   {
-   "t": 2227,
-   "text": "également pour le tirage au sort de la fête des pères soit pour la voiture soit pour le chèque"
+   "t": 2222,
+   "text": "et puis vous rappelez que ces téléphones et SMS"
   },
   {
-   "t": 2232,
-   "text": "soit pour le loyer ou le crédit immobilier. En Bretagne qu'est-ce qu'une Marie Morgan ?"
+   "t": 2226,
+   "text": "marchent également pour le tirage au sort de la fête des pères"
+  },
+  {
+   "t": 2230,
+   "text": "soit pour la voiture, soit pour le chèque, soit pour le loyer"
+  },
+  {
+   "t": 2233,
+   "text": "ou le crédit immobilier."
+  },
+  {
+   "t": 2235,
+   "text": "En Bretagne, qu'est-ce qu'une Marie Morgan ?"
   },
   {
    "t": 2239,
-   "text": "Est-ce un petit bateau à fond plein ? Une créature légendaire ou l'autre une Marie Morgan ?"
+   "text": "Est-ce un petit bateau à fond plein ?"
+  },
+  {
+   "t": 2245,
+   "text": "Une créature légendaire ?"
+  },
+  {
+   "t": 2249,
+   "text": "Ou l'autre, une Marie Morgan ?"
   },
   {
    "t": 2253,
-   "text": "Je vais dire un petit petit bateau à fond plat. Derrière l'eau il y a une cuisine"
+   "text": "Je vais dire un petit bateau à fond plein."
   },
   {
-   "t": 2260,
-   "text": "à boire c'est pas ça et non ce n'est pas ça c'était une créature légendaire. Oui la Marie"
+   "t": 2256,
+   "text": "Derrière l'eau, il y a une cuisinière à boire."
+  },
+  {
+   "t": 2262,
+   "text": "C'est..."
+  },
+  {
+   "t": 2264,
+   "text": "Et non ce n'est pas ça, c'était une créature légendaire."
+  },
+  {
+   "t": 2269,
+   "text": "Oui, la Marie Morgan, donc une sirène."
   },
   {
    "t": 2271,
-   "text": "Morgan donc une sirène au part avant elle était la fille du roi grand le grand elle s'appelait"
+   "text": "Auparavant, elle était la fille du roi Gradlon le grand, elle s'appelait Daïe"
   },
   {
    "t": 2275,
-   "text": "d'Au. Elle a été séduite par Satan et elle est responsable de l'angloutissement de la merveilleuse"
+   "text": "et elle a été séduite par Satan"
   },
   {
-   "t": 2280,
-   "text": "citée disc gradant un fait construire pour elle. Alors il y a 100 euros qui correspondent à trois bonnes"
+   "t": 2277,
+   "text": "et elle est responsable de l'angloutissement de la merveilleuse"
+  },
+  {
+   "t": 2279,
+   "text": "citée disc-gradon à effet de construire pour elle."
+  },
+  {
+   "t": 2282,
+   "text": "Alors il y a 100 euros qui correspondent à 3 bonnes réponses"
   },
   {
    "t": 2286,
-   "text": "réponses et cela correspond également à trois cases envoyées sur l'étoile que nous recherchons."
+   "text": "et cela correspond également à 3 cases envoyées sur l'étoile que nous recherchons."
   },
   {
-   "t": 2299,
-   "text": "Pour la fête des paires on a pensé au papa bricoleur avec cette caisse à outils composée de"
+   "t": 2291,
+   "text": "Donnez cadeau !"
   },
   {
-   "t": 2303,
-   "text": "marteaux de cutteurs de pinceaux multiprises de maître de jeux de clés tournevis ce multi en"
+   "t": 2298,
+   "text": "Pour la fête des paillers, on a pensé au papa bricoleur"
+  },
+  {
+   "t": 2301,
+   "text": "avec cette caisse à outils composée de marteaux, de cutteurs, de pinceaux multiples,"
+  },
+  {
+   "t": 2305,
+   "text": "de maître de jeu de clés, tournevis, ce multi-embou."
   },
   {
    "t": 2308,
-   "text": "bout mais on a aussi pensé au papa beaux gosses avec ce coffret beauté et bien être composé"
+   "text": "Mais on a aussi pensé au papa beau-gosse"
+  },
+  {
+   "t": 2310,
+   "text": "avec ce coffret beauté et bien-être composé de parfums,"
   },
   {
    "t": 2313,
-   "text": "de parfums de l'eau-sion de rasage de crème pour la peau et d'autres des odorants valeurs du tout pour"
+   "text": "de l'eau-sion de rasage, de crème pour la peau et de bêle-orange."
   },
   {
-   "t": 2318,
-   "text": "mon papa 447 euros. Merci d'avoir pensé à nous. Alors dans l'étoile il y a le disque de Johnny"
+   "t": 2316,
+   "text": "Valeur du tout pour mon papa, 447 euros."
+  },
+  {
+   "t": 2320,
+   "text": "Bon, merci d'avoir pensé à nous."
+  },
+  {
+   "t": 2322,
+   "text": "Ça nous fait plaisir."
+  },
+  {
+   "t": 2324,
+   "text": "Alors dans l'étoile, il y a les disques de Johnny"
   },
   {
    "t": 2327,
-   "text": "avec la chaine iffy vintage de ce qu'est électrique le séjour dans un parc d'attraction l'aspirateur"
+   "text": "avec la chaine Yfi Vintage, le skate électrique,"
+  },
+  {
+   "t": 2330,
+   "text": "le séjour dans un parc d'attraction, l'aspirateur, les rackettes de tennis,"
   },
   {
    "t": 2333,
-   "text": "les rackettes de tennis les cages les ballons le drône véo électrique la télécâtre k l'assistant"
+   "text": "les cages et les ballons, le drône, le véo électrique, la télécatre-cale,"
   },
   {
    "t": 2337,
-   "text": "d'aide à la conduite et la voiture valeur de l'étoile 19 214 euros jean-patrice dans un"
+   "text": "la citant d'aide à la conduite et la voiture."
   },
   {
-   "t": 2345,
-   "text": "instant grand tirage au sort de la fête des pères mais pour l'heure ce sont les douze roues on"
+   "t": 2339,
+   "text": "Valeur de l'étoile !"
   },
   {
-   "t": 2353,
-   "text": "commence à y voir un petit peu plus clair on la voit bien locomotive on voit bien les nuages"
+   "t": 2340,
+   "text": "19.214 euros aujourd'hui."
   },
   {
-   "t": 2359,
-   "text": "de ciel bleu vous me dites Elizabeth Taylor et les appartements est la bonne réponse des contes"
+   "t": 2344,
+   "text": "Dans un instant grand tirage au sort de la fête des pères,"
+  },
+  {
+   "t": 2347,
+   "text": "mais pour l'heure, ce sont les douze coups."
+  },
+  {
+   "t": 2350,
+   "text": "On commence à y voir un petit peu plus clair."
+  },
+  {
+   "t": 2355,
+   "text": "On la voit bien à locomotive."
+  },
+  {
+   "t": 2357,
+   "text": "On voit bien les nuages du ciel bleu."
+  },
+  {
+   "t": 2360,
+   "text": "Vous me dites..."
+  },
+  {
+   "t": 2366,
+   "text": "Elizabeth Taylor."
+  },
+  {
+   "t": 2367,
+   "text": "Elizabeth Taylor !"
+  },
+  {
+   "t": 2369,
+   "text": "Est-ce la bonne réponse ?"
+  },
+  {
+   "t": 2371,
+   "text": "Déconte !"
   },
   {
    "t": 2373,
-   "text": "ce serait ce pas quand même il mangeait à fêter paire élise à battaille et ça ne marche pas"
+   "text": "Ce ne seraient pas quand même."
   },
   {
-   "t": 2387,
-   "text": "mais on revient demain on égalise l'outil à jamais de main soit en frais par des images"
+   "t": 2381,
+   "text": "Il va y faire des pères."
+  },
+  {
+   "t": 2382,
+   "text": "Elizabeth Taylor."
+  },
+  {
+   "t": 2384,
+   "text": "Et ça ne marche pas."
+  },
+  {
+   "t": 2388,
+   "text": "Mais on va bien demain."
+  },
+  {
+   "t": 2389,
+   "text": "On égalise Lucien,"
+  },
+  {
+   "t": 2390,
+   "text": "demain, 60.154."
   },
   {
    "t": 2393,
-   "text": "un plaisir de vous retrouver de la 399 56 euros et le tirage au sort de la fête des pères c'est"
+   "text": "Merci, Bachelot."
+  },
+  {
+   "t": 2394,
+   "text": "Un plaisir de vous retrouver demain."
+  },
+  {
+   "t": 2397,
+   "text": "Je suis Cagnat Lyreux,"
+  },
+  {
+   "t": 2398,
+   "text": "c'est la la 390.506 euros."
+  },
+  {
+   "t": 2401,
+   "text": "Et n'oubliez pas,"
+  },
+  {
+   "t": 2402,
+   "text": "le tirage au sort de la fête des pères,"
   },
   {
    "t": 2404,
-   "text": "dans 12 minutes à partir de maintenant 36 80 ou le mot milli au 7 presse presse"
+   "text": "c'est dans 12 minutes."
+  },
+  {
+   "t": 2406,
+   "text": "À partir de maintenant,"
+  },
+  {
+   "t": 2408,
+   "text": "36.80,"
+  },
+  {
+   "t": 2409,
+   "text": "où le mot midi au sel presse."
   }
  ],
  "ecran": []
