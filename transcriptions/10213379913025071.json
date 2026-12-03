@@ -1,0 +1,1833 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1815,
+   "q": "Au Monopoly, comment se nomme la case qui débute le jeu ?"
+  },
+  {
+   "t": 1819,
+   "q": "Dans \"La Grande Vadrouille\", qui porte Louis de Funès sur ses épaules ?"
+  },
+  {
+   "t": 1845,
+   "q": "Quelle dynastie a immédiatement succédé aux Mérovingiens ?"
+  },
+  {
+   "t": 1849,
+   "q": "Quel personnage des aventures de Tintin se prénomme Tryphon ?"
+  },
+  {
+   "t": 1855,
+   "q": "Par rapport quel méridien l'heure GMT est-elle calculée ?"
+  },
+  {
+   "t": 1861,
+   "q": "Le CONS 1e FR, Quelle ville du Nevada est surnommée \"la capitale du divorce \"?"
+  },
+  {
+   "t": 1869,
+   "q": "Selon le proverbe, qu'est-ce qui sort toujours de la bouche des enfants ?"
+  },
+  {
+   "t": 1917,
+   "q": "Quel crustacé bleu grosses pinces a un complexe, selon un livre de de Francoise Dolto ?"
+  },
+  {
+   "t": 1941,
+   "q": "A po Fe Le\" Quand c'est une pâtisserie orientale, de quel animal est la corne ?"
+  },
+  {
+   "t": 1947,
+   "q": "Selon l'expression, pour éblouir quelqu'un, où lui jette-t-on de la poudre ?"
+  },
+  {
+   "t": 1979,
+   "q": "Quel acteur espagnol est l'amant de Tom Hanks dans \"Philadelphia\" ?"
+  },
+  {
+   "t": 1983,
+   "q": "A la télé comme la ville, quel est le prénom de Mme Damidot ?"
+  },
+  {
+   "t": 1995,
+   "q": "Selon Beaumarchais, quel est le prénom du \"Barbier de Séville\" ?"
+  },
+  {
+   "t": 1999,
+   "q": "Comment appelle-t-on les débits de boisson typiques de la Grande-Bretagne ?"
+  },
+  {
+   "t": 2023,
+   "q": "Dans quel pays peut-on admirer les pyramides et le Sphinx de Gizeh ?"
+  },
+  {
+   "t": 2033,
+   "q": "Sur le drapeau italien, quelle couleur se trouve entre le rouge et le vert ?"
+  },
+  {
+   "t": 2041,
+   "q": "Dans quel film Robert de Niro s'exclame-t-il \"You talking to me?"
+  },
+  {
+   "t": 2047,
+   "q": "Quelle partie du requin a le même nom que la dérive d'une planche de surf ?"
+  },
+  {
+   "t": 2069,
+   "q": "Le Lu Quel type d'énergie est utilisé la centrale du Tricastin ?"
+  },
+  {
+   "t": 2215,
+   "q": "Que doi: ‘on colle sur la carte de paiement d'une contravention ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/Tipere68/videos/10213379913025071/?idorvanity=1544969725524010",
+ "label": "11/06/2018",
+ "titre": "Facebook",
+ "date_emission": "2018-06-11",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1396,
+   "text": "Et bah écoutez, merci d'accompagner votre fille."
+  },
+  {
+   "t": 1399,
+   "text": "Quelle fierté de voir Lise."
+  },
+  {
+   "t": 1401,
+   "text": "Béti, vous choisissez quoi si ça tombe sur vous ?"
+  },
+  {
+   "t": 1404,
+   "text": "La voiture."
+  },
+  {
+   "t": 1405,
+   "text": "Oui, c'est quand même extraordinaire."
+  },
+  {
+   "t": 1408,
+   "text": "Bon, vous qui avez tout, vous choisissez quoi ?"
+  },
+  {
+   "t": 1410,
+   "text": "Le chèque."
+  },
+  {
+   "t": 1411,
+   "text": "Bah oui."
+  },
+  {
+   "t": 1412,
+   "text": "Evidemment, comme ça, on fait plaisir, on se fait plaisir."
+  },
+  {
+   "t": 1415,
+   "text": "Voilà."
+  },
+  {
+   "t": 1416,
+   "text": "On se fait plaisir."
+  },
+  {
+   "t": 1417,
+   "text": "Question, tu peux t'en prêter ?"
+  },
+  {
+   "t": 1421,
+   "text": "Dégage le flanc, l'oreille, sa voix, ma forte, son concours, asile."
+  },
+  {
+   "t": 1427,
+   "text": "Véronique."
+  },
+  {
+   "t": 1428,
+   "text": "Bah, prêter ma forte."
+  },
+  {
+   "t": 1430,
+   "text": "On prête ma forte, c'est une expression,"
+  },
+  {
+   "t": 1432,
+   "text": "vous voyez ce qu'on assiste, quel tien ?"
+  },
+  {
+   "t": 1434,
+   "text": "Je te prête ma forte, Béti."
+  },
+  {
+   "t": 1437,
+   "text": "On peut prêter l'oreille."
+  },
+  {
+   "t": 1439,
+   "text": "On prête l'oreille, évidemment, on tend l'oreille."
+  },
+  {
+   "t": 1442,
+   "text": "On essaie d'entendre."
+  },
+  {
+   "t": 1444,
+   "text": "Bravo."
+  },
+  {
+   "t": 1447,
+   "text": "Lise."
+  },
+  {
+   "t": 1448,
+   "text": "Prêter sa voix."
+  },
+  {
+   "t": 1450,
+   "text": "Prêter sa voix."
+  },
+  {
+   "t": 1451,
+   "text": "Oui, on prête sa voix, on peut même faire un doublage, Zeta."
+  },
+  {
+   "t": 1455,
+   "text": "Oui, on a voulu, on vient même parler pour quelqu'un."
+  },
+  {
+   "t": 1459,
+   "text": "Oh, vous le faites bien."
+  },
+  {
+   "t": 1461,
+   "text": "Véronique."
+  },
+  {
+   "t": 1464,
+   "text": "Prêter son concours."
+  },
+  {
+   "t": 1466,
+   "text": "On prête son concours."
+  },
+  {
+   "t": 1469,
+   "text": "Son aide."
+  },
+  {
+   "t": 1471,
+   "text": "Oui, c'est ça, on prête son aide, on assiste."
+  },
+  {
+   "t": 1474,
+   "text": "Oui, oui, oui."
+  },
+  {
+   "t": 1476,
+   "text": "Béti, Béti, Béti, Béti, de la Haut-Tulois."
+  },
+  {
+   "t": 1480,
+   "text": "Prêter asile."
+  },
+  {
+   "t": 1481,
+   "text": "On prête asile."
+  },
+  {
+   "t": 1483,
+   "text": "Non, là, on offre le refuse."
+  },
+  {
+   "t": 1487,
+   "text": "Oui."
+  },
+  {
+   "t": 1488,
+   "text": "Élise, Élise, Elise, termine, Éddy."
+  },
+  {
+   "t": 1493,
+   "text": "Je dirais prêter gage."
+  },
+  {
+   "t": 1495,
+   "text": "Prêter gage."
+  },
+  {
+   "t": 1497,
+   "text": "Dégage."
+  },
+  {
+   "t": 1499,
+   "text": "Non, on dégage."
+  },
+  {
+   "t": 1501,
+   "text": "On peut être prêteur sur gage."
+  },
+  {
+   "t": 1503,
+   "text": "On prête pas dégage."
+  },
+  {
+   "t": 1505,
+   "text": "Par contre, on prête le flanc à la critique."
+  },
+  {
+   "t": 1507,
+   "text": "Il a prêter le flanc à la critique, c'est quand on s'expose."
+  },
+  {
+   "t": 1510,
+   "text": "Ah, on prête le flanc, donc on s'expose, on s'ouvre un petit peu."
+  },
+  {
+   "t": 1514,
+   "text": "Et..."
+  },
+  {
+   "t": 1515,
+   "text": "Flaf."
+  },
+  {
+   "t": 1516,
+   "text": "C'est triple Flaf."
+  },
+  {
+   "t": 1517,
+   "text": "Et Flaf, double Flaf, on passe à Laurent, je lise."
+  },
+  {
+   "t": 1520,
+   "text": "Tous les yeux de papa Denis."
+  },
+  {
+   "t": 1523,
+   "text": "Question au cours de ces voyages sur différentes planètes."
+  },
+  {
+   "t": 1527,
+   "text": "Le petit prince douce au texte du Périt, rencontre..."
+  },
+  {
+   "t": 1533,
+   "text": "Un roi."
+  },
+  {
+   "t": 1534,
+   "text": "Un buveur."
+  },
+  {
+   "t": 1535,
+   "text": "Un vaniteux."
+  },
+  {
+   "t": 1536,
+   "text": "Un musicien."
+  },
+  {
+   "t": 1538,
+   "text": "Un allumeur de reverb."
+  },
+  {
+   "t": 1540,
+   "text": "Un géographe."
+  },
+  {
+   "t": 1541,
+   "text": "Un businessman."
+  },
+  {
+   "t": 1543,
+   "text": "Lise."
+  },
+  {
+   "t": 1546,
+   "text": "Alors je dirais qu'il rencontre un allumeur de reverb."
+  },
+  {
+   "t": 1552,
+   "text": "Il y en a un dans l'étoile en reverb."
+  },
+  {
+   "t": 1554,
+   "text": "Oui, ça marche."
+  },
+  {
+   "t": 1557,
+   "text": "Un lampadaire."
+  },
+  {
+   "t": 1561,
+   "text": "Oh, le petit prince."
+  },
+  {
+   "t": 1563,
+   "text": "Véronique."
+  },
+  {
+   "t": 1564,
+   "text": "Un géographe."
+  },
+  {
+   "t": 1565,
+   "text": "Un géographe."
+  },
+  {
+   "t": 1567,
+   "text": "Hein?"
+  },
+  {
+   "t": 1574,
+   "text": "Bédi, Bédi, Bédi."
+  },
+  {
+   "t": 1575,
+   "text": "Un roi."
+  },
+  {
+   "t": 1576,
+   "text": "Un roi."
+  },
+  {
+   "t": 1578,
+   "text": "C'est tous les astéroïdes, ça, non?"
+  },
+  {
+   "t": 1580,
+   "text": "Oui, c'est tous les astéroïdes."
+  },
+  {
+   "t": 1581,
+   "text": "Je dis pas les numéros à chaque fois, parce que ça va être un peu fastidieux."
+  },
+  {
+   "t": 1584,
+   "text": "Autrement, c'est le noto."
+  },
+  {
+   "t": 1586,
+   "text": "Peut-être un numéro."
+  },
+  {
+   "t": 1587,
+   "text": "Lise."
+  },
+  {
+   "t": 1588,
+   "text": "Un musicien."
+  },
+  {
+   "t": 1589,
+   "text": "Un musicien."
+  },
+  {
+   "t": 1591,
+   "text": "Il rencontre un musicien."
+  },
+  {
+   "t": 1594,
+   "text": "Oh, ben non."
+  },
+  {
+   "t": 1595,
+   "text": "Et non."
+  },
+  {
+   "t": 1596,
+   "text": "Moins de musicien."
+  },
+  {
+   "t": 1597,
+   "text": "Vous avez pas le beau."
+  },
+  {
+   "t": 1598,
+   "text": "Non."
+  },
+  {
+   "t": 1599,
+   "text": "Non."
+  },
+  {
+   "t": 1600,
+   "text": "Le buveur."
+  },
+  {
+   "t": 1601,
+   "text": "Oui, il y a le buveur sur l'astéroïde 327, le vaniteux sur l'astéroïde 326"
+  },
+  {
+   "t": 1606,
+   "text": "et le businessman sur l'astéroïde 328."
+  },
+  {
+   "t": 1609,
+   "text": "Oui, mais ça fait pas du tout les affaires de Lise qui pensent aux rouges."
+  },
+  {
+   "t": 1612,
+   "text": "Elle va peut-être faire sa valise."
+  },
+  {
+   "t": 1615,
+   "text": "Lise, qui dit rouge, dit."
+  },
+  {
+   "t": 1619,
+   "text": "Alors, Bédi, si vous la choisissez, elle peut vous tirer, elle peut vous pointer."
+  },
+  {
+   "t": 1627,
+   "text": "Car c'est une grande joueuse de pétanque."
+  },
+  {
+   "t": 1631,
+   "text": "Chaque week-end, elle fait la compétition."
+  },
+  {
+   "t": 1634,
+   "text": "Et après, elle va boire une coupette."
+  },
+  {
+   "t": 1637,
+   "text": "Ou alors, elle en a pointé et elle en a tiré des adversaires."
+  },
+  {
+   "t": 1642,
+   "text": "À chaque fois, il reste sur le carreau et elle reste sur le plateau."
+  },
+  {
+   "t": 1647,
+   "text": "Elle s'appelle Tata Vero, qui choisit ses roules, Lise."
+  },
+  {
+   "t": 1652,
+   "text": "Je vais choisir Bédi."
+  },
+  {
+   "t": 1656,
+   "text": "Bédi."
+  },
+  {
+   "t": 1658,
+   "text": "Les thèmes proposés de sa leur était par ici la bonne coupe."
+  },
+  {
+   "t": 1662,
+   "text": "On a parlé de la petite coupette, par ci par là."
+  },
+  {
+   "t": 1666,
+   "text": "Alors, là, ce sont plutôt des jolies coupes"
+  },
+  {
+   "t": 1674,
+   "text": "que l'on pourrait gagner tout comme vous en faisant du sport."
+  },
+  {
+   "t": 1678,
+   "text": "Le rubis à 13, le Delta Plan, la boxe Thaï, la pelote Basque."
+  },
+  {
+   "t": 1687,
+   "text": "Au 20e siècle, quel sport a été interdit en France durant plusieurs années ?"
+  },
+  {
+   "t": 1692,
+   "text": "Je dirais la boxe Thaï."
+  },
+  {
+   "t": 1702,
+   "text": "C'était le rubis à 13."
+  },
+  {
+   "t": 1709,
+   "text": "Et bien, Lise, vous continuez les biciés de vos ans."
+  },
+  {
+   "t": 1716,
+   "text": "On va faire un carreau et on va rester sur place."
+  },
+  {
+   "t": 1722,
+   "text": "Malheureusement, Bédi, quelle en est l'explication ?"
+  },
+  {
+   "t": 1725,
+   "text": "Et bien, c'était sous le régime de Vichy."
+  },
+  {
+   "t": 1727,
+   "text": "Le rubis à 13 a été interdit officiellement à cause des liens de ce sport avec lui britannique"
+  },
+  {
+   "t": 1732,
+   "text": "et du sport ouvertement professionnel de ses champions,"
+  },
+  {
+   "t": 1735,
+   "text": "mais aussi du fait du lobbying de son grand rival."
+  },
+  {
+   "t": 1738,
+   "text": "Et c'était le rubis à 15."
+  },
+  {
+   "t": 1740,
+   "text": "Bédi, merci d'avoir été là."
+  },
+  {
+   "t": 1743,
+   "text": "Bédi, pour immortaliser vos plus beaux instants,"
+  },
+  {
+   "t": 1746,
+   "text": "voici un appareil photo instantané avec ta large palette d'options."
+  },
+  {
+   "t": 1751,
+   "text": "J'en brasserai tous les joueurs de pétan que vous rencontrez de la parlemention."
+  },
+  {
+   "t": 1754,
+   "text": "Il y en a trois chez vous ?"
+  },
+  {
+   "t": 1756,
+   "text": "Oui, il y en a trois chez moi."
+  },
+  {
+   "t": 1758,
+   "text": "Oui, il y en a pas."
+  },
+  {
+   "t": 1760,
+   "text": "En plus, vous avez de plus de pétan."
+  },
+  {
+   "t": 1763,
+   "text": "Vous voyez ça ?"
+  },
+  {
+   "t": 1765,
+   "text": "C'est les joueurs de pétan qui s'aiment."
+  },
+  {
+   "t": 1767,
+   "text": "C'est tout, quand même."
+  },
+  {
+   "t": 1769,
+   "text": "Et c'est le coup fatal totalement féminin."
+  },
+  {
+   "t": 1774,
+   "text": "Exclusivement féminin."
+  },
+  {
+   "t": 1782,
+   "text": "samedi 16 juin prochain."
+  },
+  {
+   "t": 1784,
+   "text": "Et sélection, si on s'est installé."
+  },
+  {
+   "t": 1787,
+   "text": "À Chambour, à Rénais, à Lyon."
+  },
+  {
+   "t": 1790,
+   "text": "On se mette le coin à coin."
+  },
+  {
+   "t": 1792,
+   "text": "Ascrivez-vous vite pour participer au 0 à 49, 34, 50, 20."
+  },
+  {
+   "t": 1797,
+   "text": "Bien sur le site, nicef1.fr."
+  },
+  {
+   "t": 1802,
+   "text": "Les égalités de chronomètre et égalité de pécule."
+  },
+  {
+   "t": 1806,
+   "text": "Vous avez 20 000 euros en votre canyote chacune que la meilleure gagne."
+  },
+  {
+   "t": 1812,
+   "text": "Véronique."
+  },
+  {
+   "t": 1814,
+   "text": "Au Monopoly, comment se nomme la case qui débute le jeu ?"
+  },
+  {
+   "t": 1819,
+   "text": "La case départ dans la grande vadrouille qui porte Louis de Funès sur ses épaules."
+  },
+  {
+   "t": 1824,
+   "text": "Beau vilain."
+  },
+  {
+   "t": 1825,
+   "text": "La case départ."
+  },
+  {
+   "t": 1826,
+   "text": "Bah oui."
+  },
+  {
+   "t": 1827,
+   "text": "C'est ballo ou ça ?"
+  },
+  {
+   "t": 1828,
+   "text": "C'est ballo."
+  },
+  {
+   "t": 1829,
+   "text": "Il ne faut pas trop se moquer non plus."
+  },
+  {
+   "t": 1834,
+   "text": "Je sais, à ça à l'époque."
+  },
+  {
+   "t": 1838,
+   "text": "Vous étiez ailleurs, au début, vous étiez pas dans les taux."
+  },
+  {
+   "t": 1841,
+   "text": "Voilà, voilà."
+  },
+  {
+   "t": 1842,
+   "text": "Lise."
+  },
+  {
+   "t": 1843,
+   "text": "Quelle dynastie a immédiatement succédé au mérovingien."
+  },
+  {
+   "t": 1848,
+   "text": "Les carolingiens."
+  },
+  {
+   "t": 1850,
+   "text": "Quelle personnage des aventures de Tintin se prénomme Trifon ?"
+  },
+  {
+   "t": 1854,
+   "text": "Professeur Tournesol."
+  },
+  {
+   "t": 1856,
+   "text": "Par rapport à quel méritien leur GMT est-elle calculée ?"
+  },
+  {
+   "t": 1861,
+   "text": "Meridien de Greenwich."
+  },
+  {
+   "t": 1863,
+   "text": "Quelle ville du Nevada est surnommée la capitale du divorce ?"
+  },
+  {
+   "t": 1867,
+   "text": "Selon le proverbe, qu'est-ce qui sort toujours de la bouche des enfants ?"
+  },
+  {
+   "t": 1871,
+   "text": "La vérité."
+  },
+  {
+   "t": 1872,
+   "text": "Oui."
+  },
+  {
+   "t": 1873,
+   "text": "Attention, silence."
+  },
+  {
+   "t": 1874,
+   "text": "Là, nous, c'est ce qui sort toujours de TF1."
+  },
+  {
+   "t": 1878,
+   "text": "C'est la paix."
+  },
+  {
+   "t": 1890,
+   "text": "En plein mois de juin, c'est une battle de fab, ici même une femme fatale, Lise."
+  },
+  {
+   "t": 1895,
+   "text": "Face à une autre femme fatale, pour un coup fatale, Véronique."
+  },
+  {
+   "t": 1901,
+   "text": "Ça va, Mérôme ?"
+  },
+  {
+   "t": 1902,
+   "text": "Ça va."
+  },
+  {
+   "t": 1903,
+   "text": "Ça va bien."
+  },
+  {
+   "t": 1904,
+   "text": "On a un petit peu d'avance, mais on ne lâche rien."
+  },
+  {
+   "t": 1907,
+   "text": "Surtout ne jamais rien lâcher dans la vie."
+  },
+  {
+   "t": 1911,
+   "text": "On va jusqu'au bout."
+  },
+  {
+   "t": 1913,
+   "text": "Question pour vous."
+  },
+  {
+   "t": 1915,
+   "text": "Quelle cruste assez bleue."
+  },
+  {
+   "t": 1917,
+   "text": "Ce pain, c'est un complexe selon un livre de Françoise D'Olto."
+  },
+  {
+   "t": 1921,
+   "text": "Omar."
+  },
+  {
+   "t": 1922,
+   "text": "Vous le connaissez ?"
+  },
+  {
+   "t": 1924,
+   "text": "Je crois que c'est l'adolescent qui se sent mal dans sa peau."
+  },
+  {
+   "t": 1928,
+   "text": "Dans sa carapace."
+  },
+  {
+   "t": 1930,
+   "text": "Mais je n'ai pas trop de détails sur le complexe."
+  },
+  {
+   "t": 1933,
+   "text": "C'est la bonne réponse."
+  },
+  {
+   "t": 1935,
+   "text": "On va en reparler dans un instant."
+  },
+  {
+   "t": 1936,
+   "text": "Je ne déconcentre pas, Lise."
+  },
+  {
+   "t": 1938,
+   "text": "Top."
+  },
+  {
+   "t": 1939,
+   "text": "Quand c'est d'une pâtisserie orientale, de quel animal est la corne ?"
+  },
+  {
+   "t": 1944,
+   "text": "La corne de gazelle."
+  },
+  {
+   "t": 1946,
+   "text": "Selon l'expression pour éblouir quelqu'un."
+  },
+  {
+   "t": 1949,
+   "text": "Où lui jette le ton de la poudre ?"
+  },
+  {
+   "t": 1951,
+   "text": "Aux yeux."
+  },
+  {
+   "t": 1952,
+   "text": "C'est la poudre de Perlin-Vavain."
+  },
+  {
+   "t": 1954,
+   "text": "Vous l'avez, le Omar, Zet ?"
+  },
+  {
+   "t": 1956,
+   "text": "C'est un complexe."
+  },
+  {
+   "t": 1958,
+   "text": "Décrit par D'Olto."
+  },
+  {
+   "t": 1960,
+   "text": "Pour représenter la crise de l'adolescence."
+  },
+  {
+   "t": 1963,
+   "text": "C'est exactement ça."
+  },
+  {
+   "t": 1964,
+   "text": "L'enfance des fêtes de sa carapace."
+  },
+  {
+   "t": 1966,
+   "text": "Voilà, c'est ça."
+  },
+  {
+   "t": 1967,
+   "text": "Pour en acquérir une autre."
+  },
+  {
+   "t": 1968,
+   "text": "Celle de l'adulte."
+  },
+  {
+   "t": 1970,
+   "text": "Vous et moi, en complément, on avait peut-être la bonne piste."
+  },
+  {
+   "t": 1975,
+   "text": "Véronique, c'est à vous."
+  },
+  {
+   "t": 1978,
+   "text": "Quel acteur espagnol est l'amant de Tom Hanks dans Philadelphia ?"
+  },
+  {
+   "t": 1982,
+   "text": "Antonio Banderas."
+  },
+  {
+   "t": 1984,
+   "text": "A la télé, comme à la ville, quel est le prénom de Madame D'Amido ?"
+  },
+  {
+   "t": 1988,
+   "text": "Valérie."
+  },
+  {
+   "t": 1990,
+   "text": "Valérie D'Amido."
+  },
+  {
+   "t": 1992,
+   "text": "Lise."
+  },
+  {
+   "t": 1994,
+   "text": "Top."
+  },
+  {
+   "t": 1994,
+   "text": "Selon Beaumarchais, quel est le prénom du barbier de CVI ?"
+  },
+  {
+   "t": 1998,
+   "text": "Figaro."
+  },
+  {
+   "t": 2000,
+   "text": "Comment appellons-nous les débis de voie typiques de la Vente Bretagne ?"
+  },
+  {
+   "t": 2004,
+   "text": "À ça, vous savez, les pubs."
+  },
+  {
+   "t": 2008,
+   "text": "C'est une vraie France."
+  },
+  {
+   "t": 2010,
+   "text": "Oui, parce que vous allez en Angleterre."
+  },
+  {
+   "t": 2012,
+   "text": "Elle fait les pubs aussi."
+  },
+  {
+   "t": 2016,
+   "text": "Vous voyez ce que je veux dire ?"
+  },
+  {
+   "t": 2018,
+   "text": "Je le vois très bien."
+  },
+  {
+   "t": 2020,
+   "text": "Véronique."
+  },
+  {
+   "t": 2022,
+   "text": "Top."
+  },
+  {
+   "t": 2022,
+   "text": "Dans quel pays peut-on admirer les pyramides et le Sphinx de Guizé ?"
+  },
+  {
+   "t": 2026,
+   "text": "L'Iz."
+  },
+  {
+   "t": 2028,
+   "text": "Top."
+  },
+  {
+   "t": 2030,
+   "text": "Sur le drapeau italien, quelle couleur se trouve entre le rouge et le vert ?"
+  },
+  {
+   "t": 2034,
+   "text": "Blanc."
+  },
+  {
+   "t": 2034,
+   "text": "On monte dans les tours."
+  },
+  {
+   "t": 2036,
+   "text": "Ça y est, on a la mécanique."
+  },
+  {
+   "t": 2038,
+   "text": "C'est bon, c'est bon, c'est bon."
+  },
+  {
+   "t": 2040,
+   "text": "Véronique."
+  },
+  {
+   "t": 2042,
+   "text": "Top."
+  },
+  {
+   "t": 2042,
+   "text": "Dans quel film Robert De Niro s'exclame-t-il ?"
+  },
+  {
+   "t": 2046,
+   "text": "You're talking to me ?"
+  },
+  {
+   "t": 2048,
+   "text": "Raging Bull."
+  },
+  {
+   "t": 2048,
+   "text": "Taxi Driver."
+  },
+  {
+   "t": 2050,
+   "text": "Quelle partie du requin a le même nom que la dérive d'une planche de surf ?"
+  },
+  {
+   "t": 2054,
+   "text": "Delrom."
+  },
+  {
+   "t": 2056,
+   "text": "Je suis trompé de film."
+  },
+  {
+   "t": 2058,
+   "text": "Vous avez ragé un peu."
+  },
+  {
+   "t": 2060,
+   "text": "L'Iz."
+  },
+  {
+   "t": 2062,
+   "text": "Top."
+  },
+  {
+   "t": 2063,
+   "text": "En 2017, quel duo d'adolescents révélé par The Boys Kids a repris la tribu de Dan Marz,"
+  },
+  {
+   "t": 2068,
+   "text": "Evan et Marco."
+  },
+  {
+   "t": 2070,
+   "text": "Quel type d'énergie est utilisé à la centrale de Tri Castin ?"
+  },
+  {
+   "t": 2072,
+   "text": "C'était l'énergie nucléaire."
+  },
+  {
+   "t": 2074,
+   "text": "L'énergie volcanique du V de Véronique."
+  },
+  {
+   "t": 2077,
+   "text": "Reviendra demain."
+  },
+  {
+   "t": 2081,
+   "text": "La volcanique Véronique."
+  },
+  {
+   "t": 2084,
+   "text": "Extraordinaire parcours."
+  },
+  {
+   "t": 2088,
+   "text": "Le tatin Véronique."
+  },
+  {
+   "t": 2091,
+   "text": "Avec la douceur l'élégance et le sourire de Lize qui va peut-être partir avec son papa."
+  },
+  {
+   "t": 2097,
+   "text": "Histoire de s'amuser au bois de juin."
+  },
+  {
+   "t": 2100,
+   "text": "Lize pour satisfaire vos envies de plage et de soleil."
+  },
+  {
+   "t": 2103,
+   "text": "Nous vous offrons un week-end sur mesure en barre de mer pour 2, 3 ou 4 personnes."
+  },
+  {
+   "t": 2108,
+   "text": "Du bonheur, de l'amour, de la joie, de partage avec papa."
+  },
+  {
+   "t": 2112,
+   "text": "C'est tout d'accord ?"
+  },
+  {
+   "t": 2113,
+   "text": "D'accord."
+  },
+  {
+   "t": 2114,
+   "text": "C'était un plaisir."
+  },
+  {
+   "t": 2116,
+   "text": "Merci à les réserves papa de Nice."
+  },
+  {
+   "t": 2119,
+   "text": "Et là à la plette de Nice."
+  },
+  {
+   "t": 2122,
+   "text": "Voici maintenant le coup de mer."
+  },
+  {
+   "t": 2126,
+   "text": "Effectivement, le papa de Lize aurait choisi la voiture."
+  },
+  {
+   "t": 2135,
+   "text": "On vous offre si vous venez de nous retrouver une fête des pères comme jamais."
+  },
+  {
+   "t": 2142,
+   "text": "On vous offre le choix entre soi."
+  },
+  {
+   "t": 2146,
+   "text": "Un superbe magnifique coupé sport allemand GTI quasiment 250 chevaux sous le capot."
+  },
+  {
+   "t": 2152,
+   "text": "D'une valeur de pas de 40 000 euros."
+  },
+  {
+   "t": 2156,
+   "text": "De Nice aurait choisi, oui, je vous ai bien vu."
+  },
+  {
+   "t": 2159,
+   "text": "Oui, ça c'était bon."
+  },
+  {
+   "t": 2160,
+   "text": "Alors ceux qui préfèrent la tranquillité nous offrons 3 ans de loyer ou de crédit immobilier."
+  },
+  {
+   "t": 2165,
+   "text": "Et pour ceux qui veulent faire la nomba, sauf faire plaisir en faisant plaisir."
+  },
+  {
+   "t": 2168,
+   "text": "Ils ne savent pas encore que choisir."
+  },
+  {
+   "t": 2170,
+   "text": "Et bien c'est un chèque de 30 000 euros d'aide d'un fausse et vous qui choisissez."
+  },
+  {
+   "t": 2175,
+   "text": "Tranquille, décontracté, le gagnant sera contacté."
+  },
+  {
+   "t": 2179,
+   "text": "Dimanche pour la fête des pères, juste après l'émission."
+  },
+  {
+   "t": 2182,
+   "text": "Revez-vous sur le téléphone, 3680."
+  },
+  {
+   "t": 2185,
+   "text": "Revez-vous sur vos smartphones, le mot midi, le mot magie MIDI."
+  },
+  {
+   "t": 2189,
+   "text": "Vous l'envoyez aux 7 très fraises."
+  },
+  {
+   "t": 2191,
+   "text": "Vous allez être tiré au sort."
+  },
+  {
+   "t": 2193,
+   "text": "Bonne fête des papas."
+  },
+  {
+   "t": 2201,
+   "text": "Fête des pères, quelle bonne heure."
+  },
+  {
+   "t": 2205,
+   "text": "20 000 euros, très belle somme mise en jeu aujourd'hui."
+  },
+  {
+   "t": 2209,
+   "text": "Première question."
+  },
+  {
+   "t": 2211,
+   "text": "Que doit-on coller sur la carte de paiement d'une contravention ?"
+  },
+  {
+   "t": 2214,
+   "text": "Soit sa photo, soit son chewing gum, soit l'eau."
+  },
+  {
+   "t": 2222,
+   "text": "J'aime bien quand vous êtes choqués, on va."
+  },
+  {
+   "t": 2225,
+   "text": "Derrière l'autre il y a..."
+  },
+  {
+   "t": 2228,
+   "text": "Un timbre à mordre."
+  },
+  {
+   "t": 2231,
+   "text": "C'est la bonne aimante."
+  },
+  {
+   "t": 2235,
+   "text": "Je suis l'amour."
+  },
+  {
+   "t": 2237,
+   "text": "Deuxième question."
+  },
+  {
+   "t": 2242,
+   "text": "Avec quel personnage le comédien You Glory est-il devenu célèbre ?"
+  },
+  {
+   "t": 2248,
+   "text": "Dr House."
+  },
+  {
+   "t": 2251,
+   "text": "Dr Ross."
+  },
+  {
+   "t": 2253,
+   "text": "Dr Lothre."
+  },
+  {
+   "t": 2255,
+   "text": "Dr House."
+  },
+  {
+   "t": 2257,
+   "text": "Derrière l'autre il y a..."
+  },
+  {
+   "t": 2259,
+   "text": "Dr Gray."
+  },
+  {
+   "t": 2261,
+   "text": "Et..."
+  },
+  {
+   "t": 2263,
+   "text": "Dr House."
+  },
+  {
+   "t": 2265,
+   "text": "C'est l'anniversaire You Glory, aujourd'hui 59 ans."
+  },
+  {
+   "t": 2269,
+   "text": "But I need you guys."
+  },
+  {
+   "t": 2271,
+   "text": "59 ans."
+  },
+  {
+   "t": 2275,
+   "text": "Qu'est ce que tu veux ?"
+  },
+  {
+   "t": 2277,
+   "text": "Qui est la colite de la mamie la plus cool du web sur la chaîne YouTube studio Daniel ?"
+  },
+  {
+   "t": 2282,
+   "text": "Arthur son voisin."
+  },
+  {
+   "t": 2286,
+   "text": "Jules son neveu."
+  },
+  {
+   "t": 2288,
+   "text": "L'autre."
+  },
+  {
+   "t": 2293,
+   "text": "Arthur son voisin, je ne connais pas."
+  },
+  {
+   "t": 2295,
+   "text": "Derrière l'autre, Simon son petit-fils."
+  },
+  {
+   "t": 2304,
+   "text": "Je suis hyper embêté."
+  },
+  {
+   "t": 2306,
+   "text": "Parce que je joue avec vous, vous savez je découvre vraiment les questions comme elles arrivent."
+  },
+  {
+   "t": 2312,
+   "text": "Et..."
+  },
+  {
+   "t": 2314,
+   "text": "Pour moi il s'appelle Arthur, mais c'est son petit-fils."
+  },
+  {
+   "t": 2318,
+   "text": "Alors..."
+  },
+  {
+   "t": 2320,
+   "text": "La réponse."
+  },
+  {
+   "t": 2322,
+   "text": "Et non c'est Arthur son voisin."
+  },
+  {
+   "t": 2327,
+   "text": "Vous savez quand même la chance."
+  },
+  {
+   "t": 2329,
+   "text": "Là c'est un petit coup de chance."
+  },
+  {
+   "t": 2331,
+   "text": "Alors là je..."
+  },
+  {
+   "t": 2333,
+   "text": "Moi j'avais l'idée que c'était son petit-fils."
+  },
+  {
+   "t": 2335,
+   "text": "Bah en fait dans la réalité ils sont pas petits-fils et grand-mères."
+  },
+  {
+   "t": 2338,
+   "text": "Mais c'est les rôles qui se sont donnés."
+  },
+  {
+   "t": 2340,
+   "text": "Donc Arthur filme ça entre guillemets mamie."
+  },
+  {
+   "t": 2343,
+   "text": "Qui répond à ces questions ou dans n'importe quelle situation comique."
+  },
+  {
+   "t": 2346,
+   "text": "Oui."
+  },
+  {
+   "t": 2347,
+   "text": "Et là pas le Facebook comme studio Daniel réunit plus d'un million de personnes."
+  },
+  {
+   "t": 2350,
+   "text": "Mais en vrai voilà ils sont pas petits-fils et grand-mères."
+  },
+  {
+   "t": 2353,
+   "text": "Et alors là je me serai éclaté et vous plouf."
+  },
+  {
+   "t": 2356,
+   "text": "Tout va bien."
+  },
+  {
+   "t": 2357,
+   "text": "Il y a les 20 000 toujours là-haut."
+  },
+  {
+   "t": 2359,
+   "text": "On sourit, on sourit."
+  },
+  {
+   "t": 2360,
+   "text": "L'on peut aujourd'hui lundi."
+  },
+  {
+   "t": 2362,
+   "text": "Cette semaine commence bien."
+  },
+  {
+   "t": 2364,
+   "text": "Avant dernière question qui est le premier joueur français à avoir porté le numéro 10."
+  },
+  {
+   "t": 2368,
+   "text": "Après la retraite de Zinedine Zidane en équipe de France."
+  },
+  {
+   "t": 2373,
+   "text": "S. Julien Faubère."
+  },
+  {
+   "t": 2377,
+   "text": "Marvin Martin."
+  },
+  {
+   "t": 2380,
+   "text": "L'Aude."
+  },
+  {
+   "t": 2382,
+   "text": "Je ne connais aucun."
+  },
+  {
+   "t": 2384,
+   "text": "Marvin Martin."
+  },
+  {
+   "t": 2385,
+   "text": "Bien rien l'Aude."
+  },
+  {
+   "t": 2386,
+   "text": "Il y a Franck Ribéry."
+  },
+  {
+   "t": 2390,
+   "text": "C'est Julien Faubère."
+  },
+  {
+   "t": 2400,
+   "text": "Oui pour sa première et unique sélection en équipe de France."
+  },
+  {
+   "t": 2403,
+   "text": "Unique sélection?"
+  },
+  {
+   "t": 2404,
+   "text": "Oui Julien Faubère était rentré en cours de match."
+  },
+  {
+   "t": 2407,
+   "text": "En portant le célèbre 10 en 2006."
+  },
+  {
+   "t": 2409,
+   "text": "Oui."
+  },
+  {
+   "t": 2410,
+   "text": "Juste après la Coupe du Monde."
+  },
+  {
+   "t": 2411,
+   "text": "Il avait marqué un but."
+  },
+  {
+   "t": 2412,
+   "text": "D'accord."
+  },
+  {
+   "t": 2413,
+   "text": "L'ultime question sera peut-être pour 2000 euros à partager avec vous."
+  },
+  {
+   "t": 2419,
+   "text": "Le mot midi au 7.13.13."
+  },
+  {
+   "t": 2421,
+   "text": "Puisqu'on a fait une petite erreur footballistique."
+  },
+  {
+   "t": 2424,
+   "text": "Quelle femme de lettre avait pour prénom Sidonie Gabriel."
+  },
+  {
+   "t": 2429,
+   "text": "Ça a l'air de beaucoup mieux se porter."
+  },
+  {
+   "t": 2433,
+   "text": "Oui, Colette."
+  },
+  {
+   "t": 2435,
+   "text": "George Sand."
+  },
+  {
+   "t": 2437,
+   "text": "Madame de Lafayette."
+  },
+  {
+   "t": 2439,
+   "text": "L'autre?"
+  },
+  {
+   "t": 2440,
+   "text": "Colette."
+  },
+  {
+   "t": 2441,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2443,
+   "text": "Colette est..."
+  },
+  {
+   "t": 2447,
+   "text": "Effectivement la personne recherchée."
+  },
+  {
+   "t": 2450,
+   "text": "Très belle photo d'ailleurs."
+  },
+  {
+   "t": 2451,
+   "text": "Très belle illustration."
+  },
+  {
+   "t": 2453,
+   "text": "2000 euros donc, partagé avec vous."
+  },
+  {
+   "t": 2456,
+   "text": "Par téléphone et par texte."
+  },
+  {
+   "t": 2458,
+   "text": "Et une 4e case en volée sur l'étoile que nous recherchons."
+  },
+  {
+   "t": 2461,
+   "text": "On va pouvoir passer des week-end merveilleux."
+  },
+  {
+   "t": 2471,
+   "text": "Aujourd'hui, il s'ouvre le festival international"
+  },
+  {
+   "t": 2473,
+   "text": "du film d'animation Dancy."
+  },
+  {
+   "t": 2475,
+   "text": "Et pour l'occasion,"
+  },
+  {
+   "t": 2476,
+   "text": "on va sur une sélection de films"
+  },
+  {
+   "t": 2477,
+   "text": "ayant été récompensés lors des précédentes éditions."
+  },
+  {
+   "t": 2479,
+   "text": "Oui."
+  },
+  {
+   "t": 2480,
+   "text": "Pour les regarder,"
+  },
+  {
+   "t": 2481,
+   "text": "on vous offre un lecteur DVD HD."
+  },
+  {
+   "t": 2482,
+   "text": "Oui."
+  },
+  {
+   "t": 2483,
+   "text": "Et un port USB."
+  },
+  {
+   "t": 2484,
+   "text": "Il a un port USB"
+  },
+  {
+   "t": 2485,
+   "text": "pour planger au coeur de vos bibliothèques de films et de musique,"
+  },
+  {
+   "t": 2487,
+   "text": "si vous le souhaitez."
+  },
+  {
+   "t": 2488,
+   "text": "Valeur de ce joli cadeau."
+  },
+  {
+   "t": 2490,
+   "text": "281 euros."
+  },
+  {
+   "t": 2492,
+   "text": "C'est beau."
+  },
+  {
+   "t": 2494,
+   "text": "Alors sinon, il y a le séjour"
+  },
+  {
+   "t": 2496,
+   "text": "dans un parc d'attractions,"
+  },
+  {
+   "t": 2497,
+   "text": "les raccades de tennis,"
+  },
+  {
+   "t": 2498,
+   "text": "la télécâtre cal,"
+  },
+  {
+   "t": 2499,
+   "text": "la lampe d'extérieur,"
+  },
+  {
+   "t": 2500,
+   "text": "le drone, le vélo électrique"
+  },
+  {
+   "t": 2501,
+   "text": "et son casque."
+  },
+  {
+   "t": 2502,
+   "text": "L'assistante à la conduite et la voiture."
+  },
+  {
+   "t": 2504,
+   "text": "Valeur de nettoie."
+  },
+  {
+   "t": 2505,
+   "text": "16.761 euros."
+  },
+  {
+   "t": 2507,
+   "text": "Bon, on a vu une locaux,"
+  },
+  {
+   "t": 2509,
+   "text": "on avait une maison,"
+  },
+  {
+   "t": 2510,
+   "text": "on a vu un réverbère,"
+  },
+  {
+   "t": 2511,
+   "text": "on essaie de mettre un petit peu tout dans les cases,"
+  },
+  {
+   "t": 2513,
+   "text": "on réfléchit, on regarde."
+  },
+  {
+   "t": 2515,
+   "text": "Sonne, sonne, sonne,"
+  },
+  {
+   "t": 2516,
+   "text": "les 12 coups qui résonnent."
+  },
+  {
+   "t": 2519,
+   "text": "Alors, effectivement,"
+  },
+  {
+   "t": 2521,
+   "text": "c'est une locaux."
+  },
+  {
+   "t": 2523,
+   "text": "C'est un locaux, on le dit."
+  },
+  {
+   "t": 2525,
+   "text": "Un petit riverbère,"
+  },
+  {
+   "t": 2527,
+   "text": "un chacuneau,"
+  },
+  {
+   "t": 2529,
+   "text": "une maison du ciel de décollage."
+  },
+  {
+   "t": 2531,
+   "text": "Aujourd'hui, on est en néo"
+  },
+  {
+   "t": 2533,
+   "text": "dans la tête de Tatayero."
+  },
+  {
+   "t": 2534,
+   "text": "Allez, yves Montan."
+  },
+  {
+   "t": 2535,
+   "text": "Dans la tête de Tatayero,"
+  },
+  {
+   "t": 2537,
+   "text": "il y a Yves-Montan,"
+  },
+  {
+   "t": 2539,
+   "text": "qui est en déco-hôte."
+  },
+  {
+   "t": 2547,
+   "text": "Après, Alvredi Tskok,"
+  },
+  {
+   "t": 2549,
+   "text": "qui est aujourd'hui Yves-Montan."
+  },
+  {
+   "t": 2551,
+   "text": "Et c'est la finie."
+  },
+  {
+   "t": 2555,
+   "text": "Vous, on va voter au droit de ma"
+  },
+  {
+   "t": 2557,
+   "text": "toi qui est dans toi"
+  },
+  {
+   "t": 2559,
+   "text": "avec un gâtheur"
+  },
+  {
+   "t": 2561,
+   "text": "de plaisir, le bonheur"
+  },
+  {
+   "t": 2563,
+   "text": "d'une femme qui représente"
+  },
+  {
+   "t": 2565,
+   "text": "toutes les femmes de France."
+  },
+  {
+   "t": 2567,
+   "text": "Elle est arrivée et pour leur,"
+  },
+  {
+   "t": 2569,
+   "text": "elle n'est toujours pas détrômée."
+  },
+  {
+   "t": 2571,
+   "text": "Le truc, c'est que le grand bureau,"
+  },
+  {
+   "t": 2573,
+   "text": "il y a une femme qui représente 100 000 euros."
+  },
+  {
+   "t": 2575,
+   "text": "Quelle bonheur !"
+  },
+  {
+   "t": 2577,
+   "text": "Ça va bouleverser ça, mais"
+  },
+  {
+   "t": 2579,
+   "text": "en toute coudeuse."
+  },
+  {
+   "t": 2581,
+   "text": "Bonheur, pas demain."
+  }
+ ],
+ "ecran": []
+}
