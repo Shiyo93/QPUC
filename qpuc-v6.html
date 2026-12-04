@@ -160,6 +160,13 @@ input[type=text]:focus-visible, select:focus-visible { outline: 3px solid var(--
 button.danger { border-color: var(--bad); color: var(--bad); }
 .folder { margin-top: 14px; }
 .fh { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.grip { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin: -4px 6px -4px -6px; border-radius: 8px; color: var(--muted); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; font-size: 18px; line-height: 1; vertical-align: middle; flex: 0 0 auto; }
+.grip:hover { background: var(--line); }
+.dropt { outline: 2px dashed var(--accent); outline-offset: 2px; border-radius: 12px; }
+.dropb { box-shadow: 0 3px 0 0 var(--accent); }
+.dragging-on .grip { cursor: grabbing; }
+.dgh { position: fixed; z-index: 99; left: 0; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--accent); border-radius: 10px; padding: 8px 12px; font-weight: 600; max-width: 70vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,.25); opacity: .95; }
+.list[data-fdrop=""] { min-height: 12px; }
 .fh .fin { flex: 1; min-width: 0; min-height: 40px; padding: 6px 10px; }
 button.ftog { flex: 1; min-width: 0; min-height: 44px; border: 0; padding: 4px 0; justify-content: flex-start; text-align: left; font-size: 20px; }
 button.ftog .fn { overflow-wrap: anywhere; }
@@ -2657,8 +2664,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function folderNames() {
     var o = {};
     S.decks.forEach(function (d) { if (!d.builtin && d.folder) o[d.folder] = 1; });
-    return Object.keys(o).sort(function (a, b) { return a.localeCompare(b, "fr", { sensitivity: "base" }); });
+    var ord = folderOrder();
+    return Object.keys(o).sort(function (a, b) {
+      var ia = ord.indexOf(a), ib = ord.indexOf(b);
+      if (ia >= 0 && ib >= 0) return ia - ib;
+      if (ia >= 0) return -1; if (ib >= 0) return 1;
+      return a.localeCompare(b, "fr", { sensitivity: "base" });
+    });
   }
+  function folderOrder() { try { var v = JSON.parse(localStorage.getItem("qpuc_forder") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  function saveFolderOrder(a) { try { localStorage.setItem("qpuc_forder", JSON.stringify(a)); } catch (e) {} }
   function cleanName(v) { return String(v || "").replace(/\s+/g, " ").trim().slice(0, 120); }
   function openEdit(deck) {
     S.deck = deck;
@@ -2752,7 +2767,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var s = SESS[d.id], rs0 = rateStats(d);
     if (s && s.tot) where += " · partie en cours";
     if (rs0.rated) where += " · note moyenne " + fmtAvg(rs0.avg);
-    return '<div class="deck"><div class="info"><div class="name">' + esc(d.name) + '</div><div class="meta">' + d.questions.length + " questions" + where + '</div></div>' +
+    return '<div class="deck" data-deck="' + esc(d.id) + '"><div class="info"><div class="name">' + (d.builtin ? "" : '<span class="grip" data-drag="deck" data-id="' + esc(d.id) + '" role="img" aria-label="Glisser pour déplacer" title="Glisser pour déplacer">⠿</span>') + esc(d.name) + '</div><div class="meta">' + d.questions.length + " questions" + where + '</div></div>' +
       (s && s.tot ? '<button class="small primary" data-act="resume" data-id="' + esc(d.id) + '">Reprendre</button><button class="small quiet" data-act="open" data-id="' + esc(d.id) + '">Options</button>' : '<button class="small primary" data-act="open" data-id="' + esc(d.id) + '">Jouer</button>') +
       (d.builtin ? "" : '<button class="small quiet" data-act="edit" data-id="' + esc(d.id) + '" aria-label="Modifier la série ' + esc(d.name) + '">Modifier</button>') + "</div>";
   }
@@ -2847,16 +2862,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }
     h += "<h2>Séries disponibles</h2>";
     var folders = folderNames(), loose = S.decks.filter(function (d) { return d.builtin || !d.folder; });
-    h += '<div class="list">' + loose.map(deckRow).join("") + "</div>";
+    h += '<div class="list" data-fdrop="">' + loose.map(deckRow).join("") + "</div>";
     folders.forEach(function (f) {
       var ds = S.decks.filter(function (d) { return !d.builtin && d.folder === f; });
       var closed = S.fclosed[f];
-      h += '<div class="folder"><div class="fh">';
+      h += '<div class="folder" data-fdrop="' + esc(f) + '"><div class="fh">';
       if (S.fren && S.fren.from === f) {
         h += '<input type="text" class="fin" id="fren" value="' + esc(S.fren.v) + '" maxlength="60" aria-label="Nouveau nom du dossier">' +
           '<button class="small primary" data-act="fren-ok">OK</button><button class="small quiet" data-act="fren-no">Annuler</button>';
       } else {
-        h += '<button class="ftog" data-act="ftog" data-f="' + esc(f) + '" aria-expanded="' + (closed ? "false" : "true") + '"><span class="car" aria-hidden="true">' + (closed ? "▸" : "▾") + '</span><span class="fn">' + esc(f) + '</span><span class="fc">' + ds.length + '</span></button>' +
+        h += '<span class="grip" data-drag="folder" data-f="' + esc(f) + '" role="img" aria-label="Glisser pour déplacer le dossier" title="Glisser pour déplacer le dossier">⠿</span><button class="ftog" data-act="ftog" data-f="' + esc(f) + '" aria-expanded="' + (closed ? "false" : "true") + '"><span class="car" aria-hidden="true">' + (closed ? "▸" : "▾") + '</span><span class="fn">' + esc(f) + '</span><span class="fc">' + ds.length + '</span></button>' +
           (ds.length > 1 ? '<button class="small" data-act="rand" data-f="' + esc(f) + '">Au hasard</button>' : "") +
           '<button class="small quiet" data-act="fren" data-f="' + esc(f) + '">Renommer</button>';
       }
@@ -3150,6 +3165,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     delete dc.done[k]; dc.all = false; dc.msg = null;
     render();
   }
+  function dcDeck(q) { for (var i = 0; i < S.decks.length; i++) if (!S.decks[i].builtin && S.decks[i].questions.indexOf(q) >= 0) return S.decks[i]; return null; }
+  function dcEditSave() {
+    var dc = S.dc, ed = dc && dc.ed; if (!ed) return;
+    var q = dc.list[ed.k], d = q && dcDeck(q);
+    if (!d) { dc.ed = null; render(); return; }
+    var nq = oneLine((document.getElementById("dce-q") || {}).value), na = oneLine((document.getElementById("dce-a") || {}).value);
+    if ((!nq && !q.qi) || (!na && !q.ai)) { ed.q = nq; ed.a = na; ed.err = "La question et la réponse ne peuvent pas être vides."; render(); return; }
+    if (nq !== q.q || na !== q.a) { q.q = nq; q.a = na; commitQuestions(d, false); delete dc.done[ed.k]; dc.all = false; }
+    dc.ed = null; render();
+  }
   function dcNext() {
     var dc = S.dc;
     for (var k = 0; k < dc.list.length; k++) if (!dcIsDone(dc.list[k], k)) return k;
@@ -3163,8 +3188,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="lead">' + plural(dc.list.length, "question", "questions") + ' au format « Question ? ||Réponse|| ». Discord envoie un message par collage : copie une question, colle-la dans Discord, envoie, puis reviens ici pour la suivante.</p>' +
       '<div class="stack">' +
       (nx >= 0 ? '<button class="primary" data-act="dc-next">Copier la question ' + (nx + 1) + " / " + dc.list.length + "</button>" : '<p class="lead"><b>Les ' + dc.list.length + ' questions ont été copiées.</b></p>') +
-      (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) +
-      dcNav(dc) + "</div>";
+      (chunks.length === 1 ? '<button data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button>" : chunks.map(function (c, i) { return '<button data-act="dc-all" data-c="' + i + '">Copier le bloc ' + (i + 1) + " / " + chunks.length + " (limite de 2000 caractères)</button>"; }).join("")) + "</div>";
     if (dc.secs && dc.secs.length > 1) { var sn0 = dcSeen(); h += '<div class="row" style="flex-wrap:wrap">' + dc.secs.map(function (k) { var qs = dc.allq.filter(function (q) { return q.s === k; }), c0 = qs.filter(function (q) { return sn0[qKey(q)]; }).length; return '<button class="small ' + (k === S.dcSec ? "primary" : "quiet") + '" data-act="dc-sec" data-k="' + esc(k) + '">' + esc(secLabel(k)) + " (" + c0 + "/" + qs.length + ")</button>"; }).join("") + "</div>"; }
     if (dc.np && !dc.full) h += '<p class="lead">Page ' + (dc.page + 1) + " / " + dc.np + " (dans l’ordre de la partie en cours).</p>";
     if (dc.full) { var sn = dcSeen(), cp = dc.full.filter(function (q) { return sn[qKey(q)]; }).length; h += '<p class="lead">' + (dc.blocks ? "Thème " : "Page ") + (dc.page + 1) + " / " + dc.np + (dc.blocks ? " · <b>" + esc(dc.theme) + "</b>" : "") + " · " + cp + " copiée" + (cp > 1 ? "s" : "") + " sur " + dc.full.length + ' dans cette manche. <button class="small quiet" data-act="dc-reset">Tout remettre à zéro</button></p>'; }
@@ -3174,9 +3198,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (dc.list.some(function (q) { return q.s === "neuf" && q.p; })) h += '<label class="chip"><input type="checkbox" id="dc-pts"' + (S.dcPts !== false ? " checked" : "") + '><span class="lbl">Indiquer les points (1, 2 ou 3) dans le texte copié</span></label>';
     if (!dc.blocks || dc.sec4) h += '<label class="fld"><span>Nombre de questions</span><select id="dc-n">' + (dc.sec4 ? '<option value="t"' + (dc.blocks ? " selected" : "") + ">Un thème entier à la fois (toutes ses questions)</option>" : "") + [5, 10, 15, 20].map(function (m) { return '<option value="' + m + '"' + (dc.n === m && !dc.blocks ? " selected" : "") + ">" + m + "</option>"; }).join("") + "</select></label>";
     if (dc.msg) h += '<div class="msg err" role="status"><p>' + esc(dc.msg) + "</p></div>";
-    h += '<div class="list">' + dc.list.map(function (q, k) {
+    h += dcNav(dc) + '<div class="list">' + dc.list.map(function (q, k) {
       var th = q.s === "quatre" && q.t && (k === 0 || dc.list[k - 1].t !== q.t) ? '<div class="lead" style="margin:10px 0 2px"><b>' + esc(q.t) + "</b></div>" : "";
-      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button><button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
+      if (dc.ed && dc.ed.k === k) return th + '<div class="qrow dc"><label class="fld"><span>Question</span><textarea id="dce-q" rows="3">' + esc(dc.ed.q) + '</textarea></label><label class="fld"><span>Réponse</span><textarea id="dce-a" rows="2">' + esc(dc.ed.a) + '</textarea></label>' + (dc.ed.err ? '<p class="lead">' + esc(dc.ed.err) + "</p>" : "") + '<div class="qm"><button class="small primary" data-act="dc-edit-ok">Enregistrer</button><button class="small quiet" data-act="dc-edit-no">Annuler</button></div></div>';
+      var ownD = dcDeck(q);
+      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button>' + (ownD ? '<button class="small quiet" data-act="dc-edit" data-k="' + k + '">Modifier</button>' : "") + '<button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
     }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
@@ -3368,6 +3394,63 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
 
   /* ---------- Événements ---------- */
+  /* ---------- Glisser-déposer (séries et dossiers) ---------- */
+  (function () {
+    var dr = null, timer = null;
+    function clear() { var n = document.querySelectorAll(".dropt,.dropb"); for (var i = 0; i < n.length; i++) n[i].classList.remove("dropt", "dropb"); }
+    function target(x, y) {
+      if (!dr) return null;
+      var el = document.elementFromPoint(x, y), t = el && el.closest ? el.closest(dr.kind === "deck" ? "[data-fdrop]" : ".folder") : null;
+      if (!t || (dr.kind === "folder" && t.getAttribute("data-fdrop") === dr.f)) return null;
+      return t;
+    }
+    function mark(x, y) {
+      clear(); var t = target(x, y); dr.t = t; dr.after = false;
+      if (!t) return;
+      if (dr.kind === "deck") t.classList.add("dropt");
+      else { var r = t.getBoundingClientRect(); dr.after = y > r.top + r.height / 2; t.classList.add(dr.after ? "dropb" : "dropt"); }
+    }
+    function stop() {
+      if (timer) { clearInterval(timer); timer = null; }
+      if (dr && dr.ghost && dr.ghost.parentNode) dr.ghost.parentNode.removeChild(dr.ghost);
+      document.documentElement.classList.remove("dragging-on"); clear();
+    }
+    function done() {
+      var d0 = dr; stop(); dr = null;
+      if (!d0 || !d0.t) return;
+      if (d0.kind === "deck") {
+        var d = findDeck(d0.id), f = d0.t.getAttribute("data-fdrop");
+        if (!d || d.builtin || (d.folder || "") === f) return;
+        d.folder = f; d.mt = Date.now(); d.metaDirty = true; flushPersist(); render();
+        if (canSync()) pushMetas([d]).then(function () { if (S.view === "home") render(); });
+      } else {
+        var ord = folderNames().filter(function (n) { return n !== d0.f; }), at = ord.indexOf(d0.t.getAttribute("data-fdrop"));
+        if (at < 0) return;
+        ord.splice(at + (d0.after ? 1 : 0), 0, d0.f); saveFolderOrder(ord); render();
+      }
+    }
+    app.addEventListener("pointerdown", function (e) {
+      var g = e.target.closest && e.target.closest("[data-drag]");
+      if (!g || (e.pointerType === "mouse" && e.button !== 0)) return;
+      e.preventDefault();
+      var kind = g.getAttribute("data-drag"), nm = kind === "deck" ? ((findDeck(g.getAttribute("data-id")) || {}).name || "") : g.getAttribute("data-f");
+      var gh = document.createElement("div"); gh.className = "dgh"; gh.textContent = (kind === "folder" ? "📁 " : "") + nm; document.body.appendChild(gh);
+      dr = { kind: kind, id: g.getAttribute("data-id"), f: g.getAttribute("data-f"), ghost: gh, x: e.clientX, y: e.clientY, t: null, after: false };
+      gh.style.transform = "translate(" + (e.clientX + 12) + "px," + (e.clientY + 12) + "px)";
+      document.documentElement.classList.add("dragging-on");
+      try { g.setPointerCapture(e.pointerId); } catch (x) {}
+      timer = setInterval(function () { if (!dr) return; if (dr.y < 90) window.scrollBy(0, -14); else if (dr.y > window.innerHeight - 90) window.scrollBy(0, 14); else return; mark(dr.x, dr.y); }, 30);
+    });
+    document.addEventListener("pointermove", function (e) {
+      if (!dr) return; e.preventDefault();
+      dr.x = e.clientX; dr.y = e.clientY;
+      dr.ghost.style.transform = "translate(" + (e.clientX + 12) + "px," + (e.clientY + 12) + "px)";
+      mark(e.clientX, e.clientY);
+    }, { passive: false });
+    document.addEventListener("pointerup", function () { if (dr) done(); });
+    document.addEventListener("pointercancel", function () { if (dr) { stop(); dr = null; } });
+  })();
+
   app.addEventListener("click", function (e) {
     var b = e.target.closest("[data-act]"); if (!b) return;
     var act = b.getAttribute("data-act"), id = b.getAttribute("data-id");
@@ -3420,6 +3503,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "dc-rev") { S.dc.rev = S.dc.rev || {}; S.dc.rev[+b.getAttribute("data-k")] = true; render(); }
     else if (act === "dc-revall") { S.dc.revAll = true; render(); }
     else if (act === "dc-res") { var rk = +b.getAttribute("data-k"), rv = +b.getAttribute("data-v"); S.dc.res = S.dc.res || {}; if (S.dc.res[rk] === rv) delete S.dc.res[rk]; else S.dc.res[rk] = rv; S.dc.all = false; render(); }
+    else if (act === "dc-edit") { var ek = +b.getAttribute("data-k"), eq = S.dc.list[ek]; if (eq) { S.dc.ed = { k: ek, q: eq.q || "", a: eq.a || "" }; render(); } }
+    else if (act === "dc-edit-ok") { dcEditSave(); }
+    else if (act === "dc-edit-no") { S.dc.ed = null; render(); }
     else if (act === "dc-one") { var dk = +b.getAttribute("data-k"); dcCopy(dcLine(S.dc.list[dk]), dk); }
     else if (act === "dc-next") { var nk = dcNext(); if (nk >= 0) dcCopy(dcLine(S.dc.list[nk]), nk); }
     else if (act === "dc-all") { var dci = +b.getAttribute("data-c") || 0; dcCopy(dcChunks(S.dc.list)[dci], dcChunks(S.dc.list).length === 1 ? "all" : "c" + dci); }
