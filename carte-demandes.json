@@ -331,5 +331,14 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mx9kx4mn",
+  "at": "2026-12-04T22:52:40.751Z",
+  "q": "De quel écrivain la cousine Bette est-elle une héroïne ?",
+  "a": "H. de Balzac",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
