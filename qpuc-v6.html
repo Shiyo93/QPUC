@@ -2673,6 +2673,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     });
   }
   function folderOrder() { try { var v = JSON.parse(localStorage.getItem("qpuc_forder") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  function deckOrder() { try { var v = JSON.parse(localStorage.getItem("qpuc_dorder") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  function saveDeckOrder(a) { try { localStorage.setItem("qpuc_dorder", JSON.stringify(a)); } catch (e) {} }
+  function orderDecks(list) {
+    var ord = deckOrder();
+    function pos(d) { var i = ord.indexOf(d.id); return i >= 0 ? i : d.builtin ? -1 : 1e9; }
+    return list.map(function (d, i) { return [d, i]; }).sort(function (x, y) { return pos(x[0]) - pos(y[0]) || x[1] - y[1]; }).map(function (x) { return x[0]; });
+  }
   function saveFolderOrder(a) { try { localStorage.setItem("qpuc_forder", JSON.stringify(a)); } catch (e) {} }
   function cleanName(v) { return String(v || "").replace(/\s+/g, " ").trim().slice(0, 120); }
   function openEdit(deck) {
@@ -2861,10 +2868,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       h += "</div>";
     }
     h += "<h2>Séries disponibles</h2>";
-    var folders = folderNames(), loose = S.decks.filter(function (d) { return d.builtin || !d.folder; });
+    var folders = folderNames(), loose = orderDecks(S.decks.filter(function (d) { return d.builtin || !d.folder; }));
     h += '<div class="list" data-fdrop="">' + loose.map(deckRow).join("") + "</div>";
     folders.forEach(function (f) {
-      var ds = S.decks.filter(function (d) { return !d.builtin && d.folder === f; });
+      var ds = orderDecks(S.decks.filter(function (d) { return !d.builtin && d.folder === f; }));
       var closed = S.fclosed[f];
       h += '<div class="folder" data-fdrop="' + esc(f) + '"><div class="fh">';
       if (S.fren && S.fren.from === f) {
@@ -3400,14 +3407,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     function clear() { var n = document.querySelectorAll(".dropt,.dropb"); for (var i = 0; i < n.length; i++) n[i].classList.remove("dropt", "dropb"); }
     function target(x, y) {
       if (!dr) return null;
-      var el = document.elementFromPoint(x, y), t = el && el.closest ? el.closest(dr.kind === "deck" ? "[data-fdrop]" : ".folder") : null;
+      var el = document.elementFromPoint(x, y), t = null;
+      if (dr.kind === "deck" && el && el.closest) { t = el.closest(".deck[data-deck]"); if (t && t.getAttribute("data-deck") === dr.id) return null; }
+      if (!t) t = el && el.closest ? el.closest(dr.kind === "deck" ? "[data-fdrop]" : ".folder") : null;
       if (!t || (dr.kind === "folder" && t.getAttribute("data-fdrop") === dr.f)) return null;
       return t;
     }
     function mark(x, y) {
       clear(); var t = target(x, y); dr.t = t; dr.after = false;
       if (!t) return;
-      if (dr.kind === "deck") t.classList.add("dropt");
+      if (dr.kind === "deck" && !t.hasAttribute("data-deck")) t.classList.add("dropt");
       else { var r = t.getBoundingClientRect(); dr.after = y > r.top + r.height / 2; t.classList.add(dr.after ? "dropb" : "dropt"); }
     }
     function stop() {
@@ -3419,10 +3428,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var d0 = dr; stop(); dr = null;
       if (!d0 || !d0.t) return;
       if (d0.kind === "deck") {
-        var d = findDeck(d0.id), f = d0.t.getAttribute("data-fdrop");
-        if (!d || d.builtin || (d.folder || "") === f) return;
-        d.folder = f; d.mt = Date.now(); d.metaDirty = true; flushPersist(); render();
-        if (canSync()) pushMetas([d]).then(function () { if (S.view === "home") render(); });
+        var d = findDeck(d0.id), onDeck = d0.t.hasAttribute("data-deck"), box = onDeck ? d0.t.closest("[data-fdrop]") : d0.t, f = box.getAttribute("data-fdrop");
+        if (!d || d.builtin) return;
+        var ids = [].slice.call(box.querySelectorAll(".deck[data-deck]")).map(function (n) { return n.getAttribute("data-deck"); }).filter(function (i) { return i !== d.id; });
+        var at = onDeck ? ids.indexOf(d0.t.getAttribute("data-deck")) + (d0.after ? 1 : 0) : ids.length;
+        ids.splice(at, 0, d.id);
+        saveDeckOrder(deckOrder().filter(function (i) { return ids.indexOf(i) < 0; }).concat(ids));
+        var moved = (d.folder || "") !== f;
+        if (moved) { d.folder = f; d.mt = Date.now(); d.metaDirty = true; flushPersist(); }
+        render();
+        if (moved && canSync()) pushMetas([d]).then(function () { if (S.view === "home") render(); });
       } else {
         var ord = folderNames().filter(function (n) { return n !== d0.f; }), at = ord.indexOf(d0.t.getAttribute("data-fdrop"));
         if (at < 0) return;
