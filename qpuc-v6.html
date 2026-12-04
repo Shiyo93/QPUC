@@ -2664,6 +2664,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function leaveQEdit(qe, structural) {
     var d = findDeck(qe.id);
     S.qe = null;
+    if (qe.from === "one" && S.one) { if (!S.one.q || !d || d.questions.indexOf(S.one.q) < 0) oneNext(); S.view = S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play" && !structural && S.queue.length) { S.view = "play"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play") { S.view = "setup"; S.deck = d; S.picked = {}; SECTIONS.forEach(function (sec) { S.picked[sec.key] = countOf(d, sec.key) > 0; }); render(); window.scrollTo(0, 0); return; }
     openBrowse(d, true);
@@ -3381,6 +3382,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += "</div>";
     if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
+    h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
     return h;
   }
   function viewPlay() {
@@ -3555,7 +3557,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }
     else if (act === "pg-prev") { S.br.page = Math.max(0, S.br.page - 1); render(); window.scrollTo(0, 0); }
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
-    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
+    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
     else if (act === "qe-cut") { splitAt(+b.getAttribute("data-i")); }
     else if (act === "qe-add") { S.qe.pairs.push({ q: "", a: "" }); S.qe.err = ""; render(); }
@@ -3622,6 +3624,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-reveal") { S.one.shown = true; render(); }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") { if (act === "one-hit") S.one.ok++; S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
+    else if (act === "one-edit") { var oq2 = S.one && S.one.q, od = oq2 && dcDeck(oq2); if (od) openQEdit(od, od.questions.indexOf(oq2), "one"); }
     else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
     else if (act === "reveal") { S.shown = true; render(); }
     else if (act === "skip") { skipPage(); }
