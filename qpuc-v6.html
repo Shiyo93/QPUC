@@ -167,6 +167,10 @@ button.danger { border-color: var(--bad); color: var(--bad); }
 .dragging-on .grip { cursor: grabbing; }
 .dgh { position: fixed; z-index: 99; left: 0; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--accent); border-radius: 10px; padding: 8px 12px; font-weight: 600; max-width: 70vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,.25); opacity: .95; }
 .list[data-fdrop=""] { min-height: 12px; }
+.folder.root { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px 2px; }
+.folder.root > .fh { margin-bottom: 10px; }
+.rootin { padding-bottom: 4px; }
+.rootin > .folder:first-child { margin-top: 0; }
 .fh .fin { flex: 1; min-width: 0; min-height: 40px; padding: 6px 10px; }
 button.ftog { flex: 1; min-width: 0; min-height: 44px; border: 0; padding: 4px 0; justify-content: flex-start; text-align: left; font-size: 20px; }
 button.ftog .fn { overflow-wrap: anywhere; }
@@ -2672,6 +2676,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       return a.localeCompare(b, "fr", { sensitivity: "base" });
     });
   }
+  function rootClosed() { try { return localStorage.getItem("qpuc_rootclosed") === "1"; } catch (e) { return false; } }
   function folderOrder() { try { var v = JSON.parse(localStorage.getItem("qpuc_forder") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
   function deckOrder() { try { var v = JSON.parse(localStorage.getItem("qpuc_dorder") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
   function saveDeckOrder(a) { try { localStorage.setItem("qpuc_dorder", JSON.stringify(a)); } catch (e) {} }
@@ -2870,7 +2875,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += "<h2>Séries disponibles</h2>";
     var folders = folderNames(), loose = orderDecks(S.decks.filter(function (d) { return d.builtin || !d.folder; }));
     h += '<div class="list" data-fdrop="">' + loose.map(deckRow).join("") + "</div>";
-    folders.forEach(function (f) {
+    var allClosed = rootClosed();
+    if (folders.length) h += '<div class="folder root"><div class="fh"><button class="ftog" data-act="rtog" aria-expanded="' + (allClosed ? "false" : "true") + '"><span class="car" aria-hidden="true">' + (allClosed ? "▸" : "▾") + '</span><span class="fn">📁 Mes dossiers</span><span class="fc">' + folders.length + '</span></button></div>' + (allClosed ? "" : '<div class="rootin">');
+    (allClosed ? [] : folders).forEach(function (f) {
       var ds = orderDecks(S.decks.filter(function (d) { return !d.builtin && d.folder === f; }));
       var closed = S.fclosed[f];
       h += '<div class="folder" data-fdrop="' + esc(f) + '"><div class="fh">';
@@ -2884,6 +2891,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       }
       h += "</div>" + (closed ? "" : '<div class="list">' + ds.map(deckRow).join("") + "</div>") + "</div>";
     });
+    if (folders.length) h += (allClosed ? "" : "</div>") + "</div>";
     h += '<details id="d-paste"><summary>Coller du texte</summary><div class="stack"><p class="lead">Une question et sa réponse par ligne (séparées par une tabulation, un point-virgule ou un point d\'interrogation), ou « Question : … » suivie de « Réponse : … ». Tu peux aussi coller directement une partie de sQuiz : tout est nettoyé, la catégorie est gardée, et les questions vont dans la série « sQuiz – (niveau choisi) ».</p>' +
       '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
     h += cartePanel();
@@ -3409,7 +3417,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (!dr) return null;
       var el = document.elementFromPoint(x, y), t = null;
       if (dr.kind === "deck" && el && el.closest) { t = el.closest(".deck[data-deck]"); if (t && t.getAttribute("data-deck") === dr.id) return null; }
-      if (!t) t = el && el.closest ? el.closest(dr.kind === "deck" ? "[data-fdrop]" : ".folder") : null;
+      if (!t) t = el && el.closest ? el.closest(dr.kind === "deck" ? "[data-fdrop]" : ".folder[data-fdrop]") : null;
       if (!t || (dr.kind === "folder" && t.getAttribute("data-fdrop") === dr.f)) return null;
       return t;
     }
@@ -3531,6 +3539,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "stats") { S.view = "stats"; render(); window.scrollTo(0, 0); }
     else if (act === "stats-back") { openSetup(S.deck); }
     else if (act === "rand") { randomDeck(b.getAttribute("data-f")); }
+    else if (act === "rtog") { try { localStorage.setItem("qpuc_rootclosed", rootClosed() ? "0" : "1"); } catch (e) {} render(); }
     else if (act === "ftog") { var fk = b.getAttribute("data-f"); S.fclosed[fk] = !S.fclosed[fk]; render(); }
     else if (act === "fren") { var ff = b.getAttribute("data-f"); S.fren = { from: ff, v: ff }; render(); var fi = document.getElementById("fren"); if (fi) { fi.focus(); fi.select(); } }
     else if (act === "fren-no") { S.fren = null; render(); }
