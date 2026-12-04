@@ -376,5 +376,14 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mx9mc4qh",
+  "at": "2026-12-04T23:32:20.345Z",
+  "q": "Quel musicien français a composé «l'enfant et les sortilèges» et surtout «le boléro» ?",
+  "a": "Maurice Ravel",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
