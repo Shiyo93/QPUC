@@ -1,0 +1,36 @@
+# date|texte cherché dans la question ou la réponse (insensible à la casse) : ces lignes passent en jaune dans coup-fatal.xlsx
+24/05/2018|Murder, She Wrote
+24/05/2018|de golf, à souder
+26/05/2018|d'aération
+04/06/2018|Monstroplantes
+09/06/2018|le Père, le Fils
+27/05/2018|premier barreau
+30/05/2018|Kolyma
+05/06/2018|Calogero
+13/06/2018|Cyvasse
+13/06/2018|doubler un pion
+01/07/2018|Auxerre
+04/07/2018|Marie Sara
+08/07/2018|Jojo
+08/07/2018|poisson rouge
+08/07/2018|Claire Keim
+08/06/2018|croûte terrestre
+15/06/2018|Rosalie
+15/06/2018|Dupondt
+15/07/2018|Brel
+15/07/2018|Chapo
+16/07/2018|Frontside
+16/07/2018|Sagan
+16/07/2018|demi-ronde
+11/07/2018|Païen
+11/07/2018|Groland
+11/07/2018|Plougastel
+19/06/2018|Happy
+22/06/2018|Delamarre
+25/06/2018|Charlebois
+18/05/2018|Subutex
+18/05/2018|vacante
+23/05/2018|raglan
+15/05/2018|édredons
+21/04/2018|passé composé
+06/12/2017|tire-fesses
