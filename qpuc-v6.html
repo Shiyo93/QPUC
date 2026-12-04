@@ -2899,6 +2899,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (S.msg.d && S.msg.d.length) h += '<details class="diag"><summary>Début du texte lu</summary><pre>' + esc(S.msg.d.join("\n")) + "</pre></details>";
       h += "</div>";
     }
+    if (S.decks.some(function (d) { return d.questions.length; })) h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button></div>';
     h += "<h2>Séries disponibles</h2>";
     var cwd = S.cwd || ""; if (cwd && folderNames().indexOf(cwd) < 0) cwd = S.cwd = "";
     h += '<div class="crumbs"><button class="crumb" data-act="cd" data-f="" data-fdrop="">📁 Séries</button>';
@@ -3358,6 +3359,30 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="saved">Tes notes sont enregistrées au fur et à mesure.</p>';
     return h;
   }
+  /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
+  function oneAll() { var o = []; S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
+  function oneNext() {
+    var o = S.one, all = oneAll();
+    if (!all.length) { S.view = "home"; S.msg = { err: true, t: "Aucune question disponible." }; return; }
+    var pool = all.filter(function (q) { return !o.seen.has(q); });
+    if (!pool.length) { o.seen = new Set(); o.lap = (o.lap || 0) + 1; pool = all; }
+    if (pool.length > 1 && o.q) pool = pool.filter(function (q) { return q !== o.q; });
+    o.q = pool[Math.floor(Math.random() * pool.length)]; o.seen.add(o.q); o.n = all.length; o.shown = false;
+  }
+  function viewOne() {
+    var o = S.one; if (!o || !o.q) { S.view = "home"; return viewHome(); }
+    var q = o.q;
+    var h = top('<button class="small quiet" data-act="one-quit">Quitter</button>') +
+      '<div class="bar"><div class="stats"><span>Question <b>' + o.cnt + '</b> · au hasard parmi <b>' + o.n + '</b></span><span>Trouvées <b>' + o.ok + "</b></span></div></div>" +
+      '<div class="card"><div class="head"><div><div class="kind">' + secLabel(q.s) + "</div>" + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
+      (q.p ? '<div class="pts"><span class="v">' + q.p + '</span><span class="u">pt' + (q.p > 1 ? "s" : "") + "</span></div>" : "") + "</div>" +
+      (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
+    if (o.shown) h += '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" + (q.o ? '<div class="src">' + esc(q.o) + "</div>" : "");
+    h += "</div>";
+    if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
+    else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
+    return h;
+  }
   function viewPlay() {
     if (S.sess && (S.sess.m || 1) > 1) return viewMulti();
     var q = S.queue[S.i], st = stat(), n = S.base.length, missed = S.missCount.get(q) || 0, again = pending();
@@ -3422,7 +3447,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var keepInputs = ["file", "file-add"].map(function (id) { return document.getElementById(id); }).filter(Boolean);
     var open = {};
     Array.prototype.forEach.call(app.querySelectorAll("details[id]"), function (d) { open[d.id] = d.open; });
-    app.innerHTML = (S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
+    app.innerHTML = (S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "one" ? viewOne() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
     Object.keys(open).forEach(function (id) { var d = document.getElementById(id); if (d) d.open = open[id]; });
     var nta = document.getElementById("paste");
     if (nta && keep) { nta.value = keep.v; if (keep.f) { nta.focus(); try { nta.setSelectionRange(keep.s, keep.e); } catch (e) {} } }
@@ -3593,6 +3618,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "setup") { openSetup(S.deck); }
     else if (act === "go") { startFromSetup(); }
     else if (act === "resume") { resume(id); }
+    else if (act === "one-start") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0 }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
+    else if (act === "one-reveal") { S.one.shown = true; render(); }
+    else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-hit" || act === "one-miss") { if (act === "one-hit") S.one.ok++; S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
     else if (act === "reveal") { S.shown = true; render(); }
     else if (act === "skip") { skipPage(); }
     else if (act === "hit") { answer(true); }
