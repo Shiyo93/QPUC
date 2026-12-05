@@ -13036,9 +13036,270 @@
      "ref": ""
     }
    ]
+  },
+  {
+   "id": "dm_grande_mademoiselle",
+   "t": "La Grande Mademoiselle : duchesse de Montpensier",
+   "c": 3,
+   "f": "cel_pol",
+   "x": 2160,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "hbrpoig",
+     "t": "Anne-Marie-Louise d’Orléans, duchesse de Montpensier (1627-1693)",
+     "d": "1627-1693",
+     "s": "Surnommée « la Grande Mademoiselle ». Fille de Gaston d’Orléans (frère de Louis XIII) : cousine germaine de Louis XIV. Très riche héritière, elle joue un rôle pendant la Fronde et laisse des Mémoires.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "8f1cbfn",
+     "t": "Fronde : la Bastille fait tirer le canon (1652)",
+     "d": "1652",
+     "s": "Le 2 juillet 1652, au combat du faubourg Saint-Antoine, elle fait ouvrir les portes de Paris aux troupes de Condé et tirer le canon de la Bastille sur l’armée royale de Turenne. Elle est ensuite exilée dans son château de Saint-Fargeau.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "o6b9m80",
+     "t": "Projet de mariage avec Lauzun (1670)",
+     "d": "1670",
+     "s": "Elle veut épouser le comte de Lauzun ; Louis XIV accorde puis retire son accord, et Lauzun est emprisonné à Pignerol (1671). Une union secrète est généralement supposée vers 1681.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "o2rak1v",
+     "t": "Mort de la Grande Mademoiselle (1693)",
+     "d": "1693",
+     "s": "Elle meurt à Paris le 5 avril 1693.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_cousine_bette",
+   "t": "La Cousine Bette : roman de Balzac",
+   "c": 3,
+   "f": "cult",
+   "x": 2520,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "rjnvgfy",
+     "t": "La Cousine Bette (1846)",
+     "d": "1846",
+     "s": "Roman d’Honoré de Balzac, publié en feuilleton en 1846 dans Le Constitutionnel puis en volume en 1848. Il fait partie des « Scènes de la vie parisienne » de La Comédie humaine. L’héroïne, Lisbeth Fischer, dite la cousine Bette, se venge de sa cousine Adeline Hulot et de la famille Hulot.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "gwwqc38",
+     "t": "Honoré de Balzac (1799-1850)",
+     "d": "1799-1850",
+     "s": "Romancier français, auteur de La Comédie humaine (plus de 90 romans et nouvelles).",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "hyf9sxm",
+     "t": "Le Cousin Pons (1847)",
+     "d": "1847",
+     "s": "Autre roman de la série « Les Parents pauvres », avec La Cousine Bette.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_calypso",
+   "t": "Calypso : navire du commandant Cousteau",
+   "c": 3,
+   "f": "cel_exp",
+   "x": 2880,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "ecosfog",
+     "t": "La Calypso (1951-1996)",
+     "d": "1951-1996",
+     "s": "Ancien dragueur de mines britannique construit aux États-Unis, confié à Jacques-Yves Cousteau en 1951 (loué pour un franc symbolique par Loel Guinness). Navire de ses expéditions océanographiques jusqu’en 1996.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "yr3xkxw",
+     "t": "Première campagne de la Calypso en mer Rouge (1951)",
+     "d": "1951",
+     "s": "Début des grandes expéditions de Cousteau à bord de la Calypso.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "nrek8pk",
+     "t": "Le Monde du silence, Palme d’or (1956)",
+     "d": "1956",
+     "s": "Film de Cousteau et Louis Malle tourné en grande partie à bord de la Calypso ; Palme d’or au festival de Cannes 1956 et Oscar du meilleur documentaire en 1957.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "3yr9oud",
+     "t": "Naufrage à Singapour (1996)",
+     "d": "1996",
+     "s": "En janvier 1996, la Calypso est heurtée par une barge dans le port de Singapour et coule ; Cousteau meurt en 1997.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_charden",
+   "t": "Éric Charden : « Made in Normandie » avec Stone",
+   "c": 3,
+   "f": "cel_mus",
+   "x": 3240,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "ocuzren",
+     "t": "Éric Charden (1942-2012)",
+     "d": "1942-2012",
+     "s": "Chanteur, auteur-compositeur français, marié à la chanteuse Stone (Annie Gautrat) ; le duo « Stone et Charden » est célèbre dans les années 1970. Il a aussi composé pour d’autres artistes.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "un5z3jq",
+     "t": "« Made in Normandie » (1976)",
+     "d": "1976",
+     "s": "Tube du duo Stone et Charden.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "ip98q1z",
+     "t": "« Le Prix des allumettes » (1974)",
+     "d": "1974",
+     "s": "Autre grand succès du duo Stone et Charden.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_dean_martin",
+   "t": "Dean Martin : « Everybody Loves Somebody »",
+   "c": 3,
+   "f": "cel_mus",
+   "x": 3600,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "xoi65fd",
+     "t": "Dean Martin (1917-1995)",
+     "d": "1917-1995",
+     "s": "Chanteur crooner et acteur américain, membre du Rat Pack avec Frank Sinatra et Sammy Davis Jr.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "hjk1eyy",
+     "t": "« Everybody Loves Somebody » n° 1 (1964)",
+     "d": "1964",
+     "s": "Son plus grand tube : n° 1 du Billboard Hot 100 en août 1964, il y détrône « A Hard Day’s Night » des Beatles.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "37q9ah8",
+     "t": "Duo Martin et Lewis (1946-1956)",
+     "d": "1946-1956",
+     "s": "Il forme avec Jerry Lewis un duo comique très populaire au cinéma avant leur séparation.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_glenn_miller",
+   "t": "Glenn Miller : trombone et chef d’orchestre",
+   "c": 3,
+   "f": "cel_mus",
+   "x": 3960,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "rvhs1k3",
+     "t": "Glenn Miller (1904-1944)",
+     "d": "1904-1944",
+     "s": "Trombone, chef d’orchestre américain de jazz swing. Son orchestre est l’un des plus célèbres de l’ère du swing.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "aq6l6gt",
+     "t": "Succès : « In the Mood » et « Moonlight Serenade » (1939)",
+     "d": "1939",
+     "s": "Titres emblématiques de l’orchestre Glenn Miller ; « Chattanooga Choo Choo » (1941) est le premier disque d’or de l’histoire.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "6mjxk87",
+     "t": "Disparition au-dessus de la Manche (1944)",
+     "d": "1944",
+     "s": "Engagé dans l’armée de l’air américaine, il disparaît le 15 décembre 1944 lors d’un vol entre l’Angleterre et la France.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "dm_ravel",
+   "t": "Maurice Ravel : Boléro et L’Enfant et les Sortilèges",
+   "c": 3,
+   "f": "cel_mus",
+   "x": 4320,
+   "y": 20200,
+   "fold": false,
+   "items": [
+    {
+     "id": "au5bhxt",
+     "t": "Maurice Ravel (1875-1937)",
+     "d": "1875-1937",
+     "s": "Compositeur français né à Ciboure. Auteur du Boléro, de L’Enfant et les Sortilèges (opéra sur un livret de Colette), de Daphnis et Chloé et du Concerto pour la main gauche.",
+     "lv": 0,
+     "ref": ""
+    },
+    {
+     "id": "pdpff5e",
+     "t": "L’Enfant et les Sortilèges (1925)",
+     "d": "1925",
+     "s": "Fantaisie lyrique créée à Monte-Carlo en 1925, livret de Colette.",
+     "lv": 1,
+     "ref": ""
+    },
+    {
+     "id": "8ii49kq",
+     "t": "Boléro (1928)",
+     "d": "1928",
+     "s": "Composé pour la danseuse Ida Rubinstein, créé à l’Opéra de Paris le 22 novembre 1928.",
+     "lv": 1,
+     "ref": ""
+    }
+   ]
   }
  ],
- "at": 1796212730694,
+ "at": 1796464252120,
  "quiz": {
   "df0ner1|datesinv": {
    "l": 0,

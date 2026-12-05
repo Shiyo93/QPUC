@@ -330,7 +330,7 @@
   "a": "La Grande Mademoiselle",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9kx4mn",
@@ -339,7 +339,7 @@
   "a": "H. de Balzac",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9kxujv",
@@ -348,7 +348,7 @@
   "a": "calypso",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9l2ona",
@@ -357,7 +357,7 @@
   "a": "Eric Charden",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9lmwx9",
@@ -366,7 +366,7 @@
   "a": "Dean Martin",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9lo6x2",
@@ -375,7 +375,7 @@
   "a": "trombone",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mx9mc4qh",
@@ -384,6 +384,6 @@
   "a": "Maurice Ravel",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  }
 ]
