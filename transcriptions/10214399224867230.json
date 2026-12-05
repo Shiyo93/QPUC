@@ -1,0 +1,1949 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1781,
+   "q": "Dans quel$port Jean-Pierre Rives s'est-il lustre ?"
+  },
+  {
+   "t": 1791,
+   "q": "Qui casse le nez du sphinx dans l'album \"Astérix et Cléopâtre\" ?"
+  },
+  {
+   "t": 1799,
+   "q": "Quel outil un commissaire-priseur utilise-t-il pour clore une vente aux enchères ?"
+  },
+  {
+   "t": 1809,
+   "q": "A [outes éditions confondues, quel.artiste Mascl cumule le plus de récompenses aux NRJ Music Awards ?"
+  },
+  {
+   "t": 1817,
+   "q": "Quelle expression Guy Lux répétait-il sans cesse Simone Garnier dans l'émission \"Intervilles\" ?"
+  },
+  {
+   "t": 1825,
+   "q": "La 4 re Quel liquide applique-t-on sur un parquet ou sur ses ongles pour les protéger ou les colorer ?"
+  },
+  {
+   "t": 1901,
+   "q": "De quelle île Tony Montana, ns le héros de \"Scarface\", est-il originaire ?"
+  },
+  {
+   "t": 1909,
+   "q": "Quelle est la traduction francaise du mot anglais \"yellow\" ?"
+  },
+  {
+   "t": 1919,
+   "q": "A LA Dans quelle ville John Lennon a-t-il été assassiné ?"
+  },
+  {
+   "t": 1935,
+   "q": "Quel joueur de football a épousé une Spice Girl ?"
+  },
+  {
+   "t": 1945,
+   "q": "Le LE Quel vin met-on dans un court-bouillon ?"
+  },
+  {
+   "t": 1947,
+   "q": "Quel mot est commun une route permettant de gravir aisément une pente et au cordon d'une chaussure ?"
+  },
+  {
+   "t": 1959,
+   "q": "Quel style de musique est joué par le groupe Black Uhuru ?"
+  },
+  {
+   "t": 1963,
+   "q": "Quelles sont les 2 couleurs du symbole du yin et du yang ?"
+  },
+  {
+   "t": 1977,
+   "q": "A Frerais LS nee pr Dre. 2x ns la déesse grecque Artémis ?"
+  },
+  {
+   "t": 1979,
+   "q": "A quelle déesse romaine correspond la déesse grecque Artémis ?"
+  },
+  {
+   "t": 2005,
+   "q": "Qui incarne César dans le film \"César et Rosalie\" ?"
+  },
+  {
+   "t": 2017,
+   "q": "Quel acteur français a incarné Jacques Mesrine en 2008 au cinéma ?"
+  },
+  {
+   "t": 2059,
+   "q": "A LA Dans le langage maritime, quel verbe signifie jeter l'ancre pour stabiliser le navire ?"
+  },
+  {
+   "t": 2065,
+   "q": "Selon l'expression, où se fourre-t-on le doigt quand on se trompe complètement ?"
+  },
+  {
+   "t": 2073,
+   "q": "De quelle série télé Victoria Abril et Philippe Lellouche ont-ils annoncé leur départ en juin dernier ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/Tipere68/videos/10214399224867230/?idorvanity=1544969725524010",
+ "label": "10/11/2018",
+ "titre": "Facebook",
+ "date_emission": "2018-11-10",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1405,
+   "text": "Eddie de Présent !"
+  },
+  {
+   "t": 1416,
+   "text": "Eddie de Pedro !"
+  },
+  {
+   "t": 1418,
+   "text": "D'Adju !"
+  },
+  {
+   "t": 1421,
+   "text": "D'Adju, D'Adju !"
+  },
+  {
+   "t": 1423,
+   "text": "Moi je lis D'Adju hein !"
+  },
+  {
+   "t": 1426,
+   "text": "D'Adju !"
+  },
+  {
+   "t": 1428,
+   "text": "Oui !"
+  },
+  {
+   "t": 1432,
+   "text": "Le frère de Maître Guiz !"
+  },
+  {
+   "t": 1437,
+   "text": "C'est le frère de Maître Guiz !"
+  },
+  {
+   "t": 1443,
+   "text": "D'Adju, D'Adju !"
+  },
+  {
+   "t": 1447,
+   "text": "D'Adju, D'Adju !"
+  },
+  {
+   "t": 1450,
+   "text": "Julien !"
+  },
+  {
+   "t": 1451,
+   "text": "Ayana Kamura !"
+  },
+  {
+   "t": 1453,
+   "text": "D'Auban !"
+  },
+  {
+   "t": 1454,
+   "text": "D'Adju !"
+  },
+  {
+   "t": 1457,
+   "text": "D'Adju !"
+  },
+  {
+   "t": 1459,
+   "text": "Absolument !"
+  },
+  {
+   "t": 1461,
+   "text": "D'Adju !"
+  },
+  {
+   "t": 1470,
+   "text": "Regarde !"
+  },
+  {
+   "t": 1471,
+   "text": "Je dirais Oshi !"
+  },
+  {
+   "t": 1473,
+   "text": "Félicie."
+  },
+  {
+   "t": 1475,
+   "text": "Aussi."
+  },
+  {
+   "t": 1476,
+   "text": "Oui !"
+  },
+  {
+   "t": 1477,
+   "text": "Et c'est ta marseillaise du cher."
+  },
+  {
+   "t": 1479,
+   "text": "Je m'en fais du mignon."
+  },
+  {
+   "t": 1481,
+   "text": "Je la jetez à la mer."
+  },
+  {
+   "t": 1483,
+   "text": "Je me la bouffais au poisson."
+  },
+  {
+   "t": 1485,
+   "text": "Je suis un poisson d'avril."
+  },
+  {
+   "t": 1487,
+   "text": "Et c'est ta mer."
+  },
+  {
+   "t": 1488,
+   "text": "Toi, le p'tit p'tit p'tit."
+  },
+  {
+   "t": 1490,
+   "text": "Je m'en fais un bon chambier."
+  },
+  {
+   "t": 1492,
+   "text": "Ce soir, les énergies music au Wands."
+  },
+  {
+   "t": 1495,
+   "text": "Pédon."
+  },
+  {
+   "t": 1496,
+   "text": "Angel."
+  },
+  {
+   "t": 1498,
+   "text": "C'est vrai qu'il fait pas chaud."
+  },
+  {
+   "t": 1500,
+   "text": "Et c'est une mauvaise réponse."
+  },
+  {
+   "t": 1504,
+   "text": "La chanteuse belle, je n'ai pas nommé."
+  },
+  {
+   "t": 1507,
+   "text": "Dans Mar-Wall-Od."
+  },
+  {
+   "t": 1509,
+   "text": "Oui, c'était avec le tube. Fallez pas."
+  },
+  {
+   "t": 1511,
+   "text": "Écoutons."
+  },
+  {
+   "t": 1519,
+   "text": "Etes-je-vim ?"
+  },
+  {
+   "t": 1520,
+   "text": "Ramenez la coupe à la maison."
+  },
+  {
+   "t": 1522,
+   "text": "Ramenez la coupe, ah bah oui."
+  },
+  {
+   "t": 1524,
+   "text": "Ramenez la coupe à la maison."
+  },
+  {
+   "t": 1526,
+   "text": "Allez, allez, allez."
+  },
+  {
+   "t": 1529,
+   "text": "Allez, allez, allez."
+  },
+  {
+   "t": 1533,
+   "text": "Et Pélo il passe à l'orange."
+  },
+  {
+   "t": 1535,
+   "text": "Pédro, attention qu'est sur sûr."
+  },
+  {
+   "t": 1537,
+   "text": "Alors là, maintenant, on va réviser."
+  },
+  {
+   "t": 1539,
+   "text": "On rigole plus du tout."
+  },
+  {
+   "t": 1540,
+   "text": "Et chez Engraffé, qui habite sur le littoral Basque."
+  },
+  {
+   "t": 1545,
+   "text": "Les entaillés, les espènes de tard,"
+  },
+  {
+   "t": 1550,
+   "text": "les cibourriens, les biens hauts, les anglois,"
+  },
+  {
+   "t": 1553,
+   "text": "les guétariats, les lusiens."
+  },
+  {
+   "t": 1556,
+   "text": "Pédro va répondre à cette question."
+  },
+  {
+   "t": 1558,
+   "text": "Les entaillés, les anglois, les biais,"
+  },
+  {
+   "t": 1560,
+   "text": "les biais, les biais, les biais,"
+  },
+  {
+   "t": 1562,
+   "text": "les pédro va répondre à cette question."
+  },
+  {
+   "t": 1568,
+   "text": "Les endaillés."
+  },
+  {
+   "t": 1569,
+   "text": "Endaillés, endaillés."
+  },
+  {
+   "t": 1572,
+   "text": "Endaillés."
+  },
+  {
+   "t": 1574,
+   "text": "C'est vrai qu'on d'aille aussi, hein."
+  },
+  {
+   "t": 1576,
+   "text": "Oui."
+  },
+  {
+   "t": 1577,
+   "text": "Julien."
+  },
+  {
+   "t": 1580,
+   "text": "Les biarrots."
+  },
+  {
+   "t": 1582,
+   "text": "Les biarrots de Biéris."
+  },
+  {
+   "t": 1584,
+   "text": "Bonne réponse, oui."
+  },
+  {
+   "t": 1586,
+   "text": "L'espionnétar."
+  },
+  {
+   "t": 1588,
+   "text": "Les espionnétar."
+  },
+  {
+   "t": 1591,
+   "text": "Le piment d'espionnette assez raté."
+  },
+  {
+   "t": 1594,
+   "text": "Dans la terre."
+  },
+  {
+   "t": 1595,
+   "text": "Vous l'aviez, ça, Julien ?"
+  },
+  {
+   "t": 1597,
+   "text": "Oui, c'est dans les terres littorales."
+  },
+  {
+   "t": 1599,
+   "text": "Ah, c'est dans les terres ?"
+  },
+  {
+   "t": 1601,
+   "text": "C'est pas sur le littoral ?"
+  },
+  {
+   "t": 1603,
+   "text": "Absolument, oui."
+  },
+  {
+   "t": 1604,
+   "text": "Les cibourriens, cibour, les anglois,"
+  },
+  {
+   "t": 1606,
+   "text": "les anglètes, les guétariats, ces guétariats,"
+  },
+  {
+   "t": 1609,
+   "text": "les lusiens, ces stagianolus,"
+  },
+  {
+   "t": 1611,
+   "text": "et la UG PASOS."
+  },
+  {
+   "t": 1613,
+   "text": "Oh."
+  },
+  {
+   "t": 1614,
+   "text": "Est-ce qu'il est oublié ?"
+  },
+  {
+   "t": 1616,
+   "text": "Tu es."
+  },
+  {
+   "t": 1617,
+   "text": "Hayay, caramba."
+  },
+  {
+   "t": 1619,
+   "text": "On n'a plus que deux hommes face à vous."
+  },
+  {
+   "t": 1623,
+   "text": "Lequel choisir pour le thème qui reste ?"
+  },
+  {
+   "t": 1626,
+   "text": "Je vais choisir Julien."
+  },
+  {
+   "t": 1628,
+   "text": "Toujours un petit vent de fêcheur."
+  },
+  {
+   "t": 1631,
+   "text": "C'est ce moment que, Julien, c'est ce moment où vous ne l'aimez pas."
+  },
+  {
+   "t": 1635,
+   "text": "Le coup du duel, il vous glace un peu."
+  },
+  {
+   "t": 1638,
+   "text": "Toujours."
+  },
+  {
+   "t": 1639,
+   "text": "Et Julien, du, oh, le jour où ça arrivera, ça arrivera, je sais rien."
+  },
+  {
+   "t": 1643,
+   "text": "Oui, c'est ça."
+  },
+  {
+   "t": 1644,
+   "text": "C'est comme ça, c'est le jeu."
+  },
+  {
+   "t": 1645,
+   "text": "C'est pas énorme ce qu'on a accompli avec ma femme."
+  },
+  {
+   "t": 1648,
+   "text": "Nan, nan, mais vous êtes toujours positif."
+  },
+  {
+   "t": 1650,
+   "text": "Bah oui, c'est que du positif, pour le moment."
+  },
+  {
+   "t": 1652,
+   "text": "Alors, tout à l'heure, nous avions..."
+  },
+  {
+   "t": 1655,
+   "text": "Escal au bistro !"
+  },
+  {
+   "t": 1657,
+   "text": "Comme le grand chanteur, bien sûr."
+  },
+  {
+   "t": 1659,
+   "text": "Le chanteur Escal au bistro."
+  },
+  {
+   "t": 1662,
+   "text": "On s'est arrêté aux escales, maintenant, on va s'arrêter au bistro."
+  },
+  {
+   "t": 1666,
+   "text": "Dans un bistro, on peut trouver..."
+  },
+  {
+   "t": 1670,
+   "text": "Des chewing-gums, du champagne,"
+  },
+  {
+   "t": 1673,
+   "text": "La percolation du café, l'équipe,"
+  },
+  {
+   "t": 1678,
+   "text": "A quelle invention ?"
+  },
+  {
+   "t": 1681,
+   "text": "Assositons communément le nom du moine,"
+  },
+  {
+   "t": 1684,
+   "text": "Dom Perignon."
+  },
+  {
+   "t": 1689,
+   "text": "Je veux dire le champagne."
+  },
+  {
+   "t": 1690,
+   "text": "Pédro."
+  },
+  {
+   "t": 1692,
+   "text": "Champagne."
+  },
+  {
+   "t": 1694,
+   "text": "Eh bien, champagne, car c'est la bonne réponse."
+  },
+  {
+   "t": 1697,
+   "text": "Hugues-à-Réels et Yé,"
+  },
+  {
+   "t": 1699,
+   "text": "Notre pianiste-compositeur interbrekte."
+  },
+  {
+   "t": 1704,
+   "text": "Je tiens à préciser que c'était un plaisir de vous rencontrer."
+  },
+  {
+   "t": 1707,
+   "text": "Très bien."
+  },
+  {
+   "t": 1708,
+   "text": "Et on vous offre une enceinte."
+  },
+  {
+   "t": 1710,
+   "text": "Hugues, c'est votre nouveau partenaire dedans."
+  },
+  {
+   "t": 1713,
+   "text": "C'est un adorable enceinte Bluetooth qui se dérange au rythme de vos playlists."
+  },
+  {
+   "t": 1717,
+   "text": "C'est bien pour votre boulot."
+  },
+  {
+   "t": 1721,
+   "text": "Musicalement, elle est comme ça, elle est colorée, elle bouge, elle s'amuse au rythme de votre musique."
+  },
+  {
+   "t": 1728,
+   "text": "C'était un grand plaisir."
+  },
+  {
+   "t": 1730,
+   "text": "Merci beaucoup."
+  },
+  {
+   "t": 1731,
+   "text": "Vous serez un super compositeur."
+  },
+  {
+   "t": 1735,
+   "text": "Et pour l'heure, c'est le coup fatal entre Julien et Pédro, notre grand père, qui est toujours là, 64 ans."
+  },
+  {
+   "t": 1743,
+   "text": "Toujours de vous."
+  },
+  {
+   "t": 1745,
+   "text": "Toujours."
+  },
+  {
+   "t": 1746,
+   "text": "MLP Marseille, l'An, Paris."
+  },
+  {
+   "t": 1754,
+   "text": "Samedi prochain, c'est le 17 novembre et ses jours de sélection."
+  },
+  {
+   "t": 1758,
+   "text": "On les vit le de Marseille, de l'An et de Paris."
+  },
+  {
+   "t": 1760,
+   "text": "Pour briller le poste fort convoité de M. de Midi,"
+  },
+  {
+   "t": 1763,
+   "text": "appelez le 0149-3850,"
+  },
+  {
+   "t": 1765,
+   "text": "vingt ou bien les sur le site matéafron.com."
+  },
+  {
+   "t": 1768,
+   "text": "Est-ce que vous êtes concentré, Pédro ?"
+  },
+  {
+   "t": 1770,
+   "text": "Est-ce que vous vous êtes entraîné ?"
+  },
+  {
+   "t": 1772,
+   "text": "Oui, je peux dire que je me suis entraîné."
+  },
+  {
+   "t": 1774,
+   "text": "Oui, un peu."
+  },
+  {
+   "t": 1775,
+   "text": "Bien."
+  },
+  {
+   "t": 1776,
+   "text": "Mais, c'est prêt. On commence avec Julien."
+  },
+  {
+   "t": 1778,
+   "text": "Prêt."
+  },
+  {
+   "t": 1779,
+   "text": "Julien."
+  },
+  {
+   "t": 1780,
+   "text": "Top."
+  },
+  {
+   "t": 1781,
+   "text": "Dans quel sport Jean-Pierre Rive s'est-il illustré ?"
+  },
+  {
+   "t": 1784,
+   "text": "Le rubis."
+  },
+  {
+   "t": 1785,
+   "text": "Le rubis, oui, oui, le rubis, le rubis, le rubis."
+  },
+  {
+   "t": 1787,
+   "text": "Pédro."
+  },
+  {
+   "t": 1789,
+   "text": "Top."
+  },
+  {
+   "t": 1790,
+   "text": "Qui casse le nez du Sphinx dans l'album Astérix et Cléopâtre ?"
+  },
+  {
+   "t": 1793,
+   "text": "Obélix."
+  },
+  {
+   "t": 1794,
+   "text": "Bonne réponse."
+  },
+  {
+   "t": 1795,
+   "text": "Julien."
+  },
+  {
+   "t": 1796,
+   "text": "Top."
+  },
+  {
+   "t": 1797,
+   "text": "Quel outil un commissaire-priseur utilise-t-il pour clore une vente aux enchères ?"
+  },
+  {
+   "t": 1801,
+   "text": "Un marteau."
+  },
+  {
+   "t": 1803,
+   "text": "Oui."
+  },
+  {
+   "t": 1805,
+   "text": "Pédro."
+  },
+  {
+   "t": 1808,
+   "text": "Top."
+  },
+  {
+   "t": 1809,
+   "text": "Toute édition confondue, quel artiste masculin cumule le plus de récompenses au NRG Music Awards ?"
+  },
+  {
+   "t": 1814,
+   "text": "Je passe."
+  },
+  {
+   "t": 1815,
+   "text": "Max Pokora."
+  },
+  {
+   "t": 1817,
+   "text": "Quelle expression Guilux répétait-il sans cesse à Simone Garnier dans l'émission Intervilles ?"
+  },
+  {
+   "t": 1822,
+   "text": "Je passe."
+  },
+  {
+   "t": 1824,
+   "text": "En voiture Simone !"
+  },
+  {
+   "t": 1826,
+   "text": "Quel liquide applique-t-on sur un parquet ou sur ses ongles pour les protéger ou les colorer ?"
+  },
+  {
+   "t": 1831,
+   "text": "Un vernis."
+  },
+  {
+   "t": 1832,
+   "text": "En voiture Simone !"
+  },
+  {
+   "t": 1834,
+   "text": "C'est moi qui conduis, c'est la pub qui klaxonne."
+  },
+  {
+   "t": 1837,
+   "text": "Hop !"
+  },
+  {
+   "t": 1838,
+   "text": "Mesdames et messieurs, je suis vraiment ravi de vous retrouver aujourd'hui en compagnie d'un homme après 74 ans."
+  },
+  {
+   "t": 1856,
+   "text": "Il est là."
+  },
+  {
+   "t": 1857,
+   "text": "C'est Monsieur Pellro."
+  },
+  {
+   "t": 1859,
+   "text": "Le Pat Jalez."
+  },
+  {
+   "t": 1860,
+   "text": "Manny Couron-Court."
+  },
+  {
+   "t": 1862,
+   "text": "Ah, je suis très très très heureux de vous avoir."
+  },
+  {
+   "t": 1867,
+   "text": "Moi demain."
+  },
+  {
+   "t": 1868,
+   "text": "Mais ça se sent que c'est partagé."
+  },
+  {
+   "t": 1870,
+   "text": "Je vous assure."
+  },
+  {
+   "t": 1871,
+   "text": "Ah mais je me sens très très bien, très à l'aise."
+  },
+  {
+   "t": 1873,
+   "text": "Mais heureux de vous avoir d'être ici."
+  },
+  {
+   "t": 1875,
+   "text": "Je suis super heureux."
+  },
+  {
+   "t": 1876,
+   "text": "Et puis si vous prenez la question, le boulanger est toujours dans la place."
+  },
+  {
+   "t": 1879,
+   "text": "C'est Julien qui met un tas de réponses en four."
+  },
+  {
+   "t": 1883,
+   "text": "Et son épouse, Julien, est aujourd'hui la samedi."
+  },
+  {
+   "t": 1887,
+   "text": "Sachez que nous ne serons pas là demain parce que c'est le centenaire de l'armistice."
+  },
+  {
+   "t": 1891,
+   "text": "Vous savez, il va se passer des choses extranéaires."
+  },
+  {
+   "t": 1893,
+   "text": "Ce sera en direct sur TF1."
+  },
+  {
+   "t": 1895,
+   "text": "En tous les cas, je vais vous laisser vous concentrer."
+  },
+  {
+   "t": 1898,
+   "text": "Maintenant Julien, c'était à vous."
+  },
+  {
+   "t": 1900,
+   "text": "De quelle île Tony Montana, le héros de Scarface, est-il originaire ?"
+  },
+  {
+   "t": 1905,
+   "text": "C'est Sylle."
+  },
+  {
+   "t": 1906,
+   "text": "Cuba."
+  },
+  {
+   "t": 1907,
+   "text": "Quelle est la traduction française du mot anglais yellow ?"
+  },
+  {
+   "t": 1909,
+   "text": "Jeune."
+  },
+  {
+   "t": 1910,
+   "text": "Il est confondu avec le parrain."
+  },
+  {
+   "t": 1912,
+   "text": "Ah, ouais."
+  },
+  {
+   "t": 1914,
+   "text": "Ouais, ouais."
+  },
+  {
+   "t": 1915,
+   "text": "Monta moi."
+  },
+  {
+   "t": 1916,
+   "text": "Pedro."
+  },
+  {
+   "t": 1917,
+   "text": "Hop !"
+  },
+  {
+   "t": 1918,
+   "text": "Dans quelle ville John Lennon a-t-il été assassiné ?"
+  },
+  {
+   "t": 1920,
+   "text": "New York."
+  },
+  {
+   "t": 1921,
+   "text": "Ça, c'est de la culture, mon pote."
+  },
+  {
+   "t": 1923,
+   "text": "Eh ben, c'est comme ça."
+  },
+  {
+   "t": 1926,
+   "text": "Vous avez vu ?"
+  },
+  {
+   "t": 1931,
+   "text": "Julien."
+  },
+  {
+   "t": 1933,
+   "text": "Quelle joueur de football a épousé une Spice Girl ?"
+  },
+  {
+   "t": 1936,
+   "text": "La Hytte Beckham."
+  },
+  {
+   "t": 1938,
+   "text": "Oui."
+  },
+  {
+   "t": 1939,
+   "text": "Pedro."
+  },
+  {
+   "t": 1940,
+   "text": "Hop !"
+  },
+  {
+   "t": 1941,
+   "text": "Quelle vingt met-on dans un courbouillon ?"
+  },
+  {
+   "t": 1944,
+   "text": "Farouge."
+  },
+  {
+   "t": 1945,
+   "text": "Du vin blanc."
+  },
+  {
+   "t": 1947,
+   "text": "Quelles mots est commun ?"
+  },
+  {
+   "t": 1948,
+   "text": "Une route permettant de gravir aisément une pente et au cordon d'une chaussure ?"
+  },
+  {
+   "t": 1952,
+   "text": "La C."
+  },
+  {
+   "t": 1954,
+   "text": "Bien joué."
+  },
+  {
+   "t": 1955,
+   "text": "Julien."
+  },
+  {
+   "t": 1957,
+   "text": "Hop !"
+  },
+  {
+   "t": 1958,
+   "text": "Quelle style de musique est jouée par le groupe Black Uru ?"
+  },
+  {
+   "t": 1961,
+   "text": "Passe."
+  },
+  {
+   "t": 1962,
+   "text": "Du Réguet."
+  },
+  {
+   "t": 1963,
+   "text": "Quelles sont les deux couleurs du symbole du Ying et du Yang ?"
+  },
+  {
+   "t": 1966,
+   "text": "Blanc et noir."
+  },
+  {
+   "t": 1967,
+   "text": "J'aurais accepté noir et blanc, mais c'était blanc et noir."
+  },
+  {
+   "t": 1972,
+   "text": "C'est important de le dire."
+  },
+  {
+   "t": 1975,
+   "text": "Pedro."
+  },
+  {
+   "t": 1976,
+   "text": "Hop !"
+  },
+  {
+   "t": 1977,
+   "text": "A quelle DS Romaine correspond la DS grecque Artemis ?"
+  },
+  {
+   "t": 1981,
+   "text": "Diana."
+  },
+  {
+   "t": 1982,
+   "text": "Mais c'est de la culture, mon pote."
+  },
+  {
+   "t": 1984,
+   "text": "Mais c'est de la culture."
+  },
+  {
+   "t": 1986,
+   "text": "Mais oui, monsieur."
+  },
+  {
+   "t": 1988,
+   "text": "Julien."
+  },
+  {
+   "t": 1992,
+   "text": "Hop !"
+  },
+  {
+   "t": 1993,
+   "text": "Dans les années 80, qui a chanté le parking des anges ?"
+  },
+  {
+   "t": 1997,
+   "text": "Marc Aval."
+  },
+  {
+   "t": 1998,
+   "text": "Oui."
+  },
+  {
+   "t": 2000,
+   "text": "Pedro."
+  },
+  {
+   "t": 2001,
+   "text": "Qui incarne César dans le film César et Rosalie ?"
+  },
+  {
+   "t": 2006,
+   "text": "Yves Montan."
+  },
+  {
+   "t": 2007,
+   "text": "Bada-boom."
+  },
+  {
+   "t": 2008,
+   "text": "Julien."
+  },
+  {
+   "t": 2013,
+   "text": "Hop !"
+  },
+  {
+   "t": 2014,
+   "text": "Quel acteur français a incarné Jacques Messrine en 2008 au cinéma ?"
+  },
+  {
+   "t": 2019,
+   "text": "Vincent Cassell."
+  },
+  {
+   "t": 2020,
+   "text": "Messrine Mérine en fonction bien évidemment."
+  },
+  {
+   "t": 2023,
+   "text": "Mais y a un petit esprit, je dis Messrine."
+  },
+  {
+   "t": 2025,
+   "text": "Mais après c'est devenu Mérine."
+  },
+  {
+   "t": 2027,
+   "text": "On ne dit pas Miro Messnil comme il dit dans le film."
+  },
+  {
+   "t": 2030,
+   "text": "Miro Menil."
+  },
+  {
+   "t": 2031,
+   "text": "Voilà."
+  },
+  {
+   "t": 2032,
+   "text": "Et c'est pour ça qu'on dit Mérine."
+  },
+  {
+   "t": 2034,
+   "text": "Mérine."
+  },
+  {
+   "t": 2035,
+   "text": "Pedro."
+  },
+  {
+   "t": 2036,
+   "text": "Hop !"
+  },
+  {
+   "t": 2037,
+   "text": "Quel chanteur sexnament en 1996."
+  },
+  {
+   "t": 2039,
+   "text": "Quand je vois tes yeux, je suis amoureux."
+  },
+  {
+   "t": 2042,
+   "text": "Danny Bryant."
+  },
+  {
+   "t": 2043,
+   "text": "C'est une bonne réponse !"
+  },
+  {
+   "t": 2046,
+   "text": "Oh là là !"
+  },
+  {
+   "t": 2049,
+   "text": "Vous donnez tout !"
+  },
+  {
+   "t": 2051,
+   "text": "Quand je vois tes vieux."
+  },
+  {
+   "t": 2053,
+   "text": "Et je suis amoureux."
+  },
+  {
+   "t": 2055,
+   "text": "Et oui, et oui, et oui Julien."
+  },
+  {
+   "t": 2057,
+   "text": "Hop !"
+  },
+  {
+   "t": 2058,
+   "text": "Dans le langage maritime, quel verbe signifie jeter l'encre pour stabiliser le navire ?"
+  },
+  {
+   "t": 2064,
+   "text": "Pass."
+  },
+  {
+   "t": 2065,
+   "text": "Mouiller."
+  },
+  {
+   "t": 2066,
+   "text": "Selon l'expression ou se fourtons le doigt quand on se trompe complètement ?"
+  },
+  {
+   "t": 2069,
+   "text": "Dans l'œil."
+  },
+  {
+   "t": 2070,
+   "text": "Oui."
+  },
+  {
+   "t": 2071,
+   "text": "Pedro."
+  },
+  {
+   "t": 2072,
+   "text": "Hop !"
+  },
+  {
+   "t": 2073,
+   "text": "De quelle série télévictoria brille les Philippes ?"
+  },
+  {
+   "t": 2075,
+   "text": "Il a noncé l'heure des parents en juin dernier."
+  },
+  {
+   "t": 2077,
+   "text": "C'était Clem."
+  },
+  {
+   "t": 2078,
+   "text": "Et on peut l'acclamer Julien."
+  },
+  {
+   "t": 2081,
+   "text": "Et ce maître Dominique."
+  },
+  {
+   "t": 2084,
+   "text": "Partir."
+  },
+  {
+   "t": 2085,
+   "text": "Bien joué."
+  },
+  {
+   "t": 2086,
+   "text": "Continu."
+  },
+  {
+   "t": 2087,
+   "text": "Merci."
+  },
+  {
+   "t": 2088,
+   "text": "Bon réel."
+  },
+  {
+   "t": 2089,
+   "text": "Et son épouse."
+  },
+  {
+   "t": 2091,
+   "text": "Rose."
+  },
+  {
+   "t": 2093,
+   "text": "Un cadeau extraordinaire."
+  },
+  {
+   "t": 2096,
+   "text": "Pedro, à vous Moulin."
+  },
+  {
+   "t": 2098,
+   "text": "Bastier des maisons de maître."
+  },
+  {
+   "t": 2100,
+   "text": "Voici pour vous."
+  },
+  {
+   "t": 2101,
+   "text": "Un week-end rapiné à choisir parmi 350 destinations."
+  },
+  {
+   "t": 2104,
+   "text": "Ça fait longtemps."
+  },
+  {
+   "t": 2105,
+   "text": "Très longtemps que je n'avais pas eu un Pedro comme vous."
+  },
+  {
+   "t": 2108,
+   "text": "Jean merci infiniment."
+  },
+  {
+   "t": 2110,
+   "text": "Merci Jean-Luc."
+  },
+  {
+   "t": 2111,
+   "text": "Vous êtes dans mon coeur Pedro."
+  },
+  {
+   "t": 2112,
+   "text": "Ah, avec plaisir."
+  },
+  {
+   "t": 2113,
+   "text": "64 ans."
+  },
+  {
+   "t": 2114,
+   "text": "Merci."
+  },
+  {
+   "t": 2115,
+   "text": "Un bonheur de vous avoir vu."
+  },
+  {
+   "t": 2116,
+   "text": "Et ça va aller pour venir ?"
+  },
+  {
+   "t": 2117,
+   "text": "Très bien."
+  },
+  {
+   "t": 2118,
+   "text": "Merci."
+  },
+  {
+   "t": 2119,
+   "text": "52 ans de mariage."
+  },
+  {
+   "t": 2120,
+   "text": "Alors que vous c'est ridicule, vous avez qu'un seul hôpital de mariage."
+  },
+  {
+   "t": 2123,
+   "text": "Une seule année."
+  },
+  {
+   "t": 2125,
+   "text": "On va essayer de s'inspirer."
+  },
+  {
+   "t": 2127,
+   "text": "Alors là, j'ai l'inspiration."
+  },
+  {
+   "t": 2129,
+   "text": "On tente un coup de maître de 20 000 euros."
+  },
+  {
+   "t": 2135,
+   "text": "Alors c'est samedi avant le centenaire effectivement de l'armistice."
+  },
+  {
+   "t": 2143,
+   "text": "Demain nous ne serons pas là."
+  },
+  {
+   "t": 2145,
+   "text": "Profitez-en pour envoyer un petit SMS."
+  },
+  {
+   "t": 2147,
+   "text": "Le vôme dit au 713 et vous envoyez pourquoi pas tout ce que vous pouvez au bout de vos doigts."
+  },
+  {
+   "t": 2152,
+   "text": "3, 6, 8, 0 vous envoyez toutes les énergies positives."
+  },
+  {
+   "t": 2156,
+   "text": "La cagnotte aujourd'hui s'élève."
+  },
+  {
+   "t": 2158,
+   "text": "Elle s'élève à 75 800 euros aujourd'hui."
+  },
+  {
+   "t": 2161,
+   "text": "Ça veut dire bien compris que lorsqu'elle va atteindre les 100 000 euros"
+  },
+  {
+   "t": 2167,
+   "text": "eh bien ils ne seront rien que pour vous."
+  },
+  {
+   "t": 2170,
+   "text": "Ils ne seront pas abadagés."
+  },
+  {
+   "t": 2172,
+   "text": "Ils seront mètre d'impôts 100 000 euros."
+  },
+  {
+   "t": 2174,
+   "text": "Normalement ça devrait arriver très très vite là."
+  },
+  {
+   "t": 2177,
+   "text": "Je suis très très très très heureux parce que ça va vous permettre de passer des fêtes de fin d'année."
+  },
+  {
+   "t": 2183,
+   "text": "Comme peut-être vous ne les avez pas espérées."
+  },
+  {
+   "t": 2186,
+   "text": "C'est pour jamais."
+  },
+  {
+   "t": 2187,
+   "text": "En 1880, le texto M-I-D-I au 713."
+  },
+  {
+   "t": 2195,
+   "text": "Première question pour 20 000 euros."
+  },
+  {
+   "t": 2199,
+   "text": "Quel produit cosmétique permet de bronzer sans soleil ?"
+  },
+  {
+   "t": 2204,
+   "text": "Le matifiant,"
+  },
+  {
+   "t": 2208,
+   "text": "Lidratant,"
+  },
+  {
+   "t": 2210,
+   "text": "L'autre."
+  },
+  {
+   "t": 2213,
+   "text": "C'est rien je veux dire l'autre."
+  },
+  {
+   "t": 2214,
+   "text": "En moi j'en sais rien."
+  },
+  {
+   "t": 2215,
+   "text": "Derrière l'autre il y a un..."
+  },
+  {
+   "t": 2217,
+   "text": "Là elle râle."
+  },
+  {
+   "t": 2219,
+   "text": "Qu'est-ce qu'il y a Julie ?"
+  },
+  {
+   "t": 2221,
+   "text": "Bah l'auto-bronzant."
+  },
+  {
+   "t": 2222,
+   "text": "Ah bah ouais."
+  },
+  {
+   "t": 2223,
+   "text": "Bah t'es ouf ou quoi ?"
+  },
+  {
+   "t": 2226,
+   "text": "Je m'en sers pas j'en ai pas besoin donc..."
+  },
+  {
+   "t": 2228,
+   "text": "Derrière l'autre l'auto-bronzant a été une bonne réponse."
+  },
+  {
+   "t": 2231,
+   "text": "Merci Julie, vous pouvez en mettre avant."
+  },
+  {
+   "t": 2233,
+   "text": "Deuxième question, quel liquide."
+  },
+  {
+   "t": 2239,
+   "text": "Ajouter à la moutarde et aux jaunes d'oeufs est indispensable à la confection d'une mayonnaise."
+  },
+  {
+   "t": 2244,
+   "text": "L'eau,"
+  },
+  {
+   "t": 2247,
+   "text": "L'huile,"
+  },
+  {
+   "t": 2249,
+   "text": "L'autre."
+  },
+  {
+   "t": 2250,
+   "text": "C'est l'huile."
+  },
+  {
+   "t": 2251,
+   "text": "Derrière l'autre il y a un..."
+  },
+  {
+   "t": 2255,
+   "text": "Le Pouillon."
+  },
+  {
+   "t": 2257,
+   "text": "Non."
+  },
+  {
+   "t": 2260,
+   "text": "Et c'est..."
+  },
+  {
+   "t": 2261,
+   "text": "L'huile."
+  },
+  {
+   "t": 2263,
+   "text": "Question suivante dans une voiture à boîte de vitesse mécanique où se situe la pédale de frein."
+  },
+  {
+   "t": 2272,
+   "text": "Première possibilité."
+  },
+  {
+   "t": 2276,
+   "text": "À gauche,"
+  },
+  {
+   "t": 2278,
+   "text": "au centre,"
+  },
+  {
+   "t": 2280,
+   "text": "ailleurs."
+  },
+  {
+   "t": 2282,
+   "text": "Ailleurs, à droite."
+  },
+  {
+   "t": 2284,
+   "text": "Ailleurs."
+  },
+  {
+   "t": 2285,
+   "text": "Derrière l'autre il y a un..."
+  },
+  {
+   "t": 2288,
+   "text": "A droite."
+  },
+  {
+   "t": 2290,
+   "text": "Dans une voiture à boîte de vitesse mécanique où se situe la pédale de frein vous avez dit à droite."
+  },
+  {
+   "t": 2297,
+   "text": "On embrouille avec la gauche."
+  },
+  {
+   "t": 2299,
+   "text": "Au milieu."
+  },
+  {
+   "t": 2303,
+   "text": "Je suis en vélo moi."
+  },
+  {
+   "t": 2307,
+   "text": "Ah les freins ils sont là."
+  },
+  {
+   "t": 2311,
+   "text": "Vous avez le permis de conduire ?"
+  },
+  {
+   "t": 2313,
+   "text": "Oui ça fait très."
+  },
+  {
+   "t": 2314,
+   "text": "Évitez de la prendre bientôt la voiture."
+  },
+  {
+   "t": 2317,
+   "text": "Ah, je révise là."
+  },
+  {
+   "t": 2320,
+   "text": "C'est une mauvaise..."
+  },
+  {
+   "t": 2324,
+   "text": "Ah je suis désolé."
+  },
+  {
+   "t": 2327,
+   "text": "Ah bah je suis désolé aussi."
+  },
+  {
+   "t": 2329,
+   "text": "Avant dernière question dans quelle tube est Yandao ?"
+  },
+  {
+   "t": 2332,
+   "text": "Chanteutile, je voudrais coincer la bulle dans ta bulle."
+  },
+  {
+   "t": 2335,
+   "text": "Weekend Aorne."
+  },
+  {
+   "t": 2340,
+   "text": "Tombé pour la France."
+  },
+  {
+   "t": 2344,
+   "text": "L'autre."
+  },
+  {
+   "t": 2347,
+   "text": "Weekend Aorne."
+  },
+  {
+   "t": 2348,
+   "text": "Et l'autre."
+  },
+  {
+   "t": 2350,
+   "text": "Et pour le Tattoo."
+  },
+  {
+   "t": 2355,
+   "text": "Bonne réponse."
+  },
+  {
+   "t": 2364,
+   "text": "Dernière question dans la famille Adams."
+  },
+  {
+   "t": 2371,
+   "text": "Quelle est le prénom de la mère ?"
+  },
+  {
+   "t": 2373,
+   "text": "Elvira."
+  },
+  {
+   "t": 2378,
+   "text": "Ou peut-être Venusia."
+  },
+  {
+   "t": 2381,
+   "text": "Ou l'Odre."
+  },
+  {
+   "t": 2383,
+   "text": "Murtissia."
+  },
+  {
+   "t": 2385,
+   "text": "L'autre."
+  },
+  {
+   "t": 2387,
+   "text": "Derrière l'Odre il y a..."
+  },
+  {
+   "t": 2389,
+   "text": "Murtissia."
+  },
+  {
+   "t": 2390,
+   "text": "Ah ouais, alors là c'est dur pour la pédale de frein."
+  },
+  {
+   "t": 2393,
+   "text": "C'est une bonne réponse."
+  },
+  {
+   "t": 2396,
+   "text": "2000 euros partagés."
+  },
+  {
+   "t": 2399,
+   "text": "Et cette cagnote pour nos téléspectateurs."
+  },
+  {
+   "t": 2402,
+   "text": "Qui monte, qui monte et qui s'élève aujourd'hui ?"
+  },
+  {
+   "t": 2405,
+   "text": "72 800 euros."
+  },
+  {
+   "t": 2407,
+   "text": "Elle grignote, elle grignote."
+  },
+  {
+   "t": 2409,
+   "text": "C'est dommage parce qu'on aurait vu faire un très grand bon."
+  },
+  {
+   "t": 2412,
+   "text": "Un très grand bon."
+  },
+  {
+   "t": 2414,
+   "text": "Mais ça marche bien, 4 cas se sont embollés de l'étoile."
+  },
+  {
+   "t": 2417,
+   "text": "Callie Callot."
+  },
+  {
+   "t": 2424,
+   "text": "Aujourd'hui, c'est Noël avant l'heure avec ce pack high tech."
+  },
+  {
+   "t": 2427,
+   "text": "Smartphone, double carte SIM,"
+  },
+  {
+   "t": 2429,
+   "text": "4 heures d'empreinte digitale."
+  },
+  {
+   "t": 2431,
+   "text": "Pour plus accompagner d'une manette pour jouer plus facilement."
+  },
+  {
+   "t": 2434,
+   "text": "Tablet tactile avec écran tactile, 10 pouces 6,"
+  },
+  {
+   "t": 2437,
+   "text": "Full HD."
+  },
+  {
+   "t": 2438,
+   "text": "Appareil photo à impression instantanée avec flash automatique."
+  },
+  {
+   "t": 2441,
+   "text": "Enceinte sans fil qui résiste à l'eau et vous offre 10 heures d'autonomie."
+  },
+  {
+   "t": 2446,
+   "text": "Et enfin écouteur Bluetooth avec microphone intégrée."
+  },
+  {
+   "t": 2450,
+   "text": "A l'heure du Régal Techno 1656 euros."
+  },
+  {
+   "t": 2454,
+   "text": "Énorme cadeau."
+  },
+  {
+   "t": 2456,
+   "text": "Alors là, dans ce boutique, c'est Noël avant Noël."
+  },
+  {
+   "t": 2459,
+   "text": "Bonjour Noël."
+  },
+  {
+   "t": 2462,
+   "text": "Alors dans l'étoile, on a le téléviseur,"
+  },
+  {
+   "t": 2465,
+   "text": "la tondeuse à barbes, le roller électrique, la cafetière,"
+  },
+  {
+   "t": 2468,
+   "text": "le grill, planche à l'ordinateur portable, le vélo grand-bis"
+  },
+  {
+   "t": 2471,
+   "text": "et la voiture hybride et citadine."
+  },
+  {
+   "t": 2473,
+   "text": "Et l'invalor de l'étoile est de..."
+  },
+  {
+   "t": 2475,
+   "text": "21.545 euros."
+  },
+  {
+   "t": 2478,
+   "text": "Moi, il y a une personne qui me fait peur, c'est votre femme."
+  },
+  {
+   "t": 2482,
+   "text": "Parce qu'elle a trouvé déjà les deux étoiles."
+  },
+  {
+   "t": 2484,
+   "text": "Alors à chaque fois à la maison, elle cherche,"
+  },
+  {
+   "t": 2486,
+   "text": "elle nous dit, elle fait des associations, etc."
+  },
+  {
+   "t": 2489,
+   "text": "Est-ce qu'elle vous a soufflé?"
+  },
+  {
+   "t": 2491,
+   "text": "Elle a trouvé, donc, Josiane Balasco."
+  },
+  {
+   "t": 2494,
+   "text": "Elle a trouvé Mireille Mathieu."
+  },
+  {
+   "t": 2496,
+   "text": "Et là, Julie, vous qui faites des recherches,"
+  },
+  {
+   "t": 2498,
+   "text": "parce que vous êtes très, très, très complémentaires tous les deux."
+  },
+  {
+   "t": 2501,
+   "text": "Est-ce que vous avez associé quelqu'un?"
+  },
+  {
+   "t": 2504,
+   "text": "Non, j'ai pas assez d'indices pour l'instant."
+  },
+  {
+   "t": 2506,
+   "text": "On n'a pas assez d'indices."
+  },
+  {
+   "t": 2507,
+   "text": "On va les revoir, ces indices."
+  },
+  {
+   "t": 2509,
+   "text": "En plus, il y a 4 cases qui se sont libérées maintenant."
+  },
+  {
+   "t": 2511,
+   "text": "Voici des 12 coups."
+  },
+  {
+   "t": 2514,
+   "text": "Alors, on en a un petit peu plus."
+  },
+  {
+   "t": 2516,
+   "text": "Alors, on est normalement dans une guerre."
+  },
+  {
+   "t": 2518,
+   "text": "On est d'accord."
+  },
+  {
+   "t": 2519,
+   "text": "Vous avez repéré un plat de spaghetti un peu à l'italienne, tout ça."
+  },
+  {
+   "t": 2524,
+   "text": "Avec peut-être une idée aujourd'hui,"
+  },
+  {
+   "t": 2528,
+   "text": "après avoir fait un petit tour du côté de l'Italie,"
+  },
+  {
+   "t": 2531,
+   "text": "Robert de Nirol, l'Italie,"
+  },
+  {
+   "t": 2533,
+   "text": "Luciano Pavarotti, Roberto Benigni,"
+  },
+  {
+   "t": 2535,
+   "text": "Linnovantura, c'est pas Jean Gabin, tout ça."
+  },
+  {
+   "t": 2537,
+   "text": "C'est pas Grand-Corn Malade, Nick Clint Eastwood."
+  },
+  {
+   "t": 2540,
+   "text": "Aujourd'hui, vous nous dites..."
+  },
+  {
+   "t": 2541,
+   "text": "Madonna."
+  },
+  {
+   "t": 2542,
+   "text": "Des cons."
+  },
+  {
+   "t": 2545,
+   "text": "Les enfants sont présents."
+  },
+  {
+   "t": 2554,
+   "text": "Aujourd'hui, sur le plateau."
+  },
+  {
+   "t": 2556,
+   "text": "Pour découvrir peut-être une étoile qui va se rallumer."
+  },
+  {
+   "t": 2560,
+   "text": "Madonna n'est pas la personne que nous recherchons,"
+  },
+  {
+   "t": 2564,
+   "text": "mais c'est un grand, grand, grand plaisir."
+  },
+  {
+   "t": 2567,
+   "text": "Julie va vous accompagner."
+  },
+  {
+   "t": 2569,
+   "text": "Vous avez une cagnotte énorme."
+  },
+  {
+   "t": 2571,
+   "text": "Il y a de l'élevage à 182 463 euros, Julien."
+  },
+  {
+   "t": 2575,
+   "text": "Alors, voilà, je me suis habillé un peu en bleu-blanc rouge"
+  },
+  {
+   "t": 2578,
+   "text": "aujourd'hui pour vous dire que demain, voilà,"
+  },
+  {
+   "t": 2580,
+   "text": "c'est le centenaire de l'armistice."
+  },
+  {
+   "t": 2582,
+   "text": "Nous ne serons pas là, et c'est normal."
+  },
+  {
+   "t": 2584,
+   "text": "Place à l'histoire de France et bon week-end à tous."
+  },
+  {
+   "t": 2589,
+   "text": "Bon week-end."
+  }
+ ],
+ "ecran": []
+}
