@@ -202,7 +202,7 @@ for url, label in todo:
             tt = subprocess.run(["tesseract", pth, "-", "-l", "fra", "--psm", "6"], capture_output=True, text=True).stdout
             for q in clean_questions(" / ".join(l.strip() for l in tt.splitlines() if l.strip())): add_question(fatal, q, cf0 + i * FS)
         print("coup fatal :", len(fatal), "questions lues à l'écran", flush=True)
-        if not cfs and len(fatal) < 3 and not (short and os.environ.get("ONLY")):
+        if not cfs and len(fatal) < 3 and short and not os.environ.get("ONLY"):   # seules les vidéos courtes sont ignorées ; une émission entière est toujours gardée (voix + écran) pour relecture
             ignore(vid, url, label, ("durée %d min : pas une émission entière, et pas de coup fatal" % (dur0 // 60)) if short else "pas de coup fatal dans la vidéo", title); continue
         intro = []   # plus de transcription du début : la date vient de la description de la vidéo
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
