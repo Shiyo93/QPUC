@@ -462,5 +462,20 @@
     "Jean-Louis Barrault"
    ]
   }
+ },
+ {
+  "id": "mxaxpvee",
+  "at": "2026-12-05T21:38:43.382Z",
+  "q": "Comment appelle-t-on deux phrases parfaitement homophones ?",
+  "a": "Des holorimes",
+  "note": "Exemple",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "holorimes"
+   ]
+  }
  }
 ]
