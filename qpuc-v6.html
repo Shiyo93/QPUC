@@ -2911,7 +2911,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
   function orgPanel() {
     return '<details id="d-org"><summary>Copier mon organisation (dossiers et ordre) vers un autre appareil</summary><div class="stack"><p class="lead">Sur l’appareil où tout est bien rangé, touche « Copier mon organisation ». Sur l’autre appareil, colle le texte ci-dessous et touche « Appliquer ». Ça permet aussi de garder une sauvegarde de ton rangement.</p>' +
-      '<button data-act="org-copy">Copier mon organisation</button><textarea id="org-in" rows="3" placeholder="Colle ici l’organisation copiée"></textarea><button class="primary" data-act="org-apply">Appliquer</button>' + (S.orgMsg ? '<p class="lead" role="status">' + esc(S.orgMsg) + "</p>" : "") + "</div></details>";
+      '<button data-act="org-copy">Copier mon organisation</button>' + (S.orgOut ? '<label class="lead" for="org-out">Mon organisation (à copier) :</label><textarea id="org-out" rows="3" readonly>' + esc(S.orgOut) + "</textarea>" : "") + '<textarea id="org-in" rows="3" placeholder="Colle ici l’organisation copiée"></textarea><button class="primary" data-act="org-apply">Appliquer</button>' + (S.orgMsg ? '<p class="lead" role="status">' + esc(S.orgMsg) + "</p>" : "") + "</div></details>";
   }
   function viewHome() {
     var h = top() +
@@ -3716,7 +3716,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "carte-all") { carteGroups(carteData() || { folders: [], boxes: [] }).forEach(function (g) { CSEL[g.id] = true; }); COPEN = true; render(); }
     else if (act === "carte-imp") { carteImport(); }
     else if (act === "carte-load") { fetch("carte-savoirs.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (o) { CARTE = o; COPEN = true; render(); }, function () { S.msg = { t: "Impossible de charger la carte (hors ligne ?).", err: true }; render(); }); }
-    else if (act === "org-copy") { copyText(orgExport(), b, "Copier mon organisation"); }
+    else if (act === "org-copy") { S.orgOut = orgExport(); copyText(S.orgOut, null); S.orgMsg = "Copié dans le presse-papiers. Si ça ne se colle pas, sélectionne tout le texte de la case « Mon organisation » ci-dessous et copie-le."; render(); var d1 = document.getElementById("d-org"); if (d1) d1.open = true; var o1 = document.getElementById("org-out"); if (o1) { o1.focus(); o1.select(); } }
     else if (act === "org-apply") { var oi = document.getElementById("org-in"); S.orgMsg = orgImport(oi ? oi.value : ""); render(); var dd = document.getElementById("d-org"); if (dd) dd.open = true; }
     else if (act === "paste") { var t = document.getElementById("paste"); if (t && t.value.trim()) handleText(t.value); }
     else if (act === "export") { exportDecks(); }
