@@ -28,6 +28,8 @@ button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--ln
  function get(u){return fetch(u+"?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()})}
  var idx={},links=[];
  try{idx=JSON.parse(await get("transcriptions/index.json"))}catch(e){}
+ try{var ml=JSON.parse(await get("https://api.github.com/repos/Shiyo93/QPUC/contents/transcriptions/meta"));   // vidéos terminées dont la fiche n'est pas encore fusionnée dans l'index
+  await Promise.all(ml.filter(function(f){return /\.json$/.test(f.name)}).map(async function(f){try{idx[f.name.slice(0,-5)]=JSON.parse(await get("transcriptions/meta/"+f.name))}catch(e){}}))}catch(e){}
  try{links=(await get("videos.txt")).split("\n").map(function(l){return l.trim()}).filter(function(l){return l&&l[0]!=="#"})}catch(e){}
  var ent=Object.keys(idx).map(function(k){var v=idx[k];v.id=k;return v});
  var ok=ent.filter(function(e){return e.fichier}).length,ko=ent.filter(function(e){return e.erreur}).length,ig=ent.filter(function(e){return e.ignoree}).length,tot=links.length||ent.length;
