@@ -27,6 +27,10 @@ jobs:
   transcrire:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]   # 4 travailleurs en parallèle : le lancement va environ 4 fois plus vite
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,10 +45,14 @@ jobs:
         env:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           TAIL_MIN: ${{ github.event.inputs.fin || '20' }}
-          MAX_VIDEOS: ${{ github.event.inputs.max || '10' }}
+          TOTAL_VIDEOS: ${{ github.event.inputs.max || '40' }}
+          NSHARDS: "4"
+          SHARD: ${{ matrix.shard }}
           ONLY: ${{ github.event.inputs.video }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
-        run: python tools/transcrire.py
+        run: |
+          export MAX_VIDEOS=$(( (TOTAL_VIDEOS + NSHARDS - 1) / NSHARDS ))
+          python tools/transcrire.py
       - name: Enregistrer les résultats
         if: always()
         run: |
@@ -54,3 +62,20 @@ jobs:
           git add transcriptions coup-fatal-brut.csv 2>/dev/null || git add transcriptions
           git diff --cached --quiet || git commit -m "Transcriptions des vidéos"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done
+  fusion:
+    needs: transcrire
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Fusionner l'index
+        run: |
+          git pull -q --rebase
+          python tools/fusion_index.py
+          git config user.name "transcription-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A transcriptions coup-fatal-brut.csv
+          git diff --cached --quiet || git commit -q -m "Transcriptions : index fusionné"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done

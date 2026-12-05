@@ -13,6 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "transcriptions")
 os.makedirs(OUT, exist_ok=True)
 IDX = os.path.join(OUT, "index.json")
+META = os.path.join(OUT, "meta")                          # mode « plusieurs travailleurs en parallèle » : une fiche par vidéo, fusionnée ensuite par tools/fusion_index.py
+NSHARDS = int(os.environ.get("NSHARDS") or 1); SHARD = int(os.environ.get("SHARD") or 0)
 index = json.load(open(IDX)) if os.path.exists(IDX) else {}
 
 def vid_id(url):
@@ -80,6 +82,7 @@ model = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", com
 # on commence par les émissions les plus anciennes : date écrite dans videos.txt (document de Flo), sinon bas du fichier
 todo.reverse()
 todo.sort(key=lambda e: find_date(e[1]) or "9999")   # tri stable : les vidéos sans date gardent l'ordre « bas du fichier d'abord » et passent après
+if NSHARDS > 1: todo = todo[SHARD::NSHARDS]   # chaque travailleur prend une vidéo sur NSHARDS (les plus anciennes d'abord)
 print("%d vidéo(s) à traiter, %d lancées maintenant." % (len(todo), min(len(todo), MAX)), flush=True)
 done_n = 0; tries = 0
 def ignore(vid, url, label, why, title=""):
@@ -138,6 +141,7 @@ def fetch_date(url, vid, cookies_txt):
         if d: return d, "; ".join(diag)
     return "", "; ".join(diag)
 
+class _Skip(Exception): pass
 for url, label in todo:
     if done_n >= MAX or tries >= 3 * MAX or time.time() - T0 > BUDGET: break   # MAX = émissions transcrites ; les vidéos ignorées ne comptent pas
     tries += 1
@@ -232,8 +236,14 @@ for url, label in todo:
         if "facebook" in url: time.sleep(random.randint(20, 60))   # pause entre deux vidéos, pour ne pas ressembler à un robot
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-        json.dump(index, open(IDX, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        if NSHARDS > 1:
+            if vid in index:
+                os.makedirs(META, exist_ok=True)
+                json.dump(index[vid], open(os.path.join(META, vid + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+        else:
+            json.dump(index, open(IDX, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         try:   # liste brute des questions du coup fatal : date;question;réponse (à compléter);id
+            if NSHARDS > 1: raise _Skip()
             rows = []
             for k, v in sorted(index.items(), key=lambda kv: kv[1].get("date_emission") or "9"):
                 if "fichier" not in v: continue
@@ -242,6 +252,7 @@ for url, label in todo:
                 de = v.get("date_emission") or ""; ds = "%s/%s/%s" % (de[8:10], de[5:7], de[:4]) if de else "??/??/????"
                 for x in dj.get("coup_fatal", []): rows.append("%s;%s;;%s" % (ds, x["q"].replace(";", ","), k))
             open(os.path.join(ROOT, "coup-fatal-brut.csv"), "w", encoding="utf-8").write("\n".join(rows) + ("\n" if rows else ""))
+        except _Skip: pass
         except Exception as ex: print("csv brut :", ex, flush=True)
         if os.environ.get("GITHUB_ACTIONS"):   # enregistre après chaque vidéo : la page de suivi avance en direct et rien n'est perdu
             def g(*c): return subprocess.run(["git", "-C", ROOT] + list(c), capture_output=True, text=True)
@@ -249,7 +260,7 @@ for url, label in todo:
             g("add", "transcriptions", "coup-fatal-brut.csv")
             if g("diff", "--cached", "--quiet").returncode:
                 g("commit", "-m", "Transcription : %s" % vid)
-                for _ in range(3):
+                for _ in range(8):
                     if g("pull", "--rebase", "-X", "theirs", "-q").returncode:
-                        g("rebase", "--abort"); time.sleep(3); continue
+                        g("rebase", "--abort"); time.sleep(random.randint(2, 8)); continue
                     if g("push", "-q").returncode == 0: break
