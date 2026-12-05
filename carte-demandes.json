@@ -427,5 +427,22 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxaxnwwu",
+  "at": "2026-12-05T21:37:12.030Z",
+  "q": "Quel architecte du 18ème siècle édifia l’Ecole Militaire située sur le Champ de Mars à Paris ?",
+  "a": "Gabriel",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "architecte du 18ème siècle"
+   ],
+   "a": [
+    "Gabriel"
+   ]
+  }
  }
 ]
