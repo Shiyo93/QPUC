@@ -2901,7 +2901,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (S.msg.d && S.msg.d.length) h += '<details class="diag"><summary>Début du texte lu</summary><pre>' + esc(S.msg.d.join("\n")) + "</pre></details>";
       h += "</div>";
     }
-    if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
+    if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + retryToggleHtml() + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
     h += "<h2>Séries disponibles</h2>";
     var cwd = S.cwd || ""; if (cwd && folderNames().indexOf(cwd) < 0) cwd = S.cwd = "";
     h += '<div class="crumbs"><button class="crumb" data-act="cd" data-f="" data-fdrop="">📁 Séries</button>';
@@ -3384,6 +3384,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var st = playedStats();
     return "Aujourd’hui <b>" + st.today + "</b> · 7 jours <b>" + st.week + "</b> · Total <b>" + st.total + "</b>" + (st.streak > 1 ? " · 🔥 <b>" + st.streak + "</b> jours d’affilée" : "");
   }
+  function retryOn() { return lsGet("qpuc_retry_on", true) !== false; }
+  function retryToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-keep"' + (retryOn() ? " checked" : "") + '> Remettre les questions ratées « à retenter »</label>'; }
   function retryMap() { return lsGet("qpuc_retry", {}); }
   function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
   function retryPool() {
@@ -3420,6 +3422,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += "</div>";
     if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
+    h += retryToggleHtml();
     h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
     return h;
   }
@@ -3664,7 +3667,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
       if (ok3) { S.one.ok++; delete R3[key3]; }
-      else { if (dk) R3[key3] = dk; S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
+      else if (retryOn()) { if (dk) R3[key3] = dk; S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
       lsSet("qpuc_retry", R3); countPlayed(1);
       S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
@@ -3696,6 +3699,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var t = e.target;
     if (t.id === "file") { handleFiles(t.files); t.value = ""; }
     else if (t.id === "file-add") { addFromFiles(t.files); t.value = ""; }
+    else if (t.getAttribute && t.getAttribute("data-act") === "one-keep") { lsSet("qpuc_retry_on", !!t.checked); }
     else if (t.getAttribute && t.getAttribute("data-qimg") && S.qe) {
       var ps = t.getAttribute("data-qimg").split(":"), fl = t.files && t.files[0];
       t.value = ""; if (fl) pickImage(+ps[0], ps[1], fl);
