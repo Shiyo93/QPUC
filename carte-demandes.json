@@ -444,5 +444,23 @@
     "Gabriel"
    ]
   }
+ },
+ {
+  "id": "mxaxp74m",
+  "at": "2026-12-05T21:38:11.926Z",
+  "q": "Qui était le directeur du théâtre de l'Odéon en mai 1968?",
+  "a": "Jean-Louis Barrault",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "directeur",
+    "l'Odéon"
+   ],
+   "a": [
+    "Jean-Louis Barrault"
+   ]
+  }
  }
 ]
