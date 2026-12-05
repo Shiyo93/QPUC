@@ -385,5 +385,23 @@
   "note": "",
   "frise": true,
   "etat": "traite"
+ },
+ {
+  "id": "mxahhr2n",
+  "at": "2026-12-05T14:04:30.671Z",
+  "q": "Quel oiseau disparu était aussi appelé «dodo» ?",
+  "a": "le Dront",
+  "note": "Disparition date, famille oiseau elements descriptifs",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "oiseau",
+    "dodo"
+   ],
+   "a": [
+    "Dront"
+   ]
+  }
  }
 ]
