@@ -2807,10 +2807,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var s = SESS[d.id], rs0 = rateStats(d);
     if (s && s.tot) where += " · partie en cours";
     var rtn = retryCount(d.id); if (rtn) where += " · ↻ " + rtn + " à retenter";
+    var rbtn = rtn ? '<button class="small quiet" data-act="one-retry" data-d="' + esc(d.id) + '">↻ Retenter (' + rtn + ")</button>" : "";
     if (rs0.rated) where += " · note moyenne " + fmtAvg(rs0.avg);
     return '<div class="deck" data-deck="' + esc(d.id) + '"><div class="info"><div class="name">' + (d.builtin ? "" : '<span class="grip" data-drag="deck" data-id="' + esc(d.id) + '" role="img" aria-label="Glisser pour déplacer" title="Glisser pour déplacer">⠿</span>') + esc(d.name) + '</div><div class="meta">' + d.questions.length + " questions" + where + '</div></div>' +
       (s && s.tot ? '<button class="small primary" data-act="resume" data-id="' + esc(d.id) + '">Reprendre</button><button class="small quiet" data-act="open" data-id="' + esc(d.id) + '">Options</button>' : '<button class="small primary" data-act="open" data-id="' + esc(d.id) + '">Jouer</button>') +
-      (d.builtin ? "" : '<button class="small quiet" data-act="edit" data-id="' + esc(d.id) + '" aria-label="Modifier la série ' + esc(d.name) + '">Modifier</button>') + "</div>";
+      rbtn + (d.builtin ? "" : '<button class="small quiet" data-act="edit" data-id="' + esc(d.id) + '" aria-label="Modifier la série ' + esc(d.name) + '">Modifier</button>') + "</div>";
   }
 
   function ghPanel() {
@@ -3413,19 +3414,19 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return "Aujourd’hui <b>" + st.today + "</b> · 7 jours <b>" + st.week + "</b> · Total <b>" + st.total + "</b>" + (st.streak > 1 ? " · 🔥 <b>" + st.streak + "</b> jours d’affilée" : "");
   }
   function retryOn() { return lsGet("qpuc_retry_on", true) !== false; }
-  function retryToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-keep"' + (retryOn() ? " checked" : "") + '> Remettre les questions ratées « à retenter »</label>'; }
+  function retryToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-keep"' + (retryOn() ? " checked" : "") + '> Faire retomber les questions ratées plus loin dans cette session</label>'; }
   function retryMap() { return lsGet("qpuc_retry", {}); }
   function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
-  function retryPool() {
+  function retryPool(deckId) {
     var R = retryMap(), o = [];
-    S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (R[qKey(q)] === d.id) o.push(q); }); });
+    S.decks.forEach(function (d) { if (deckId && d.id !== deckId) return; d.questions.forEach(function (q) { if (R[qKey(q)] === d.id) o.push(q); }); });
     return o;
   }
 
   /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
   function oneAll() { var o = []; S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
-    var o = S.one, all = o.retry ? retryPool() : oneAll();
+    var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll();
     if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
     var dueI = -1;
     (o.again || []).forEach(function (a, i) { if (dueI < 0 && o.cnt >= a.due && all.indexOf(a.q) >= 0) dueI = i; });
@@ -3689,13 +3690,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "setup") { openSetup(S.deck); }
     else if (act === "go") { startFromSetup(); }
     else if (act === "resume") { resume(id); }
-    else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry" }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
+    else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry", deck: b.getAttribute("data-d") || "" }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
     else if (act === "one-reveal") { S.one.shown = true; render(); }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
       if (ok3) { S.one.ok++; delete R3[key3]; }
-      else if (retryOn()) { if (dk) R3[key3] = dk; S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
+      else { if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
       lsSet("qpuc_retry", R3); countPlayed(1);
       S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
