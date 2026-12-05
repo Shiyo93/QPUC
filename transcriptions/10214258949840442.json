@@ -1,0 +1,1965 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1537,
+   "q": "Quel philosophe grec a créé l'épicurisme ?"
+  },
+  {
+   "t": 1541,
+   "q": "Le 1, Er Éèe A 5 Combien d'années séparent les deux victoires de la France en Coupe du monde de football ?"
+  },
+  {
+   "t": 1561,
+   "q": "A LT LÉ A quel article de charcuterie associe-t-on la ville anglaise de York ?"
+  },
+  {
+   "t": 1577,
+   "q": "Que devient le salaire brut toutes charges déduites ?"
+  },
+  {
+   "t": 1585,
+   "q": "Quel pays sépare l'Alaska du reste des Etats-Unis ?"
+  },
+  {
+   "t": 1593,
+   "q": "Le 62 se) Volt D'après les livres jeunesse et films d'animation, quel est le pays natal de l'ours Paddington ?"
+  },
+  {
+   "t": 1657,
+   "q": "De quelle ville le boxeur Rocky Balboa, interprété par Stallone, est-il originaire ?"
+  },
+  {
+   "t": 1669,
+   "q": "Quel nom de pâtisserie est un synonyme de \"discussion\" ?"
+  },
+  {
+   "t": 1673,
+   "q": "Quel accessoire muni de verres correcteurs améliore la vue ?"
+  },
+  {
+   "t": 1689,
+   "q": "A PT 40 Er Dans quelle célèbre chanson enfantine demande-t-on sa plume \"mon ami Pierrot\" ?"
+  },
+  {
+   "t": 1705,
+   "q": "Dans quel pays le cap Horn est-il situé ?"
+  },
+  {
+   "t": 1707,
+   "q": "A Cat. Combien de jours compte le mois de mars ?"
+  },
+  {
+   "t": 1731,
+   "q": "En athlétisme, quelle est la plus longue épreuve de fond au programme des Jeux Olympiques d'été ?"
+  },
+  {
+   "t": 1749,
+   "q": "Quel acolyte de Pif le chien a toujours un sparadrap sur la face ?"
+  },
+  {
+   "t": 1753,
+   "q": "Quel film de Luc Besson a révélé Natalie Portman alors qu'elle n'avait que 12 ans ?"
+  },
+  {
+   "t": 1995,
+   "q": "Quel pays a été dirigé par Mikhaïl Gorbatchev ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/Tipere68/videos/10214258949840442/?idorvanity=1544969725524010",
+ "label": "21/10/2018",
+ "titre": "Facebook",
+ "date_emission": "2018-10-21",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1224,
+   "text": "Désodoriser le frigo."
+  },
+  {
+   "t": 1227,
+   "text": "Soigner les apes."
+  },
+  {
+   "t": 1229,
+   "text": "Colorer la peau."
+  },
+  {
+   "t": 1232,
+   "text": "Blancher les dents."
+  },
+  {
+   "t": 1234,
+   "text": "Fortifier les ongles."
+  },
+  {
+   "t": 1236,
+   "text": "Eliminer les pellicules."
+  },
+  {
+   "t": 1238,
+   "text": "Détarder une bouilloire."
+  },
+  {
+   "t": 1244,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1245,
+   "text": "Désodoriser le frigo."
+  },
+  {
+   "t": 1248,
+   "text": "Vous vous avez parlé du bol de lait."
+  },
+  {
+   "t": 1251,
+   "text": "Et le citron, ça marche aussi."
+  },
+  {
+   "t": 1254,
+   "text": "Le citron absorbe les odeurs."
+  },
+  {
+   "t": 1259,
+   "text": "Domélie."
+  },
+  {
+   "t": 1261,
+   "text": "Blanchir les dents."
+  },
+  {
+   "t": 1270,
+   "text": "Julien."
+  },
+  {
+   "t": 1272,
+   "text": "Détarder une bouilloire."
+  },
+  {
+   "t": 1274,
+   "text": "Et Julien neutralise le tart."
+  },
+  {
+   "t": 1278,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1280,
+   "text": "Colorer la peau."
+  },
+  {
+   "t": 1282,
+   "text": "Colorer la peau."
+  },
+  {
+   "t": 1284,
+   "text": "Dans la pub, il y a une dame qui a fait hôle."
+  },
+  {
+   "t": 1287,
+   "text": "Attendez que je suis chez moi."
+  },
+  {
+   "t": 1290,
+   "text": "Il y a une dame."
+  },
+  {
+   "t": 1292,
+   "text": "Je suis derrière vous."
+  },
+  {
+   "t": 1294,
+   "text": "Madame, tout de suite."
+  },
+  {
+   "t": 1296,
+   "text": "Les ongles."
+  },
+  {
+   "t": 1298,
+   "text": "Les ongles."
+  },
+  {
+   "t": 1300,
+   "text": "Et la peau, vous ne le voyez pas."
+  },
+  {
+   "t": 1302,
+   "text": "Qu'est-ce que c'est l'histoire des ongles?"
+  },
+  {
+   "t": 1304,
+   "text": "Ça fortifie."
+  },
+  {
+   "t": 1306,
+   "text": "Qu'est-ce qu'il y a d'autre dans la liste?"
+  },
+  {
+   "t": 1308,
+   "text": "Ça fortifie les ongles."
+  },
+  {
+   "t": 1310,
+   "text": "Sinon, ça ne soigne les aftes."
+  },
+  {
+   "t": 1312,
+   "text": "Un cycle de soleil."
+  },
+  {
+   "t": 1314,
+   "text": "Oui, ça doit faire mal."
+  },
+  {
+   "t": 1316,
+   "text": "Il faut laisser poser 5 minutes le citron sur le pierre chevelu."
+  },
+  {
+   "t": 1319,
+   "text": "Ça élimine les pellicules."
+  },
+  {
+   "t": 1321,
+   "text": "Ça décollore la peau."
+  },
+  {
+   "t": 1323,
+   "text": "Jacqueline."
+  },
+  {
+   "t": 1325,
+   "text": "Ça décollore la peau."
+  },
+  {
+   "t": 1327,
+   "text": "Merci à Jacqueline."
+  },
+  {
+   "t": 1329,
+   "text": "Je suis désolé, Baptiste."
+  },
+  {
+   "t": 1331,
+   "text": "Malheureusement, très rapidement, vous passez aux rouges."
+  },
+  {
+   "t": 1334,
+   "text": "Et Julien."
+  },
+  {
+   "t": 1336,
+   "text": "Et Julien."
+  },
+  {
+   "t": 1338,
+   "text": "Et Julien."
+  },
+  {
+   "t": 1340,
+   "text": "Et Julien."
+  },
+  {
+   "t": 1342,
+   "text": "Dominique et Julien."
+  },
+  {
+   "t": 1344,
+   "text": "Vous vous voyez sur votre gauche, Julien."
+  },
+  {
+   "t": 1346,
+   "text": "Et sur votre droite."
+  },
+  {
+   "t": 1348,
+   "text": "Vous qui aimez la politique."
+  },
+  {
+   "t": 1350,
+   "text": "Et..."
+  },
+  {
+   "t": 1352,
+   "text": "T'avais envie de choisir quoi?"
+  },
+  {
+   "t": 1354,
+   "text": "Je crois que..."
+  },
+  {
+   "t": 1356,
+   "text": "Vous le voyez, Dominique."
+  },
+  {
+   "t": 1358,
+   "text": "Oh, pas d'intens!"
+  },
+  {
+   "t": 1360,
+   "text": "Ah bah, dis-donc!"
+  },
+  {
+   "t": 1362,
+   "text": "Ah bah, c'est beau aussi."
+  },
+  {
+   "t": 1364,
+   "text": "Tout d'ailleurs, nous avions..."
+  },
+  {
+   "t": 1366,
+   "text": "Vladimir Boudin."
+  },
+  {
+   "t": 1368,
+   "text": "Vous vouliez Vladimir?"
+  },
+  {
+   "t": 1370,
+   "text": "Bon, voilà Vladimir."
+  },
+  {
+   "t": 1372,
+   "text": "Vous avez vu un verre?"
+  },
+  {
+   "t": 1374,
+   "text": "Du côté de Belgique, maintenant, les mires."
+  },
+  {
+   "t": 1378,
+   "text": "Sur la mire, apparemment, audiovisuel,"
+  },
+  {
+   "t": 1381,
+   "text": "Nouveau, Roger Coudet."
+  },
+  {
+   "t": 1384,
+   "text": "Robert Chapat."
+  },
+  {
+   "t": 1386,
+   "text": "George Decaux."
+  },
+  {
+   "t": 1388,
+   "text": "Leon Zitru."
+  },
+  {
+   "t": 1390,
+   "text": "Qui, parmi ces quatre,"
+  },
+  {
+   "t": 1393,
+   "text": "a commenté les premiers matchs de rugby"
+  },
+  {
+   "t": 1397,
+   "text": "diffusés en direct"
+  },
+  {
+   "t": 1399,
+   "text": "sur la télévision française."
+  },
+  {
+   "t": 1403,
+   "text": "Là, je pense que nos seigneurs vont être heureux."
+  },
+  {
+   "t": 1406,
+   "text": "Je..."
+  },
+  {
+   "t": 1408,
+   "text": "Je penserai pour Roger Coudet."
+  },
+  {
+   "t": 1410,
+   "text": "Les premiers matchs de rugby."
+  },
+  {
+   "t": 1415,
+   "text": "C'est vrai qu'il est quand même associé au rugby."
+  },
+  {
+   "t": 1419,
+   "text": "C'est..."
+  },
+  {
+   "t": 1421,
+   "text": "Eh bah non!"
+  },
+  {
+   "t": 1422,
+   "text": "C'est des changes de cônes."
+  },
+  {
+   "t": 1424,
+   "text": "Le papa d'Antoine de Cône,"
+  },
+  {
+   "t": 1426,
+   "text": "le grand-père des Madcônes"
+  },
+  {
+   "t": 1428,
+   "text": "qui a commenté les premiers matchs de rugby en direct."
+  },
+  {
+   "t": 1430,
+   "text": "Et donc, c'est Baptiste qui va continuer notre émission."
+  },
+  {
+   "t": 1434,
+   "text": "Et Zed va nous expliquer..."
+  },
+  {
+   "t": 1436,
+   "text": "Donc, en 1956, le premier match"
+  },
+  {
+   "t": 1439,
+   "text": "diffusé à la télé"
+  },
+  {
+   "t": 1441,
+   "text": "est le France Ireland du Tournoi des Saint-Massiens."
+  },
+  {
+   "t": 1443,
+   "text": "Et au micro, George Decaux,"
+  },
+  {
+   "t": 1445,
+   "text": "qui occupera d'ailleurs ce poste jusqu'en 1958."
+  },
+  {
+   "t": 1448,
+   "text": "Il sera remplacé par Roger Coudet,"
+  },
+  {
+   "t": 1450,
+   "text": "qui ensuite deviendra la voix du rugby à la télé"
+  },
+  {
+   "t": 1453,
+   "text": "jusqu'à dans les années 80."
+  },
+  {
+   "t": 1455,
+   "text": "C'est ce qui vous a trouvé, Dominique."
+  },
+  {
+   "t": 1457,
+   "text": "C'était un plaisir de recevoir un homme d'avril"
+  },
+  {
+   "t": 1460,
+   "text": "en blamolle octobre, avril, la ville."
+  },
+  {
+   "t": 1463,
+   "text": "Et non pas la vigne."
+  },
+  {
+   "t": 1465,
+   "text": "Bien sûr, voici Alcado."
+  },
+  {
+   "t": 1467,
+   "text": "C'est la parfaite panoplie, Dominique."
+  },
+  {
+   "t": 1469,
+   "text": "Voici pour vous un sac à dentivol,"
+  },
+  {
+   "t": 1471,
+   "text": "un conférencier et le meuf collector"
+  },
+  {
+   "t": 1473,
+   "text": "des 12 août de midi."
+  },
+  {
+   "t": 1475,
+   "text": "Merci Zed Decaux."
+  },
+  {
+   "t": 1477,
+   "text": "Merci."
+  },
+  {
+   "t": 1478,
+   "text": "Abyssion."
+  },
+  {
+   "t": 1479,
+   "text": "Merci, merci."
+  },
+  {
+   "t": 1481,
+   "text": "Et bien sûr, c'est le coup fatal."
+  },
+  {
+   "t": 1491,
+   "text": "Lille Grenoble Poitiers."
+  },
+  {
+   "t": 1493,
+   "text": "Poitiers, Grenoble, Lille,"
+  },
+  {
+   "t": 1495,
+   "text": "tous à vos sélections qui s'installent chez vous samedi 27 octobre,"
+  },
+  {
+   "t": 1498,
+   "text": "prochain pour devenir maître de midi peut-être."
+  },
+  {
+   "t": 1502,
+   "text": "C'est trop fastouche."
+  },
+  {
+   "t": 1504,
+   "text": "Suffit d'appeler le 0149 3450,"
+  },
+  {
+   "t": 1506,
+   "text": "ou bien d'aller sur le site www.mythef.fr."
+  },
+  {
+   "t": 1508,
+   "text": "Baptiste,"
+  },
+  {
+   "t": 1510,
+   "text": "vous êtes opérateur en pharmacie."
+  },
+  {
+   "t": 1512,
+   "text": "C'est super sympathique."
+  },
+  {
+   "t": 1513,
+   "text": "Vous avez quel âge ?"
+  },
+  {
+   "t": 1514,
+   "text": "24 ans."
+  },
+  {
+   "t": 1515,
+   "text": "Je vous souhaite tout ce que l'on peut souhaiter,"
+  },
+  {
+   "t": 1517,
+   "text": "ainsi qu'à Julien, notre artisan"
+  },
+  {
+   "t": 1519,
+   "text": "du moins ouvrier moulanger,"
+  },
+  {
+   "t": 1521,
+   "text": "Julien, concentration sous les yeux de vos enfants"
+  },
+  {
+   "t": 1525,
+   "text": "et de votre épouse."
+  },
+  {
+   "t": 1527,
+   "text": "Un CDD"
+  },
+  {
+   "t": 1529,
+   "text": "est un contrat à durée."
+  },
+  {
+   "t": 1530,
+   "text": "Déterminé."
+  },
+  {
+   "t": 1531,
+   "text": "Oui."
+  },
+  {
+   "t": 1533,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1534,
+   "text": "Quel philosophe grec a créé l'épicurisme."
+  },
+  {
+   "t": 1538,
+   "text": "Epicurisme."
+  },
+  {
+   "t": 1539,
+   "text": "Epicurisme."
+  },
+  {
+   "t": 1540,
+   "text": "Oui, désolé."
+  },
+  {
+   "t": 1541,
+   "text": "Combien d'années c'est par les deux victoires de la France"
+  },
+  {
+   "t": 1543,
+   "text": "en coupe du monde de football ?"
+  },
+  {
+   "t": 1545,
+   "text": "20."
+  },
+  {
+   "t": 1546,
+   "text": "Oui, c'est piquant."
+  },
+  {
+   "t": 1548,
+   "text": "Mais vous en êtes rendu compte, Julien."
+  },
+  {
+   "t": 1550,
+   "text": "Qui est l'épouse de Kelly West ?"
+  },
+  {
+   "t": 1554,
+   "text": "Kim Kardashian."
+  },
+  {
+   "t": 1556,
+   "text": "Excellent."
+  },
+  {
+   "t": 1557,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1559,
+   "text": "À quel article de charcuterie associtons la ville anglaise de York ?"
+  },
+  {
+   "t": 1563,
+   "text": "Jambon."
+  },
+  {
+   "t": 1564,
+   "text": "Jambon."
+  },
+  {
+   "t": 1566,
+   "text": "Julien."
+  },
+  {
+   "t": 1567,
+   "text": "À quel pourcentage correspond un quart ?"
+  },
+  {
+   "t": 1571,
+   "text": "25%."
+  },
+  {
+   "t": 1572,
+   "text": "Oui."
+  },
+  {
+   "t": 1573,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1574,
+   "text": "Que devient le salaire brut ?"
+  },
+  {
+   "t": 1578,
+   "text": "Toutes charges déduites."
+  },
+  {
+   "t": 1580,
+   "text": "Net."
+  },
+  {
+   "t": 1581,
+   "text": "C'est ça."
+  },
+  {
+   "t": 1582,
+   "text": "Julien."
+  },
+  {
+   "t": 1583,
+   "text": "Top."
+  },
+  {
+   "t": 1584,
+   "text": "Quel pays sépare l'Alaska du reste des États-Unis ?"
+  },
+  {
+   "t": 1588,
+   "text": "Canada."
+  },
+  {
+   "t": 1589,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1591,
+   "text": "Top."
+  },
+  {
+   "t": 1593,
+   "text": "D'après les livres jeunesse et films d'animation,"
+  },
+  {
+   "t": 1595,
+   "text": "quel est le pays natal de l'ours Paddington ?"
+  },
+  {
+   "t": 1599,
+   "text": "Langueterre."
+  },
+  {
+   "t": 1599,
+   "text": "Le perron."
+  },
+  {
+   "t": 1601,
+   "text": "Dans un jeu de cartes à jouer, on trouve le coeur, le carreau, le trèfle et..."
+  },
+  {
+   "t": 1605,
+   "text": "Le pic."
+  },
+  {
+   "t": 1605,
+   "text": "Et voilà, c'est ça."
+  },
+  {
+   "t": 1607,
+   "text": "Et tous les midis, on pique la pub."
+  },
+  {
+   "t": 1609,
+   "text": "On remercie la Bourgogne aujourd'hui dans le public qui a fait le déplacement sur notre plateau."
+  },
+  {
+   "t": 1625,
+   "text": "Bonjour les Bourgignons."
+  },
+  {
+   "t": 1626,
+   "text": "Bonjour la Bourgogne."
+  },
+  {
+   "t": 1628,
+   "text": "Et bonjour également à Baptiste qui est venue de la Haute-Evienne,"
+  },
+  {
+   "t": 1632,
+   "text": "préparateur en pharmacie, j'ai vous plaît 24 ans."
+  },
+  {
+   "t": 1635,
+   "text": "Beaucoup de talents, beaucoup de imitation."
+  },
+  {
+   "t": 1639,
+   "text": "Et notre ouvrier boulanger."
+  },
+  {
+   "t": 1642,
+   "text": "Et toujours là, c'est vous les d'Ongoins."
+  },
+  {
+   "t": 1645,
+   "text": "C'est Julien qui a un petit peu d'avance fait attention."
+  },
+  {
+   "t": 1649,
+   "text": "Vous savez, il faut vraiment garder un cap."
+  },
+  {
+   "t": 1653,
+   "text": "Vous êtes prêts ?"
+  },
+  {
+   "t": 1655,
+   "text": "Je suis prêt."
+  },
+  {
+   "t": 1656,
+   "text": "Top ! De quelle ville le boxeur Rocky Balboa,"
+  },
+  {
+   "t": 1659,
+   "text": "interprété par Stallone et il originaire ?"
+  },
+  {
+   "t": 1661,
+   "text": "Philadelphie."
+  },
+  {
+   "t": 1662,
+   "text": "Ça va vite, hein."
+  },
+  {
+   "t": 1666,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1667,
+   "text": "Top ! Quel nom de Patisserie est un synonyme de discussion ?"
+  },
+  {
+   "t": 1672,
+   "text": "Passes."
+  },
+  {
+   "t": 1673,
+   "text": "La conversation."
+  },
+  {
+   "t": 1674,
+   "text": "Quel accessoire, muni de verre correcteur améliore la vue ?"
+  },
+  {
+   "t": 1677,
+   "text": "Une lettre."
+  },
+  {
+   "t": 1678,
+   "text": "Et..."
+  },
+  {
+   "t": 1679,
+   "text": "Julien."
+  },
+  {
+   "t": 1682,
+   "text": "Top ! Qui a écrit le scénario des tonton flingueur ?"
+  },
+  {
+   "t": 1686,
+   "text": "Passes."
+  },
+  {
+   "t": 1687,
+   "text": "Michel Odiar."
+  },
+  {
+   "t": 1689,
+   "text": "Dans quel célèbre chanson enfantie ne demande-t-on sa plume ?"
+  },
+  {
+   "t": 1692,
+   "text": "À mon ami Piero."
+  },
+  {
+   "t": 1694,
+   "text": "Au clair de la lune."
+  },
+  {
+   "t": 1695,
+   "text": "Vous dites passe, Odiar."
+  },
+  {
+   "t": 1697,
+   "text": "Donc, je prends la première réponse et passe."
+  },
+  {
+   "t": 1699,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1701,
+   "text": "Top ! Dans quel pays le cap Horn est-il situé ?"
+  },
+  {
+   "t": 1705,
+   "text": "Afrique du Sud."
+  },
+  {
+   "t": 1706,
+   "text": "Le Chili."
+  },
+  {
+   "t": 1707,
+   "text": "Combien de jours compte le mois de mars ?"
+  },
+  {
+   "t": 1710,
+   "text": "31."
+  },
+  {
+   "t": 1711,
+   "text": "Oui."
+  },
+  {
+   "t": 1712,
+   "text": "Vous êtes confondus avec le cap de Bonne Espérance ?"
+  },
+  {
+   "t": 1715,
+   "text": "Cap de Bonne Espérance."
+  },
+  {
+   "t": 1716,
+   "text": "Je suis parti."
+  },
+  {
+   "t": 1717,
+   "text": "Quel pays ? J'ai entendu cap."
+  },
+  {
+   "t": 1718,
+   "text": "Et je suis parti sur la ville du cap, forcément."
+  },
+  {
+   "t": 1719,
+   "text": "Et donc, Afrique du Sud."
+  },
+  {
+   "t": 1720,
+   "text": "Et j'ai pas écouté la fin de la question."
+  },
+  {
+   "t": 1722,
+   "text": "Nyeuheu."
+  },
+  {
+   "t": 1723,
+   "text": "J'ai fait une ode lorde."
+  },
+  {
+   "t": 1725,
+   "text": "Nyeuheu."
+  },
+  {
+   "t": 1726,
+   "text": "Je vous fête Julien."
+  },
+  {
+   "t": 1729,
+   "text": "Top !"
+  },
+  {
+   "t": 1730,
+   "text": "En athlétisme, qui est la plus longue épreuve de fonds au programme des Jeux Olympiques d'été."
+  },
+  {
+   "t": 1734,
+   "text": "Marathon."
+  },
+  {
+   "t": 1735,
+   "text": "50 km marge."
+  },
+  {
+   "t": 1737,
+   "text": "En 2013, quel artiste belge interprète papa outé ?"
+  },
+  {
+   "t": 1740,
+   "text": "Trômaë."
+  },
+  {
+   "t": 1741,
+   "text": "Trômaë."
+  },
+  {
+   "t": 1743,
+   "text": "Baptiste."
+  },
+  {
+   "t": 1746,
+   "text": "Top !"
+  },
+  {
+   "t": 1747,
+   "text": "Quelle acolyte de pif le chien a toujours un sparadrap sur la face."
+  },
+  {
+   "t": 1751,
+   "text": "Gadget."
+  },
+  {
+   "t": 1752,
+   "text": "Hercules."
+  },
+  {
+   "t": 1753,
+   "text": "Quel film de Luc Besson a révélé Nathalie Portman alors qu'elle avait que 12 ans ?"
+  },
+  {
+   "t": 1758,
+   "text": "Le chien."
+  },
+  {
+   "t": 1760,
+   "text": "Le conpère, c'est pas Gadget."
+  },
+  {
+   "t": 1762,
+   "text": "Le conpère, c'est pas Gadget."
+  },
+  {
+   "t": 1764,
+   "text": "Bien sûr, c'est Hercules."
+  },
+  {
+   "t": 1766,
+   "text": "Les BD."
+  },
+  {
+   "t": 1767,
+   "text": "Oui, mais pif Gadget."
+  },
+  {
+   "t": 1768,
+   "text": "Et inspecteur Gadget, c'était pif Gadget."
+  },
+  {
+   "t": 1770,
+   "text": "Pif Gadget, pif et Hercules."
+  },
+  {
+   "t": 1772,
+   "text": "Désolé."
+  },
+  {
+   "t": 1773,
+   "text": "Mais Julien, tiens, bon les toiles."
+  },
+  {
+   "t": 1776,
+   "text": "Partir une éroporaçon."
+  },
+  {
+   "t": 1778,
+   "text": "Pleiné, plaisir, invagé pour Ella."
+  },
+  {
+   "t": 1782,
+   "text": "On va faire un énorme check à l'association Ella dans un astor."
+  },
+  {
+   "t": 1787,
+   "text": "Et vous, vous nous avez régalé Baptiste, 24 ans."
+  },
+  {
+   "t": 1791,
+   "text": "Limoges, du moins pas loin d'immoges, vous êtes."
+  },
+  {
+   "t": 1794,
+   "text": "Tiens, juste à côté, c'est Limitran, avec Limoges."
+  },
+  {
+   "t": 1796,
+   "text": "Oui."
+  },
+  {
+   "t": 1797,
+   "text": "Vous aviez bien représenté la haute vienne."
+  },
+  {
+   "t": 1800,
+   "text": "On vous offre un cadeau dont vous allez vous souvenir."
+  },
+  {
+   "t": 1803,
+   "text": "Pour vous ressourcer, Baptiste, et profitez de l'air du larges,"
+  },
+  {
+   "t": 1806,
+   "text": "voici un week-end en Bretagne pour 2, 3 ou 4 personnes"
+  },
+  {
+   "t": 1809,
+   "text": "à choisir parmi 160 destinations."
+  },
+  {
+   "t": 1811,
+   "text": "C'est très cool."
+  },
+  {
+   "t": 1812,
+   "text": "Merci à vous et bonne chance à Julien"
+  },
+  {
+   "t": 1815,
+   "text": "parce que nous, on va mettre nos baskets."
+  },
+  {
+   "t": 1821,
+   "text": "Mes baskets, mais surtout, envoie un SMS."
+  },
+  {
+   "t": 1828,
+   "text": "Vous avez bien compris."
+  },
+  {
+   "t": 1830,
+   "text": "Pour un don de 5 euros, vous envoyez le mot L.A.E.L.A."
+  },
+  {
+   "t": 1834,
+   "text": "au 92-912."
+  },
+  {
+   "t": 1836,
+   "text": "Vous avez fait un petit tour sur le site www.ellatiréasto.com."
+  },
+  {
+   "t": 1840,
+   "text": "Je voudrais juste encore vous remercier,"
+  },
+  {
+   "t": 1843,
+   "text": "mais sincèrement, et du fond du coeur,"
+  },
+  {
+   "t": 1845,
+   "text": "nous, Guy, on est là avec TF1."
+  },
+  {
+   "t": 1848,
+   "text": "On essaye de faire du bien."
+  },
+  {
+   "t": 1849,
+   "text": "Comme je le dis très souvent à des gens qui ont besoin."
+  },
+  {
+   "t": 1852,
+   "text": "Ça fait 27 ans que vous vous battez."
+  },
+  {
+   "t": 1855,
+   "text": "Un moment d'émotion extraordinaire."
+  },
+  {
+   "t": 1858,
+   "text": "Vous, en tant que papa et créateur de cette association,"
+  },
+  {
+   "t": 1861,
+   "text": "Zinedine Zidane a parrainé, comme vous disiez,"
+  },
+  {
+   "t": 1864,
+   "text": "et a accepté de parrainer depuis l'an 2000."
+  },
+  {
+   "t": 1866,
+   "text": "Il y en a plusieurs, mais le moment le plus catastrophique"
+  },
+  {
+   "t": 1870,
+   "text": "que j'ai codu, c'est lorsqu'on m'a annoncé"
+  },
+  {
+   "t": 1873,
+   "text": "que mon gamin était porteur de l'adrénal eucodystrophie,"
+  },
+  {
+   "t": 1876,
+   "text": "une des eucodystrophies les plus fréquentes et les plus violentes."
+  },
+  {
+   "t": 1879,
+   "text": "Mais elle..."
+  },
+  {
+   "t": 1880,
+   "text": "Ça s'était en 1992, hein ?"
+  },
+  {
+   "t": 1881,
+   "text": "91."
+  },
+  {
+   "t": 1882,
+   "text": "Avant que je crée l'association."
+  },
+  {
+   "t": 1884,
+   "text": "Et en 1992, fin 1992,"
+  },
+  {
+   "t": 1886,
+   "text": "l'association était déjà créée la découverte du gène de cette maladie."
+  },
+  {
+   "t": 1890,
+   "text": "Donc là, j'étais comme un fou, très heureux, très ému,"
+  },
+  {
+   "t": 1893,
+   "text": "parce que je me disais que ça y est."
+  },
+  {
+   "t": 1895,
+   "text": "On tenait le bout du fil et qu'on allait pouvoir trouver une solution."
+  },
+  {
+   "t": 1899,
+   "text": "Après, il a fallu être un peu patient,"
+  },
+  {
+   "t": 1901,
+   "text": "puisque 15 ans après, au moins,"
+  },
+  {
+   "t": 1904,
+   "text": "eh bien, on a permis, grâce à l'argent des dons,"
+  },
+  {
+   "t": 1908,
+   "text": "l'argent des émissions, l'argent de la générosité publique,"
+  },
+  {
+   "t": 1911,
+   "text": "on a pu mettre au point la thérapie génique d'une des formes,"
+  },
+  {
+   "t": 1914,
+   "text": "mais encore une fois, les plus graves, l'adrénal eucodystrophie."
+  },
+  {
+   "t": 1917,
+   "text": "C'est une équipe française,"
+  },
+  {
+   "t": 1919,
+   "text": "au bout, Mandel, Cartier, qui ont pu mettre au point cette thérapie."
+  },
+  {
+   "t": 1922,
+   "text": "Et c'est la sortie de l'hôpital du premier enfant français"
+  },
+  {
+   "t": 1925,
+   "text": "qui a pu être sauvée grâce à cette thérapie."
+  },
+  {
+   "t": 1928,
+   "text": "Et c'est grâce au généreux donateur, dès là."
+  },
+  {
+   "t": 1931,
+   "text": "Donc pour moi, ça, c'est les plus fortes émotions"
+  },
+  {
+   "t": 1933,
+   "text": "de mon parcours à Hela."
+  },
+  {
+   "t": 1935,
+   "text": "Eh bien, écoutez, merci encore de vous battre."
+  },
+  {
+   "t": 1937,
+   "text": "On continue bien."
+  },
+  {
+   "t": 1939,
+   "text": "Depuis 27 ans, ETF1 et..."
+  },
+  {
+   "t": 1941,
+   "text": "Merci."
+  },
+  {
+   "t": 1943,
+   "text": "Et toutes les équipes des Nusco sont là."
+  },
+  {
+   "t": 1945,
+   "text": "Et on va continuer à se battre tranquillement."
+  },
+  {
+   "t": 1948,
+   "text": "Avec Julien, selon l'expression"
+  },
+  {
+   "t": 1950,
+   "text": "« introduire une personne dangereuse dans un lieu"
+  },
+  {
+   "t": 1953,
+   "text": "où elle pourrait nuire »,"
+  },
+  {
+   "t": 1955,
+   "text": "c'est faire entrer soit le loup dans la bergerie,"
+  },
+  {
+   "t": 1960,
+   "text": "soit le chat dans la souricière,"
+  },
+  {
+   "t": 1965,
+   "text": "soit l'eau."
+  },
+  {
+   "t": 1967,
+   "text": "C'est la première réponse, le loup dans la bergerie."
+  },
+  {
+   "t": 1969,
+   "text": "Derrière l'eau, Trilia."
+  },
+  {
+   "t": 1971,
+   "text": "Obélique son face-food."
+  },
+  {
+   "t": 1974,
+   "text": "Ça peut être dangereux aussi."
+  },
+  {
+   "t": 1976,
+   "text": "C'est la bonne avance."
+  },
+  {
+   "t": 1985,
+   "text": "Les enfants, votre fille, elle est ravie."
+  },
+  {
+   "t": 1988,
+   "text": "Oui, oui. Je vois depuis tout à l'heure."
+  },
+  {
+   "t": 1990,
+   "text": "Oui, oui, oui."
+  },
+  {
+   "t": 1991,
+   "text": "Deuxième question."
+  },
+  {
+   "t": 1993,
+   "text": "Quel pays a été dirigé par Miroel Gorbachev ?"
+  },
+  {
+   "t": 1996,
+   "text": "L'Argentine."
+  },
+  {
+   "t": 2001,
+   "text": "Ou peut-être la Turquie ?"
+  },
+  {
+   "t": 2004,
+   "text": "Ou l'autre ?"
+  },
+  {
+   "t": 2006,
+   "text": "L'autre. Jean-Luc, là aussi."
+  },
+  {
+   "t": 2008,
+   "text": "Derrière l'eau, Trilia."
+  },
+  {
+   "t": 2010,
+   "text": "Elle est l'URSS."
+  },
+  {
+   "t": 2012,
+   "text": "Et ça, elle est de la vraie façon."
+  },
+  {
+   "t": 2016,
+   "text": "Alors moi, ça commence à grimper, à grimper."
+  },
+  {
+   "t": 2025,
+   "text": "On va faire les cons d'égliment pour elle-là."
+  },
+  {
+   "t": 2028,
+   "text": "On en est à 120 000 euros."
+  },
+  {
+   "t": 2031,
+   "text": "La technique du vent dans tel sport."
+  },
+  {
+   "t": 2034,
+   "text": "Serena Williams, s'il lustre-t-elle."
+  },
+  {
+   "t": 2038,
+   "text": "La natation."
+  },
+  {
+   "t": 2043,
+   "text": "Les screams."
+  },
+  {
+   "t": 2045,
+   "text": "L'autre."
+  },
+  {
+   "t": 2047,
+   "text": "L'autre, le tennis."
+  },
+  {
+   "t": 2049,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2051,
+   "text": "Le tennis est la bonne réponse."
+  },
+  {
+   "t": 2055,
+   "text": "On tient bien, on tient bon."
+  },
+  {
+   "t": 2059,
+   "text": "Les enfants sont heureux."
+  },
+  {
+   "t": 2061,
+   "text": "Les enfants applaudissent."
+  },
+  {
+   "t": 2063,
+   "text": "De quels sacs à cinématographie à Delle"
+  },
+  {
+   "t": 2065,
+   "text": "a-t-elle chanté un des génériques"
+  },
+  {
+   "t": 2067,
+   "text": "avec le titre Skyfall ?"
+  },
+  {
+   "t": 2069,
+   "text": "Indiana Jones."
+  },
+  {
+   "t": 2071,
+   "text": "Harry Potter."
+  },
+  {
+   "t": 2073,
+   "text": "L'autre."
+  },
+  {
+   "t": 2075,
+   "text": "James Bond."
+  },
+  {
+   "t": 2077,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2079,
+   "text": "James Bond est la bonne réponse."
+  },
+  {
+   "t": 2083,
+   "text": "Et bien évidemment, vous avez compris,"
+  },
+  {
+   "t": 2086,
+   "text": "il faut que vous téléphoniez au 3080."
+  },
+  {
+   "t": 2089,
+   "text": "Il y a aujourd'hui dimanche,"
+  },
+  {
+   "t": 2091,
+   "text": "en plus de tout ce que l'on peut offrir"
+  },
+  {
+   "t": 2093,
+   "text": "pour elle-là."
+  },
+  {
+   "t": 2095,
+   "text": "Une chance pour vous de partager ces 10 000 euros au 3080."
+  },
+  {
+   "t": 2098,
+   "text": "Ou par SMS le beau million 71313."
+  },
+  {
+   "t": 2101,
+   "text": "Mais ce sont les derniers instants,"
+  },
+  {
+   "t": 2103,
+   "text": "il va y avoir un tirage au sort"
+  },
+  {
+   "t": 2106,
+   "text": "dans un instant,"
+  },
+  {
+   "t": 2108,
+   "text": "dernière question."
+  },
+  {
+   "t": 2110,
+   "text": "En quelle matière"
+  },
+  {
+   "t": 2112,
+   "text": "a-t-il été sculpté l'homme qui marche"
+  },
+  {
+   "t": 2115,
+   "text": "de Jack O'Mett ?"
+  },
+  {
+   "t": 2119,
+   "text": "En marbre ?"
+  },
+  {
+   "t": 2122,
+   "text": "En bronze ?"
+  },
+  {
+   "t": 2124,
+   "text": "L'autre."
+  },
+  {
+   "t": 2126,
+   "text": "Je suis ma première idée."
+  },
+  {
+   "t": 2128,
+   "text": "Avant d'avoir les propositions,"
+  },
+  {
+   "t": 2130,
+   "text": "j'avais pensé au bronze."
+  },
+  {
+   "t": 2132,
+   "text": "Je restais à dessus."
+  },
+  {
+   "t": 2134,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2136,
+   "text": "Il y a en bois."
+  },
+  {
+   "t": 2138,
+   "text": "Est-ce que ce dimanche"
+  },
+  {
+   "t": 2142,
+   "text": "est synonyme de bonheur pour tout le monde ?"
+  },
+  {
+   "t": 2145,
+   "text": "La réponse est..."
+  },
+  {
+   "t": 2185,
+   "text": "Un seul homme."
+  },
+  {
+   "t": 2187,
+   "text": "Un ouvrier boulanger du bonheur de Julien."
+  },
+  {
+   "t": 2190,
+   "text": "Et il vous permet, en plus de partager"
+  },
+  {
+   "t": 2194,
+   "text": "ces 10 000 euros au tirage au sort"
+  },
+  {
+   "t": 2197,
+   "text": "dans un instant."
+  },
+  {
+   "t": 2199,
+   "text": "Je crois qu'il faut vous jetiller sur vos smartphones."
+  },
+  {
+   "t": 2202,
+   "text": "N'hésitez pas."
+  },
+  {
+   "t": 2204,
+   "text": "Le 3080 est à votre disposition."
+  },
+  {
+   "t": 2206,
+   "text": "On voyait tous les SMS possibles et imaginables."
+  },
+  {
+   "t": 2209,
+   "text": "C'est maintenant que ferait Antoine Griezmann."
+  },
+  {
+   "t": 2212,
+   "text": "Allez-y, allez-y, allez-y."
+  },
+  {
+   "t": 2214,
+   "text": "C'est une semaine mystérielle merveilleuse."
+  },
+  {
+   "t": 2217,
+   "text": "Les étoiles, on les a dans les yeux."
+  },
+  {
+   "t": 2220,
+   "text": "Et on l'a aussi un peu mystérieuse."
+  },
+  {
+   "t": 2223,
+   "text": "Pour remporter avec vous tous ces morceaux"
+  },
+  {
+   "t": 2232,
+   "text": "composables en de vos journées,"
+  },
+  {
+   "t": 2234,
+   "text": "voici un lecteur MP3 dernière génération"
+  },
+  {
+   "t": 2236,
+   "text": "d'une capacité de 32 gigas."
+  },
+  {
+   "t": 2238,
+   "text": "Une fois connecté au wifi,"
+  },
+  {
+   "t": 2240,
+   "text": "vous pourrez télécharger de nombreux morceaux de musiques."
+  },
+  {
+   "t": 2243,
+   "text": "Je préférais vous envoyer des messages."
+  },
+  {
+   "t": 2246,
+   "text": "Vous avez le temps du sublime,"
+  },
+  {
+   "t": 2248,
+   "text": "le lecteur MP3 avec casque 320 euros."
+  },
+  {
+   "t": 2250,
+   "text": "Allez-y."
+  },
+  {
+   "t": 2252,
+   "text": "Dans les toilettes, il y a les valises."
+  },
+  {
+   "t": 2254,
+   "text": "Le smartphone et le téléphone vintage,"
+  },
+  {
+   "t": 2256,
+   "text": "la lampe smiley, les jeux de société xxl,"
+  },
+  {
+   "t": 2258,
+   "text": "l'enceinte intelligente, la télé 4K,"
+  },
+  {
+   "t": 2260,
+   "text": "le robot multi-fonction et la voiture."
+  },
+  {
+   "t": 2262,
+   "text": "Valeur de l'étoile."
+  },
+  {
+   "t": 2264,
+   "text": "16805 euros."
+  },
+  {
+   "t": 2266,
+   "text": "Vous êtes nous en place."
+  },
+  {
+   "t": 2268,
+   "text": "Vous êtes les bonnes grosses sourires."
+  },
+  {
+   "t": 2270,
+   "text": "Voici les deux secours."
+  },
+  {
+   "t": 2272,
+   "text": "Alors hier, vous avez proposé Serge Gainsbourg."
+  },
+  {
+   "t": 2277,
+   "text": "Ce n'est pas parce qu'il y a l'hobispo,"
+  },
+  {
+   "t": 2279,
+   "text": "il y a le renom, il y a Jean-Paul Gauthier,"
+  },
+  {
+   "t": 2281,
+   "text": "Agnès Jaoui, Jean-Pierre Bacry,"
+  },
+  {
+   "t": 2283,
+   "text": "fête de testos."
+  },
+  {
+   "t": 2285,
+   "text": "Alors pas beaucoup d'éléments supplémentaires"
+  },
+  {
+   "t": 2287,
+   "text": "entre cette tasse à café."
+  },
+  {
+   "t": 2289,
+   "text": "Vu maintenant la petite bobine,"
+  },
+  {
+   "t": 2291,
+   "text": "le contexte de barreau brasserie,"
+  },
+  {
+   "t": 2293,
+   "text": "vous diriez ?"
+  },
+  {
+   "t": 2295,
+   "text": "Eddie Mitchell."
+  },
+  {
+   "t": 2297,
+   "text": "Eddie Mitchell,"
+  },
+  {
+   "t": 2299,
+   "text": "le public des comptes."
+  },
+  {
+   "t": 2301,
+   "text": "Est-ce que c'est"
+  },
+  {
+   "t": 2309,
+   "text": "Monsieur Eddie"
+  },
+  {
+   "t": 2311,
+   "text": "aujourd'hui dimanche ?"
+  },
+  {
+   "t": 2313,
+   "text": "Est-ce que la lumière revient"
+  },
+  {
+   "t": 2315,
+   "text": "des mains et saufsins ?"
+  },
+  {
+   "t": 2317,
+   "text": "Bon, très heureux, mais vraiment"
+  },
+  {
+   "t": 2319,
+   "text": "sincèrement, tous les enfants, vos enfants"
+  },
+  {
+   "t": 2321,
+   "text": "vont monter avec votre épouse"
+  },
+  {
+   "t": 2323,
+   "text": "de jeunesse. Je vais demander"
+  },
+  {
+   "t": 2325,
+   "text": "effectivement pour Guilalvin"
+  },
+  {
+   "t": 2327,
+   "text": "et l'association."
+  },
+  {
+   "t": 2329,
+   "text": "Le check extraordinaire pour l'heure,"
+  },
+  {
+   "t": 2331,
+   "text": "eh bien écoutez bien notre"
+  },
+  {
+   "t": 2333,
+   "text": "ouvrier moulongé"
+  },
+  {
+   "t": 2335,
+   "text": "et à la tête"
+  },
+  {
+   "t": 2337,
+   "text": "d'une caniote de"
+  },
+  {
+   "t": 2339,
+   "text": "2200 euros."
+  },
+  {
+   "t": 2341,
+   "text": "Et voilà"
+  },
+  {
+   "t": 2343,
+   "text": "ce que nous avons récolté"
+  },
+  {
+   "t": 2347,
+   "text": "Venez Guig, c'est pour vous"
+  },
+  {
+   "t": 2351,
+   "text": "c'est pour la"
+  },
+  {
+   "t": 2353,
+   "text": "l'association elle-là, c'est pour les enfants"
+  },
+  {
+   "t": 2355,
+   "text": "Merci Jean-Luc"
+  },
+  {
+   "t": 2357,
+   "text": "Merci Julien, bravo"
+  },
+  {
+   "t": 2359,
+   "text": "Il va falloir faire mon avis"
+  },
+  {
+   "t": 2361,
+   "text": "plus de baguette maintenant parce que"
+  },
+  {
+   "t": 2363,
+   "text": "il y aura beaucoup de monde dans sa boulangerie"
+  },
+  {
+   "t": 2365,
+   "text": "Merci à Téfin parce que c'est"
+  },
+  {
+   "t": 2367,
+   "text": "un grand coeur qui nous soutient"
+  },
+  {
+   "t": 2369,
+   "text": "depuis tant d'années"
+  },
+  {
+   "t": 2371,
+   "text": "Merci à tous les personnels"
+  },
+  {
+   "t": 2373,
+   "text": "Merci à l'équipe ici qui est super sympa"
+  },
+  {
+   "t": 2375,
+   "text": "Merci à vos 12 et merci"
+  },
+  {
+   "t": 2377,
+   "text": "aux donateurs"
+  },
+  {
+   "t": 2379,
+   "text": "parce que sans les donateurs"
+  },
+  {
+   "t": 2381,
+   "text": "gêneuse de donateurs, eh bien"
+  },
+  {
+   "t": 2383,
+   "text": "elle-là n'aurait pas pu faire tout ce qu'elle a fait"
+  },
+  {
+   "t": 2385,
+   "text": "aujourd'hui mais nous ne pouvons pas"
+  },
+  {
+   "t": 2387,
+   "text": "continuer ses missions"
+  },
+  {
+   "t": 2389,
+   "text": "Continuez à donner ces stades de messages"
+  },
+  {
+   "t": 2391,
+   "text": "5 euros vous en voyez"
+  },
+  {
+   "t": 2393,
+   "text": "effectivement"
+  },
+  {
+   "t": 2395,
+   "text": "LA"
+  },
+  {
+   "t": 2397,
+   "text": "5 euros"
+  },
+  {
+   "t": 2399,
+   "text": "LA au 92"
+  },
+  {
+   "t": 2401,
+   "text": "92, voilà c'est tout ce qu'on avait à dire"
+  },
+  {
+   "t": 2403,
+   "text": "je vous envoie parce que"
+  },
+  {
+   "t": 2405,
+   "text": "il y a du 9, 13 semaines de personnes"
+  },
+  {
+   "t": 2407,
+   "text": "À demain"
+  }
+ ],
+ "ecran": []
+}
