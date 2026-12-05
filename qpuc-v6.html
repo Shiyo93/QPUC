@@ -2060,7 +2060,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     for (var k = 0; k < n; k++) if (S.bm[k] !== 0 && S.bm[k] !== 1) return;
     var marks = S.bm.slice(0, n);
     // une question ratée revient au plus tôt 3 questions après la fin de cette page
-    marks.forEach(function (m, k) { applyAnswer(m === 1, undefined, (n - 1 - k) + 3); });
+    marks.forEach(function (m, k) { applyAnswer(m === 1, undefined, (n - 1 - k) + 3); }); countPlayed(n);
     S.bsizes.push(n); resetBatch();
     if (S.i >= S.queue.length) { S.view = "end"; if (S.sess) clearSession(S.sess.deck); }
     else saveSession();
@@ -2069,7 +2069,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function skipPage() {
     if (!S.sess) return;
     var n = pageSize(); if (!n) return;
-    for (var k = 0; k < n; k++) { if (S.bm[k] === 0 || S.bm[k] === 1) applyAnswer(S.bm[k] === 1, undefined, (n - 1 - k) + 3); else applySkip(); }
+    for (var k = 0; k < n; k++) { if (S.bm[k] === 0 || S.bm[k] === 1) { applyAnswer(S.bm[k] === 1, undefined, (n - 1 - k) + 3); countPlayed(1); } else applySkip(); }
     S.bsizes.push(n); resetBatch(); S.shown = false;
     if (S.i >= S.queue.length) { S.view = "end"; clearSession(S.sess.deck); }
     else saveSession();
@@ -2151,7 +2151,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
   function answer(ok) {
     if (!S.shown) return;
-    applyAnswer(ok);
+    applyAnswer(ok); countPlayed(1);
     if (S.i >= S.queue.length) {
       S.view = "end";
       if (S.sess) clearSession(S.sess.deck);
@@ -2806,6 +2806,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var where = d.builtin ? " · ton fichier du 14 septembre" : d.synced && !d.metaDirty ? " · enregistrée sur tes appareils" : " · sur cet appareil seulement";
     var s = SESS[d.id], rs0 = rateStats(d);
     if (s && s.tot) where += " · partie en cours";
+    var rtn = retryCount(d.id); if (rtn) where += " · ↻ " + rtn + " à retenter";
     if (rs0.rated) where += " · note moyenne " + fmtAvg(rs0.avg);
     return '<div class="deck" data-deck="' + esc(d.id) + '"><div class="info"><div class="name">' + (d.builtin ? "" : '<span class="grip" data-drag="deck" data-id="' + esc(d.id) + '" role="img" aria-label="Glisser pour déplacer" title="Glisser pour déplacer">⠿</span>') + esc(d.name) + '</div><div class="meta">' + d.questions.length + " questions" + where + '</div></div>' +
       (s && s.tot ? '<button class="small primary" data-act="resume" data-id="' + esc(d.id) + '">Reprendre</button><button class="small quiet" data-act="open" data-id="' + esc(d.id) + '">Options</button>' : '<button class="small primary" data-act="open" data-id="' + esc(d.id) + '">Jouer</button>') +
@@ -2900,7 +2901,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (S.msg.d && S.msg.d.length) h += '<details class="diag"><summary>Début du texte lu</summary><pre>' + esc(S.msg.d.join("\n")) + "</pre></details>";
       h += "</div>";
     }
-    if (S.decks.some(function (d) { return d.questions.length; })) h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button></div>';
+    if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
     h += "<h2>Séries disponibles</h2>";
     var cwd = S.cwd || ""; if (cwd && folderNames().indexOf(cwd) < 0) cwd = S.cwd = "";
     h += '<div class="crumbs"><button class="crumb" data-act="cd" data-f="" data-fdrop="">📁 Séries</button>';
@@ -3360,10 +3361,45 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="saved">Tes notes sont enregistrées au fur et à mesure.</p>';
     return h;
   }
+  /* ---------- Compteur de questions jouées + liste « à retenter » (sur cet appareil) ---------- */
+  function lsGet(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function dayKey(t) { var d = new Date(t || Date.now()); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function countPlayed(n) {
+    if (!(n > 0)) return;
+    var P = lsGet("qpuc_played", { total: 0, days: {} }), k = dayKey();
+    P.total = (P.total || 0) + n; P.days = P.days || {}; P.days[k] = (P.days[k] || 0) + n;
+    var ks = Object.keys(P.days).sort(); while (ks.length > 400) delete P.days[ks.shift()];
+    lsSet("qpuc_played", P);
+  }
+  function playedStats() {
+    var P = lsGet("qpuc_played", { total: 0, days: {} }), days = P.days || {}, now = Date.now(), wk = 0, streak = 0, i;
+    for (i = 0; i < 7; i++) wk += days[dayKey(now - i * 86400000)] || 0;
+    i = days[dayKey(now)] ? 0 : 1;
+    for (; i < 400; i++) { if (days[dayKey(now - i * 86400000)]) streak++; else break; }
+    var best = 0; Object.keys(days).forEach(function (k) { if (days[k] > best) best = days[k]; });
+    return { today: days[dayKey(now)] || 0, week: wk, total: P.total || 0, streak: streak, best: best };
+  }
+  function playedLine() {
+    var st = playedStats();
+    return "Aujourd’hui <b>" + st.today + "</b> · 7 jours <b>" + st.week + "</b> · Total <b>" + st.total + "</b>" + (st.streak > 1 ? " · 🔥 <b>" + st.streak + "</b> jours d’affilée" : "");
+  }
+  function retryMap() { return lsGet("qpuc_retry", {}); }
+  function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
+  function retryPool() {
+    var R = retryMap(), o = [];
+    S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (R[qKey(q)] === d.id) o.push(q); }); });
+    return o;
+  }
+
   /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
   function oneAll() { var o = []; S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
-    var o = S.one, all = oneAll();
+    var o = S.one, all = o.retry ? retryPool() : oneAll();
+    if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
+    var dueI = -1;
+    (o.again || []).forEach(function (a, i) { if (dueI < 0 && o.cnt >= a.due && all.indexOf(a.q) >= 0) dueI = i; });
+    if (dueI >= 0) { o.q = o.again.splice(dueI, 1)[0].q; o.n = all.length; o.shown = false; return; }
     if (!all.length) { S.view = "home"; S.msg = { err: true, t: "Aucune question disponible." }; return; }
     var pool = all.filter(function (q) { return !o.seen.has(q); });
     if (!pool.length) { o.seen = new Set(); o.lap = (o.lap || 0) + 1; pool = all; }
@@ -3373,9 +3409,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function viewOne() {
     var o = S.one; if (!o || !o.q) { S.view = "home"; return viewHome(); }
     var q = o.q;
+    var rc = retryMap()[qKey(q)];
     var h = top('<button class="small quiet" data-act="one-quit">Quitter</button>') +
-      '<div class="bar"><div class="stats"><span>Question <b>' + o.cnt + '</b> · au hasard parmi <b>' + o.n + '</b></span><span>Trouvées <b>' + o.ok + "</b></span></div></div>" +
-      '<div class="card"><div class="head"><div><div class="kind">' + secLabel(q.s) + "</div>" + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
+      '<div class="bar"><div class="stats"><span>Question <b>' + o.cnt + '</b> · ' + (o.retry ? "à retenter" : "au hasard") + ' parmi <b>' + o.n + '</b></span><span>Trouvées <b>' + o.ok + "</b></span></div>" +
+      '<div class="stats"><span>' + playedLine() + "</span></div></div>" +
+      '<div class="card' + (rc ? " retry" : "") + '"><div class="head"><div>' + (rc ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</div>' : "") + '<div class="kind">' + secLabel(q.s) + "</div>" + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
       (q.p ? '<div class="pts"><span class="v">' + q.p + '</span><span class="u">pt' + (q.p > 1 ? "s" : "") + "</span></div>" : "") + "</div>" +
       (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
     if (o.shown) h += '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" + (q.o ? '<div class="src">' + esc(q.o) + "</div>" : "");
@@ -3620,10 +3658,15 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "setup") { openSetup(S.deck); }
     else if (act === "go") { startFromSetup(); }
     else if (act === "resume") { resume(id); }
-    else if (act === "one-start") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0 }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
+    else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry" }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
     else if (act === "one-reveal") { S.one.shown = true; render(); }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
-    else if (act === "one-hit" || act === "one-miss") { if (act === "one-hit") S.one.ok++; S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-hit" || act === "one-miss") {
+      var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
+      if (ok3) { S.one.ok++; delete R3[key3]; }
+      else { if (dk) R3[key3] = dk; S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
+      lsSet("qpuc_retry", R3); countPlayed(1);
+      S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
     else if (act === "one-edit") { var oq2 = S.one && S.one.q, od = oq2 && dcDeck(oq2); if (od) openQEdit(od, od.questions.indexOf(oq2), "one"); }
     else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
