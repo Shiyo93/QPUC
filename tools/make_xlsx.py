@@ -8,7 +8,7 @@ keys = []
 for l in open(os.path.join(root, 'coup-fatal-doutes.txt'), encoding='utf-8'):
     l = l.rstrip('\n')
     if l and not l.startswith('#') and '|' in l:
-        d, t = l.split('|', 1); keys.append((d.strip(), t.strip().lower(), [0]))
+        d, t = l.split('|')[:2]; keys.append((d.strip(), t.strip().lower(), [0]))
 wb = Workbook(); ws = wb.active; ws.title = 'Coup fatal'
 yellow = PatternFill('solid', start_color='FFFF00', end_color='FFFF00')
 nb = 0
