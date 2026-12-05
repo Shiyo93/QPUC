@@ -1,0 +1,1805 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1933,
+   "q": "Quelle manifestation culturelle obtient-on en ajoutant une lettre l'adjectif \"estival\" ?"
+  },
+  {
+   "t": 1943,
+   "q": "Qui sera le prochain présentateur de \"Danse avec les stars\" ?"
+  },
+  {
+   "t": 1947,
+   "q": "Comment appelle-t-on la phase de sommeil durant laquelle nous rêvons ?"
+  },
+  {
+   "t": 1955,
+   "q": "A partir de quelle céréale prépare-t-on la maïzena ?"
+  },
+  {
+   "t": 2011,
+   "q": "Quel genre musical a fait la renommée du trompettiste Louis Armstrong ?"
+  },
+  {
+   "t": 2019,
+   "q": "Quel est le prénom de l'épouse d'Arnaud Lagardère ?"
+  },
+  {
+   "t": 2023,
+   "q": "Qui est le créateur de Titeuf ?"
+  },
+  {
+   "t": 2059,
+   "q": "Quel est le prénom du mari de Mme Bovary dans le roman de Flaubert ?"
+  },
+  {
+   "t": 2075,
+   "q": "Quel guitariste chanteur a produit l'album \"Divinidylle\" pour Vanessa Paradis ?"
+  },
+  {
+   "t": 2077,
+   "q": "Quelle période précède l'adolescence ?"
+  },
+  {
+   "t": 2083,
+   "q": "Quelle princesse de Monaco a joué dans des films d'Hitchcock ?"
+  },
+  {
+   "t": 2095,
+   "q": "Dans quel pays les élections présidentielles sont-elles précédées de primaires et de caucus ?"
+  },
+  {
+   "t": 2109,
+   "q": "Pour quel instrument Frédéric Chopin a-t-il composé ses \"Polonaises\" ?"
+  },
+  {
+   "t": 2117,
+   "q": "Comment s'appelle le bateau de Jason et de ses Argonautes ?"
+  },
+  {
+   "t": 2149,
+   "q": "Qui a tort, d'après le titre d'une chanson de Mylène Farmer ?"
+  },
+  {
+   "t": 2151,
+   "q": "Que signifie le sigle TGV ?"
+  },
+  {
+   "t": 2163,
+   "q": "Quel pays a pour capitale Oulan-Bator ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/Tipere68/videos/10214050884038927/?idorvanity=1544969725524010",
+ "label": "18/09/2018",
+ "titre": "Facebook",
+ "date_emission": "2018-09-18",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1414,
+   "text": "Cléo Jean-Léon, vous savez qui est Cléo ?"
+  },
+  {
+   "t": 1416,
+   "text": "Pas du tout, c'est le poisson rouge de Gepetto."
+  },
+  {
+   "t": 1420,
+   "text": "Et Figaro il est l'un..."
+  },
+  {
+   "t": 1422,
+   "text": "Dangerosement avec Orchard, oui."
+  },
+  {
+   "t": 1424,
+   "text": "Comme il est million."
+  },
+  {
+   "t": 1426,
+   "text": "Hélois, je vais dire grand coquin, c'est le Renard un peu..."
+  },
+  {
+   "t": 1430,
+   "text": "...qui le... ouais..."
+  },
+  {
+   "t": 1432,
+   "text": "Grand coquin, j'aime bien, j'aime bien."
+  },
+  {
+   "t": 1434,
+   "text": "Le Renard, bonne réponse."
+  },
+  {
+   "t": 1436,
+   "text": "Bien fait, on a coeur quand même."
+  },
+  {
+   "t": 1438,
+   "text": "L'atholique du chingé néon."
+  },
+  {
+   "t": 1440,
+   "text": "Ah, Nick."
+  },
+  {
+   "t": 1442,
+   "text": "César."
+  },
+  {
+   "t": 1446,
+   "text": "Je..."
+  },
+  {
+   "t": 1447,
+   "text": "J'ai un doute là sur César."
+  },
+  {
+   "t": 1450,
+   "text": "Je sais pas, non c'est pas la bonne option."
+  },
+  {
+   "t": 1453,
+   "text": "César c'est la belle Elclochard, c'est le vieux chien."
+  },
+  {
+   "t": 1455,
+   "text": "On trouve dans la belle Elclochard, oui c'est celui."
+  },
+  {
+   "t": 1457,
+   "text": "Ah oui, c'est lui, oui."
+  },
+  {
+   "t": 1461,
+   "text": "Alors que Crapul."
+  },
+  {
+   "t": 1463,
+   "text": "C'est un petit garçon qui est copain de Pinocchio, Crapul."
+  },
+  {
+   "t": 1466,
+   "text": "Vous passez, euh..."
+  },
+  {
+   "t": 1467,
+   "text": "...à Nick, à Laurent..."
+  },
+  {
+   "t": 1469,
+   "text": "...Cher..."
+  },
+  {
+   "t": 1471,
+   "text": "Bon, rien de grave jusque-là."
+  },
+  {
+   "t": 1473,
+   "text": "On va parler sport, ça va vous aller, oui."
+  },
+  {
+   "t": 1475,
+   "text": "Sport, vous aussi je vous dis sport."
+  },
+  {
+   "t": 1477,
+   "text": "Annick."
+  },
+  {
+   "t": 1478,
+   "text": "Pas de sport, nos sports."
+  },
+  {
+   "t": 1480,
+   "text": "Merci Annick."
+  },
+  {
+   "t": 1482,
+   "text": "Qui est une figure de la NBA,"
+  },
+  {
+   "t": 1485,
+   "text": "le championnat nord-américain de basket."
+  },
+  {
+   "t": 1488,
+   "text": "Apparemment elle est très très très heureuse."
+  },
+  {
+   "t": 1490,
+   "text": "Ouais, très."
+  },
+  {
+   "t": 1492,
+   "text": "Apparemment Fabien aussi."
+  },
+  {
+   "t": 1496,
+   "text": "On verra."
+  },
+  {
+   "t": 1497,
+   "text": "Apparemment Heloi aussi."
+  },
+  {
+   "t": 1499,
+   "text": "On verra."
+  },
+  {
+   "t": 1501,
+   "text": "Michael Jordan, Alain Iverson,"
+  },
+  {
+   "t": 1504,
+   "text": "Barry Bonds, Tony Parker,"
+  },
+  {
+   "t": 1507,
+   "text": "Larry Bird,"
+  },
+  {
+   "t": 1510,
+   "text": "Erwin Magic Johnson,"
+  },
+  {
+   "t": 1512,
+   "text": "Stephen Curry,"
+  },
+  {
+   "t": 1514,
+   "text": "une figure de la NBA,"
+  },
+  {
+   "t": 1517,
+   "text": "Annick."
+  },
+  {
+   "t": 1518,
+   "text": "Tony Parker, quand même."
+  },
+  {
+   "t": 1520,
+   "text": "Et bah vous voyez que vous avez, oui Annick."
+  },
+  {
+   "t": 1523,
+   "text": "Il est à l'espersse, on se rappelle,"
+  },
+  {
+   "t": 1528,
+   "text": "de Tony Parker. Fabien."
+  },
+  {
+   "t": 1530,
+   "text": "Michael Jordan."
+  },
+  {
+   "t": 1532,
+   "text": "Et bah vous voyez que ça marche bien, oui."
+  },
+  {
+   "t": 1535,
+   "text": "Chicago Bulls."
+  },
+  {
+   "t": 1537,
+   "text": "Chicago Bulls."
+  },
+  {
+   "t": 1539,
+   "text": "Le 23."
+  },
+  {
+   "t": 1541,
+   "text": "Et Loa."
+  },
+  {
+   "t": 1543,
+   "text": "Je vais dire Larry Bird."
+  },
+  {
+   "t": 1546,
+   "text": "Ouais, c'est pour les Boston Celtics."
+  },
+  {
+   "t": 1549,
+   "text": "Bravo."
+  },
+  {
+   "t": 1553,
+   "text": "Vous mépatez, vous sortez des choses le dingue."
+  },
+  {
+   "t": 1556,
+   "text": "C'est lui qui a donné son nom au toiseau de Twitter."
+  },
+  {
+   "t": 1559,
+   "text": "C'est ça, ouais."
+  },
+  {
+   "t": 1561,
+   "text": "Birdie."
+  },
+  {
+   "t": 1563,
+   "text": "Annick."
+  },
+  {
+   "t": 1565,
+   "text": "Stephen Curry."
+  },
+  {
+   "t": 1567,
+   "text": "Stephen Curry."
+  },
+  {
+   "t": 1569,
+   "text": "Oui."
+  },
+  {
+   "t": 1571,
+   "text": "Oui, les Golden Statoir."
+  },
+  {
+   "t": 1573,
+   "text": "Vous voyez que vous savez tout, Annick."
+  },
+  {
+   "t": 1575,
+   "text": "Oui, oui."
+  },
+  {
+   "t": 1577,
+   "text": "Au début on se posait des questions."
+  },
+  {
+   "t": 1579,
+   "text": "C'est carreusement jeu."
+  },
+  {
+   "t": 1581,
+   "text": "Fabien."
+  },
+  {
+   "t": 1583,
+   "text": "Erwin Magic Johnson."
+  },
+  {
+   "t": 1585,
+   "text": "Vous avez dit grand ?"
+  },
+  {
+   "t": 1587,
+   "text": "Erwin."
+  },
+  {
+   "t": 1589,
+   "text": "Erwin."
+  },
+  {
+   "t": 1591,
+   "text": "Erwin peut-être."
+  },
+  {
+   "t": 1593,
+   "text": "Oui peut-être, oui."
+  },
+  {
+   "t": 1595,
+   "text": "C'est une bonne réponse."
+  },
+  {
+   "t": 1597,
+   "text": "Vous en sortez bien."
+  },
+  {
+   "t": 1599,
+   "text": "La Somme de l'Est."
+  },
+  {
+   "t": 1601,
+   "text": "Et on termine avec Elouard qui dit..."
+  },
+  {
+   "t": 1603,
+   "text": "Barry Bonds."
+  },
+  {
+   "t": 1605,
+   "text": "Et c'est le maître de midi qui passe à Laurent Chératé."
+  },
+  {
+   "t": 1608,
+   "text": "Barry Bonds, c'est une légende du baseball."
+  },
+  {
+   "t": 1611,
+   "text": "Ah, c'était du baseball."
+  },
+  {
+   "t": 1613,
+   "text": "Allen Iverson."
+  },
+  {
+   "t": 1615,
+   "text": "On sélectionne All Star Game."
+  },
+  {
+   "t": 1617,
+   "text": "D'accord."
+  },
+  {
+   "t": 1619,
+   "text": "Et puis alors tout le monde est à l'orange."
+  },
+  {
+   "t": 1621,
+   "text": "Maintenant il va plus falloir faire de bêtises."
+  },
+  {
+   "t": 1623,
+   "text": "Car Elouard, on prend bien conscience."
+  },
+  {
+   "t": 1627,
+   "text": "La moindre erreur on passe au rouge."
+  },
+  {
+   "t": 1629,
+   "text": "Justement ça peut être la fin pour l'un d'entre vous."
+  },
+  {
+   "t": 1633,
+   "text": "Qu'est-ce qui se termine par fin ?"
+  },
+  {
+   "t": 1636,
+   "text": "F-I-N."
+  },
+  {
+   "t": 1639,
+   "text": "Le poisson Hadoch."
+  },
+  {
+   "t": 1641,
+   "text": "Le petit pain au lait anglais."
+  },
+  {
+   "t": 1644,
+   "text": "Une expression de la gaffe."
+  },
+  {
+   "t": 1647,
+   "text": "L'ampion dans Tintin."
+  },
+  {
+   "t": 1650,
+   "text": "Trois hommes et un."
+  },
+  {
+   "t": 1653,
+   "text": "Une île canadienne."
+  },
+  {
+   "t": 1656,
+   "text": "Un militaire en argot."
+  },
+  {
+   "t": 1658,
+   "text": "Qu'est-ce qui se termine par F-I-N ?"
+  },
+  {
+   "t": 1661,
+   "text": "Elouard."
+  },
+  {
+   "t": 1663,
+   "text": "Je vais dire le poisson Hadoch qui est aussi appelé leg lefin."
+  },
+  {
+   "t": 1666,
+   "text": "Il est faux."
+  },
+  {
+   "t": 1668,
+   "text": "Il est pas la par hasard."
+  },
+  {
+   "t": 1676,
+   "text": "Un militaire en argot."
+  },
+  {
+   "t": 1678,
+   "text": "Le bifin."
+  },
+  {
+   "t": 1681,
+   "text": "Excellent."
+  },
+  {
+   "t": 1684,
+   "text": "Là c'est un peu tendu."
+  },
+  {
+   "t": 1687,
+   "text": "Tout le monde est à l'orange."
+  },
+  {
+   "t": 1689,
+   "text": "Une expression de la gaffe."
+  },
+  {
+   "t": 1692,
+   "text": "M-enfin."
+  },
+  {
+   "t": 1694,
+   "text": "C'est tendu."
+  },
+  {
+   "t": 1697,
+   "text": "Une île canadienne."
+  },
+  {
+   "t": 1700,
+   "text": "Une île de bafin."
+  },
+  {
+   "t": 1706,
+   "text": "On a vité par les inuits."
+  },
+  {
+   "t": 1709,
+   "text": "Il y a du niveau."
+  },
+  {
+   "t": 1712,
+   "text": "Trois hommes et un couffin."
+  },
+  {
+   "t": 1715,
+   "text": "Il y a deux F-I-N."
+  },
+  {
+   "t": 1718,
+   "text": "F-I-N."
+  },
+  {
+   "t": 1721,
+   "text": "F-I-N."
+  },
+  {
+   "t": 1724,
+   "text": "L'ampion dans Tintin."
+  },
+  {
+   "t": 1727,
+   "text": "C-P-H."
+  },
+  {
+   "t": 1730,
+   "text": "C-R-A-F-I-N."
+  },
+  {
+   "t": 1733,
+   "text": "C-R-A-P-H-I-N."
+  },
+  {
+   "t": 1736,
+   "text": "Il y a un parcours extraordinaire."
+  },
+  {
+   "t": 1739,
+   "text": "13e participation."
+  },
+  {
+   "t": 1742,
+   "text": "60 000 euros de gaz."
+  },
+  {
+   "t": 1745,
+   "text": "Le petit corollet c'était le muffin."
+  },
+  {
+   "t": 1748,
+   "text": "C'est un muffin."
+  },
+  {
+   "t": 1751,
+   "text": "C'est un muffin."
+  },
+  {
+   "t": 1754,
+   "text": "Il y a un muffin."
+  },
+  {
+   "t": 1757,
+   "text": "Il y a un muffin."
+  },
+  {
+   "t": 1760,
+   "text": "Il y a un muffin."
+  },
+  {
+   "t": 1763,
+   "text": "Il y a un muffin."
+  },
+  {
+   "t": 1766,
+   "text": "Guitare jumping."
+  },
+  {
+   "t": 1769,
+   "text": "Montotta Clipac dumping."
+  },
+  {
+   "t": 1772,
+   "text": "Montotta Clipac dumping"
+  },
+  {
+   "t": 1783,
+   "text": "et qui a gardé le mari."
+  },
+  {
+   "t": 1786,
+   "text": "Annick, tout d'ailleurs nous avions..."
+  },
+  {
+   "t": 1788,
+   "text": "Philippe !"
+  },
+  {
+   "t": 1790,
+   "text": "Mon œuvre."
+  },
+  {
+   "t": 1791,
+   "text": "Le grand Philippe, mon œuvre."
+  },
+  {
+   "t": 1794,
+   "text": "Les Philippes sont allés maintenant."
+  },
+  {
+   "t": 1798,
+   "text": "L'œuvre de qui, l'œuvre de quoi ?"
+  },
+  {
+   "t": 1801,
+   "text": "L'œuvre peut-être..."
+  },
+  {
+   "t": 1803,
+   "text": "de Lully."
+  },
+  {
+   "t": 1805,
+   "text": "De Beaumarcher."
+  },
+  {
+   "t": 1807,
+   "text": "De Voltaire."
+  },
+  {
+   "t": 1809,
+   "text": "De Marivaux."
+  },
+  {
+   "t": 1811,
+   "text": "A qui doit-on les comptes philosophiques, Candide, Zadig et Micromégas ?"
+  },
+  {
+   "t": 1817,
+   "text": "Voltaire."
+  },
+  {
+   "t": 1819,
+   "text": "Ça vous parle ?"
+  },
+  {
+   "t": 1820,
+   "text": "Oui."
+  },
+  {
+   "t": 1821,
+   "text": "Annick n'a pas dit son dernier mot."
+  },
+  {
+   "t": 1823,
+   "text": "Voltaire."
+  },
+  {
+   "t": 1824,
+   "text": "Et la bonne réponse. Bravo Annick est en finale !"
+  },
+  {
+   "t": 1831,
+   "text": "Le Lotte et Garonne, bravo."
+  },
+  {
+   "t": 1834,
+   "text": "Désolé pour Fabien qui est encore passé au rouge et qui hors le sac à note."
+  },
+  {
+   "t": 1838,
+   "text": "C'est le cadeau indispensable de la rentrée."
+  },
+  {
+   "t": 1841,
+   "text": "Vous allez voir."
+  },
+  {
+   "t": 1843,
+   "text": "Le quittane indispensable pour réussir à rentrer à un sac à dos anti-vol."
+  },
+  {
+   "t": 1847,
+   "text": "Un conférencier au couleur de l'émission et enfin le mug très qu'on voit."
+  },
+  {
+   "t": 1851,
+   "text": "Le matin vous boirez un coup en pensant à nous dans le mug des 12 coups de minuit."
+  },
+  {
+   "t": 1855,
+   "text": "Avec plaisir."
+  },
+  {
+   "t": 1856,
+   "text": "Ça sert plutôt sympa."
+  },
+  {
+   "t": 1857,
+   "text": "Merci à vous et un joli bébé avec Nathalie."
+  },
+  {
+   "t": 1860,
+   "text": "Vous êtes très beaux tous les deux."
+  },
+  {
+   "t": 1862,
+   "text": "Bon courage à notre boulanger."
+  },
+  {
+   "t": 1864,
+   "text": "Ils ont monté leur boulanger ensemble."
+  },
+  {
+   "t": 1867,
+   "text": "Ils sont très beaux."
+  },
+  {
+   "t": 1869,
+   "text": "Annick n'a pas dit son dernier mot pour le coup fatal."
+  },
+  {
+   "t": 1873,
+   "text": "Je vous appelliez Annick Fabien, Laetitia ou Héloi."
+  },
+  {
+   "t": 1882,
+   "text": "Venez jouer avec nous."
+  },
+  {
+   "t": 1884,
+   "text": "Samedi prochain, c'est le 22 septembre et c'est aussi le rendez-vous."
+  },
+  {
+   "t": 1887,
+   "text": "Sélection pour les villes de Grive la Gaillarde."
+  },
+  {
+   "t": 1889,
+   "text": "Non, c'est Chambéry."
+  },
+  {
+   "t": 1891,
+   "text": "Si vous voulez porter la magique casquette de mètres de midi,"
+  },
+  {
+   "t": 1894,
+   "text": "tentez votre chance au 0149 345020 ou sur Mailletet."
+  },
+  {
+   "t": 1898,
+   "text": "Comment vous êtes venu Annick du Lotte et Garonne?"
+  },
+  {
+   "t": 1902,
+   "text": "En camping car."
+  },
+  {
+   "t": 1905,
+   "text": "On a dormi à 20 mètres d'ici sur le parking des studios cette nuit."
+  },
+  {
+   "t": 1909,
+   "text": "Mais non, vous avez dormi sur le parking."
+  },
+  {
+   "t": 1913,
+   "text": "Super, très calme, très bien."
+  },
+  {
+   "t": 1915,
+   "text": "Venez en camping car vous voyez."
+  },
+  {
+   "t": 1917,
+   "text": "Mais oui."
+  },
+  {
+   "t": 1919,
+   "text": "Attendez, merci Annick."
+  },
+  {
+   "t": 1921,
+   "text": "Merci Annick."
+  },
+  {
+   "t": 1923,
+   "text": "Charmante Annick Héloi."
+  },
+  {
+   "t": 1925,
+   "text": "Vous vous battez pour une quatorzième participation."
+  },
+  {
+   "t": 1927,
+   "text": "Est-ce que vous êtes prêts?"
+  },
+  {
+   "t": 1929,
+   "text": "Je suis prêt Jean-Luc."
+  },
+  {
+   "t": 1931,
+   "text": "Top!"
+  },
+  {
+   "t": 1933,
+   "text": "La manifestation culturelle obtient-on en ajoutant une lettre à l'adjectif estival."
+  },
+  {
+   "t": 1937,
+   "text": "Festival."
+  },
+  {
+   "t": 1939,
+   "text": "Oui."
+  },
+  {
+   "t": 1941,
+   "text": "Annick."
+  },
+  {
+   "t": 1943,
+   "text": "Qui sera le prochain présentateur de Dose avec les stars?"
+  },
+  {
+   "t": 1946,
+   "text": "Passe."
+  },
+  {
+   "t": 1948,
+   "text": "Camille Combal."
+  },
+  {
+   "t": 1950,
+   "text": "Comment appellons-nous la phase de sommeil durant laquelle nous rêvons?"
+  },
+  {
+   "t": 1952,
+   "text": "Passe."
+  },
+  {
+   "t": 1954,
+   "text": "Le sommeil paradoxal à partir de quel céréal?"
+  },
+  {
+   "t": 1956,
+   "text": "Prépartons la maïzena."
+  },
+  {
+   "t": 1958,
+   "text": "Le maïs."
+  },
+  {
+   "t": 1960,
+   "text": "Oui, c'est l'anniversaire de Camille Combal."
+  },
+  {
+   "t": 1963,
+   "text": "Aujourd'hui, bon anniversaire."
+  },
+  {
+   "t": 1965,
+   "text": "On lui souhaite évidemment la bienvenue, tout comme la pub chaque midi."
+  },
+  {
+   "t": 1968,
+   "text": "Bienvenue la pub."
+  },
+  {
+   "t": 1970,
+   "text": "Elle a dormi sur le parking pour être avec nous aujourd'hui."
+  },
+  {
+   "t": 1986,
+   "text": "Dans son camping carré, s'appelle Annick du Lotte et Garolle."
+  },
+  {
+   "t": 1990,
+   "text": "Elle est venue avec son mari qui s'appelle..."
+  },
+  {
+   "t": 1994,
+   "text": "Roland."
+  },
+  {
+   "t": 1996,
+   "text": "Il est venu avec s'appelle Clarin."
+  },
+  {
+   "t": 1999,
+   "text": "Il s'appelle Helois, le petit prince d'un midi."
+  },
+  {
+   "t": 2003,
+   "text": "Et toujours dans la place."
+  },
+  {
+   "t": 2005,
+   "text": "Helois, c'était à vous."
+  },
+  {
+   "t": 2008,
+   "text": "Helois."
+  },
+  {
+   "t": 2010,
+   "text": "Quel genre musical a fait la renommée du trompettiste Louis Armstrong?"
+  },
+  {
+   "t": 2013,
+   "text": "Le jazz."
+  },
+  {
+   "t": 2015,
+   "text": "Le jazz."
+  },
+  {
+   "t": 2017,
+   "text": "Annick."
+  },
+  {
+   "t": 2019,
+   "text": "Quel est le prénom de l'épouse d'Arnaud Lagardère?"
+  },
+  {
+   "t": 2021,
+   "text": "Passe."
+  },
+  {
+   "t": 2023,
+   "text": "Qui est le créateur de Titeuf?"
+  },
+  {
+   "t": 2025,
+   "text": "Chapuis."
+  },
+  {
+   "t": 2027,
+   "text": "Oui."
+  },
+  {
+   "t": 2029,
+   "text": "Le vrai nom de Zeph, c'est Philippe Chapuis."
+  },
+  {
+   "t": 2031,
+   "text": "Je voudrais qu'on applaudisse Annick qui a la vol."
+  },
+  {
+   "t": 2034,
+   "text": "Oh la la la la la la."
+  },
+  {
+   "t": 2036,
+   "text": "Alors ça c'est de la connaissance."
+  },
+  {
+   "t": 2039,
+   "text": "Un jour nous aussi Zeph, on sera la retraite."
+  },
+  {
+   "t": 2042,
+   "text": "Et comme ça on pourra dire, Philippe Chapuis au lieu de Zeph."
+  },
+  {
+   "t": 2046,
+   "text": "Je vous félicite madame."
+  },
+  {
+   "t": 2048,
+   "text": "Merci Jean-Luc."
+  },
+  {
+   "t": 2050,
+   "text": "Le Lotte et Garolle, on est fiers de vous."
+  },
+  {
+   "t": 2052,
+   "text": "Tous les campings carres sont en épis."
+  },
+  {
+   "t": 2054,
+   "text": "Helois, prêt?"
+  },
+  {
+   "t": 2056,
+   "text": "Helois."
+  },
+  {
+   "t": 2058,
+   "text": "Quel est le prénom du mari de Madame Bovary dans le roman de Flaubert?"
+  },
+  {
+   "t": 2062,
+   "text": "Paul non."
+  },
+  {
+   "t": 2063,
+   "text": "Charles."
+  },
+  {
+   "t": 2064,
+   "text": "Quand on dénigre quelqu'un, on dit qu'on le traîne plus bas que terre."
+  },
+  {
+   "t": 2068,
+   "text": "Oui."
+  },
+  {
+   "t": 2070,
+   "text": "Annick."
+  },
+  {
+   "t": 2072,
+   "text": "Quel guitariste-chanteur a produit l'album Divinidil pour Vanessa Paradis?"
+  },
+  {
+   "t": 2077,
+   "text": "Doré."
+  },
+  {
+   "t": 2078,
+   "text": "M."
+  },
+  {
+   "t": 2079,
+   "text": "Quel période pressait de l'adolescence?"
+  },
+  {
+   "t": 2082,
+   "text": "La prêt-adolescence."
+  },
+  {
+   "t": 2084,
+   "text": "Quel princesse de Monaco a joué dans des films d'Hitchcock?"
+  },
+  {
+   "t": 2088,
+   "text": "Grace Kelly."
+  },
+  {
+   "t": 2090,
+   "text": "M. c'était Mathieu Shedid."
+  },
+  {
+   "t": 2092,
+   "text": "Helois."
+  },
+  {
+   "t": 2094,
+   "text": "Dans quel pays les élections présidentielles sont-elles précédées de primaires et de caucuses?"
+  },
+  {
+   "t": 2100,
+   "text": "États-Unis."
+  },
+  {
+   "t": 2102,
+   "text": "C'est une..."
+  },
+  {
+   "t": 2103,
+   "text": "Il y a un petit doute avec caucuses."
+  },
+  {
+   "t": 2105,
+   "text": "États-Unis."
+  },
+  {
+   "t": 2106,
+   "text": "Annick."
+  },
+  {
+   "t": 2107,
+   "text": "Pour quel instrument Frédéric Chopin a-t-il composé ses polonaises?"
+  },
+  {
+   "t": 2111,
+   "text": "Piano."
+  },
+  {
+   "t": 2112,
+   "text": "Excellent."
+  },
+  {
+   "t": 2113,
+   "text": "Helois."
+  },
+  {
+   "t": 2115,
+   "text": "Top."
+  },
+  {
+   "t": 2116,
+   "text": "Comment s'appelle le bateau de Jason et de ses argonautes?"
+  },
+  {
+   "t": 2119,
+   "text": "Largo."
+  },
+  {
+   "t": 2120,
+   "text": "Il a quand même beaucoup de connaissances, Annick."
+  },
+  {
+   "t": 2125,
+   "text": "Oui, trop."
+  },
+  {
+   "t": 2127,
+   "text": "Attendez, à 22 ans je trouve quand même que c'est quand même beau quand même."
+  },
+  {
+   "t": 2131,
+   "text": "Vous avez des petits enfants, non?"
+  },
+  {
+   "t": 2133,
+   "text": "Non."
+  },
+  {
+   "t": 2134,
+   "text": "Non."
+  },
+  {
+   "t": 2135,
+   "text": "Annick."
+  },
+  {
+   "t": 2136,
+   "text": "En formation."
+  },
+  {
+   "t": 2138,
+   "text": "En gestation."
+  },
+  {
+   "t": 2139,
+   "text": "Non mais j'avais bien compris."
+  },
+  {
+   "t": 2141,
+   "text": "Annick."
+  },
+  {
+   "t": 2145,
+   "text": "Top. Qui adore d'après le titre d'une chanson de Milaine Farmer?"
+  },
+  {
+   "t": 2150,
+   "text": "Passe."
+  },
+  {
+   "t": 2151,
+   "text": "Maman adore."
+  },
+  {
+   "t": 2152,
+   "text": "Que signifie le cycle TGV?"
+  },
+  {
+   "t": 2154,
+   "text": "Très grande vitesse."
+  },
+  {
+   "t": 2156,
+   "text": "Oui."
+  },
+  {
+   "t": 2157,
+   "text": "Helois."
+  },
+  {
+   "t": 2159,
+   "text": "Top."
+  },
+  {
+   "t": 2160,
+   "text": "Quel pays à pour capital?"
+  },
+  {
+   "t": 2161,
+   "text": "Houlane Bator."
+  },
+  {
+   "t": 2162,
+   "text": "La Mongolie."
+  },
+  {
+   "t": 2163,
+   "text": "Oui."
+  },
+  {
+   "t": 2164,
+   "text": "Bravo."
+  },
+  {
+   "t": 2165,
+   "text": "Annick."
+  },
+  {
+   "t": 2166,
+   "text": "Top."
+  },
+  {
+   "t": 2167,
+   "text": "Qui chante les poèmes de Michel en 1996?"
+  },
+  {
+   "t": 2169,
+   "text": "Passe."
+  },
+  {
+   "t": 2170,
+   "text": "Terry Moise."
+  },
+  {
+   "t": 2172,
+   "text": "Et loin qui passe avec Brio le cap de cette 13e participation et qui reviendra demain."
+  },
+  {
+   "t": 2179,
+   "text": "Le public de la marne de Pithy le François."
+  },
+  {
+   "t": 2189,
+   "text": "Applaudis Annick."
+  },
+  {
+   "t": 2194,
+   "text": "Pour vous ressourcer profitez de l'air du large."
+  },
+  {
+   "t": 2197,
+   "text": "Voici un weekend en Bretagne pour 2, pour 3 ou 4 personnes à choisir parmi 160 destinations."
+  },
+  {
+   "t": 2203,
+   "text": "Ça va?"
+  },
+  {
+   "t": 2204,
+   "text": "On vous offre un super séjour en Bretagne."
+  },
+  {
+   "t": 2209,
+   "text": "Annick et D'Arvino heureusement mères bientôt."
+  },
+  {
+   "t": 2214,
+   "text": "Euvo qui comme Helois, c'est un beau voyage."
+  },
+  {
+   "t": 2224,
+   "text": "Excellent Helois."
+  },
+  {
+   "t": 2225,
+   "text": "Très léger, très souple sur les appuis aujourd'hui."
+  },
+  {
+   "t": 2227,
+   "text": "Première question."
+  },
+  {
+   "t": 2228,
+   "text": "Sur quels signes l'horoscope se base-t-il?"
+  },
+  {
+   "t": 2232,
+   "text": "Ça va ça?"
+  },
+  {
+   "t": 2234,
+   "text": "Oui."
+  },
+  {
+   "t": 2235,
+   "text": "Signes astrologiques."
+  },
+  {
+   "t": 2239,
+   "text": "Signes particuliers l'autre."
+  },
+  {
+   "t": 2243,
+   "text": "Signes astrologiques."
+  },
+  {
+   "t": 2244,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2246,
+   "text": "Il y a les signes de ponctuation."
+  },
+  {
+   "t": 2253,
+   "text": "Oui, bon registre."
+  },
+  {
+   "t": 2254,
+   "text": "2e question dans le titre d'une femme de La fontaine."
+  },
+  {
+   "t": 2260,
+   "text": "Quel rats est associé au rat des champs?"
+  },
+  {
+   "t": 2267,
+   "text": "Le rat de Gilles."
+  },
+  {
+   "t": 2269,
+   "text": "Le... Radéville..."
+  },
+  {
+   "t": 2272,
+   "text": "Le... Le Radéville... Derrière l'autre..."
+  },
+  {
+   "t": 2275,
+   "text": "Il y a... Le Radéville..."
+  },
+  {
+   "t": 2279,
+   "text": "C'est pas bien dréin les enfants, là-dessus. C'est pas bien..."
+  },
+  {
+   "t": 2283,
+   "text": "C'est... Le Radéville... Le Radéville... Le Radéchant..."
+  },
+  {
+   "t": 2287,
+   "text": "Question suivante dans les années 1940."
+  },
+  {
+   "t": 2293,
+   "text": "Pour quel professionnel a-t-on inventé le siège éjectable ?"
+  },
+  {
+   "t": 2297,
+   "text": "Peut-être pour... Les pilotes d'avion."
+  },
+  {
+   "t": 2302,
+   "text": "Peut-être pour les députés..."
+  },
+  {
+   "t": 2305,
+   "text": "Ou l'autre."
+  },
+  {
+   "t": 2309,
+   "text": "Les pilotes d'avion ?"
+  },
+  {
+   "t": 2311,
+   "text": "Peut-être que derrière l'autre, il y a les ministres."
+  },
+  {
+   "t": 2314,
+   "text": "Oui ?"
+  },
+  {
+   "t": 2315,
+   "text": "Non, il y a les entraîneurs de faute !"
+  },
+  {
+   "t": 2318,
+   "text": "C'est..."
+  },
+  {
+   "t": 2319,
+   "text": "Et c'est... Une bonne réponse, en fait."
+  },
+  {
+   "t": 2322,
+   "text": "Expliquez-nous !"
+  },
+  {
+   "t": 2327,
+   "text": "Le premier pilote sauvé par son siège éjectable,"
+  },
+  {
+   "t": 2329,
+   "text": "muni d'un parachute, a été un suédois,"
+  },
+  {
+   "t": 2332,
+   "text": "victime d'une collision en vol le 30 juin 1946"
+  },
+  {
+   "t": 2335,
+   "text": "et depuis son invention, le siège éjectable"
+  },
+  {
+   "t": 2338,
+   "text": "aurait sauvé la vie de plus de 10 000 pilotes d'avion militaire."
+  },
+  {
+   "t": 2341,
+   "text": "Donc ça veut dire qu'il y a plus de 10 000 avions qui se sont écrasés ?"
+  },
+  {
+   "t": 2344,
+   "text": "Bah..."
+  },
+  {
+   "t": 2346,
+   "text": "Question suivante dans quel pays le style architecture a-t-il vu le jour au 17e siècle ?"
+  },
+  {
+   "t": 2354,
+   "text": "La France."
+  },
+  {
+   "t": 2357,
+   "text": "L'Italie."
+  },
+  {
+   "t": 2359,
+   "text": "L'eau."
+  },
+  {
+   "t": 2360,
+   "text": "Je vais dire l'Italie."
+  },
+  {
+   "t": 2362,
+   "text": "Parce qu'il y a le baroque et puis après, un peu plus chargé."
+  },
+  {
+   "t": 2365,
+   "text": "Il y a eu le rococo, derrière l'autre, il y a la Suisse."
+  },
+  {
+   "t": 2371,
+   "text": "Et l'Italie..."
+  },
+  {
+   "t": 2374,
+   "text": "est encore une bonne réponse."
+  },
+  {
+   "t": 2378,
+   "text": "Alors ça, ça, ça. Oui, oui, c'est le 17e siècle."
+  },
+  {
+   "t": 2382,
+   "text": "Exactement."
+  },
+  {
+   "t": 2383,
+   "text": "Les courbes à la richesse du décor."
+  },
+  {
+   "t": 2385,
+   "text": "Pour leur 10 000 euros à partager au 3680 ou par SMS,"
+  },
+  {
+   "t": 2390,
+   "text": "vous pouvez vous inscrire peut-être un coup de maître grâce à la culture des lois en 1956."
+  },
+  {
+   "t": 2399,
+   "text": "Quel joueur de foot est le premier à être récompensé par le ballon d'or ?"
+  },
+  {
+   "t": 2403,
+   "text": "C'est mon chelette."
+  },
+  {
+   "t": 2405,
+   "text": "Comment vous l'avez ?"
+  },
+  {
+   "t": 2406,
+   "text": "C'est Stanley Matthews."
+  },
+  {
+   "t": 2408,
+   "text": "Oui, non, mais alors, vous me pétez le suspense."
+  },
+  {
+   "t": 2411,
+   "text": "C'est-à-dire que normalement, les gens, ils attendent pour appeler."
+  },
+  {
+   "t": 2414,
+   "text": "Là, il faut qu'ils appellent, c'est ça ?"
+  },
+  {
+   "t": 2416,
+   "text": "Voilà, il faut qu'ils appellent."
+  },
+  {
+   "t": 2419,
+   "text": "Stanley Matthews."
+  },
+  {
+   "t": 2421,
+   "text": "Ou Alfredo di Stefano."
+  },
+  {
+   "t": 2424,
+   "text": "Ou l'autre."
+  },
+  {
+   "t": 2426,
+   "text": "Stanley Matthews."
+  },
+  {
+   "t": 2427,
+   "text": "Derrière l'autre, Ilhia, Raymond Copa."
+  },
+  {
+   "t": 2431,
+   "text": "Appelez, appelez, appelez."
+  },
+  {
+   "t": 2433,
+   "text": "Envoyez les SMS, car c'est la bonne réponse."
+  },
+  {
+   "t": 2438,
+   "text": "Ça, c'est un gamin de sa bonne."
+  },
+  {
+   "t": 2445,
+   "text": "Allez, embrassez Clara tout de suite."
+  },
+  {
+   "t": 2447,
+   "text": "Non, mais regardez, elle est là depuis le début."
+  },
+  {
+   "t": 2450,
+   "text": "Il s'aime, il le montre, il le prouve."
+  },
+  {
+   "t": 2452,
+   "text": "À la France entière, ils ont 22 ans pour les deux."
+  },
+  {
+   "t": 2456,
+   "text": "Et grâce à Stanley Matthews,"
+  },
+  {
+   "t": 2459,
+   "text": "sa canioclid à quasiment 65 000 euros à 20 ans."
+  },
+  {
+   "t": 2465,
+   "text": "Et une diante philosophie, la France est belle, et puis,"
+  },
+  {
+   "t": 2470,
+   "text": "pour vous, là, venir s'annonce assez sûr,"
+  },
+  {
+   "t": 2473,
+   "text": "car avec ces 5000 euros qui vous fait gagner,"
+  },
+  {
+   "t": 2475,
+   "text": "vous allez être tiré au sang."
+  },
+  {
+   "t": 2477,
+   "text": "En 1880, le Vomy dit au 1613."
+  },
+  {
+   "t": 2480,
+   "text": "Tu es très, très grande dans bon mot,"
+  },
+  {
+   "t": 2483,
+   "text": "et très heureux pour les télespectateurs."
+  },
+  {
+   "t": 2485,
+   "text": "Vos connaissances, votre culture,"
+  },
+  {
+   "t": 2487,
+   "text": "sont récompensées destination l'étoile."
+  },
+  {
+   "t": 2491,
+   "text": "Cano, cano, cano."
+  },
+  {
+   "t": 2498,
+   "text": "Faites pône, grâce à cet appareil,"
+  },
+  {
+   "t": 2500,
+   "text": "un micro d'herme abrasion"
+  },
+  {
+   "t": 2501,
+   "text": "qui va polir votre peau par projection de cristaux."
+  },
+  {
+   "t": 2504,
+   "text": "Bye bye, les rites, bye bye, les cicatrices légères,"
+  },
+  {
+   "t": 2507,
+   "text": "bye bye, les troubles, les affinementations."
+  },
+  {
+   "t": 2509,
+   "text": "C'est la valeur du magicien de Muzo, 329 euros."
+  },
+  {
+   "t": 2512,
+   "text": "Eh ben, c'est bien, c'est beau, c'est tout vous, ça."
+  },
+  {
+   "t": 2515,
+   "text": "Alors, il y a sinon le diffuseur d'arômes,"
+  },
+  {
+   "t": 2519,
+   "text": "il y a le week-end 4 étoiles à Paris,"
+  },
+  {
+   "t": 2521,
+   "text": "et la voiture dans l'étoile."
+  },
+  {
+   "t": 2523,
+   "text": "Malheur de l'étoile."
+  },
+  {
+   "t": 2525,
+   "text": "20 952 euros."
+  },
+  {
+   "t": 2527,
+   "text": "Quelle l'eau douce voit, pluette et coquette."
+  },
+  {
+   "t": 2529,
+   "text": "Voici les 12 coups."
+  },
+  {
+   "t": 2532,
+   "text": "Bon, alors, on a découvert,"
+  },
+  {
+   "t": 2536,
+   "text": "Nicolas Cage, n'en parlons plus hier,"
+  },
+  {
+   "t": 2538,
+   "text": "sur cette étoile qui est là depuis 2 jours maintenant."
+  },
+  {
+   "t": 2540,
+   "text": "Après Nicolas Cage, je vous avais proposé Jean Réinon,"
+  },
+  {
+   "t": 2543,
+   "text": "c'est ça, hein, et puis il y a eu Paul, Emil, Victor."
+  },
+  {
+   "t": 2546,
+   "text": "Qu'est-ce que vous nous dites, Lois ?"
+  },
+  {
+   "t": 2549,
+   "text": "Gérard de Pardieu."
+  },
+  {
+   "t": 2551,
+   "text": "De Pardieu, décon !"
+  },
+  {
+   "t": 2553,
+   "text": "Gérard de Pardieu."
+  },
+  {
+   "t": 2563,
+   "text": "Sacré Gérard que l'on aime, à touche jamais."
+  },
+  {
+   "t": 2567,
+   "text": "Ben, c'est pas ça, je vous embrasse,"
+  },
+  {
+   "t": 2570,
+   "text": "parce que moi je suis très très heureux,"
+  },
+  {
+   "t": 2571,
+   "text": "vous faites gagner un téléspectateur"
+  },
+  {
+   "t": 2573,
+   "text": "pour ce coup de mètre magnifique."
+  },
+  {
+   "t": 2575,
+   "text": "10 000 euros, donc,"
+  },
+  {
+   "t": 2577,
+   "text": "il y aura de si rajeusseurs dans 12 minutes."
+  },
+  {
+   "t": 2580,
+   "text": "Pour vous, la vie sera belle."
+  },
+  {
+   "t": 2582,
+   "text": "Vous allez gagner 5 000 euros,"
+  },
+  {
+   "t": 2585,
+   "text": "même d'un faux dans 12 minutes."
+  },
+  {
+   "t": 2587,
+   "text": "Tentez votre chance, maintenant, oui."
+  },
+  {
+   "t": 2589,
+   "text": "Et votre canyote, Lois,"
+  },
+  {
+   "t": 2591,
+   "text": "c'est la va 64 835 euros."
+  },
+  {
+   "t": 2594,
+   "text": "Merci à tous, merci à tous."
+  },
+  {
+   "t": 2596,
+   "text": "Bonne up, et à demain, hein."
+  }
+ ],
+ "ecran": []
+}
