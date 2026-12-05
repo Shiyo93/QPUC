@@ -403,5 +403,14 @@
     "Dront"
    ]
   }
+ },
+ {
+  "id": "mxaulbkt",
+  "at": "2026-12-05T20:11:12.221Z",
+  "q": "Dans quel pays est né l’écrivain Georges Simenon ?",
+  "a": "En Belgique",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter"
  }
 ]
