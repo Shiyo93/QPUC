@@ -2886,6 +2886,33 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     render();
   }
 
+  /* ---------- Organisation (dossiers, ordre) : copier d'un appareil à l'autre ---------- */
+  function orgExport() {
+    var f = {}, nm = {};
+    S.decks.forEach(function (d) { if (!d.builtin) { f[d.id] = d.folder || ""; nm[d.id] = d.name; } });
+    return JSON.stringify({ qpucOrg: 1, folders: f, names: nm, forder: folderOrder(), dorder: deckOrder(), efolders: efolders() });
+  }
+  function orgImport(txt) {
+    var o; try { o = JSON.parse(String(txt).trim()); } catch (e) { return "Ce texte n'est pas une organisation copiée depuis QPUC."; }
+    if (!o || o.qpucOrg !== 1 || !o.folders) return "Ce texte n'est pas une organisation copiée depuis QPUC.";
+    var n = 0, t = Date.now(), list = [];
+    S.decks.forEach(function (d) {
+      if (d.builtin || !(d.id in o.folders)) return;
+      var f = String(o.folders[d.id] || "").trim();
+      if ((d.folder || "") !== f) { d.folder = f; d.mt = t; d.metaDirty = true; list.push(d); }
+      n++;
+    });
+    if (Array.isArray(o.forder)) saveFolderOrder(o.forder);
+    if (Array.isArray(o.dorder)) saveDeckOrder(o.dorder);
+    if (Array.isArray(o.efolders)) { var ef = efolders(); o.efolders.forEach(function (x) { if (ef.indexOf(x) < 0) ef.push(x); }); saveEfolders(ef); }
+    flushPersist();
+    if (list.length && canSync()) pushMetas(list).then(function () { if (S.view === "home") render(); });
+    return "Organisation appliquée : " + n + " série" + (n > 1 ? "s" : "") + " retrouvée" + (n > 1 ? "s" : "") + ", " + list.length + " déplacée" + (list.length > 1 ? "s" : "") + ".";
+  }
+  function orgPanel() {
+    return '<details id="d-org"><summary>Copier mon organisation (dossiers et ordre) vers un autre appareil</summary><div class="stack"><p class="lead">Sur l’appareil où tout est bien rangé, touche « Copier mon organisation ». Sur l’autre appareil, colle le texte ci-dessous et touche « Appliquer ». Ça permet aussi de garder une sauvegarde de ton rangement.</p>' +
+      '<button data-act="org-copy">Copier mon organisation</button><textarea id="org-in" rows="3" placeholder="Colle ici l’organisation copiée"></textarea><button class="primary" data-act="org-apply">Appliquer</button>' + (S.orgMsg ? '<p class="lead" role="status">' + esc(S.orgMsg) + "</p>" : "") + "</div></details>";
+  }
   function viewHome() {
     var h = top() +
       '<h1>Charge ton questionnaire</h1>' +
@@ -2928,6 +2955,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += '<div class="list" data-fdrop="' + esc(cwd) + '">' + subs.map(folderRow).join("") + here.map(deckRow).join("") + (!subs.length && !here.length ? '<p class="lead">Dossier vide : glisse des séries ici (poignée ⠿) depuis le chemin en haut de la liste.</p>' : "") + "</div>";
     h += '<details id="d-paste"><summary>Coller du texte</summary><div class="stack"><p class="lead">Une question et sa réponse par ligne (séparées par une tabulation, un point-virgule ou un point d\'interrogation), ou « Question : … » suivie de « Réponse : … ». Tu peux aussi coller directement une partie de sQuiz : tout est nettoyé, la catégorie est gardée, et les questions vont dans la série « sQuiz – (niveau choisi) ».</p>' +
       '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
+    h += orgPanel();
     h += cartePanel();
     h += ghPanel();
     h += '<details id="d-backup"><summary>Sauvegarde</summary><div class="stack"><p class="lead">Enregistre tes séries dans un fichier .json, puis charge ce fichier avec le bouton « Choisir des fichiers » sur un autre appareil ou une autre copie de la page.</p>' +
@@ -3688,6 +3716,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "carte-all") { carteGroups(carteData() || { folders: [], boxes: [] }).forEach(function (g) { CSEL[g.id] = true; }); COPEN = true; render(); }
     else if (act === "carte-imp") { carteImport(); }
     else if (act === "carte-load") { fetch("carte-savoirs.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (o) { CARTE = o; COPEN = true; render(); }, function () { S.msg = { t: "Impossible de charger la carte (hors ligne ?).", err: true }; render(); }); }
+    else if (act === "org-copy") { copyText(orgExport(), b, "Copier mon organisation"); }
+    else if (act === "org-apply") { var oi = document.getElementById("org-in"); S.orgMsg = orgImport(oi ? oi.value : ""); render(); var dd = document.getElementById("d-org"); if (dd) dd.open = true; }
     else if (act === "paste") { var t = document.getElementById("paste"); if (t && t.value.trim()) handleText(t.value); }
     else if (act === "export") { exportDecks(); }
     else if (act === "retry") {
