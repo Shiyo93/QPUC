@@ -477,5 +477,23 @@
     "holorimes"
    ]
   }
+ },
+ {
+  "id": "mxaxrd3m",
+  "at": "2026-12-05T21:39:52.978Z",
+  "q": "Quel nom porte la fille aînée de DAVID HALLIDAY et ESTELLE LEFEBURE ?",
+  "a": "ILONA SMET",
+  "note": "Carte pour chacun",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "DAVID HALLIDAY",
+    "ESTELLE LEFEBURE"
+   ],
+   "a": [
+    "ILONA SMET"
+   ]
+  }
  }
 ]
