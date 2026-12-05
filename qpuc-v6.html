@@ -3825,6 +3825,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   +'#cm-sh input,#cm-sh textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:9px 10px;border:1.5px solid var(--line,#cbd3e3);border-radius:10px;background:var(--bg,#eceff5);color:inherit}'
   +'#cm-sh textarea{min-height:64px;resize:vertical}#cm-sh .cm-q{font-size:.95rem;padding:9px 10px;border-radius:10px;background:var(--tint,#e6ebfa)}#cm-sh .cm-r{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}'
   +'#cm-sh button{flex:1 1 140px;font:inherit;font-weight:700;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line,#cbd3e3);background:var(--surface,#fff);color:var(--ink,#101a33);cursor:pointer}'
+  +'#cm-sh .cm-w{display:inline-block;padding:3px 5px;margin:1px 0;border-radius:7px;cursor:pointer;line-height:1.35;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}#cm-sh .cm-w.on{background:var(--accent,#2443c4);color:var(--accent-ink,#fff)}#cm-sh .cm-s{font-size:.85rem;margin:6px 0 0;min-height:1.2em;color:var(--muted,#5b6783)}'
   +'#cm-sh button.cm-p{background:var(--accent,#2443c4);color:var(--accent-ink,#fff);border-color:transparent}#cm-sh button:disabled{opacity:.5}'
   +'#cm-sh .cm-m{margin-top:10px;font-size:.9rem;min-height:1.2em}#cm-sh .cm-e{color:var(--bad,#b7371f)}#cm-sh .cm-o{color:var(--good,#17794a)}#cm-sh .cm-h{font-size:.85rem;color:var(--muted,#5b6783);margin:4px 0 0}';
   document.head.appendChild(css);
@@ -3851,12 +3852,20 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
   function close(){var o=document.getElementById('cm-ov');if(o)o.remove()}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function words(t,part){return String(t||'').split(/\s+/).filter(Boolean).map(function(w,i){return '<span class="cm-w" data-p="'+part+'" data-i="'+i+'" role="button" tabindex="0">'+esc(w)+'</span>'}).join(' ')}
+  function phrases(root,part,text){
+    var toks=String(text||'').split(/\s+/).filter(Boolean),out=[],cur=[];
+    var on={};root.querySelectorAll('.cm-w.on[data-p="'+part+'"]').forEach(function(n){on[+n.getAttribute('data-i')]=1});
+    toks.forEach(function(w,i){if(on[i])cur.push(w);else if(cur.length){out.push(cur.join(' '));cur=[]}});
+    if(cur.length)out.push(cur.join(' '));
+    return out.map(function(x){return x.replace(/^[\s«»"“”'’(),.;:!?…-]+|[\s«»"“”'’(),.;:!?…-]+$/g,'')}).filter(Boolean);
+  }
   window.carteOpen=function(q,a){
     close();
     var ov=document.createElement('div');ov.id='cm-ov';
     ov.innerHTML='<div id="cm-sh" role="dialog" aria-label="Ajouter à la carte des savoirs"><h2>Ajouter à la carte des savoirs</h2>'
-     +'<div class="cm-q">'+esc(q||'')+'<br><b>→ '+esc(a||'')+'</b></div>'
-     +'<p class="cm-h">La question n’est qu’un prétexte : la fiche complète (définition, exemple, dates, œuvres…) sera rédigée à partir de la réponse.</p>'
+     +'<div class="cm-q">'+words(q,'q')+'<br><b>→ </b>'+words(a,'a')+'</div>'
+     +'<p class="cm-h">Touche les mots (ou groupes de mots) à retenir : la fiche sera rédigée à partir de ta sélection. Sans sélection, la réponse sert de base.</p><div class="cm-s" id="cm-s"></div>'
      +'<label for="cm-n">Précision (facultatif)</label><textarea id="cm-n" placeholder="ex. mettre dans Histoire / Politique, ou « c’est une figure de style »"></textarea>'
      +'<div class="cm-m" id="cm-m"></div>'
      +'<div class="cm-r"><button class="cm-p" id="cm-a">Ajouter à la carte</button><button class="cm-p" id="cm-b">Carte + frise</button><button id="cm-x">Annuler</button></div></div>';
@@ -3864,12 +3873,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     ov.addEventListener('click',function(e){if(e.target===ov)close()});
     var m=function(t,k){var e=document.getElementById('cm-m');if(e){e.className='cm-m '+(k||'');e.textContent=t}};
     document.getElementById('cm-x').onclick=close;
+    function showSel(){var e=document.getElementById('cm-s');if(!e)return;var sh=phrases(ov,'q',q).concat(phrases(ov,'a',a));e.textContent=sh.length?'Sélection : '+sh.join(' · '):''}
+    ov.addEventListener('click',function(e){var w=e.target.closest&&e.target.closest('.cm-w');if(!w)return;w.classList.toggle('on');showSel()});
+    ov.addEventListener('keydown',function(e){var w=e.target.closest&&e.target.closest('.cm-w');if(w&&(e.key==='Enter'||e.key===' ')){e.preventDefault();w.classList.toggle('on');showSel()}});
     var c=cfg();
     if(!c){m('La synchro GitHub n’est pas activée sur cet appareil : ouvre carte.html, touche le nuage et renseigne ton jeton GitHub, puis reviens ici.','cm-e')}
     function go(frise){
       if(!c)return;
       ['cm-a','cm-b'].forEach(function(i){document.getElementById(i).disabled=true});m('Envoi…');
       var rec={id:Date.now().toString(36),at:new Date().toISOString(),q:q||'',a:a||'',note:document.getElementById('cm-n').value.trim(),frise:!!frise,etat:'a_traiter'};
+      var sq=phrases(ov,'q',q),sa=phrases(ov,'a',a);if(sq.length||sa.length)rec.sel={q:sq,a:sa};
       save(c,rec).then(function(n){m('Demande enregistrée ('+n+' en attente). Dis-moi « traite mes ajouts » pour que la fiche soit rédigée.','cm-o');setTimeout(close,2200)},
         function(e){m('Échec : '+e.message,'cm-e');['cm-a','cm-b'].forEach(function(i){document.getElementById(i).disabled=false})});
     }
