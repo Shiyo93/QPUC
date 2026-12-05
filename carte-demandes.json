@@ -412,5 +412,20 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxaulogp",
+  "at": "2026-12-05T20:11:28.921Z",
+  "q": "Dans quel pays est né l’écrivain Georges Simenon ?",
+  "a": "En Belgique",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "l’écrivain Georges Simenon"
+   ],
+   "a": []
+  }
  }
 ]
