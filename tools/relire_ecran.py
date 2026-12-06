@@ -86,6 +86,11 @@ def main():
         t0 = time.time()
         with Pool(4) as pool: res = pool.map(ocr_one, kept, chunksize=4)
         print('OCR en %d s' % (time.time() - t0), flush=True)
+        qs = [t for t, x in res if "?" in x][:8]
+        pm = dict(frames)
+        for t in qs: subprocess.run(["cp", pm[t], os.path.join(ex, "%s_q%d.jpg" % (vid, t))])
+        h = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", files[0]], capture_output=True, text=True).stdout.strip()
+        print("résolution", h, flush=True)
         with open(dst, "w", encoding="utf-8") as f:
             f.write("# %s %s fenêtre %s -> %s\n" % (vid, e.get("label"), fmt(a), fmt(b)))
             last = ""
