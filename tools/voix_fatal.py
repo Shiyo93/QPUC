@@ -10,7 +10,11 @@ IDX = json.load(open(os.path.join(TR, "index.json")))
 def hms(s):
     h, m, x = s.split(":"); return int(h) * 3600 + int(m) * 60 + int(x)
 def fmt(t): t = int(t); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
+BACK = int(os.environ.get("BACK") or 0)
 def window(vid):
+    a, b = window0(vid)
+    return max(0, a - BACK), b
+def window0(vid):
     txt = open(os.path.join(TR, vid + ".txt"), encoding="utf-8").read()
     ocr_part, _, voix = txt.partition("=== VOIX ===")
     ocr = [hms(m.group(1)) for m in re.finditer(r"^\[(\d+:\d\d:\d\d)\]", ocr_part, re.M)]

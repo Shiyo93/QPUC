@@ -5,6 +5,9 @@ on:
       ids:
         description: "Identifiants de vidéos (séparés par des espaces)"
         default: ""
+      avant:
+        description: "Secondes à reculer avant le début détecté (ex. 300)"
+        default: "0"
       refaire:
         description: "oui pour refaire les vidéos déjà relues"
         default: "non"
@@ -35,6 +38,7 @@ jobs:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           IDS: ${{ github.event.inputs.ids }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
+          BACK: ${{ github.event.inputs.avant }}
           NSHARDS: "4"
           SHARD: ${{ matrix.shard }}
         run: python tools/voix_fatal.py
