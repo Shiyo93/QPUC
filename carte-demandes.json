@@ -533,5 +533,22 @@
     "1985"
    ]
   }
+ },
+ {
+  "id": "mxb7tkpy",
+  "at": "2026-12-06T02:21:32.326Z",
+  "q": "Quel est le prénom de la fille de Donald Trump, qui l’accompagne souvent ?",
+  "a": "Ivanka",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "fille de Donald Trump"
+   ],
+   "a": [
+    "Ivanka"
+   ]
+  }
  }
 ]
