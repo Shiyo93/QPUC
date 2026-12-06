@@ -3,6 +3,7 @@
 agrandissement + contraste, uniquement les images qui changent). Écrit transcriptions/ecran2/<id>.txt et quelques images d'exemple.
 Variables : IDS (identifiants séparés par des virgules ou espaces), NSHARDS/SHARD, CROP="haut,bas" (fractions de la hauteur à lire, facultatif)."""
 import os, re, sys, json, glob, subprocess, tempfile, time
+os.environ["OMP_THREAD_LIMIT"] = "1"
 from multiprocessing import Pool
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, "ecran2"); os.makedirs(OUT, exist_ok=True)
@@ -65,7 +66,7 @@ def main():
         if os.path.exists(dst) and not os.environ.get("FORCE"): continue
         e = IDX.get(vid) or {}
         if not e.get("url") or not os.path.exists(os.path.join(TR, vid + ".txt")): print("pas de transcription pour", vid); continue
-        a, b = window(vid); tmp = tempfile.mkdtemp(); print("==>", vid, e.get("label"), fmt(a), "->", fmt(b), flush=True)
+        a, b = window(vid); tmp = tempfile.mkdtemp(); print("==>", vid, e.get("label"), fmt(a), "->", fmt(b), flush=True); T1 = time.time()
         ck = []
         if os.environ.get("FB_COOKIES"):
             cf = os.path.join(tmp, "cookies.txt"); open(cf, "w").write(os.environ["FB_COOKIES"]); ck = ["--cookies", cf]
@@ -73,6 +74,7 @@ def main():
         files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith((".json", ".part"))]
         if not files: print("téléchargement impossible", r.stderr[-300:]); continue
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
+        print("téléchargé en %d s" % (time.time() - T1), flush=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=1/2", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
         ps = sorted(glob.glob(os.path.join(fr, "*.jpg"))); frames = [(a + 2 * i, p) for i, p in enumerate(ps)]
         if not frames: print("aucune image"); continue
