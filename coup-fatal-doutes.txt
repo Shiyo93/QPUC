@@ -609,3 +609,1039 @@
 06/09/2018|Qu'est-ce qui orne le chapeau|libellé reconstitué depuis la voix
 06/09/2018|Quel est le vrai prénom|réponse Mathieu confirmée par une seule source web, non entendue dans la voix
 06/09/2018|Avec quel type de câble|réponse donnée par l'animateur (câble USB)
+04/08/2018|Quel liquide obtient-on en pressant des|libellé reconstitué depuis la voix (absent de l'OCR)
+04/08/2018|Quel acteur a incarné le célèbre|libellé reconstitué depuis la voix (absent de l'OCR)
+04/08/2018|Quelle est la capitale de l'Uruguay|libellé reconstitué depuis la voix (absent de l'OCR)
+04/08/2018|Quelle actrice a incarné Marie Pervenche|libellé reconstitué depuis la voix (absent de l'OCR), nom très déformé dans la voix, réponse déduite
+04/08/2018|À quel chanteur doit-on la|libellé reconstitué depuis la voix (absent de l'OCR) très déformé, titre de la chanson incertain (Tombé pour elle ou Plus que tout au monde)
+31/08/2018|Dans quel liquide doivent être cuites|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|De quel mot anglais « showbiz » est-il|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Quelle ancienne Miss France a affiché|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Qu'a inventé Benjamin Franklin pour dompter|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Quelle célèbre sœur était surnommée « la|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Dans quel sport de raquette utilise-t-on|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Quel continent est bordé par la|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Dans quel album de Tintin fait-on|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Quel océan traverse-t-on quand on|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Quel canal souterrain permet d'évacuer les|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|De combien de branches est constituée|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|À quelle famille d'animaux appartiennent les|libellé reconstitué depuis la voix (absent de l'OCR)
+31/08/2018|Selon la tradition, quelle maladie les rois|libellé reconstitué depuis la voix (absent de l'OCR) très déformé (malades/pauvres)
+31/08/2018|Quels noms portent les deux écureuils|libellé reconstitué depuis la voix (absent de l'OCR) (Tic et Tac)
+31/08/2018|Dans quel volcan Héphaïstos aurait-il forgé|libellé reconstitué depuis la voix (absent de l'OCR) très déformé, libellé et réponse (Etna) incertains
+31/08/2018|De quoi entoure-t-on le bœuf|libellé reconstitué depuis la voix (absent de l'OCR), réponse (lard) entendue seulement
+08/09/2018|Quel âge Spirou a-t-il fêté|libellé reconstitué depuis la voix (absent de l'OCR)
+08/09/2018|Dans le jargon maritime, comment qualifie-t-on un|réponse (clandestin) non entendue dans la voix, déduite
+08/09/2018|Quel aliment fait la réputation de|réponse (le fromage) déduite de la voix confuse
+08/09/2018|Dans quelle série entend-on de façon|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|De quel pays Alger est-elle la|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Au musée Madame Tussauds, que tient|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit; réponse non vérifiée
+08/09/2018|Dans quel sport Jean-Pierre Papin a-t-il|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quelle marionnette a rejoint la troupe|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Qui était président de l'Olympique de|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quel jour du calendrier est appelé|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Qui était président des États-Unis pendant|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|À Paris, quel type de bâtiment|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|De quelle cérémonie rêve une personne|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Dans la tradition chrétienne, comment qualifie-t-on|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|En été, quelle île italienne accueille|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quelle île des Petites Antilles est|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Que désigne le mot grec «|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Dans la comptine, qui dort alors|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Avec la Louisiane, quel État américain|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit; réponse mal entendue
+08/09/2018|Dans quelle ville des États-Unis peut-on|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Comment appelle-t-on la barre horizontale à|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quelle mythique salle de spectacle parisienne|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quel signe de ponctuation tire son|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Selon la légende, comment est la|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit
+08/09/2018|Quelle star internationale ouvre la cérémonie|libellé reconstitué depuis la voix (absent de l'OCR); émission prime time, voix seule, début du duel non transcrit; nom très déformé, réponse déduite
+09/09/2018|Qui est l'auteur du best-seller « Jamais|libellé reconstitué depuis la voix (absent de l'OCR)
+09/09/2018|Quelle animatrice au rire communicatif était la|réponse non vérifiée (Denise Fabre, entendue dans la voix)
+09/09/2018|Sur l'affiche de quel film de|réponse non vérifiée (Le Péril jeune, entendue dans la voix déformée)
+09/09/2018|Quelle est la plus célèbre des|libellé reconstitué depuis la voix, réponse déduite (saucisse)
+09/09/2018|Combien y a-t-il de mardis par|libellé reconstitué depuis la voix très déformé
+09/09/2018|À quel homme d'État est associé|libellé reconstitué depuis la voix très déformé
+10/09/2018|Durant quelle saison ont lieu les|libellé reconstitué depuis la voix (absent de l'OCR)
+10/09/2018|Pour mieux espionner ses ennemis, Bernardo,|libellé reconstitué depuis la voix (absent de l'OCR), réponse (sourd) déduite
+11/09/2018|Quel écrivain a réalisé le film|libellé reconstitué depuis la voix (absent de l'OCR), nom déformé dans la voix
+11/09/2018|Comment appelle-t-on les bus à étage|réponse déduite de la voix déformée (impériale)
+13/09/2018|Fin 2016, quel Clinton a perdu|libellé reconstitué depuis la voix (absent de l'OCR)
+13/09/2018|En 2014, qui tient le rôle-titre|libellé reconstitué depuis la voix (absent de l'OCR), réponse déduite d'une voix déformée
+13/09/2018|Quelle célèbre émission TV consacrée aux|réponse (Top Gear) déduite, non entendue clairement
+14/09/2018|Qu'est-ce qui a donné son nom|libellé reconstitué depuis la voix (absent de l'OCR), réponse déduite
+14/09/2018|Comment s'appelle l'hymne national britannique ?|libellé reconstitué depuis la voix (absent de l'OCR)
+14/09/2018|De quelle couleur est le permis de|réponse (vert) non vérifiée, déduite de la voix
+15/09/2018|Quel verbe désigne, pour une fleur,|réponse non entendue dans la voix, déduite
+15/09/2018|Quel camp militaire abrite les réserves|réponse non entendue dans la voix, déduite
+15/09/2018|Quel terme désigne la bouteille épaisse|réponse (la champenoise) entendue seulement dans la voix, non vérifiée
+16/09/2018|Quel acteur a incarné en 2009|libellé reconstitué depuis la voix (absent de l'OCR)
+16/09/2018|Quel type de chapeau porte Charlot|libellé reconstitué depuis la voix (absent de l'OCR)
+16/09/2018|Quelle locution désigne la petite réception|libellé reconstitué depuis la voix, réponse déduite d'une voix déformée
+16/09/2018|Que signifie la lettre C de|libellé reconstitué depuis la voix (absent de l'OCR)
+16/09/2018|Quel moyen de transport est omniprésent dans|réponse (avion) déduite d'une voix déformée
+16/09/2018|Dans quel département se situe la ville|libellé reconstitué depuis la voix très déformé (ville Mulhouse supposée)
+17/09/2018|Quel objet couvert de haillons sert|libellé reconstitué depuis la voix très déformé (absent de l'OCR)
+17/09/2018|Dans quel art se sont illustrés|libellé reconstitué depuis la voix (absent de l'OCR)
+17/09/2018|Quelle ancienne joueuse de tennis fut capitaine|libellé reconstitué depuis la voix (absent de l'OCR), nom déformé dans la voix
+17/09/2018|Quel sens est affecté quand on|libellé reconstitué depuis la voix (absent de l'OCR)
+17/09/2018|Quel radeau a été peint par|libellé reconstitué depuis la voix (absent de l'OCR)
+17/09/2018|Quel nom porte un steak sur|réponse (à cheval) déduite d'une voix déformée
+17/09/2018|À partir de quel animal de|réponse (porc) déduite, la réponse du candidat était fausse
+17/09/2018|Sous quel nom est mieux connue|réponse non vérifiée (champignon noir entendu dans la voix)
+17/09/2018|Sous quelle partie du corps fait-on|réponse déduite d'une voix déformée
+17/09/2018|Comment appelle-t-on les graines du cacaoyer|réponse déduite d'une voix déformée (fèves)
+18/09/2018|Quel est le prénom de l'épouse|réponse non vérifiée (Jade, de mémoire)
+18/09/2018|Qui a tort, d'après le titre|réponse déduite d'une voix déformée (Maman a tort)
+18/09/2018|Que signifie le sigle TGV ?|le candidat a répondu très grande vitesse, réponse corrigée en train à grande vitesse
+19/09/2018|Quel nom porte la matière en|réponse déduite d'une voix déformée (magma)
+20/09/2018|Quelle actrice a été la compagne|libellé reconstitué depuis la voix (absent de l'OCR)
+20/09/2018|Le désert de Gobi est à|libellé reconstitué depuis la voix (absent de l'OCR)
+20/09/2018|Quelle comédie en cinq actes Edmond|libellé reconstitué depuis la voix (absent de l'OCR)
+20/09/2018|Quel boys band français était formé|réponse (Alliage) non vérifiée, voix déformée
+20/09/2018|En 2001, quel film a|libellé reconstitué depuis la voix (absent de l'OCR)
+20/09/2018|Quel signe astrologique vient juste après|réponse déduite d'une voix déformée
+21/09/2018|D'après le titre d'un roman de|libellé reconstitué depuis la voix (absent de l'OCR)
+21/09/2018|Quelle couleur associait-on aux services érotiques|le candidat a répondu rouge, réponse corrigée en rose
+21/09/2018|Quel poisson porte le même nom|réponse déduite d'une voix déformée (merlan)
+21/09/2018|Comment appelle-t-on les habitants de Lille|libellé reconstitué depuis la voix (absent de l'OCR)
+21/09/2018|Quel professionnel est payé pour vous|réponse non entendue, déduite (barbier)
+21/09/2018|Qui joue la fiancée de Coluche|réponse déduite d'une voix déformée (Valérie Mairesse)
+22/09/2018|Quelle qualité morale est associée à|libellé reconstitué depuis la voix (absent de l'OCR)
+22/09/2018|Quelle ville est le siège du|réponse déduite d'une voix déformée (Édimbourg)
+22/09/2018|De quel mot baronne est-il|libellé reconstitué depuis la voix (absent de l'OCR)
+22/09/2018|La série de John Steed s'appelle|libellé reconstitué depuis la voix (absent de l'OCR)
+22/09/2018|Qui a composé l'opéra « Carmen|libellé reconstitué depuis la voix (absent de l'OCR)
+22/09/2018|Quel pays le Royaume-Uni a-t-il|le candidat a répondu l'Irlande (faux), réponse corrigée en Argentine
+23/09/2018|Combien Mickey a-t-il d'oreilles ?|libellé reconstitué depuis la voix (absent de l'OCR)
+23/09/2018|Quel film avec Charlotte Gainsbourg a|réponse déduite d'une voix déformée (L'Effrontée)
+23/09/2018|En 2003, quelle chanteuse a fait|libellé reconstitué depuis la voix (absent de l'OCR), réponse non entendue
+23/09/2018|Quel célèbre musicien a composé « I|réponse déduite d'une voix déformée (Giorgio Moroder)
+23/09/2018|Quel métal se dit « gold|libellé reconstitué depuis la voix (absent de l'OCR)
+23/09/2018|Quel métal donne sa couleur à|réponse (cuivre) à confirmer, le candidat avait dit bronze puis cuivre
+24/09/2018|D'après son nom, que conduit un|libellé reconstitué depuis la voix (absent de l'OCR)
+24/09/2018|Quel quotidien national a un losange|réponse non vérifiée (Libération, entendue dans la voix)
+24/09/2018|Quel mot rimant avec « œuf|réponse déduite d'une voix déformée (éteuf)
+24/09/2018|Avec quel couvert mange-t-on de|libellé reconstitué depuis la voix (absent de l'OCR)
+25/09/2018|Lequel de nos sens est sensible|libellé reconstitué depuis la voix (OCR absent), début du coup fatal à 32:01 non annoncé
+25/09/2018|Dans quelle partie de son anatomie|libellé reconstitué depuis la voix (mots déformés, escargot supposé)
+25/09/2018|Au Royaume-Uni, quelle pièce vaut un|libellé reconstitué depuis la voix
+25/09/2018|Lors de quelle épreuve de Koh-Lanta|libellé reconstitué depuis la voix, réponse (récompense) non confirmée par l'animateur
+25/09/2018|À quel sport est associé le|libellé reconstitué depuis la voix
+25/09/2018|Qui sont les héros de l'album|voix déformée, réponse Jo Zette et Jocko déduite
+25/09/2018|Quelle émission de télé-crochet diffusée par|réponse Nouvelle Star non vérifiée sur le web (confirmée par la voix)
+25/09/2018|Quel immense tube des années 1980|réponse Ouragan vérifiée de façon partielle seulement
+25/09/2018|OMISSION|une question sur une partie du corps et un symbole sonore (vers 32:33) illisible, omise
+26/09/2018|Qu'est-ce que l'on cuisine à la mode|libellé reconstitué depuis la voix (OCR absent)
+26/09/2018|Quel est l'autre nom de l'outil|libellé reconstitué depuis la voix
+26/09/2018|Que tient un cycliste dans les mains|réponse non entendue (OCR seul)
+26/09/2018|Que signifie le mot latin "dexter" ?|réponse Droite à confirmer (voix Droits)
+27/09/2018|Quel mois de l'année est aussi|réponse Juin déduite (voix inaudible)
+28/09/2018|Quelle chanteuse a eu un|réponse Nolwenn Leroy non vérifiée sur le web
+29/09/2018|Dans la chanson "J'ai du bon|libellé reconstitué depuis la voix (OCR absent)
+29/09/2018|Dans quelle tour un contrôleur aérien|libellé reconstitué depuis la voix (OCR absent)
+29/09/2018|Lorsqu'un acte est inutile, de quelle|libellé reconstitué depuis la voix (OCR absent)
+29/09/2018|Quelle mer borde le Viêt Nam|réponse à nuancer (voix : mer de Chine)
+29/09/2018|À quel groupe de la French|réponse Stardust non vérifiée sur le web
+30/09/2018|Quel est le nom de la|libellé reconstitué depuis la voix (OCR absent), formulation exacte incertaine
+30/09/2018|Quel était l'instrument de prédilection du|voix déformée (violon selle), réponse violoncelle
+30/09/2018|Dans quel club évolue cette saison|réponse Chelsea non vérifiée sur le web
+01/10/2018|Chez les êtres humains, selon l'expression|réponse Le sourire déduite (voix confuse), non vérifiée
+01/10/2018|Quels gobelets en argent offre-t-on|libellé reconstitué (verbe modifié), voix déformée
+01/10/2018|Quel instrument peut être à bec|libellé reconstitué depuis la voix (OCR absent)
+01/10/2018|Quelle Évelyne est une célèbre présentatrice|réponse Évelyne Dhéliat non vérifiée sur le web
+02/10/2018|Dans la chanson "Harley Davidson", sur quoi|réponse accélérateur non vérifiée sur le web
+02/10/2018|OMISSION|question vers 33:25 "En 1996 qui chante Tous les goûts sont dans ma nature avec Étienne Daho" (réponse entendue Jacques Dutronc non confirmée) omise
+03/10/2018|Dans les années 1980, quel groupe voulait|libellé reconstitué depuis la voix (OCR absent), réponse Les Forbans déduite de la chanson Chante
+03/10/2018|Quelle est la langue officielle du|libellé reconstitué depuis la voix (OCR absent)
+03/10/2018|Qu'explore la machine conçue par le|libellé reconstitué depuis la voix (OCR absent)
+03/10/2018|Quand ce n'est pas une boisson|réponse Une pâtisserie déduite de la voix
+03/10/2018|Quel numéro portait habituellement Zlatan Ibrahimović|réponse 10 non vérifiée sur le web
+03/10/2018|Dans quelle ville se déplace-t-on quand|réponse Aix-en-Provence non vérifiée sur le web
+04/10/2018|Qui a chanté "Si on chantait" en|libellé reconstitué depuis la voix (OCR absent), réponse Julien Clerc non vérifiée sur le web
+04/10/2018|Dans quelle ville d'Auvergne se trouve|libellé reconstitué depuis la voix (OCR absent)
+04/10/2018|Au-dessus des roues d'un vélo, quelles|libellé reconstitué depuis la voix (OCR absent)
+04/10/2018|Quel nom de serpent désigne aussi|libellé reconstitué depuis la voix (OCR absent), réponse déduite
+04/10/2018|Quel sport a fait la renommée|libellé reconstitué depuis la voix (OCR absent)
+04/10/2018|Quel type de décharge désigne également|libellé reconstitué (OCR partiel) et réponse déduite
+04/10/2018|Quel synonyme de "croquant" qualifie les|réponse Croustillants déduite, non entendue
+04/10/2018|Quel trio comique Chico, Harpo et|libellé reconstitué depuis la voix (OCR absent)
+04/10/2018|Selon l'expression, quels organes n'a-t-on|réponse Les yeux déduite de la voix
+04/10/2018|OMISSION|question vers 32:10 "Après 17 ans de loyaux services quelle chanteuse a quitté les Enfoirés" (réponse entendue Hélène Ségara non confirmée par le web) omise
+05/10/2018|Quel chien de bande dessinée a|libellé reconstitué depuis la voix (OCR absent), réponse Pif déduite
+05/10/2018|Avec quelle viande prépare-t-on un|réponse ambiguë (voix Du bœuf, jambon persillé classique)
+05/10/2018|Quelle est la nationalité de l'humoriste|réponse Belge non vérifiée sur le web
+05/10/2018|En cette rentrée, qui remplace Nikos|réponse Alessandra Sublet non vérifiée sur le web
+05/10/2018|Quel film de Sydney Pollack est|réponse Out of Africa non vérifiée sur le web
+05/10/2018|OMISSION|question vers 32:50 "Dans les années 1980 quelle jeune femme présentait le jeu Maxi Ted" illisible, omise
+06/10/2018|Si un élève obtient un 10|libellé reconstitué depuis la voix (OCR absent)
+06/10/2018|Combien d'années nous séparent des événements|réponse 50 (calculée pour 2018), voix hésitante
+06/10/2018|Qui présente l'émission "L'amour est|libellé reconstitué depuis la voix (année entendue incertaine, supprimée)
+06/10/2018|Quelle pièce de boucherie est composée|réponse Le baron (voix Le gigot), non confirmée par l'animateur
+06/10/2018|Quelle série inspirée d'un film de|réponse Westworld non vérifiée sur le web
+06/10/2018|Que mange-t-on lorsqu'on partage un|réponse Des pâtes déduite de la voix
+06/10/2018|De quelle couleur sont les yeux|réponse Bleus non vérifiée sur le web
+06/10/2018|OMISSION|question OCR sur le seul verbe sans R à l'infinitif (libellé OCR impossible/incohérent) omise
+07/10/2018|En 1994, Bernard Lavilliers et Jimmy|libellé reconstitué depuis la voix (OCR absent), formulation exacte incertaine
+07/10/2018|Qu'appelle-t-on en argot une "cibiche"|libellé reconstitué depuis la voix (OCR absent)
+07/10/2018|D'après le titre d'un film de|libellé reconstitué depuis la voix (OCR absent)
+07/10/2018|Quel arbre est dit "pédonculé" ou|libellé reconstitué depuis la voix (mots déformés)
+07/10/2018|Quelle ancienne journaliste du JT présente|réponse Claire Chazal non vérifiée sur le web
+07/10/2018|Quel animal est Donkey Kong dans|réponse Gorille (voix : singe)
+07/10/2018|OMISSION|question OCR "Dans la méthode de lecture Bigoudi et compagnie quel animal est Bigoudi" omise (réponse introuvable)
+07/10/2018|OMISSION|question vers 31:00 sur le logo des JO de Paris 2024 et un monument omise (réponse non vérifiable)
+08/10/2018|Quel acteur a incarné le personnage|réponse Matt Damon non vérifiée sur le web
+08/10/2018|Quel mois précède le mois de|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|Dans quel État américain le chanteur|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|Combien de joueurs s'affrontent sur un|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|Comment se prénomme le fils aîné|libellé reconstitué depuis la voix (OCR absent), réponse Julien non vérifiée
+08/10/2018|Dans "Titi et Grosminet", de quelle|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|Dans quelle série Daenerys Targaryen était-elle|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|De quelle arme d'ivoire Rahan|réponse Son couteau déduite de la voix
+08/10/2018|Qui incarne Charles dans le film|réponse Hugh Grant non vérifiée sur le web
+08/10/2018|Quelle section d'un arbre désigne|réponse La souche (voix déformée La touche)
+08/10/2018|À combien de nœuds navigue le|libellé reconstitué depuis la voix (OCR absent), réponse 18 non vérifiée sur le web
+08/10/2018|Avec qui Johnny a-t-il chanté|libellé reconstitué depuis la voix (OCR absent)
+08/10/2018|OMISSION|question sur un mollusque dont le nom évoque la légèreté (voix déformée, réponse incertaine) omise
+08/10/2018|OMISSION|question "Avec le bleu, quelle est l'autre couleur du drapeau" (contexte illisible) omise
+09/10/2018|Quelles consonnes ne se prononcent pas|réponse Le S (voix : un seul S) à confirmer, pluriel de la question
+09/10/2018|Quel stade de vie des insectes|libellé OCR (cycle de vie) corrigé en stade, réponse La larve déduite
+09/10/2018|En 1980, qu'est-ce qui tombe|libellé reconstitué depuis la voix (OCR absent)
+09/10/2018|En 2018, quelle actrice révélée par|réponse Evangeline Lilly non vérifiée sur le web
+09/10/2018|Quelle Marilyn Vanessa Paradis évoque-t-elle|réponse Monroe déduite de la voix
+10/10/2018|Qu'entrepose-t-on normalement dans la cambuse|réponse Des vivres déduite (voix : nourriture)
+10/10/2018|Quel objet mécanique composé de 2|réponse Un batteur déduite de la voix
+10/10/2018|Quel est le principal affluent du|réponse Missouri (Ohio possible selon le critère), à confirmer
+10/10/2018|Dans quelle ville peut-on visiter|réponse Pékin déduite (voix : Chine)
+10/10/2018|OMISSION|question OCR "Quel présentateur peut-on voir dans le film Le Gendarme de Saint-Tropez" omise (réponse non vérifiable)
+11/10/2018|Quel pari sportif consiste à miser|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Dans une maison, quel élément architectural|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|En langage familier, quel équivalent masculin|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Qui a réalisé le film "Tatie|libellé reconstitué depuis la voix (titre du film non entendu)
+11/10/2018|Quelle est la couleur du cheval|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Quel célèbre sorcier de fiction a|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Dans "Les Misérables", de qui Tholomyès|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Quel instrument a fait la renommée|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|De quelle organisation Geoffroy Roux de|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Quelle petite bête n'est pas|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Quel acteur grand et blond a|libellé reconstitué depuis la voix, réponse Pierre Richard déduite
+11/10/2018|Quel est le prénom de la|libellé reconstitué depuis la voix (OCR absent)
+11/10/2018|Avec qui Jean-Louis Murat chante-t-il la|libellé reconstitué depuis la voix, réponse Mylène Farmer non vérifiée
+11/10/2018|Qu'est-ce qui est aspirante dans une|libellé reconstitué depuis la voix (formulation incertaine)
+11/10/2018|Les "Joyeuses Commères" de quel lieu|libellé partiellement reconstitué (OCR tronqué)
+11/10/2018|Quelle chanson de Balavoine commence par|réponse L'Aziza déduite (voix : La Lisa)
+11/10/2018|Quelle est la forme d'un billet|libellé OCR, réponse déduite de la voix
+11/10/2018|De quoi le département de l'Hérault|réponse D'un fleuve déduite de la voix
+12/10/2018|Lors du sommet de la Terre|libellé reconstitué depuis la voix (citation tronquée à l'OCR)
+12/10/2018|D'après le titre d'un roman d'Alexandre|libellé reconstitué depuis la voix (OCR absent)
+12/10/2018|Combien de choux composent une religieuse|réponse Deux non confirmée à l'écran
+12/10/2018|Comment s'appelle la chanteuse des Hologrammes|réponse Jem non vérifiée sur le web
+12/10/2018|Comment se prénomme la femme du|libellé OCR (prince Philippe d'Espagne = roi Felipe VI), réponse Letizia
+13/10/2018|Qu'est-ce qu'un stratocumulus ?|libellé reconstitué depuis la voix (OCR absent)
+13/10/2018|Dans "Starsky et Hutch" en VF|réponse Huggy les bons tuyaux (voix déformée)
+13/10/2018|Quel est le féminin du mot|réponse Consœur non entendue (voix confuse)
+13/10/2018|De quel super-héros le général|réponse Superman non entendue (fin d'émission)
+13/10/2018|En 1988, dans le film "L'Étudiante"|réponse Sophie Marceau non vérifiée sur le web
+13/10/2018|Depuis le 1er juillet, à quelle|réponse 80 km/h non vérifiée sur le web
+14/10/2018|Quel prénom est commun au footballeur|libellé reconstitué depuis la voix (OCR absent)
+14/10/2018|À quel chanteur doit-on le|libellé reconstitué depuis la voix (OCR absent), réponse non vérifiée sur le web
+14/10/2018|De quel film d'Orson Welles|libellé reconstitué depuis la voix (OCR absent)
+14/10/2018|Qui est le 35e président|libellé reconstitué depuis la voix (OCR absent), réponse non entendue
+14/10/2018|Quel est le verlan de "bloquer"|libellé reconstitué depuis la voix (OCR absent)
+14/10/2018|Quel océan a été nommé|réponse Indien (candidat a dit Océanie)
+14/10/2018|Quelle technique le professeur Tournesol utilise-t-il|réponse La radiesthésie non entendue, non vérifiée sur le web
+14/10/2018|Quel roi est le héros|réponse Arthur non vérifiée sur le web
+15/10/2018|Selon l'expression, il n'est pire aveugle|libellé reconstitué depuis la voix (fin de la question incertaine)
+15/10/2018|La somme que reçoivent les enfants pour|libellé reconstitué depuis la voix
+15/10/2018|Qu'est-ce qui peut être à quartz|libellé reconstitué depuis la voix (mots déformés), réponse montre probable
+15/10/2018|Quelle opération mathématique permet d'ajouter 5|libellé reconstitué depuis la voix
+16/10/2018|Comment appelle-t-on le poussin de la|réponse poulet non confirmée (voix seule)
+16/10/2018|Quel nom porte le texte imprimé|réponse en-tête déduite, absente de la voix
+16/10/2018|D'après une chanson écrite par Serge|libellé reconstitué depuis la voix
+16/10/2018|En 2015, qui joue la femme|libellé reconstitué depuis la voix, réponse non vérifiée sur le web
+16/10/2018|Généralement, quel liquide est contenu dans|libellé reconstitué depuis la voix
+16/10/2018|OMIS|question écrivain premier roman en 2000 illisible, question 1984 chanteuse Elémentaire mon cher Watson (réponse non vérifiée) et fable loup-agneau illisible omises
+17/10/2018|Quelle lettre place-t-on après un|libellé reconstitué depuis la voix (très déformé)
+17/10/2018|Complétez ce proverbe : le chien|libellé reconstitué depuis la voix
+17/10/2018|De quelle couleur sont la planche|réponse jaune issue de la voix déformée, non vérifiée
+17/10/2018|En athlétisme, quel Français a remporté|libellé reconstitué depuis la voix, réponse non vérifiée sur le web
+17/10/2018|Quel acteur disparu incarnait Lewis Medlock|libellé reconstitué depuis la voix
+17/10/2018|Dans quel pays le Puy du|libellé reconstitué depuis la voix
+18/10/2018|En 1991, comment voulait déjeuner le|libellé reconstitué depuis la voix
+18/10/2018|Dans "Harry Potter", de quelle maison|libellé reconstitué depuis la voix
+18/10/2018|Quand un film est en 3D,|libellé reconstitué depuis la voix
+18/10/2018|Quel groupe a composé la bande|libellé reconstitué depuis la voix
+18/10/2018|De combien d'enfants Kate Middleton est-elle|libellé reconstitué depuis la voix
+18/10/2018|Comment appelle-t-on un hamburger au poisson|réponse fish burger non vérifiée (voix déformée)
+18/10/2018|OMIS|question acteur belge Van Damme (libellé illisible) omise
+19/10/2018|Dans les contes de fées, quel|libellé reconstitué depuis la voix
+19/10/2018|De quel duo faisait partie Jérémy|libellé reconstitué depuis la voix
+19/10/2018|Familièrement, qu'enfile-t-on si l'on met|libellé reconstitué depuis la voix
+19/10/2018|À quel artiste doit-on la|libellé reconstitué depuis la voix, réponse non vérifiée sur le web
+19/10/2018|Complétez le titre du magazine de|libellé reconstitué depuis la voix
+19/10/2018|Qu'est-ce qui est au beurre noir|libellé reconstitué depuis la voix
+19/10/2018|Quand une chose est habituelle, on|libellé reconstitué depuis la voix (très déformé)
+19/10/2018|De quel télé-crochet Florent Pagny|réponse non vérifiée sur le web
+20/10/2018|Avec quel girls band Geri Halliwell|libellé reconstitué depuis la voix
+20/10/2018|Dans quel tube Mylène Farmer demande-t-elle|libellé des paroles reconstitué depuis la voix, très incertain
+20/10/2018|Quel rappeur a collaboré avec Jason|libellé reconstitué depuis la voix
+20/10/2018|Dans la cuisine, quel gros électroménager|libellé reconstitué depuis la voix
+20/10/2018|Dans le roman de Lewis Carroll|libellé reconstitué depuis la voix
+20/10/2018|Aux échecs, quelle pièce peut sauter|libellé reconstitué depuis la voix
+20/10/2018|En 1980, qui chantait "Mon fils|libellé reconstitué depuis la voix
+20/10/2018|Quelle est la nationalité du joueur|libellé reconstitué depuis la voix
+21/10/2018|Un CDD est un contrat|libellé reconstitué depuis la voix, absent de l'OCR (possible coup d'envoi)
+21/10/2018|Combien d'années séparent les deux victoires|réponse 20 à vérifier (1998 et 2018)
+21/10/2018|Qui est l'épouse de Kanye|libellé reconstitué depuis la voix
+21/10/2018|À quel pourcentage correspond un|libellé reconstitué depuis la voix
+21/10/2018|Dans un jeu de cartes à|libellé reconstitué depuis la voix
+21/10/2018|Qui a écrit le scénario des|libellé reconstitué depuis la voix (scénario ou dialogues)
+21/10/2018|En 2013, quel artiste belge interprète|libellé reconstitué depuis la voix
+21/10/2018|Quel film de Luc Besson a|réponse Léon déduite, voix non audible
+22/10/2018|Qui a chanté "Message personnel" ?|libellé reconstitué depuis la voix (année incertaine retirée)
+22/10/2018|Quelle veine, reliée au coeur|réponse veine cave déduite, voix non audible
+22/10/2018|Quelle série télé met en|réponse Le Mentaliste déduite, voix non audible
+22/10/2018|Dans quelle grande ville se situe|réponse San Francisco (candidat a dit Chicago)
+22/10/2018|Qui était le batteur du groupe|réponse non vérifiée sur le web
+22/10/2018|Quel acteur incarne le héros Jack|réponse non vérifiée sur le web
+23/10/2018|Quel roi Madame de Maintenon a-t-elle|libellé reconstitué depuis la voix (très déformé)
+23/10/2018|Quel pays fut dirigé par le|libellé reconstitué depuis la voix
+23/10/2018|Quelle pierre précieuse utilise-t-on généralement|libellé reconstitué depuis la voix
+23/10/2018|Quel ancien rugbyman s'est fait|libellé reconstitué depuis la voix
+23/10/2018|Qui a réalisé les films "Kill|libellé reconstitué depuis la voix
+23/10/2018|Sur le Tour de France, quelle|libellé reconstitué depuis la voix
+23/10/2018|De quel pays l'AS Roma|libellé reconstitué depuis la voix
+23/10/2018|Comment appelle-t-on un dessin de couleur|libellé reconstitué depuis la voix
+23/10/2018|Dans une voiture, comment appelle-t-on la|libellé reconstitué depuis la voix
+23/10/2018|De quel mot "chanmé" est-il|libellé reconstitué depuis la voix (très déformé)
+23/10/2018|OMIS|question pic légende empreinte du pouce de Dieu (réponse Canigou non confirmée) et question Molière femme de Dom Juan (illisible) omises
+24/10/2018|D'après le titre complet du film,|libellé reconstitué depuis la voix
+24/10/2018|Quel est le premier jour de|réponse Lundi non entendue dans la voix
+24/10/2018|Quel nom de joueur les supporters|réponse Griezmann déduite, voix déformée
+24/10/2018|Quel rappeur a fait un|libellé reconstitué depuis la voix
+24/10/2018|Quelle volaille est associée aux nuggets|réponse déduite de la voix déformée
+25/10/2018|De quel prénom "Riton" est-il|réponse Henri déduite de la voix
+25/10/2018|Quelle série judiciaire avec Isabelle Nanty|réponse Munch déduite de la voix
+25/10/2018|Quelle chanteuse a connu un succès|réponse Katy Perry déduite de la voix déformée
+25/10/2018|Quelles petites touches du saxophone permettent|réponse Les clés déduite de la voix
+26/10/2018|Quel Patrice était le complice de|libellé reconstitué depuis la voix (émission et nom déformés)
+26/10/2018|Dans quel liquide magique Obélix|libellé reconstitué depuis la voix
+26/10/2018|Que signifie le F lorsqu'on|libellé reconstitué depuis la voix
+26/10/2018|Dans quel art s'est illustré|libellé reconstitué depuis la voix
+26/10/2018|Lequel de ses recueils Charles|libellé reconstitué depuis la voix
+26/10/2018|Dans "Pulp Fiction", quel sport pratique|libellé reconstitué depuis la voix
+26/10/2018|Dans quel océan se baigne-t-on|libellé reconstitué depuis la voix
+26/10/2018|Quel est l'infinitif du verbe|libellé reconstitué depuis la voix (forme conjuguée incertaine)
+26/10/2018|Quel outil de jardinage a un|libellé reconstitué depuis la voix, réponse incertaine (fourche ou bêche)
+26/10/2018|Quel récipient contenant un message|libellé reconstitué depuis la voix
+26/10/2018|Quelle partie du corps peut être|libellé reconstitué depuis la voix
+26/10/2018|Dans quel film Don Vito Corleone|libellé reconstitué depuis la voix
+26/10/2018|OMIS|question 1961 chanson popularisée par Elvis Presley (titre illisible) omise
+27/10/2018|En 1994, quel acteur tient le|libellé reconstitué depuis la voix
+27/10/2018|Qui a remplacé Carole Rousseau à|réponse Tatiana Silva issue de la voix, non vérifiée sur le web
+27/10/2018|Avec 26 Globes de cristal, qui|réponse non vérifiée sur le web
+27/10/2018|Quel numéro porte le "secteur" des|réponse 3 non vérifiée sur le web
+28/10/2018|Quelle ancienne Miss France a affiché|réponse Rachel Legrain-Trapani non vérifiée sur le web
+28/10/2018|Que peut-on lire sur le|réponse Taxi déduite de la voix
+28/10/2018|Selon le proverbe, aux grands maux|libellé reconstitué depuis la voix
+28/10/2018|Quel nom de petit singe prononce-t-on|réponse Ouistiti déduite de la voix déformée
+28/10/2018|Quel département français traverse-t-on en|réponse non entendue (déduite)
+28/10/2018|En France, combien y a-t-il|réponse non entendue (déduite)
+28/10/2018|Quelle ville d'Allemagne est la capitale|réponse Hanovre non entendue (déduite)
+29/10/2018|Quelle actrice de la série "Friends"|libellé reconstitué depuis la voix
+29/10/2018|Quel nom donne-t-on à un|libellé reconstitué depuis la voix
+29/10/2018|Comment appelle-t-on les petites fenêtres rondes|libellé reconstitué depuis la voix
+29/10/2018|Quel est le nom du méchant|réponse Grand Coquin issue de la voix déformée, non vérifiée sur le web
+29/10/2018|Quel est le vrai prénom de|réponse Michèle non vérifiée sur le web
+29/10/2018|Durant quelle guerre se déroule l'action|libellé reconstitué depuis la voix (titre du film déformé)
+29/10/2018|Quelle chanteuse portugaise a raconté sa|réponse non vérifiée sur le web
+29/10/2018|Quel personnage d'un conte de Perrault|réponse Peau d'Âne déduite de la voix déformée
+29/10/2018|Quel titre de magazine est un|réponse non vérifiée sur le web
+30/10/2018|Dans quelle ville le "Good Doctor"|réponse San José non vérifiée sur le web (voix incompréhensible)
+30/10/2018|De quel établissement un cafetier est-il|réponse Un bar incertaine (la voix ne donne pas la bonne réponse)
+30/10/2018|Dans le dessin animé "Rox et|réponse non vérifiée sur le web
+30/10/2018|Quel métier exerçait Pu Yi, le|réponse jardinier issue de la voix, non vérifiée sur le web
+30/10/2018|Quelle plante devient porte-bonheur quand elle|réponse déduite de la voix déformée
+30/10/2018|Selon l'expression, de quelle construction voit-on|libellé OCR partiel, réponse déduite de la voix
+30/10/2018|OMIS|question du jeu animé par Vincent Lagaf avec avatar squelette omise (réponse non confirmée)
+31/10/2018|Selon la vieille blague, à quoi|libellé reconstitué depuis la voix
+31/10/2018|Que signifie le mot italien "vendetta"|libellé reconstitué depuis la voix
+31/10/2018|Par quelle couleur complète-t-on l'expression|libellé reconstitué depuis la voix (très déformé)
+31/10/2018|Quand on s'expose au danger,|libellé reconstitué depuis la voix
+31/10/2018|Quel est l'autre nom du|réponse régime crétois déduite de la voix déformée
+31/10/2018|Quelle actrice révélée par la série|réponse non vérifiée sur le web
+01/11/2018|Quelle figure de la Révolution française|réponse Camille Desmoulins issue de la voix déformée, surnom non vérifié sur le web
+01/11/2018|À quoi joue-t-on quand on|libellé reconstitué depuis la voix, réponse incertaine (belote ou cartes)
+01/11/2018|Quelle ancienne ministre de la Culture|réponse non vérifiée sur le web
+01/11/2018|Dans le premier "Taxi", quel acteur|réponse non vérifiée sur le web
+01/11/2018|OMIS|question Parisiens appellent le périphérique (fin du libellé illisible) omise
+02/11/2018|Cette saison, de combien de membres|réponse quatre issue de la voix, non vérifiée sur le web
+02/11/2018|Selon le proverbe, quel genre d'homme|réponse déduite de la voix déformée
+02/11/2018|Quelle toxine est couramment utilisée pour|réponse déduite de la voix déformée
+02/11/2018|De quel pays nous vient la|libellé reconstitué depuis la voix
+02/11/2018|Quel prénom féminin vient du|réponse Sophie issue de la voix
+02/11/2018|Quel écrivain nous a appris|réponse non entendue (déduite)
+03/11/2018|Sur quel continent se trouve la|libellé reconstitué depuis la voix, réponse non entendue (déduite)
+03/11/2018|Dans quelle chanson de Jacques Brel|libellé reconstitué depuis la voix
+03/11/2018|Qui ne peut pas connaître le|libellé reconstitué depuis la voix
+03/11/2018|Où va quelqu'un qui se|libellé reconstitué depuis la voix
+03/11/2018|Qui a remporté "Danse avec les|réponse non vérifiée sur le web (nom déformé dans la voix)
+03/11/2018|Quelle chanteuse s'est fait connaître|réponse Shy'm déduite de la voix déformée, non vérifiée sur le web
+03/11/2018|Quel mot anglais désigne une vidéo|libellé reconstitué depuis la voix (OCR très partiel), réponse déduite
+04/11/2018|Quel membre de sa famille un|libellé reconstitué depuis la voix
+04/11/2018|Quel personnage est joué par Kristen|libellé reconstitué depuis la voix
+04/11/2018|Quelle forêt au sud de Paris|libellé reconstitué depuis la voix
+04/11/2018|Quelle actrice a incarné la peintre|libellé reconstitué depuis la voix
+04/11/2018|Au jeu du tarot, quelle tête|libellé reconstitué depuis la voix
+04/11/2018|Quel mot de 2 lettres désigne|libellé reconstitué depuis la voix
+04/11/2018|Quel peintre prénommé Henri a peint|libellé reconstitué depuis la voix
+04/11/2018|Quel sac se porte à la|libellé et réponse déduits d'une voix très déformée
+04/11/2018|En 1976, qui a sorti le|libellé reconstitué depuis la voix (année et titre à vérifier)
+04/11/2018|En 1987, Maurice Pialat met Depardieu|libellé reconstitué depuis la voix
+05/11/2018|De quelle couleur sont les éternelles|libellé reconstitué depuis la voix
+05/11/2018|Quel footballeur était surnommé « Picasso|libellé reconstitué depuis la voix (début de question incertain)
+05/11/2018|Dans quel domaine Cyril Lignac s'illustre-t-il|libellé reconstitué depuis la voix (très déformé)
+05/11/2018|De quel grand écrivain Juliette Drouet|libellé reconstitué depuis la voix
+05/11/2018|Quel nom portent les sandwichs italiens|libellé reconstitué depuis la voix
+05/11/2018|Quel fruit évoque par son nom|libellé reconstitué depuis la voix
+05/11/2018|Quel groupe disco des années 70-80|libellé reconstitué depuis la voix
+05/11/2018|Quel acteur a réalisé et joué|libellé reconstitué depuis la voix
+05/11/2018|Qui a écrit « Lorenzaccio »|libellé reconstitué depuis la voix
+05/11/2018|Dans une expression, quel aliment liquide|libellé reconstitué depuis la voix
+05/11/2018|Quel élément chimique radioactif doit son|libellé reconstitué depuis la voix
+05/11/2018|Quelle est la plus petite catégorie|réponse à confirmer (catégorie olympique la plus légère)
+06/11/2018|Dans quel domaine Joyce Jonathan a-t-elle|réponse non confirmée par une source
+07/11/2018|Quel mur construit en 1961 est|libellé reconstitué depuis la voix
+07/11/2018|En bricolage, quelle technique décorative consiste|libellé reconstitué depuis la voix
+07/11/2018|Que signifie l'adjectif « fast »|libellé reconstitué depuis la voix
+07/11/2018|Quelle boisson alcoolisée est traditionnellement à|libellé reconstitué depuis la voix (début de question)
+08/11/2018|En 2002, quel acteur a incarné|libellé reconstitué depuis la voix
+08/11/2018|Dans une entreprise, que signifie le|libellé reconstitué depuis la voix (très déformé)
+08/11/2018|Dans quelle ville se promène-t-on cours|libellé reconstitué depuis la voix
+08/11/2018|L'été dernier, quel gagnant de Koh-Lanta|libellé reconstitué depuis la voix
+08/11/2018|Quelle friandise appelle-t-on familièrement « bonbec|libellé reconstitué depuis la voix et réponse déduite
+09/11/2018|De quelle île Shy'm est-elle originaire|libellé reconstitué depuis la voix
+09/11/2018|Combien de roues compte une trottinette|réponse non confirmée par une source
+09/11/2018|Quel animal est le labrador ?|libellé reconstitué depuis la voix (très déformé)
+09/11/2018|Quelle Muriel est mariée avec l'humoriste|libellé reconstitué depuis la voix
+09/11/2018|Quel synonyme de « fumé »|libellé reconstitué depuis la voix
+10/11/2018|Dans les années 80, qui a|libellé reconstitué depuis la voix
+10/11/2018|Quel chanteur a sorti en 1996|libellé reconstitué depuis la voix très déformée
+12/11/2018|Dans quel pays se trouve la|libellé reconstitué depuis la voix
+12/11/2018|En architecture, quel nom spécifique donne-t-on|libellé reconstitué depuis la voix
+12/11/2018|Quel animal de la ferme a|libellé reconstitué depuis la voix
+12/11/2018|Comment dit-on « after-shave » en|libellé reconstitué depuis la voix très déformée
+13/11/2018|Quelle actrice est l'héroïne du film|libellé reconstitué depuis la voix
+13/11/2018|Sachant qu'en voiture on accélère avec|libellé reconstitué depuis la voix
+13/11/2018|De quel chef d'État Ri Sol-ju|libellé reconstitué depuis la voix
+13/11/2018|Combien y a-t-il de minutes dans|libellé reconstitué depuis la voix
+14/11/2018|Quand on promet des choses extraordinaires|libellé reconstitué depuis la voix
+14/11/2018|Dans quelle région dit-on « Kenavo|libellé reconstitué depuis la voix
+14/11/2018|Quelle lettre de l'alphabet désigne le|libellé reconstitué depuis la voix
+14/11/2018|En France, quels savants portent une|libellé reconstitué depuis la voix très déformée
+14/11/2018|De quel pays Donald Trump est-il|libellé reconstitué depuis la voix
+14/11/2018|Pour un avion, quel est l'inverse|libellé reconstitué depuis la voix
+14/11/2018|Quelle chanteuse revient dans le jury|libellé reconstitué depuis la voix et réponse non confirmée
+14/11/2018|Quel héros mythologique enleva Ariane avant|libellé reconstitué depuis la voix
+14/11/2018|Quelle boisson noire devient noisette quand|libellé reconstitué depuis la voix
+14/11/2018|Quel est le chanteur de The|libellé reconstitué depuis la voix
+14/11/2018|Sur les portraits qui le représentent,|libellé reconstitué depuis la voix
+14/11/2018|Comment appelle-t-on un collectionneur de timbres|libellé reconstitué depuis la voix
+14/11/2018|Sur l'affiche du film « Edward|début de libellé reconstitué
+15/11/2018|L'expression « à donf » est|libellé reconstitué depuis la voix
+15/11/2018|De quel adjectif le mot «|libellé reconstitué depuis la voix
+15/11/2018|Qui a écrit « Le Vieil|libellé reconstitué depuis la voix
+16/11/2018|D'après une expression, sur quoi une|libellé reconstitué depuis la voix
+16/11/2018|Qui chantait le tube « Into|libellé reconstitué depuis la voix
+16/11/2018|Qui Jennifer Aniston a-t-elle épousé en|libellé reconstitué depuis la voix
+16/11/2018|Quel tube Luis Fonsi chante-t-il avec|réponse déduite d'une voix déformée
+17/11/2018|Qui a réalisé « Le Loup|libellé reconstitué depuis la voix
+17/11/2018|Quel tube Luis Fonsi chante-t-il avec|réponse déduite d'une voix déformée et question possiblement non posée en entier
+17/11/2018|À quel humoriste doit-on le sketch|libellé reconstitué depuis la voix et réponse non confirmée
+17/11/2018|Dans le film de 1989 qui|libellé reconstitué depuis la voix
+17/11/2018|Quels monuments de forme géométrique peut-on|libellé reconstitué depuis la voix
+17/11/2018|Comment s'appelle la présentatrice de «|réponse déduite d'une voix déformée
+18/11/2018|Quel conflit débuta en 1337 et|libellé reconstitué depuis la voix
+18/11/2018|D'après la légende, quel neveu de|libellé reconstitué depuis la voix
+18/11/2018|Que trouve-t-on autour des roues d'un|libellé reconstitué depuis la voix
+19/11/2018|Quelle actrice incarne Sally dans «|libellé reconstitué depuis la voix
+19/11/2018|Dans le Tour de France, quel|libellé reconstitué depuis la voix
+19/11/2018|Quelle couleur adorée des fillettes possède|libellé reconstitué depuis la voix
+19/11/2018|Dans quel film Keanu Reeves enquête-t-il|libellé reconstitué depuis la voix
+19/11/2018|Quel prénom ont en commun le|libellé reconstitué depuis la voix
+19/11/2018|La région de Poméranie se partage|libellé reconstitué depuis la voix
+19/11/2018|En musique, quel silence a la|libellé reconstitué depuis la voix
+20/11/2018|Quel est le mois de la|libellé et réponse déduits d'une voix très déformée
+20/11/2018|De quel film Michael Haneke a-t-il|libellé reconstitué depuis la voix
+20/11/2018|À quel peintre doit-on le chef-d'œuvre|libellé reconstitué depuis la voix
+21/11/2018|Quel pays est connu pour ses|libellé reconstitué depuis la voix
+21/11/2018|En quel matériau fait-on une construction|libellé reconstitué depuis la voix très déformée
+21/11/2018|Comment appelle-t-on le tissu tendu sur|libellé reconstitué depuis la voix
+21/11/2018|Qu'arrive-t-il au cheveu d'une personne atteinte|libellé reconstitué depuis la voix
+21/11/2018|Quel appareil assure le transport vertical|libellé reconstitué depuis la voix
+21/11/2018|Autrefois, quelle plante les druides considéraient-ils|libellé reconstitué depuis la voix
+21/11/2018|Au jeu du chifoumi, quel objet|libellé reconstitué depuis la voix et réponse à confirmer
+21/11/2018|Comment s'appelle le prince dont l'auteur|libellé reconstitué depuis la voix
+21/11/2018|Combien de mois dure généralement la|libellé reconstitué depuis la voix
+21/11/2018|Quel chanteur prénommé Hervé chantait «|libellé reconstitué depuis la voix
+21/11/2018|Dans les paroles du « Chant|libellé reconstitué depuis la voix
+21/11/2018|Qui est l'actuel président du Sénat|libellé reconstitué depuis la voix (actuel en 2018)
+21/11/2018|Quel humoriste français associe son prénom|libellé reconstitué depuis la voix
+21/11/2018|À quel pays l'île de Nosy|libellé reconstitué depuis la voix
+21/11/2018|De quel pays les churros sont-ils|libellé reconstitué depuis la voix
+21/11/2018|Quelle fleur d'un jaune soutenu a|libellé reconstitué depuis la voix
+21/11/2018|Quelle spécialité est une escalope de|libellé reconstitué depuis la voix très déformée
+21/11/2018|De quel pays l'Érythrée a-t-elle été|libellé reconstitué depuis la voix
+22/11/2018|Au tarot, quelle est la carte|libellé reconstitué depuis la voix; réponse 21 (atout le plus fort) non confirmée par recherche
+22/11/2018|Quand une affaire est réglée d'avance,|libellé reconstitué depuis la voix (question absente de l'OCR)
+22/11/2018|Quel dieu est né de la|réponse Bacchus (voix 'la pétusse' déformée) non confirmée par recherche
+22/11/2018|Dans la série de BD "Spirou|réponse Journaliste non confirmée par recherche; le candidat avait dit groom
+22/11/2018|Dans "Les Visiteurs 3", qui a|OCR dit 'Les Visiteurs 2' mais Lemercier n'a été remplacée que dans le 3; réponse non confirmée
+22/11/2018|Quel chef-lieu d'un département des Hauts-de-France|réponse Laon déduite (prononcé 'lent'), voix absente
+23/11/2018|Quel animateur présente "Qui veut gagner|libellé reconstitué depuis la voix (question absente de l'OCR)
+23/11/2018|Comment appelle-t-on couramment la bande qui|libellé reconstitué depuis la voix
+23/11/2018|Au minimum, combien de clignotants un|réponse (4) non confirmée
+23/11/2018|Quelle roche compose les menhirs de|libellé reconstitué depuis la voix
+24/11/2018|Quand on a froid, de quel|libellé reconstitué depuis la voix (partie 'de poule' retirée de la question)
+24/11/2018|Quel est le métier de Thierry|libellé reconstitué depuis la voix
+24/11/2018|Dans la célèbre comptine, comment danse-t-on|libellé reconstitué depuis la voix
+24/11/2018|À quel dessin animé Amel Bent,|début de libellé reconstitué depuis la voix; réponse Yéti & Compagnie non confirmée
+24/11/2018|Quel est le prénom du chanteur|libellé reconstitué depuis la voix; réponse Claude (MC Solaar) non confirmée par recherche
+24/11/2018|D'après le titre d'une émission de|libellé reconstitué depuis la voix (mot 'appliquant' illisible retiré)
+25/11/2018|En 1995, où Monica Lewinsky a-t-elle|libellé reconstitué depuis la voix
+25/11/2018|Quel célèbre prix littéraire porte le|libellé reconstitué depuis la voix
+25/11/2018|Quelle partie d'une douche porte le|libellé reconstitué depuis la voix
+25/11/2018|Quel poisson, aussi appelé cabillaud, est|libellé très partiellement audible (mot après 'aussi appelé' manquant, cabillaud supposé); réponse morue
+25/11/2018|Qui était surnommé "Monsieur 100 000|libellé reconstitué depuis la voix
+25/11/2018|Sur un feu tricolore, quelle couleur|libellé reconstitué depuis la voix
+25/11/2018|Dans quel pays prend place l'intrigue|libellé reconstitué depuis la voix
+25/11/2018|Selon l'expression, on ne peut pas|libellé reconstitué depuis la voix (question à trou supposée)
+25/11/2018|En 1981, quelle chanteuse interprète "Les|réponse Karen Cheryl (titre 1981) non confirmée avec certitude
+26/11/2018|Dans le tube de Louane Emera,|réponse Jour 1 non confirmée par recherche
+26/11/2018|Un misogyne est un homme qui|libellé reconstitué depuis la voix
+26/11/2018|Quelle mer borde la Pologne ?|libellé reconstitué depuis la voix
+26/11/2018|De quelqu'un qui inspire confiance, on|libellé reconstitué depuis la voix
+26/11/2018|D'après le titre du roman de|libellé reconstitué depuis la voix; voix dit 90 jours, corrigé en 80 jours
+26/11/2018|En Polynésie, quelle île Sous-le-Vent porte|réponse Bora Bora déduite (voix : passe)
+27/11/2018|En France, comment appelle-t-on un t-shirt|libellé reconstitué depuis la voix
+27/11/2018|Quels insectes dit-on avoir dans les|libellé reconstitué depuis la voix; réponse non entendue
+27/11/2018|Quel métier Spider-Man exerce-t-il dans le|réponse Photographe (journaliste photographe) non confirmée
+27/11/2018|Sur une enveloppe, quelle lettre de|réponse T non confirmée par recherche
+27/11/2018|Dans "Le Corniaud", quelle est la|libellé reconstitué depuis la voix; réponse Rolls-Royce non confirmée
+27/11/2018|Quel est le vrai prénom de|libellé reconstitué depuis la voix (question mal audible); réponse Nicole non confirmée
+28/11/2018|Dans le Sud de la France,|libellé ('pégar') et réponse non confirmés
+28/11/2018|Selon l'expression, de quelle partie du|libellé reconstitué depuis la voix
+28/11/2018|Quelle actrice est l'héroïne du film|libellé reconstitué depuis la voix
+28/11/2018|Quelle plante aromatique peut être douce,|libellé reconstitué depuis la voix
+28/11/2018|Sous quel nom connaît-on mieux la|libellé reconstitué depuis la voix (nom Tamara Marthe) ; réponse Shy'm non confirmée
+28/11/2018|Dans le ciel, que sont les|libellé reconstitué depuis la voix
+28/11/2018|Dans un rébus, quelle danse obtient-on|libellé reconstitué depuis la voix
+28/11/2018|Selon l'expression, par-dessus quel membre fait-on|libellé reconstitué depuis la voix
+28/11/2018|Quel sel met-on traditionnellement dans le|libellé reconstitué depuis la voix
+28/11/2018|Le sigle SNCF signifie Société nationale|libellé reconstitué depuis la voix
+28/11/2018|Si ce n'est avec des billets,|libellé reconstitué depuis la voix; réponse (pièces) déduite de voix déformée
+28/11/2018|De quel vent Roger Hanin subit-il|libellé reconstitué depuis la voix; réponse Sirocco non confirmée
+28/11/2018|Au golf, quel mot anglais désigne|libellé reconstitué depuis la voix
+28/11/2018|Quel ministère porte le surnom de|réponse formulée Économie et Finances (voix : ministère des Finances)
+29/11/2018|Quel sous-vêtement est le calcif ?|libellé reconstitué depuis la voix
+29/11/2018|Quel est le prénom de Monsieur|libellé reconstitué depuis la voix; réponse Just (Just Leblanc) non confirmée par recherche
+29/11/2018|Dans la chanson de Jean-Jacques Goldman,|libellé reconstitué depuis la voix; réponse Du pain d'après une page de paroles (candidat: autre mot)
+29/11/2018|Quel régime politique fondé par Napoléon|libellé reconstitué depuis la voix
+29/11/2018|Sur quel dispositif élévateur le garagiste|libellé reconstitué depuis la voix
+29/11/2018|Dans la chanson de Fernandel, quel|libellé reconstitué depuis la voix
+29/11/2018|Quel objet porté au poignet permet|libellé reconstitué depuis la voix
+29/11/2018|Quel cocktail à base de rhum|libellé reconstitué depuis la voix, formulation douteuse
+29/11/2018|Quelle est la forme traditionnelle du|libellé reconstitué depuis la voix
+29/11/2018|Qui a régné avant Akihito, l'empereur|libellé reconstitué depuis la voix
+29/11/2018|Au rugby, quel numéro est floqué|libellé reconstitué depuis la voix
+01/12/2018|Qui était l'acolyte d'Antoine de Caunes|réponse Jérôme Garcia non confirmée par recherche
+01/12/2018|Qui incarnait le héros de la|libellé reconstitué depuis la voix; réponse Pierre Arditi non confirmée
+01/12/2018|Qui a remplacé Claire Chazal à|libellé reconstitué depuis la voix
+01/12/2018|À quel groupe de rap Black|libellé reconstitué depuis la voix
+01/12/2018|Selon la légende, de quelle partie|libellé reconstitué depuis la voix
+01/12/2018|D'après le spectacle musical de Louis|libellé très incertain (voix déformée), réponse Le soldat
+01/12/2018|De quel fruit l'Alexandrine et la|libellé reconstitué depuis la voix; réponse poire non confirmée par recherche
+01/12/2018|Quel acteur a dit "J'adore l'eau,|libellé reconstitué depuis la voix; réponse Van Damme non confirmée
+02/12/2018|Quel journaliste a présenté le 20h|libellé reconstitué depuis la voix (chaîne LCI ajoutée par déduction)
+02/12/2018|De quel métal est faite la|libellé reconstitué depuis la voix très partielle
+02/12/2018|Qui était le leader du groupe|libellé reconstitué depuis la voix (Bratisla Boys); réponse non confirmée
+02/12/2018|Quel acteur joue le personnage d'Otis|libellé reconstitué depuis la voix
+02/12/2018|Dans quel pays du continent américain|libellé reconstitué depuis la voix
+02/12/2018|En 2015, entre l'Europe et quel|libellé reconstitué depuis la voix
+02/12/2018|Quel appareil peut incorporer un système|libellé reconstitué depuis la voix
+02/12/2018|Lors de quel siècle est né|libellé reconstitué depuis la voix
+02/12/2018|Quel docteur fut l'un des leaders|libellé reconstitué depuis la voix
+02/12/2018|Quelle partie d'un mug est prévue|libellé reconstitué depuis la voix
+02/12/2018|Quelle chanteuse jouait une hôtesse de|libellé reconstitué depuis la voix
+02/12/2018|Dans quelle ville américaine Zlatan joue-t-il|libellé reconstitué depuis la voix
+02/12/2018|Quelle unité de longueur a pour|libellé reconstitué depuis la voix
+02/12/2018|Quel fruit est souvent servi en|libellé reconstitué depuis la voix
+02/12/2018|Quel élément chimique a pour symbole|libellé reconstitué depuis la voix
+02/12/2018|À la cour du roi de|libellé reconstitué depuis la voix
+03/12/2018|Quelle nièce de Michel Drucker a|libellé reconstitué depuis la voix
+03/12/2018|Quel sport est représenté par les|libellé reconstitué depuis la voix
+03/12/2018|Généralement, à quel animal les jeunes|libellé reconstitué depuis la voix
+03/12/2018|Quel petit crustacé rose retrouve-t-on sur|libellé reconstitué depuis la voix
+03/12/2018|Au tennis, comment appelle-t-on le point|libellé reconstitué depuis la voix
+03/12/2018|Quelle est la couleur du vin|OCR 'sprite' corrigé en spritz; réponse Blanc non confirmée
+03/12/2018|Quel participe utilise-t-on dans la construction|libellé reconstitué depuis la voix
+03/12/2018|Combien de fois par an l'élection|libellé reconstitué depuis la voix
+03/12/2018|Quels organes empruntés aux oiseaux permettent|libellé reconstitué depuis la voix très déformée
+03/12/2018|Quel grand singe d'Asie désigne-t-on par|libellé reconstitué depuis la voix
+03/12/2018|Quelle est la race du chien|libellé reconstitué depuis la voix déformée; réponse Labrador (chien Oz) non confirmée
+03/12/2018|À la belote, en début de|réponse Huit non confirmée (le candidat avait dit autre chose)
+03/12/2018|Où la maîtresse appelle-t-elle un élève|libellé reconstitué depuis la voix
+03/12/2018|Quelle animatrice présente le magazine "Envoyé|libellé reconstitué depuis la voix
+03/12/2018|Qui a peint "Judith et Holopherne"|libellé reconstitué depuis la voix
+03/12/2018|Aux urgences, que mesure le petit|réponse formulée Le taux d'oxygène (voix: oxymètre)
+04/12/2018|Quel gardien de but était le|libellé reconstitué depuis la voix
+04/12/2018|D'après son nom, que trouve-t-on dans|libellé reconstitué depuis la voix
+04/12/2018|Dans la bande dessinée "Boule et|réponse Bleue d'après une page de description de Boule (salopette bleue)
+04/12/2018|Quel rappeur a sorti en juin|libellé reconstitué depuis la voix
+04/12/2018|Quel bout de tissu couvre les|libellé reconstitué depuis la voix (Picsou déduit de 'pixou')
+04/12/2018|Aux côtés de qui Simone Veil|libellé reconstitué depuis la voix; réponse formulée Son mari Antoine
+04/12/2018|De quelle couleur sont les feuilles|libellé reconstitué depuis la voix
+04/12/2018|Quel oiseau noir et blanc est|libellé reconstitué depuis la voix
+04/12/2018|Comment appelle-t-on le métier qui nécessitait|voix 'marien de phare' corrigé en gardien de phare
+05/12/2018|Quelle animatrice présente l'émission quotidienne "L'Équipe|libellé OCR garbled corrigé; voix absente, réponse Estelle Denis non confirmée
+05/12/2018|Quel artisan spécialiste intervient quand on|libellé OCR garbled corrigé; voix absente
+05/12/2018|De quel héros de BD Nikita|voix absente; réponse non confirmée
+06/12/2018|Comment appelle-t-on plus communément la barre|libellé reconstitué depuis la voix
+06/12/2018|Sur quelle partie du corps humain|libellé reconstitué depuis la voix
+06/12/2018|Quelles fleurs sont aussi appelées mignardises|libellé reconstitué depuis la voix très déformée
+06/12/2018|Que cuit-on dans un gaufrier ?|libellé reconstitué depuis la voix
+06/12/2018|Quel chef-lieu de département français est|réponse Metz déduite d'une voix déformée ('mais')
+06/12/2018|De quoi la fleur appelée bleuet|libellé et réponse très incertains (voix déformée)
+06/12/2018|Dans quel type d'établissement un collégien|libellé reconstitué depuis la voix
+06/12/2018|Qui était surnommé "Nabulio" par sa|libellé reconstitué depuis la voix (graphie Nabulio incertaine)
+06/12/2018|Sur un feu de signalisation, de|libellé reconstitué depuis la voix
+06/12/2018|Quel rappeur américain est surnommé "Breezy"|libellé reconstitué depuis la voix
+06/12/2018|De quel célèbre jeu télé Michel|OCR 1987 (voix 1996); réponse La Roue de la fortune non pleinement confirmée
+06/12/2018|Quel ornement pileux Astérix porte-t-il sur|libellé reconstitué depuis la voix
+07/12/2018|Quel bâtiment où l'on moud le|libellé reconstitué depuis la voix déformée
+07/12/2018|De quel pays dépend l'île de|libellé reconstitué depuis la voix
+07/12/2018|Quel instrument accompagne Mariah Carey au|libellé reconstitué depuis la voix; réponse piano non confirmée
+07/12/2018|Dans un poème de Robert Desnos,|libellé reconstitué depuis la voix
+07/12/2018|Sur quel arbre récolte-t-on les noix|libellé reconstitué depuis la voix; réponse Le pacanier non confirmée
+07/12/2018|Quel célèbre réalisateur allemand vient de|libellé reconstitué depuis la voix
+07/12/2018|Que loue-t-on pour la nuit dans|libellé reconstitué depuis la voix
+07/12/2018|De quoi remplit-on régulièrement les bacs|libellé reconstitué depuis la voix
+07/12/2018|Quel Éric, auteur de "L'Exposition coloniale",|libellé reconstitué depuis la voix
+07/12/2018|Quelle boisson l'expression "jus de la|libellé reconstitué depuis la voix
+08/12/2018|Quel duo de rappeurs accompagné du|libellé reconstitué depuis la voix; réponse non confirmée
+08/12/2018|À quoi les poux de tête|libellé très incertain (voix déformée), réponse Aux cheveux
+08/12/2018|Comment appelle-t-on un café refroidi avec|libellé reconstitué depuis la voix
+08/12/2018|Combien de romans Emily Brontë a-t-elle|libellé reconstitué depuis la voix
+08/12/2018|Quel organe dur protège le corps|libellé reconstitué depuis la voix
+08/12/2018|Quel acteur américain a fait succomber|libellé reconstitué depuis la voix
+08/12/2018|Quel nombre se prononce de la|libellé reconstitué depuis la voix
+08/12/2018|En 2004, qui incarnait le commissaire|libellé reconstitué depuis la voix; réponse Francis Huster non pleinement confirmée
+08/12/2018|Qu'ajoute-t-on à une crêpe jambon-fromage pour|libellé reconstitué depuis la voix
+08/12/2018|Quel mot composé désigne familièrement un|libellé reconstitué depuis la voix
+08/12/2018|Quel mot anglais désigne une randonnée|libellé reconstitué depuis la voix
+08/12/2018|Selon l'expression, quand on est gêné,|libellé reconstitué depuis la voix
+08/12/2018|Quel est le prénom du compositeur|libellé reconstitué depuis la voix
+08/12/2018|Sous quel nom de scène connaît-on|libellé reconstitué depuis la voix (nom civil Onika Tanya Maraj déduit)
+09/12/2018|Quel ancien footballeur de l'équipe de|réponse formulée depuis voix déformée
+09/12/2018|Sur un passage à niveau, qu'est-ce|libellé reconstitué depuis la voix
+09/12/2018|Qu'est-ce qui peut être de chaise|libellé reconstitué depuis la voix
+09/12/2018|Quelle tranche de viande est dite|libellé très reconstitué depuis la voix déformée
+09/12/2018|Quel milliardaire a transformé le palais|libellé reconstitué depuis la voix
+09/12/2018|Que cherchent habituellement à limer les|libellé très reconstitué depuis la voix déformée (barreaux)
+09/12/2018|Quelle Miss France a cédé sa|libellé reconstitué depuis la voix
+09/12/2018|Comment appelle-t-on les membres du Sénat|libellé reconstitué depuis la voix
+09/12/2018|Quel raccourci clavier est le plus|libellé reconstitué depuis la voix
+09/12/2018|De quelle couleur est le cœur|libellé très incertain (voix 'pacrète', pâquerette supposée), réponse Jaune
+10/12/2018|Comment appelle-t-on une lampe qui se|libellé reconstitué depuis la voix
+10/12/2018|Avec qui Étienne Daho chante-t-il "If"|libellé reconstitué depuis la voix; duo avec Charlotte Gainsbourg confirmé par recherche
+10/12/2018|En 2004, quel groupe chantait "Le|libellé reconstitué depuis la voix
+10/12/2018|Quelle est la capitale de l'Estonie|libellé reconstitué depuis la voix
+10/12/2018|Quel mot désigne couramment la gousse|libellé reconstitué depuis la voix
+10/12/2018|Sur quelle place de la butte|libellé reconstitué depuis la voix
+10/12/2018|De quel roi de France Marie|libellé reconstitué depuis la voix
+10/12/2018|Quel est le seul État des|libellé reconstitué depuis la voix
+10/12/2018|Quelle folie dit-on avoir quand on|libellé reconstitué depuis la voix
+10/12/2018|Quel héros de dessin animé "traverse|réponse Goldorak non confirmée
+13/12/2018|Quel accessoire vestimentaire est le melon|libellé reconstitué depuis la voix
+13/12/2018|Quel est l'exact contraire du mot|libellé reconstitué depuis la voix
+13/12/2018|Quel objet porté au poignet peut|libellé reconstitué depuis la voix
+13/12/2018|Quel film avec Kad Merad se|libellé reconstitué depuis la voix
+13/12/2018|Quel neveu de Donald est le|libellé reconstitué depuis la voix
+13/12/2018|Quel régime politique était surnommé "la|libellé reconstitué depuis la voix
+13/12/2018|Combien y a-t-il de M dans|libellé reconstitué depuis la voix
+13/12/2018|Quelle célèbre marionnette a pour ami|libellé très reconstitué depuis la voix déformée
+13/12/2018|Devant quel type de bureau sont|libellé reconstitué depuis la voix
+13/12/2018|Qui a été sacré meilleur joueur|libellé reconstitué depuis la voix
+13/12/2018|Avec quelle expression anglaise désigne-t-on les|libellé reconstitué depuis la voix
+13/12/2018|S'agissant d'agriculture, que signifie le G|libellé reconstitué depuis la voix
+13/12/2018|De quelle langue le mot "troïka"|libellé reconstitué depuis la voix
+13/12/2018|Quel est le nom des frères|libellé reconstitué depuis la voix
+13/12/2018|Dans l'Iliade, dans quel fleuve Achille|début OCR garbled complété
+13/12/2018|Quel est le nom complet de|libellé reconstitué depuis la voix
+13/12/2018|Quel océan borde l'île Maurice ?|libellé et réponse très incertains (voix déformée)
+13/12/2018|Dans quel pays d'Afrique se trouve|libellé reconstitué depuis la voix
+13/12/2018|Dans une rivière, qu'est-ce qu'un alevin|libellé reconstitué depuis la voix
+13/12/2018|Après avoir quitté Ruquier, quel écrivain|libellé reconstitué depuis la voix déformée
+13/12/2018|Quel médecin autrichien est surnommé le|libellé reconstitué depuis la voix
+13/12/2018|Qui a écrit "Le Dormeur du|libellé reconstitué depuis la voix
+14/12/2018|Quel chanteur pour enfants a pour|libellé reconstitué depuis la voix (nom déformé)
+14/12/2018|Qui est réputé pour tirer plus|libellé reconstitué depuis la voix
+14/12/2018|Quelle maladie entre dans l'étymologie du|réponse non confirmée
+14/12/2018|Au 18e siècle, quel Antoine a|libellé reconstitué depuis la voix
+14/12/2018|À quel écrivain français doit-on la|libellé reconstitué depuis la voix
+14/12/2018|Quel récipient cogne-t-on légèrement contre un|libellé reconstitué depuis la voix
+14/12/2018|De quel sport la journaliste Isabelle|libellé reconstitué depuis la voix
+14/12/2018|Qui présente Ninja Warrior avec Christophe|libellé reconstitué depuis la voix
+14/12/2018|D'après le titre d'un opéra de|libellé reconstitué depuis la voix
+14/12/2018|Dans quelle série télé évoluent les|libellé reconstitué depuis la voix
+14/12/2018|Dans quelle matière scolaire les élèves|libellé reconstitué depuis la voix
+14/12/2018|Que signifie en français le nom|libellé reconstitué depuis la voix
+14/12/2018|À quel professionnel fait-on appel pour|libellé reconstitué depuis la voix
+14/12/2018|À quel écrivain d'horreur doit-on le|libellé reconstitué depuis la voix
+14/12/2018|Selon l'expression, quels animaux sont de|libellé reconstitué depuis la voix
+15/12/2018|Dans la bande dessinée, de quelle|libellé reconstitué depuis la voix
+15/12/2018|Quel cheval de bande dessinée créé|libellé reconstitué depuis la voix
+15/12/2018|Quel est le prénom de Lévi-Strauss,|libellé reconstitué depuis la voix
+15/12/2018|En quelle langue Samuel Beckett a-t-il|libellé reconstitué depuis la voix
+15/12/2018|À quel mot correspond le B|libellé reconstitué depuis la voix
+15/12/2018|D'après le titre d'un film de|libellé reconstitué depuis la voix
+15/12/2018|Selon l'expression, quand on n'a rien|libellé reconstitué depuis la voix
+15/12/2018|Qui est le recordman de France|réponse non confirmée
+15/12/2018|Quel terme désigne un visage vu|libellé reconstitué depuis la voix
+15/12/2018|Dans Moby Dick de Herman Melville,|libellé reconstitué depuis la voix
+15/12/2018|De quel hémisphère est issue l'équipe|libellé reconstitué depuis la voix
+15/12/2018|Quelle ville a accueilli les Jeux|libellé reconstitué depuis la voix
+15/12/2018|Quelle langue s'oppose à la langue|libellé reconstitué depuis la voix
+16/12/2018|Pour quelle fête reçoit-on à Noël|libellé reconstitué depuis la voix
+16/12/2018|Quel dramaturge anglais a créé les|libellé reconstitué depuis la voix
+16/12/2018|Dans Fraggle Rock, quelles petites créatures|libellé reconstitué depuis la voix
+16/12/2018|Avec le lait de quel animal|libellé reconstitué depuis la voix
+16/12/2018|Quel est le véritable prénom de|libellé reconstitué depuis la voix
+16/12/2018|Quelle construction monumentale sert de tombeau|libellé reconstitué depuis la voix
+16/12/2018|Dans quelle ville française se trouve|libellé reconstitué depuis la voix
+16/12/2018|Quelle princesse de l'univers Disney a|libellé reconstitué depuis la voix
+16/12/2018|Quel mélange de légumes conservés dans|libellé reconstitué depuis la voix
+16/12/2018|Dans la bouche, que sont les|libellé reconstitué depuis la voix (question très incertaine)
+16/12/2018|Quel acteur incarne le flic de|réponse non confirmée
+16/12/2018|Qu'est-ce qui est exposé tous les|libellé reconstitué depuis la voix
+17/12/2018|Quelle chanteuse est le sujet du|libellé reconstitué depuis la voix
+17/12/2018|Au début de la chanson Le|libellé reconstitué depuis la voix
+17/12/2018|Quel est le plus haut titre|libellé reconstitué depuis la voix
+17/12/2018|Dans quelle ville de Californie l'inspecteur|libellé reconstitué depuis la voix
+17/12/2018|Quel accessoire servant à se ventiler|libellé reconstitué depuis la voix
+17/12/2018|Selon l'expression, quand on s'active en|libellé reconstitué depuis la voix
+17/12/2018|Quel numéro le roi d'Espagne Philippe|libellé reconstitué depuis la voix
+17/12/2018|Quel rappeur est indissociable de son|libellé reconstitué depuis la voix
+17/12/2018|Comment appelle-t-on aussi un maillot de|libellé reconstitué depuis la voix (question très incertaine)
+18/12/2018|Quelle série a fait connaître l'actrice|libellé reconstitué depuis la voix
+18/12/2018|De quelle couleur est le trèfle,|libellé reconstitué depuis la voix (fin de la question incertaine)
+18/12/2018|Quand deux personnes se comprennent, on|libellé reconstitué depuis la voix
+18/12/2018|Quel objet en verre possède à|libellé reconstitué depuis la voix ; réponse non confirmée
+18/12/2018|Quelle actrice a créé la United|libellé reconstitué depuis la voix
+18/12/2018|Quel type d'organe est une prémolaire|libellé reconstitué depuis la voix
+18/12/2018|Qui a dit J'ai décidé d'être|libellé reconstitué depuis la voix ; réponse non confirmée
+18/12/2018|Dans quel film ne souhaite-t-on pas|libellé reconstitué depuis la voix
+18/12/2018|Quelle est la plante herbacée sur|libellé reconstitué depuis la voix
+18/12/2018|Quelle est la seule planète de|libellé reconstitué depuis la voix
+18/12/2018|Qui a écrit Paul et Virginie|libellé reconstitué depuis la voix
+18/12/2018|Quel célèbre groupe britannique des années|libellé reconstitué depuis la voix
+18/12/2018|Quel mot emploie-t-on officiellement pour désigner|libellé reconstitué depuis la voix
+18/12/2018|En 1938, qui figure avec sa|libellé reconstitué depuis la voix
+19/12/2018|Comme son nom l'indique, de quel|libellé reconstitué depuis la voix
+19/12/2018|À quelle couleur associe-t-on les numéros|libellé reconstitué depuis la voix
+19/12/2018|Quel jour de la semaine l'émission|libellé reconstitué depuis la voix ; réponse non confirmée
+19/12/2018|Les véhicules tels que les scooters,|libellé reconstitué depuis la voix
+19/12/2018|Quel acteur Robin Wright a-t-elle épousé|libellé reconstitué depuis la voix
+19/12/2018|Durant quelle guerre la série L'Enfer|libellé reconstitué depuis la voix ; réponse non confirmée
+19/12/2018|Qu'est-ce qui est caché quand elle|libellé reconstitué depuis la voix
+19/12/2018|Quelle langue parle-t-on majoritairement dans la|libellé reconstitué depuis la voix
+19/12/2018|Sous quel nom connaît-on mieux le|libellé reconstitué depuis la voix
+19/12/2018|Combien y a-t-il de joueurs sur|libellé reconstitué depuis la voix
+19/12/2018|Dans quel pays sud-américain se trouve|libellé reconstitué depuis la voix
+19/12/2018|Quel est l'inverse du préfixe hyper|libellé reconstitué depuis la voix
+20/12/2018|Quel nom ont en commun un|libellé reconstitué depuis la voix
+20/12/2018|Qui jouait le rôle-titre de la|libellé reconstitué depuis la voix
+20/12/2018|Qui a écrit pour le groupe|libellé reconstitué depuis la voix
+20/12/2018|Quel bois sert à la fabrication|libellé reconstitué depuis la voix
+20/12/2018|Quel État des États-Unis est situé|libellé reconstitué depuis la voix
+20/12/2018|Quel agent artistique a permis à|libellé reconstitué depuis la voix ; réponse non confirmée
+20/12/2018|À quel réseau social la Snapsphère|libellé reconstitué depuis la voix
+20/12/2018|Quel animal fournissant de la laine|libellé reconstitué depuis la voix
+20/12/2018|Quel est le genre grammatical du|libellé reconstitué depuis la voix
+20/12/2018|De quel pays parle Joséphine Baker|libellé reconstitué depuis la voix
+20/12/2018|Par définition, à quel moment de|libellé reconstitué depuis la voix
+20/12/2018|Quel athlète jamaïquain est surnommé l'Éclair|libellé reconstitué depuis la voix
+20/12/2018|Quel est le prénom du président|libellé reconstitué depuis la voix
+20/12/2018|Quelle charcuterie espagnole est appelée Pata|libellé reconstitué depuis la voix
+20/12/2018|De quel grand pays d'Asie est|libellé reconstitué depuis la voix
+20/12/2018|Quelle partie de l'arbre est spécialisée|libellé reconstitué depuis la voix
+20/12/2018|Quel humoriste a lancé l'émission Cocoboy|libellé reconstitué depuis la voix
+20/12/2018|De quel pays est originaire la|libellé reconstitué depuis la voix
+20/12/2018|Quelle série française s'intitule Call My|libellé reconstitué depuis la voix
+20/12/2018|Quelle partie du corps est aussi|libellé reconstitué depuis la voix
+20/12/2018|Quelle actrice du Cosby Show est|libellé reconstitué depuis la voix
+20/12/2018|Combien de côtés un pentagone possède-t-il|libellé reconstitué depuis la voix
+20/12/2018|Comment s'appelle la période durant laquelle|libellé reconstitué depuis la voix
+20/12/2018|Quel fruit a une variété appelée|libellé reconstitué depuis la voix
+20/12/2018|Quel fleuve prend sa source dans|libellé reconstitué depuis la voix
+20/12/2018|Avec quelle actrice Michel Hazanavicius, le|libellé reconstitué depuis la voix
+21/12/2018|De quelle couleur sont les yeux|libellé reconstitué depuis la voix
+21/12/2018|Quel chanteur a joué le rôle|libellé reconstitué depuis la voix
+21/12/2018|De quelle couleur est le pelage|libellé reconstitué depuis la voix
+21/12/2018|Quelle langue est majoritairement parlée en|libellé reconstitué depuis la voix
+21/12/2018|Par opposition à la menace du|libellé reconstitué depuis la voix
+21/12/2018|Quel acteur tient le rôle de|libellé reconstitué depuis la voix
+21/12/2018|Sur quelle partie du corps un|libellé reconstitué depuis la voix
+21/12/2018|Quel volcan italien en activité est|libellé reconstitué depuis la voix
+21/12/2018|Quel parti politique est associé au|libellé reconstitué depuis la voix
+21/12/2018|Quel terme juridique utilise-t-on pour parler|libellé reconstitué depuis la voix
+21/12/2018|Sur une roue de voiture, comment|libellé reconstitué depuis la voix
+21/12/2018|Dans la série Amicalement vôtre, quel|libellé reconstitué depuis la voix ; réponse non confirmée
+22/12/2018|De quel pays est originaire le|libellé reconstitué depuis la voix
+22/12/2018|Quel fruit sèche-t-on pour obtenir le|libellé reconstitué depuis la voix
+22/12/2018|Avec l'allemand et le néerlandais, quelle|libellé reconstitué depuis la voix
+22/12/2018|Comment s'appelait le ranch californien de|libellé reconstitué depuis la voix
+22/12/2018|Quel organe vital donne son nom|libellé reconstitué depuis la voix
+22/12/2018|Comment appelle-t-on le fait de collectionner|libellé reconstitué depuis la voix
+22/12/2018|Une mensualité est une somme que|libellé reconstitué depuis la voix
+22/12/2018|Quel détroit relie l'Atlantique à la|libellé reconstitué depuis la voix
+22/12/2018|Dans quel film de Luc Besson|libellé reconstitué depuis la voix
+22/12/2018|Quel oiseau noir est le papa|libellé reconstitué depuis la voix
+22/12/2018|Comment se prénomme la femme de|libellé reconstitué depuis la voix
+22/12/2018|Quelle monnaie était utilisée en Espagne|libellé reconstitué depuis la voix
+22/12/2018|Quel petit protégé de Mylène Farmer|libellé reconstitué depuis la voix
+22/12/2018|Dans quel pays se rencontrent les|libellé reconstitué depuis la voix (question très incertaine)
+22/12/2018|Dans quel conte un chat donne-t-il|libellé reconstitué depuis la voix
+22/12/2018|Quelles sont les deux couleurs du|libellé reconstitué depuis la voix
+22/12/2018|Quel acteur est sorti avec Gisele|libellé reconstitué depuis la voix
+22/12/2018|Quelle partie du corps humain peut|libellé reconstitué depuis la voix
+22/12/2018|Quelle fibre synthétique sert à faire|libellé reconstitué depuis la voix
+22/12/2018|Sur quel continent vivent les Amérindiens|libellé reconstitué depuis la voix
+22/12/2018|Au rugby, quelle est la couleur|libellé reconstitué depuis la voix
+22/12/2018|De quelle langue vient l'expression la|libellé reconstitué depuis la voix
+22/12/2018|De qui Jennifer Ayache, la chanteuse|libellé reconstitué depuis la voix
+22/12/2018|Quelle artiste a partagé la vie|libellé reconstitué depuis la voix
+22/12/2018|Quel type de livre trouve-t-on dans|libellé reconstitué depuis la voix
+23/12/2018|À quel homme politique français doit-on|libellé reconstitué depuis la voix (début du coup fatal non transcrit)
+23/12/2018|Quel film avec des acteurs atteints|libellé reconstitué depuis la voix (année dite 1938 dans la voix)
+23/12/2018|Quel scientifique est célèbre pour avoir|libellé reconstitué depuis la voix
+23/12/2018|Quelle actrice du film American Pie|libellé reconstitué depuis la voix
+23/12/2018|Quel psychiatre a créé un test|libellé reconstitué depuis la voix
+23/12/2018|De quelle ville bulgare le Ludogorets|libellé reconstitué depuis la voix
+23/12/2018|Qui a peint le plafond de|libellé reconstitué depuis la voix
+23/12/2018|Quel réseau de surveillance anglo-américain intercepte|libellé reconstitué depuis la voix
+23/12/2018|Quel prêtre est spécialisé dans les|libellé reconstitué depuis la voix
+23/12/2018|Du nom de quel artiste Avida|libellé reconstitué depuis la voix
+23/12/2018|En hommage à quels anarchistes Joan|libellé reconstitué depuis la voix
+23/12/2018|Quel roman débute par la phrase|libellé reconstitué depuis la voix
+24/12/2018|En grammaire, que signifie l'abréviation COD|libellé reconstitué depuis la voix
+24/12/2018|Quel mot anglais désigne le cavalier|libellé reconstitué depuis la voix
+24/12/2018|Quel célèbre orateur romain est l'auteur|libellé reconstitué depuis la voix
+24/12/2018|Sous quel pseudonyme l'interprète de Space|libellé reconstitué depuis la voix
+24/12/2018|Le spectacle du Puy du Fou|libellé reconstitué depuis la voix
+24/12/2018|D'après les paroles d'une chanson de|libellé reconstitué depuis la voix
+24/12/2018|Comment s'intitule la version féminine d'Ocean's|libellé reconstitué depuis la voix
+24/12/2018|Quel massif montagneux s'appelle Monte Bianco|libellé reconstitué depuis la voix
+24/12/2018|Comment s'appelle la déesse égyptienne de|libellé reconstitué depuis la voix ; réponse non confirmée
+24/12/2018|Quel aliment trempe-t-on dans une fondue|libellé reconstitué depuis la voix
+24/12/2018|Dans quelle grande ville française se|libellé reconstitué depuis la voix
+24/12/2018|Qui a écrit Le Cid ?|libellé reconstitué depuis la voix
+24/12/2018|Quel est le prénom du misanthrope|libellé reconstitué depuis la voix
+24/12/2018|Sur quel animal taille-t-on une bavette|libellé reconstitué depuis la voix
+24/12/2018|Quelle mer est la plus salée|libellé reconstitué depuis la voix
+25/12/2018|De qui parle-t-on en évoquant sa|réponse non confirmée
+25/12/2018|Au singulier, comment se prononce le|réponse non confirmée
+25/12/2018|Par quel sigle la Coupe d'Afrique|libellé reconstitué depuis la voix
+25/12/2018|Connue pour ses vestiges, quel est|libellé reconstitué depuis la voix
+25/12/2018|À qui Bill Clinton succède-t-il en|libellé reconstitué depuis la voix (seulement vu à l'écran, voix absente)
+25/12/2018|Comment appelle-t-on le pied utilisé par|libellé reconstitué depuis la voix
+27/12/2018|Comment appelle-t-on une canne de billard|libellé reconstitué depuis la voix
+27/12/2018|À partir de quel âge devient-on|libellé reconstitué depuis la voix
+27/12/2018|Quel adjectif est associé à une|libellé reconstitué depuis la voix
+27/12/2018|Quel mot conclut le slogan de|libellé reconstitué depuis la voix
+27/12/2018|Dans quel paradis Michel Berger aimerait-il|libellé reconstitué depuis la voix
+27/12/2018|Quel héros conté par Goethe a|libellé reconstitué depuis la voix
+27/12/2018|Quel prénom italien est la traduction|libellé reconstitué depuis la voix
+27/12/2018|Selon l'expression, quelqu'un qui intervient dans|libellé reconstitué depuis la voix
+27/12/2018|Comment appelle-t-on l'ensemble des touches d'un|libellé reconstitué depuis la voix
+27/12/2018|Quel est le plus grand lac|libellé reconstitué depuis la voix
+27/12/2018|Quel poste occupe celui qui habite|libellé reconstitué depuis la voix
+27/12/2018|Quelle ville africaine est surnommée la|libellé reconstitué depuis la voix
+27/12/2018|Comment appelle-t-on couramment le souverain pontife|libellé reconstitué depuis la voix
+27/12/2018|Comment appelle-t-on les habitants de Saint-Cloud|libellé reconstitué depuis la voix
+27/12/2018|Quel objet métallique en forme de|libellé reconstitué depuis la voix
+28/12/2018|Dans le film Sauvez Willy, quel|libellé reconstitué depuis la voix
+28/12/2018|Que peut-on faire à chaudes larmes|libellé reconstitué depuis la voix
+28/12/2018|Quel Didier a écrit et composé|libellé reconstitué depuis la voix
+28/12/2018|Quelle actrice donne la réplique à|libellé reconstitué depuis la voix
+28/12/2018|Combien d'épis maximum un gîte peut-il|libellé reconstitué depuis la voix
+28/12/2018|Quel aliment est le Port-Salut ?|libellé reconstitué depuis la voix
+28/12/2018|Quelle machine est l'héroïne de la|libellé reconstitué depuis la voix
+28/12/2018|Dans quel film peut-on voir Gene|libellé reconstitué depuis la voix
+28/12/2018|En yoga, quelle partie du corps|réponse non confirmée
+28/12/2018|De quelqu'un qui a un bon|libellé reconstitué depuis la voix
+28/12/2018|Quel fleuve passe sous le pont|libellé reconstitué depuis la voix
+28/12/2018|À quelle famille de petits animaux|libellé reconstitué depuis la voix
+28/12/2018|Quel prénom se cache derrière le|libellé reconstitué depuis la voix
+28/12/2018|Quel animal est l'anagramme de tourte|libellé reconstitué depuis la voix
+28/12/2018|Quel modèle de voiture américaine porte|libellé reconstitué depuis la voix
+28/12/2018|Comment appelle-t-on neuf enfants nés d'une|libellé reconstitué depuis la voix
+28/12/2018|Quel roi a eu le marquis|libellé reconstitué depuis la voix
+28/12/2018|Quelle est la seule des Tortues|libellé reconstitué depuis la voix
+29/12/2018|Quelle chanteuse est la maman de|libellé reconstitué depuis la voix
+29/12/2018|En 2014, quelle émission de téléréalité|réponse non confirmée
+29/12/2018|De quel fruit retrouve-t-on le lait|libellé reconstitué depuis la voix
+29/12/2018|À quel genre cinématographique appartiennent les|libellé reconstitué depuis la voix
+29/12/2018|De quel groupe Rachid Taha était-il|libellé reconstitué depuis la voix
+29/12/2018|Quelle ville de la côte ouest|libellé reconstitué depuis la voix
+29/12/2018|De quelle couleur sont les cheveux|libellé reconstitué depuis la voix
+29/12/2018|Quelle partie du visage embellit-on grâce|libellé reconstitué depuis la voix
+29/12/2018|Dans Peter Pan de Disney, quel|libellé reconstitué depuis la voix
+29/12/2018|Quel signe de ponctuation a un|libellé reconstitué depuis la voix
+29/12/2018|Dans quelle ville mexicaine plongent les|libellé reconstitué depuis la voix
+29/12/2018|Quel nom porte la perche munie|libellé reconstitué depuis la voix
+29/12/2018|Sur quoi est déposée l'œuvre d'art|libellé reconstitué depuis la voix
+30/12/2018|Quel membre de la famille peut|libellé reconstitué depuis la voix
+30/12/2018|Sur quel petit meuble un violoniste|libellé reconstitué depuis la voix
+30/12/2018|Quel nom prend le fioul domestique|libellé reconstitué depuis la voix ; réponse non confirmée
+30/12/2018|Sur quel arbre poussent les reines-claudes|libellé reconstitué depuis la voix
+30/12/2018|Avec quel doigt l'extraterrestre et Elliott|libellé reconstitué depuis la voix
+30/12/2018|Quel personnage d'Hergé ne se sépare|libellé reconstitué depuis la voix
+30/12/2018|Que fabrique-t-on dans une bétonnière ?|libellé reconstitué depuis la voix
+30/12/2018|Quel acronyme désigne les femmes de|libellé reconstitué depuis la voix
+30/12/2018|Quel nom spécifique portent les feuilles|libellé reconstitué depuis la voix (légume incertain)
+02/01/2019|Quel signe de ponctuation sépare les|libellé reconstitué depuis la voix
+02/01/2019|Quel personnage saint est appelé la|libellé reconstitué depuis la voix
+02/01/2019|Où va une personne qui va|libellé reconstitué depuis la voix (mot déformé dans la voix)
+02/01/2019|Quelle partie du corps appelle-t-on familièrement|libellé reconstitué depuis la voix
+02/01/2019|Quelle est la couleur de la|libellé reconstitué depuis la voix
+02/01/2019|Quelle anagramme de débit désigne un|libellé reconstitué depuis la voix
+02/01/2019|Par quelle partie du corps enfile-t-on|libellé reconstitué depuis la voix
+02/01/2019|Quelle aventure de Tintin part en|libellé reconstitué depuis la voix ; réponse non confirmée
+02/01/2019|Avec combien de visages est représenté|libellé reconstitué depuis la voix
+02/01/2019|Quelle doctrine partage le monde en|libellé reconstitué depuis la voix
+02/01/2019|L'inondation d'un appartement est aussi appelée|libellé reconstitué depuis la voix
+02/01/2019|Quel genre de fruits vend un|libellé reconstitué depuis la voix
+02/01/2019|Quel nom portent les membres de|libellé reconstitué depuis la voix
+02/01/2019|Quel est le prénom de la|libellé reconstitué depuis la voix
+03/01/2019|Quel fruit le cassissier produit-il ?|libellé reconstitué depuis la voix
+03/01/2019|Contre quel ennemi insaisissable Louis de|libellé reconstitué depuis la voix
+03/01/2019|Dans quel océan repose l'épave du|libellé reconstitué depuis la voix
+03/01/2019|Quel fleuve se jette dans l'océan|libellé reconstitué depuis la voix
+03/01/2019|Qui a fait rire la France|libellé reconstitué depuis la voix + réponse (Smaïn) non confirmée à 100 pour cent
+03/01/2019|Dans « Vol 714 pour Sydney|libellé reconstitué depuis la voix
+03/01/2019|Quel mot composé anglais désigne le|libellé reconstitué depuis la voix
+03/01/2019|Quelle grande ville française a donné|libellé reconstitué depuis la voix
+03/01/2019|De quelle héroïne de Disney Javotte|libellé reconstitué depuis la voix
+03/01/2019|Quand on parle de sport, que|libellé reconstitué depuis la voix
+03/01/2019|Dans quel pays se trouve le|libellé reconstitué depuis la voix + réponse du candidat non entendue (passe possible)
+03/01/2019|Pour quelle guerre a-t-on parlé des|libellé reconstitué depuis la voix
+03/01/2019|Quel est le nom de famille|libellé reconstitué depuis la voix
+03/01/2019|De combien d'enfants Charlotte Gainsbourg et|libellé reconstitué depuis la voix
+04/01/2019|Comment se termine l'expression qui commence|libellé reconstitué depuis la voix
+04/01/2019|Selon l'expression footballistique, qui sont ceux|libellé reconstitué depuis la voix
+04/01/2019|Dans la fable de La Fontaine|libellé reconstitué depuis la voix
+04/01/2019|Quel site parodique doit-on à l'humoriste|libellé reconstitué depuis la voix
+04/01/2019|Quel reporter est le héros de|libellé reconstitué depuis la voix
+06/01/2019|De quel liquide les vampires et|libellé reconstitué depuis la voix
+06/01/2019|Dans le jeu vidéo, quelle est|libellé reconstitué depuis la voix
+06/01/2019|De quoi dit-on que c'est le|libellé reconstitué depuis la voix
+06/01/2019|Quelle partie liquide du sang désigne|libellé reconstitué depuis la voix
+06/01/2019|Quel fleuve prend sa source en|libellé reconstitué depuis la voix + réponse acceptée à l'antenne (la Marne y a aussi sa source)
+06/01/2019|En quel siècle sommes-nous ?|libellé reconstitué depuis la voix
+06/01/2019|Que désigne le mot « moutard|libellé reconstitué depuis la voix
+06/01/2019|Quelle partie du corps est appelée|libellé reconstitué depuis la voix
+07/01/2019|Qui tient le rôle principal dans|libellé reconstitué depuis la voix
+07/01/2019|À qui doit-on la tragédie «|libellé reconstitué depuis la voix
+07/01/2019|À quelle guerre mondiale mit fin|libellé reconstitué depuis la voix
+07/01/2019|Quelle action consiste à mettre en|libellé reconstitué depuis la voix
+07/01/2019|Quel ensemble de pièces portant les|libellé reconstitué depuis la voix
+07/01/2019|Sous quelle abréviation connaît-on aussi la|libellé reconstitué depuis la voix
+08/01/2019|Dans quel pays actuel se situe|libellé reconstitué depuis la voix
+08/01/2019|De quelle nationalité sont la plupart|libellé reconstitué depuis la voix
+08/01/2019|Quelle abréviation désigne un disque compact|libellé reconstitué depuis la voix
+08/01/2019|Quelle locution latine signifie « la|libellé reconstitué depuis la voix
+08/01/2019|Quelle ville est la capitale de|libellé reconstitué depuis la voix
+08/01/2019|Dans l'expression anglophone « Happy New|libellé reconstitué depuis la voix + réponse du candidat entendue « nouvelle »
+09/01/2019|Dans une choucroute de la mer,|libellé reconstitué depuis la voix
+09/01/2019|Qui a écrit « Voyage au|libellé reconstitué depuis la voix
+09/01/2019|Quelle femme politique au nom de|libellé reconstitué depuis la voix + réponse déduite car la voix est illisible (candidat entendu « Lucée »)
+09/01/2019|Selon le titre du premier roman|libellé reconstitué depuis la voix
+09/01/2019|Qui a imprimé la première Bible|libellé reconstitué depuis la voix
+10/01/2019|Quel divertissement a fait la renommée|libellé reconstitué depuis la voix
+10/01/2019|Quelle figure consistant à rester en|libellé reconstitué depuis la voix
+10/01/2019|Quel oiseau migrateur est censé apporter|libellé reconstitué depuis la voix
+10/01/2019|De quel pays est originaire le|libellé reconstitué depuis la voix
+10/01/2019|Quelle partie du corps la sirène|libellé reconstitué depuis la voix
+10/01/2019|Sur quel continent la Malaisie se|libellé reconstitué depuis la voix
+10/01/2019|Selon l'expression, qu'est-ce qui est un|libellé reconstitué depuis la voix
+10/01/2019|En 1943, de quel réalisateur Rita|libellé reconstitué depuis la voix
+10/01/2019|Qui est le père du jeune|libellé reconstitué depuis la voix
+10/01/2019|Quelle est la couleur de la|libellé reconstitué depuis la voix
+10/01/2019|Dans quelle capitale se tient le|libellé reconstitué depuis la voix + réponse non confirmée (marché d'Aalsmeer près d'Amsterdam)
+10/01/2019|Quel nom de fleur la personnalité|libellé reconstitué depuis la voix
+10/01/2019|À quel temps est conjuguée la|libellé reconstitué depuis la voix + phrase exacte incertaine
+11/01/2019|Dans l'univers de la musique, le|libellé reconstitué depuis la voix
+11/01/2019|Que signifie le sigle VTT ?|libellé reconstitué depuis la voix
+11/01/2019|Quel mot anglais désigne le hochement|libellé reconstitué depuis la voix
+11/01/2019|Quel astre met 27 jours à|libellé reconstitué depuis la voix
+11/01/2019|Quel est le nom de jeune|libellé reconstitué depuis la voix
+11/01/2019|Qui était président de la République|libellé reconstitué depuis la voix
+11/01/2019|À l'école, comment appelle-t-on la règle|libellé reconstitué depuis la voix
+11/01/2019|En 1989, quel chanteur français avait|libellé reconstitué depuis la voix
+14/01/2019|Dans la tradition chrétienne, comment sont|libellé reconstitué depuis la voix + réponse non entendue à l'antenne
+14/01/2019|Quel petit café crème italien s'écrit|libellé reconstitué depuis la voix
+14/01/2019|Compléter ce titre des Inconnus :|libellé reconstitué depuis la voix + réponse entendue « passez »
+14/01/2019|Qu'est-ce que le sirocco ?|libellé reconstitué depuis la voix
+14/01/2019|Selon le proverbe, que récolte-t-on lorsqu'on|libellé reconstitué depuis la voix + question à peine audible
+14/01/2019|En 1986, qu'est-ce qui est tatoué|libellé reconstitué depuis la voix
+14/01/2019|Comment dit-on « erreur » en|réponse déduite de la voix (« pas erratum ») non confirmée
+15/01/2019|Selon la coutume, sous quelle plante|libellé reconstitué depuis la voix
+15/01/2019|Combien de joueurs compose une équipe|libellé reconstitué depuis la voix
+15/01/2019|Dans quel sport faut-il viser un|libellé reconstitué depuis la voix + formulation exacte incertaine
+15/01/2019|Qui est l'auteur de la bande|libellé reconstitué depuis la voix
+15/01/2019|Les trois neveux de Donald Duck|libellé reconstitué depuis la voix
+15/01/2019|Quel est le pluriel du mot|libellé reconstitué depuis la voix
+16/01/2019|Quel est le féminin du mot|libellé reconstitué depuis la voix
+17/01/2019|Quel film avec Jim Carrey a|libellé reconstitué depuis la voix
+17/01/2019|Combien y aura-t-il de jours en|libellé reconstitué depuis la voix
+17/01/2019|Quel moyen de transport en commun|libellé reconstitué depuis la voix
+18/01/2019|Dans quel musée parisien peut-on voir|libellé reconstitué depuis la voix
+18/01/2019|Quel prénom masculin vient du grec|libellé reconstitué depuis la voix
+18/01/2019|À quelle partie du corps s'intéresse|libellé reconstitué depuis la voix
+18/01/2019|Quelle protéine est le composant essentiel|libellé reconstitué depuis la voix
+18/01/2019|Par combien faut-il multiplier 10 pour|libellé reconstitué depuis la voix
+18/01/2019|Quel est le prénom du mari|libellé reconstitué depuis la voix
+18/01/2019|Quel petit papillon de nuit nuisible|libellé reconstitué depuis la voix
+19/01/2019|Comment appelle-t-on un État dirigé par|libellé reconstitué depuis la voix
+19/01/2019|Selon l'expression, qu'est-ce qu'il n'y a|libellé reconstitué depuis la voix
+19/01/2019|Comment surnomme-t-on les jeunes danseuses de|libellé reconstitué depuis la voix
+19/01/2019|Dans un avion, quelle cabine est|libellé reconstitué depuis la voix
+19/01/2019|Qui a écrit « Le Curé|libellé reconstitué depuis la voix + libellé très bruité
+19/01/2019|Aux échecs, quelle pièce a une|libellé reconstitué depuis la voix + libellé très bruité
+19/01/2019|Quelle danseuse américaine, pionnière de la|libellé reconstitué depuis la voix
+19/01/2019|Dans quel clip peut-on voir une|libellé reconstitué depuis la voix
+19/01/2019|Quel auteur de théâtre né en|libellé reconstitué depuis la voix
+19/01/2019|Quelle actrice des « Sous-doués en|libellé reconstitué depuis la voix + libellé très bruité
+19/01/2019|Quel artiste américain chante sur le|libellé reconstitué depuis la voix
+19/01/2019|Selon les paroles d'une chanson d'Hervé|libellé reconstitué depuis la voix + libellé très bruité
+20/01/2019|Quel chef est à l'origine du|libellé reconstitué depuis la voix
+20/01/2019|Dans quelle langue chantent les Tokio|libellé reconstitué depuis la voix
+20/01/2019|Quel entraîneur a commenté les matchs|libellé reconstitué depuis la voix + réponse déduite de la voix (« Du Prah »)
+20/01/2019|Quel élément atomique correspond à la|libellé reconstitué depuis la voix
+20/01/2019|Quel film signé François Ozon met|libellé reconstitué depuis la voix
+20/01/2019|En informatique, dans quelle icône jette-t-on|libellé reconstitué depuis la voix
+20/01/2019|Pour combien de temps Miss France|libellé reconstitué depuis la voix
+20/01/2019|Dans quel domaine Milton Friedman a-t-il|libellé reconstitué depuis la voix
+20/01/2019|Quel terme désigne à la fois|libellé reconstitué depuis la voix
+20/01/2019|De quel peintre la photographe Dora|libellé reconstitué depuis la voix
+20/01/2019|Dans le film de Walt Disney,|libellé reconstitué depuis la voix
+20/01/2019|Qui est l'interprète originale de la|libellé reconstitué depuis la voix
+20/01/2019|Que signifie le X de Cedex|libellé reconstitué depuis la voix
+20/01/2019|Quels animaux sont dirigés par un|libellé reconstitué depuis la voix
+21/01/2019|Sur TF1, dans quelle série peut-on|nom du personnage tel que lu à l'OCR, à vérifier
+21/01/2019|Qui a écrit « Les Lettres|libellé reconstitué depuis la voix + échange confus (humour sur d'autres lettres)
+21/01/2019|Quel nom portent les chrétiens orthodoxes|libellé reconstitué depuis la voix
+21/01/2019|Dans quelle œuvre Voltaire conseille-t-il de|libellé reconstitué depuis la voix
+22/01/2019|Outre le rouge, quelle couleur y|libellé reconstitué depuis la voix
+22/01/2019|Quel pays d'Amérique centrale est frontalier|libellé reconstitué depuis la voix
+22/01/2019|Dans quel film de Ron Howard|libellé reconstitué depuis la voix
