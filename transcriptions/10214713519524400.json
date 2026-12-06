@@ -8,1268 +8,272 @@
  "mise_en_ligne": "",
  "voix": [
   {
-   "t": 7,
-   "text": "C'est avec nous et ça commence tout de suite."
-  },
-  {
-   "t": 9,
-   "text": "Fonce. Vous allez bien enlier."
-  },
-  {
-   "t": 26,
-   "text": "Ça va et vous, Massive et me."
-  },
-  {
-   "t": 28,
-   "text": "Dites-moi, vous savez c'est les fêtes."
-  },
-  {
-   "t": 30,
-   "text": "Et je me dis quand même que c'est une chance fantastique de pouvoir les passer en si bonne compagnie."
-  },
-  {
-   "t": 35,
-   "text": "C'est vrai."
-  },
-  {
-   "t": 36,
-   "text": "Merci, merci."
-  },
-  {
-   "t": 38,
-   "text": "Je crois que vous avez dit bon crier un cadeau, un truc comme ça, mais ça va toujours pas venir."
-  },
-  {
-   "t": 42,
-   "text": "Alors, c'est pas vrai, je l'ai pensé très sérieusement."
-  },
-  {
-   "t": 44,
-   "text": "Et ça fait déjà au moins 48 heures."
-  },
-  {
-   "t": 47,
-   "text": "Mais pour l'année prochaine."
-  },
-  {
-   "t": 48,
-   "text": "Je pense."
-  },
-  {
-   "t": 49,
-   "text": "Je suis désorganisé, mais je vais le trouver."
-  },
-  {
-   "t": 53,
-   "text": "Je vous le dis."
-  },
-  {
-   "t": 55,
-   "text": "Nous sommes en bonne compagnie d'hisège et pour cause puisque nous avons entre autres notre champion."
-  },
-  {
-   "t": 61,
-   "text": "Le voici Alexandre."
-  },
-  {
-   "t": 63,
-   "text": "Alexandre 3 victoires."
-  },
-  {
-   "t": 66,
-   "text": "Alexandre qui est marié avec Estelle, 2 enfants éctores et Horace."
-  },
-  {
-   "t": 72,
-   "text": "C'est ça."
-  },
-  {
-   "t": 73,
-   "text": "On aime les tragédies."
-  },
-  {
-   "t": 74,
-   "text": "On aime les tragédies."
-  },
-  {
-   "t": 75,
-   "text": "Profession directeur général des services publics, pot et pompier volontaire."
-  },
-  {
-   "t": 79,
-   "text": "Vous êtes à Villeneuve-Loubet, près d'Antibes, dans les Alpes, Maritime."
-  },
-  {
-   "t": 83,
-   "text": "Mon cher Alexandre."
-  },
-  {
-   "t": 84,
-   "text": "Noël, c'est bien passé."
-  },
-  {
-   "t": 85,
-   "text": "Formidablement bien."
-  },
-  {
-   "t": 86,
-   "text": "Les enfants s'appoussent."
-  },
-  {
-   "t": 87,
-   "text": "Les enfants s'appoussent."
-  },
-  {
-   "t": 88,
-   "text": "Pousse dans tous les coins."
-  },
-  {
-   "t": 89,
-   "text": "Dans tous les coins."
-  },
-  {
-   "t": 90,
-   "text": "Ah ben ça, on s'enclose."
-  },
-  {
-   "t": 92,
-   "text": "J'en avais fait un petit peu partout en France, c'est ça ?"
-  },
-  {
-   "t": 94,
-   "text": "Votre épouse doit être ravi de nous regarder."
-  },
-  {
-   "t": 96,
-   "text": "Alexandre, passe à vous."
-  },
-  {
-   "t": 98,
-   "text": "Émilie."
-  },
-  {
-   "t": 99,
-   "text": "J'avrais Émilie, vous."
-  },
-  {
-   "t": 101,
-   "text": "J'en sors Émilie."
-  },
-  {
-   "t": 102,
-   "text": "Ça me sert de des poils disparus."
-  },
-  {
-   "t": 104,
-   "text": "Vous avez un garçon qui s'appelle Joshua."
-  },
-  {
-   "t": 107,
-   "text": "Il a 9 ans que d'être passé avec Jérémie."
-  },
-  {
-   "t": 109,
-   "text": "Vous êtes responsable."
-  },
-  {
-   "t": 110,
-   "text": "Qui en tels ?"
-  },
-  {
-   "t": 111,
-   "text": "Sur un site d'offres d'emploi."
-  },
-  {
-   "t": 113,
-   "text": "Vous habitez en cinéma."
-  },
-  {
-   "t": 114,
-   "text": "Et on a eu un moment ravi de vous accueillir."
-  },
-  {
-   "t": 116,
-   "text": "Et pour fêter ça, on a un petit cadeau pour vous."
-  },
-  {
-   "t": 118,
-   "text": "J'ève de bruge."
-  },
-  {
-   "t": 119,
-   "text": "Vous souhaitez de très belles fêtes de fin d'année."
-  },
-  {
-   "t": 121,
-   "text": "Et vous offre cet assortiment composé d'onctueuses douceurs en chocolat."
-  },
-  {
-   "t": 125,
-   "text": "Nous allons bien sûr vous voir œuvrer l'une et l'autre."
-  },
-  {
-   "t": 131,
-   "text": "Et nous allons aussi à la complicité de..."
-  },
-  {
-   "t": 134,
-   "text": "de prendre qualité."
-  },
-  {
-   "t": 136,
-   "text": "Du main."
-  },
-  {
-   "t": 137,
-   "text": "Du bas, on est prêts."
-  },
-  {
-   "t": 138,
-   "text": "C'est la présentation la plus valorisante de l'histoire de la télévision."
-  },
-  {
-   "t": 141,
-   "text": "Vous êtes accompagnée de..."
-  },
-  {
-   "t": 144,
-   "text": "Oh non !"
-  },
-  {
-   "t": 145,
-   "text": "... dans la fiche au..."
-  },
-  {
-   "t": 146,
-   "text": "Oh non !"
-  },
-  {
-   "t": 147,
-   "text": "Marie-Marie Beglie, Alexandre, Brudin Dillon."
-  },
-  {
-   "t": 151,
-   "text": "Et passe à vous Émilie."
-  },
-  {
-   "t": 153,
-   "text": "La crème de la crème des invités."
-  },
-  {
-   "t": 155,
-   "text": "Vous avez une petite leçon."
-  },
-  {
-   "t": 157,
-   "text": "La crème de la crème des invités."
-  },
-  {
-   "t": 159,
-   "text": "Mélanie Pâle."
-  },
-  {
-   "t": 161,
-   "text": "Et Damien Tevenot."
-  },
-  {
-   "t": 163,
-   "text": "C'est un peu bien, ça."
-  },
-  {
-   "t": 165,
-   "text": "On veut des acclamations, Monsieur Bim."
-  },
-  {
-   "t": 169,
-   "text": "La chose du Tadamanchine."
-  },
-  {
-   "t": 171,
-   "text": "Alphabet à thème pour cette manche."
-  },
-  {
-   "t": 176,
-   "text": "Une, Émilie, votre thème est avec poil."
-  },
-  {
-   "t": 179,
-   "text": "Vous aimez plutôt avec poil, vous ?"
-  },
-  {
-   "t": 181,
-   "text": "Plutôt sans."
-  },
-  {
-   "t": 182,
-   "text": "C'est très gênant."
-  },
-  {
-   "t": 184,
-   "text": "Comme un œuf."
-  },
-  {
-   "t": 187,
-   "text": "Voyons ce que ça va donner."
-  },
-  {
-   "t": 189,
-   "text": "On va tenter."
-  },
-  {
-   "t": 191,
-   "text": "Dans sa chanson, Fernandelle a pris un haumar sous ce tomate."
-  },
-  {
-   "t": 194,
-   "text": "Il avait du poil au pâte."
-  },
-  {
-   "t": 196,
-   "text": "Damien le B est dans son salon."
-  },
-  {
-   "t": 198,
-   "text": "Il rase au poil."
-  },
-  {
-   "t": 200,
-   "text": "C'est un arbre qui produit des glans poilus."
-  },
-  {
-   "t": 203,
-   "text": "Chêne velu."
-  },
-  {
-   "t": 205,
-   "text": "Je ne sais pas."
-  },
-  {
-   "t": 207,
-   "text": "Chêne chevelu."
-  },
-  {
-   "t": 209,
-   "text": "Le D est un personnage poilu de jeu vidéo."
-  },
-  {
-   "t": 212,
-   "text": "Il lance des tonneaux sur Mario."
-  },
-  {
-   "t": 214,
-   "text": "Donc, c'est Kong."
-  },
-  {
-   "t": 216,
-   "text": "Il a l'alterné de décolorer les poils de la moustache."
-  },
-  {
-   "t": 219,
-   "text": "O... Oxygené."
-  },
-  {
-   "t": 221,
-   "text": "Émilie, le F a un gros poil dans la main."
-  },
-  {
-   "t": 224,
-   "text": "Le Fégnan."
-  },
-  {
-   "t": 226,
-   "text": "Le G, avec leur long bonnet en poil d'eau,"
-  },
-  {
-   "t": 228,
-   "text": "ses soldats protègent la reine d'Angleterre."
-  },
-  {
-   "t": 230,
-   "text": "Gard de Royale."
-  },
-  {
-   "t": 232,
-   "text": "Il a dit le H pour meilleur copain."
-  },
-  {
-   "t": 234,
-   "text": "Choubacca."
-  },
-  {
-   "t": 235,
-   "text": "Han Solo."
-  },
-  {
-   "t": 237,
-   "text": "Le I qualifie un poil qui pousse sur la peau."
-  },
-  {
-   "t": 239,
-   "text": "Incarné."
-  },
-  {
-   "t": 241,
-   "text": "Damien le G, lauteur de poil de carottes."
-  },
-  {
-   "t": 243,
-   "text": "Je connais que ça."
-  },
-  {
-   "t": 245,
-   "text": "Oui, Mélanie."
-  },
-  {
-   "t": 247,
-   "text": "Le L, roi de France, qui portait"
-  },
-  {
-   "t": 249,
-   "text": "une fier moustache noire sur son portrait."
-  },
-  {
-   "t": 251,
-   "text": "Oui."
-  },
-  {
-   "t": 253,
-   "text": "Oui, 13."
-  },
-  {
-   "t": 255,
-   "text": "Damien le M, gros s'araigné velu."
-  },
-  {
-   "t": 257,
-   "text": "Mégal."
-  },
-  {
-   "t": 259,
-   "text": "Le N, Mélanie,"
-  },
-  {
-   "t": 261,
-   "text": "département qui abrite la ville de Poil."
-  },
-  {
-   "t": 263,
-   "text": "Oui."
-  },
-  {
-   "t": 265,
-   "text": "Le P, période où les ados voient du verre apparaître."
-  },
-  {
-   "t": 267,
-   "text": "Oui."
-  },
-  {
-   "t": 269,
-   "text": "Retrouver des forces."
-  },
-  {
-   "t": 271,
-   "text": "Reprendre... Je passe."
-  },
-  {
-   "t": 273,
-   "text": "Oui, en effet, Milly le S,"
-  },
-  {
-   "t": 275,
-   "text": "Rue de Biman surnommé l'homme des cavernes."
-  },
-  {
-   "t": 277,
-   "text": "Sébastien Chabal."
-  },
-  {
-   "t": 279,
-   "text": "Le T, refuge du pollu de 1418."
-  },
-  {
-   "t": 281,
-   "text": "Franché."
-  },
-  {
-   "t": 283,
-   "text": "C'est que..."
-  },
-  {
-   "t": 285,
-   "text": "Ça arrive là."
-  },
-  {
-   "t": 287,
-   "text": "Voyons ce que va donner Alexandre."
-  },
-  {
-   "t": 289,
-   "text": "Le thème d'Alexandre est"
-  },
-  {
-   "t": 291,
-   "text": "100 poils."
-  },
-  {
-   "t": 293,
-   "text": "Attention, top, c'est parti avec le A."
-  },
-  {
-   "t": 295,
-   "text": "Telle une personne qui maudit les poils de chat."
-  },
-  {
-   "t": 297,
-   "text": "Alexandre."
-  },
-  {
-   "t": 299,
-   "text": "Le B, Bruno au singe qui n'a pas de poils"
-  },
-  {
-   "t": 301,
-   "text": "sur son postérieur rose."
-  },
-  {
-   "t": 303,
-   "text": "Le C, Valérie, il passe son temps"
-  },
-  {
-   "t": 305,
-   "text": "à pédaler avec des jambes lisses."
-  },
-  {
-   "t": 307,
-   "text": "C'est clist."
-  },
-  {
-   "t": 309,
-   "text": "Alexandre le D, cedi d'un crâne qui a perdu ses tifs."
-  },
-  {
-   "t": 311,
-   "text": "Dégarné."
-  },
-  {
-   "t": 313,
-   "text": "Le E, elle se pratique à coups de laser"
-  },
-  {
-   "t": 315,
-   "text": "pour des jambes nettes à vie."
-  },
-  {
-   "t": 317,
-   "text": "L'épilation définitive."
-  },
-  {
-   "t": 319,
-   "text": "Le F, chanteur qui s'est rasé"
-  },
-  {
-   "t": 321,
-   "text": "l'aboutage dans les années 2000."
-  },
-  {
-   "t": 323,
-   "text": "En effet, Valérie Alexandre, le G,"
-  },
-  {
-   "t": 325,
-   "text": "cet acteur prénommé Melle,"
-  },
-  {
-   "t": 327,
-   "text": "teste l'épilation, la cire dans ce que veulent les femmes."
-  },
-  {
-   "t": 329,
-   "text": "Le I, Bruno,"
-  },
-  {
-   "t": 331,
-   "text": "qui n'a pas un poil au menton,"
-  },
-  {
-   "t": 333,
-   "text": "un berbe."
-  },
-  {
-   "t": 335,
-   "text": "Valérie, le G, le Pays, le poil et tabou."
-  },
-  {
-   "t": 337,
-   "text": "Alexandre le K, policier de Syrie"
-  },
-  {
-   "t": 339,
-   "text": "qui n'a pas un poil sur le caillou."
-  },
-  {
-   "t": 341,
-   "text": "Bruno, le L, son ancêtre"
-  },
-  {
-   "t": 343,
-   "text": "et le Coup-Pchou."
-  },
-  {
-   "t": 345,
-   "text": "Je passe."
-  },
-  {
-   "t": 347,
-   "text": "Alexandre, le M,"
-  },
-  {
-   "t": 349,
-   "text": "toison sur le torse familièrement."
-  },
-  {
-   "t": 351,
-   "text": "La moquette."
-  },
-  {
-   "t": 353,
-   "text": "Le N, Bruno,"
-  },
-  {
-   "t": 355,
-   "text": "youtubeur qui rigole de son appréciation"
-  },
-  {
-   "t": 357,
-   "text": "de sa barbe."
-  },
-  {
-   "t": 359,
-   "text": "Le O, il se retrouve à poil quand on les a tondus."
-  },
-  {
-   "t": 361,
-   "text": "Valérie, non."
-  },
-  {
-   "t": 363,
-   "text": "Les ovins."
-  },
-  {
-   "t": 365,
-   "text": "Le P, c'est vilain quand il dépasse des narines."
-  },
-  {
-   "t": 367,
-   "text": "Poil de nez."
-  },
-  {
-   "t": 369,
-   "text": "Alexandre, le R, Pachiderm,"
-  },
-  {
-   "t": 371,
-   "text": "à cornes et sans poils."
-  },
-  {
-   "t": 373,
-   "text": "Bruno, le S,"
-  },
-  {
-   "t": 375,
-   "text": "adhésif qui arrache les poils."
-  },
-  {
-   "t": 377,
-   "text": "Quand on le décolle d'un coup sec."
-  },
-  {
-   "t": 379,
-   "text": "Le T, Valérie,"
-  },
-  {
-   "t": 381,
-   "text": "cratère rasée au sommet de la tête des moines."
-  },
-  {
-   "t": 383,
-   "text": "La tonsure."
-  },
-  {
-   "t": 385,
-   "text": "Bravo."
-  },
-  {
-   "t": 387,
-   "text": "Bravo, Léa."
-  },
-  {
-   "t": 389,
-   "text": "C'est vraiment étonnant."
-  },
-  {
-   "t": 392,
-   "text": "Au Japon, le poil, c'est tabou."
-  },
-  {
-   "t": 394,
-   "text": "Il y a un syndrome cubien"
-  },
-  {
-   "t": 396,
-   "text": "qui fait que pas mal de films européens"
-  },
-  {
-   "t": 398,
-   "text": "ont été censurés"
-  },
-  {
-   "t": 400,
-   "text": "comme 37.2 le matin,"
-  },
-  {
-   "t": 402,
-   "text": "Jean-Jacques Benex,"
-  },
-  {
-   "t": 404,
-   "text": "mais aussi la belle noiseuse de Jacques Rivière."
-  },
-  {
-   "t": 406,
-   "text": "Parce qu'on voyait quelques poils"
-  },
-  {
-   "t": 408,
-   "text": "et ils ont été censurés et pilés."
-  },
-  {
-   "t": 410,
-   "text": "Même David Croquet n'est pas diffusé au Japon."
-  },
-  {
-   "t": 412,
-   "text": "C'est trop certain."
-  },
-  {
-   "t": 414,
-   "text": "Merci beaucoup pour ces précisions"
-  },
-  {
-   "t": 416,
-   "text": "qui nous en apprennent davantage"
-  },
-  {
-   "t": 418,
-   "text": "sur nos amis nippons."
-  },
-  {
-   "t": 420,
-   "text": "Nous sommes à 16 bonnes réponses pour Emilie,"
-  },
-  {
-   "t": 422,
-   "text": "mais 18 pour Alexandre."
-  },
-  {
-   "t": 424,
-   "text": "C'est Alexandre, au cas de Bravo."
-  },
-  {
-   "t": 426,
-   "text": "La manche de Harry."
-  },
-  {
-   "t": 428,
-   "text": "C'est la manche de..."
-  },
-  {
    "t": 434,
-   "text": "Dans cette manche de jeu,"
-  },
-  {
-   "t": 436,
-   "text": "je vous donne des définitions."
+   "text": "les définitions vous trouvez des mots et tous ces mots contiennent les mêmes lettres on commence"
   },
   {
    "t": 438,
-   "text": "On commence avec vous."
-  },
-  {
-   "t": 440,
-   "text": "Emilie, tout vos mots, vos contenirs."
+   "text": "avec vous et mili et tous vos mots vont contenir ces deux mêmes lettres et comme c'est noël on va"
   },
   {
    "t": 442,
-   "text": "C'est deux mêmes lettres."
-  },
-  {
-   "t": 444,
-   "text": "Et comme c'est Noël, on va jouer avec N.O."
-  },
-  {
-   "t": 446,
-   "text": "Merci les amis."
-  },
-  {
-   "t": 448,
-   "text": "C'est parti, Emilie."
-  },
-  {
-   "t": 450,
-   "text": "Première définition."
+   "text": "jouer avec n o no de noël ça sont les amis c'est parti mili première définition cette prête"
   },
   {
    "t": 452,
-   "text": "C'est prête ?"
-  },
-  {
-   "t": 454,
-   "text": "Elles sont souvent petites"
-  },
-  {
-   "t": 456,
-   "text": "et ont fait la renommée Delyse Moon."
-  },
-  {
-   "t": 458,
-   "text": "Les annonces."
+   "text": "oui top elles sont souvent petites et ont fait la renommée délicé moon les annonces oui dame"
   },
   {
    "t": 460,
-   "text": "Oui, Damien, chanteur américain"
-  },
-  {
-   "t": 462,
-   "text": "qui vient d'une autre planète."
-  },
-  {
-   "t": 464,
-   "text": "Je passe."
+   "text": "chanteur américain qui vient d'une autre planète je passe mélanie chanteur américain qui vient de"
   },
   {
    "t": 466,
-   "text": "Melanie, chanteur américain"
-  },
-  {
-   "t": 468,
-   "text": "qui vient d'une autre planète."
-  },
-  {
-   "t": 470,
-   "text": "Emilie, allez la réconcent chanson."
-  },
-  {
-   "t": 472,
-   "text": "Ah, bruit de l'eau !"
-  },
-  {
-   "t": 474,
-   "text": "Oui, mais oui."
-  },
-  {
-   "t": 476,
-   "text": "Oui, oui."
+   "text": "notre planète émilie allez la réplique en chanson oui mais oui oui c'est vrai qu'on n'est pas loin de"
   },
   {
    "t": 478,
-   "text": "On est pas loin de coloniser Mar."
+   "text": "coloniser mar c'est presque plus notre planète enfin quand même c'est une bonne lieu on repart avec"
   },
   {
-   "t": 480,
-   "text": "C'est presque plus notre planète."
-  },
-  {
-   "t": 482,
-   "text": "C'est une bonne lieu, je crois."
-  },
-  {
-   "t": 484,
-   "text": "Non."
-  },
-  {
-   "t": 486,
-   "text": "On repart avec vous, Emilie."
-  },
-  {
-   "t": 488,
-   "text": "Nouvelle définition. Top."
-  },
-  {
-   "t": 490,
-   "text": "Celle de Zorro comprend le costume, le masque, le chapeau et les pays."
+   "t": 487,
+   "text": "vous et mili nouvelle définition top celle de zoro comprend le costume le masque le chapeau et"
   },
   {
    "t": 492,
-   "text": "La panoplie."
-  },
-  {
-   "t": 494,
-   "text": "Damien, il permet de tout cacher"
-  },
-  {
-   "t": 496,
-   "text": "en sortant de la baignoire."
+   "text": "les pays la panoplie oui dame il permet de tout cacher en sortant de la baignoire baignoire oui"
   },
   {
    "t": 498,
-   "text": "Baignoire."
-  },
-  {
-   "t": 500,
-   "text": "Melanie, un maître des aigus"
-  },
-  {
-   "t": 502,
-   "text": "du barreau."
-  },
-  {
-   "t": 504,
-   "text": "Oui."
-  },
-  {
-   "t": 506,
-   "text": "Oui."
+   "text": "mélanie un maître des aigus ou un as du barreau oui un emilly ténor oui dame on a envie de lui"
   },
   {
    "t": 508,
-   "text": "On a envie de lui faire des poutous, des gentilles, des touts doux, des géants."
-  },
-  {
-   "t": 510,
-   "text": "Des touts nourrisse."
-  },
-  {
-   "t": 512,
-   "text": "Oui."
+   "text": "faire des poutous des gentils des tout doux des géants des tout les ours oui mélanie dans une"
   },
   {
    "t": 514,
-   "text": "Dans une devinette, on cherche celui de l'enfant"
-  },
-  {
-   "t": 516,
-   "text": "de Monsieur et Madame."
-  },
-  {
-   "t": 518,
-   "text": "Dans une devinette, on cherche celui de l'enfant."
+   "text": "devinette on cherche celui de l'enfant de monsieur et madame dans une devinette on cherche celui de"
   },
   {
    "t": 520,
-   "text": "Il faut le prénom."
-  },
-  {
-   "t": 522,
-   "text": "Oui."
-  },
-  {
-   "t": 524,
-   "text": "Gnome."
-  },
-  {
-   "t": 526,
-   "text": "Oui."
+   "text": "l'enfant vol près de nous oui émilie copain du troll et du lutin guinom oui damien même si l'état"
   },
   {
    "t": 528,
-   "text": "Même s'il est à Neuchâtel, la chanteuse"
-  },
-  {
-   "t": 530,
-   "text": "de Zaz n'en veut pas."
-  },
-  {
-   "t": 532,
-   "text": "Melanie."
-  },
-  {
-   "t": 534,
-   "text": "Un manoir."
+   "text": "neuchâtel la chanteuse ase n'en veut pas mélanie un manoir chanson je veux"
   },
   {
    "t": 536,
-   "text": "Je ne veux pas du personnel."
-  },
-  {
-   "t": 538,
-   "text": "Je ne vais pas."
-  },
-  {
-   "t": 540,
-   "text": "Je ne vais pas."
-  },
-  {
-   "t": 542,
-   "text": "Au revoir."
-  },
-  {
-   "t": 544,
-   "text": "Je ne vais pas."
-  },
-  {
-   "t": 546,
-   "text": "Je n'aimerais revenir sur Zaz,"
-  },
-  {
-   "t": 548,
-   "text": "enfin, sur Winchester par rapport"
-  },
-  {
-   "t": 550,
-   "text": "à Zaz qui avait été"
-  },
-  {
-   "t": 552,
-   "text": "évoqué."
+   "text": "j'aimerais revenir sur les as enfin sur l'un de ses terres par rapport à asas qui avait été évoqué"
   },
   {
    "t": 554,
-   "text": "Parce que le manoir Winchester"
-  },
-  {
-   "t": 556,
-   "text": "a une histoire un peu particulière."
-  },
-  {
-   "t": 558,
-   "text": "Ça, Winchester était la belle fille"
+   "text": "parce que le manoir winchens terre a une histoire un peu particulière ça winches terres était la belle"
   },
   {
    "t": 560,
-   "text": "du frateur de Winchester."
-  },
-  {
-   "t": 562,
-   "text": "On a à Neuchâtel."
-  },
-  {
-   "t": 564,
-   "text": "On a un éclat."
-  },
-  {
-   "t": 566,
-   "text": "On a cru"
-  },
-  {
-   "t": 568,
-   "text": "un médium qui lui avait dit"
-  },
-  {
-   "t": 570,
-   "text": "qu'aucun malheur ne lui tombe au-dessus"
+   "text": "on a des chateaux de la maire qui lui avait dit qu'aucun malheur ne lui tombe à dessus tant que la maison"
   },
   {
    "t": 572,
-   "text": "tant que la maison était en construction."
+   "text": "était en construction donc elle n'a pas cessé de faire des travaux à la fin d'ailleurs c'est pas"
   },
   {
-   "t": 574,
-   "text": "Donc elle n'a pas cessé de faire des travaux."
+   "t": 577,
+   "text": "très longtemps elle n'a pas cessé donc de faire des travaux dans cette maison pendant 38 ans elle"
   },
   {
-   "t": 576,
-   "text": "Un film d'aïe restitille il y a pas très longtemps"
-  },
-  {
-   "t": 578,
-   "text": "par rapport à ça."
-  },
-  {
-   "t": 580,
-   "text": "Elle n'a pas cessé de faire des travaux"
-  },
-  {
-   "t": 582,
-   "text": "pendant 38 ans."
-  },
-  {
-   "t": 584,
-   "text": "Elle détruisait des choses qu'elle avait construite"
+   "t": 583,
+   "text": "n'arrêtait pas elle détruisait des choses qu'elle avait construite pour les reconstruire après"
   },
   {
    "t": 586,
-   "text": "après tout en"
+   "text": "Tout le temps, bien sûr, augmentant peu à peu."
   },
   {
-   "t": 588,
-   "text": "augmentant peu à peu."
+   "t": 589,
+   "text": "Et elle a eu une vie sympa ou ?"
   },
   {
    "t": 590,
-   "text": "Elle était terrorisée"
-  },
-  {
-   "t": 592,
-   "text": "et terrifiée à l'idée que cette maison"
+   "text": "Non, elle était terrorisée et terrifiée à l'idée que cette maison,"
   },
   {
    "t": 594,
-   "text": "qui d'ailleurs dit la légende est aujourd'hui"
-  },
-  {
-   "t": 596,
-   "text": "en thé puisse se retourner contre elle."
+   "text": "qui d'ailleurs dit la légende, est aujourd'hui en thé, puisse se retourner contre elle."
   },
   {
    "t": 598,
-   "text": "Il y a des endroits comme ça"
-  },
-  {
-   "t": 600,
-   "text": "où on n'a pas d'impôts fonciers"
+   "text": "C'est-à-dire qu'il y a des endroits comme ça où on n'a pas d'impôts fonciers,"
   },
   {
    "t": 602,
-   "text": "tant que la maison n'est pas finie"
+   "text": "tant que la maison n'est pas finie d'être construite."
   },
   {
    "t": 604,
-   "text": "d'être construite."
+   "text": "Et donc, pareil, du coup, il y a des..."
   },
   {
    "t": 606,
-   "text": "La vienne au courant,"
+   "text": "Mais la bien au courant, Bruno Lyon, c'est marrant ça !"
   },
   {
    "t": 608,
-   "text": "c'est marrant ça."
+   "text": "Oui mais c'est pas en France !"
+  },
+  {
+   "t": 609,
+   "text": "C'est pas en France !"
   },
   {
    "t": 610,
-   "text": "Mais c'est pas en France."
+   "text": "C'est pas en France !"
   },
   {
-   "t": 612,
-   "text": "Il y a toujours au-dessus."
+   "t": 611,
+   "text": "Il y a toujours une chose, en fait, le toit n'est jamais terminé."
   },
   {
    "t": 614,
-   "text": "Il y a toujours un petit échape-poudre."
+   "text": "Il y a toujours un petit écha-fou."
   },
   {
    "t": 616,
-   "text": "Oui, vous aussi, Mélanie."
+   "text": "Oui, vous aussi, Mélanie, ça me reste donné..."
   },
   {
    "t": 618,
-   "text": "Vous êtes même fiscaliste."
+   "text": "Vous êtes même fiscaliste !"
   },
   {
    "t": 622,
-   "text": "Cette réponse a égalé"
+   "text": "Cette bonne réponse à égale ou à battre, Alexandre."
   },
   {
-   "t": 624,
-   "text": "ou a battre Alexandre."
+   "t": 625,
+   "text": "Vous êtes prêts ? Vous avez joué avec ces deux lettres-là."
   },
   {
-   "t": 626,
-   "text": "Vous avez joué avec ces deux lettres-là."
+   "t": 627,
+   "text": "E-L, bah oui, parce qu'on a joué avec nous."
   },
   {
-   "t": 628,
-   "text": "Oui, parce qu'on a joué avec nous."
+   "t": 629,
+   "text": "Ah bah..."
   },
   {
    "t": 630,
-   "text": "Ah, bah..."
+   "text": "Ah..."
   },
   {
-   "t": 632,
-   "text": "Heureusement qu'on n'a pas fait ça le jour de la sanction."
+   "t": 631,
+   "text": "Heureusement qu'on n'a pas fait ça le jour de la sanction, on peut se soucier."
   },
   {
    "t": 634,
-   "text": "C'était un peu confusant."
+   "text": "C'était un peu confusant, en effet."
   },
   {
    "t": 636,
-   "text": "En effet. Top c'est parti."
+   "text": "Top, c'est parti ! L'en suffira d'une pour allumer le feu, Alexandre."
   },
   {
-   "t": 638,
-   "text": "L'en suffira d'une pour allumer le feu."
+   "t": 639,
+   "text": "Une chandelle ?"
   },
   {
    "t": 640,
-   "text": "Une éteinte."
+   "text": "Non."
+  },
+  {
+   "t": 641,
+   "text": "Une étincelle ?"
   },
   {
    "t": 642,
-   "text": "Oui, Brune."
+   "text": "Oui, Bruno."
   },
   {
-   "t": 644,
-   "text": "Valérie, dans une soirée loupée,"
+   "t": 643,
+   "text": "Valérie, dans une soirée loupée, ils sont trois, accompagnés d'un ton du..."
   },
   {
-   "t": 646,
-   "text": "ils sont trois accompagnés d'un tendu."
+   "t": 647,
+   "text": "Heu..."
   },
   {
    "t": 648,
-   "text": "Euh..."
+   "text": "Alexandre..."
+  },
+  {
+   "t": 649,
+   "text": "Pelé ! Pelé !"
   },
   {
    "t": 650,
-   "text": "Peulet."
+   "text": "Oui !"
+  },
+  {
+   "t": 651,
+   "text": "Pelé !"
   },
   {
    "t": 652,
-   "text": "Bruno, officialisé la mythie"
+   "text": "Bruno, au fiscalisé l'amitié entre deux villes de pays différents..."
   },
   {
-   "t": 654,
-   "text": "entre deux villes de pays différents."
+   "t": 655,
+   "text": "Ah, jumelée !"
   },
   {
    "t": 656,
-   "text": "Jumelais."
-  },
-  {
-   "t": 658,
    "text": "Oui."
   },
   {
-   "t": 660,
-   "text": "Outil utilisée par une femme trop maquillée."
+   "t": 657,
+   "text": "Valérie, outil utilisé par une femme trop maquillée."
+  },
+  {
+   "t": 661,
+   "text": "Truel."
   },
   {
    "t": 662,
-   "text": "Truelle."
+   "text": "Oui."
   },
   {
-   "t": 664,
-   "text": "Oui. Alexandre, un récipient"
+   "t": 663,
+   "text": "Alexandre, un récipient ou un gadin ?"
   },
   {
    "t": 666,
-   "text": "ou un gamin."
+   "text": "Gamel."
+  },
+  {
+   "t": 667,
+   "text": "Oui."
   },
   {
    "t": 668,
-   "text": "Oui. Bruneau."
-  },
-  {
-   "t": 670,
-   "text": "Je pense que la clientèle est au commerçant."
+   "text": "Bruno, elle est au médecin, ce que la clientèle est au commerçant."
   },
   {
    "t": 672,
    "text": "Euh... Fidel."
   },
   {
+   "t": 673,
+   "text": "Non."
+  },
+  {
    "t": 674,
-   "text": "Non. Valérie, elle va."
+   "text": "Valérie, elle est patientelle."
   },
   {
    "t": 676,
-   "text": "Patientèle. Oui. Bruno,"
-  },
-  {
-   "t": 678,
-   "text": "les lunettes 3D en apportent au cinéma."
+   "text": "Oui. Bruno, les lunettes 3D en apportent au cinéma."
   },
   {
    "t": 680,
@@ -1277,27 +281,19 @@
   },
   {
    "t": 682,
-   "text": "Valérie, relève. Oui. Alexandre,"
+   "text": "Valérie, relève."
   },
   {
-   "t": 684,
-   "text": "on l'entend aussi bien que le loup"
+   "t": 683,
+   "text": "Oui. Alexandre, on l'entend aussi bien que le loup et que le renard."
   },
   {
-   "t": 686,
-   "text": "et que le renard."
+   "t": 687,
+   "text": "A belette."
   },
   {
    "t": 688,
-   "text": "A Bollet. Oui. Bruno,"
-  },
-  {
-   "t": 690,
-   "text": "dans le monde d'Aripautheur, personne qui a"
-  },
-  {
-   "t": 692,
-   "text": "un parent sorcier et un autre moldu."
+   "text": "Oui. Bruno, dans le monde d'Harry Potter, personne qui a un parent sorcier et un autre moldu."
   },
   {
    "t": 694,
@@ -1305,395 +301,519 @@
   },
   {
    "t": 696,
-   "text": "Je meurs. Femmélie. Oui."
+   "text": "Je me suis pas..."
+  },
+  {
+   "t": 697,
+   "text": "Femmélie."
   },
   {
    "t": 698,
-   "text": "C'est la bonne repos."
-  },
-  {
-   "t": 700,
-   "text": "Mais vous me stressez."
-  },
-  {
-   "t": 702,
-   "text": "Et là, c'est très bien joué."
-  },
-  {
-   "t": 704,
-   "text": "Bravo. Vous avez vu le moldu et les pelus?"
-  },
-  {
-   "t": 706,
    "text": "Oui."
   },
   {
-   "t": 708,
-   "text": "Les pelus. Les pelus."
+   "t": 699,
+   "text": "C'est une bonne réponse."
   },
   {
-   "t": 710,
+   "t": 701,
+   "text": "Et là, c'est très très bien joué."
+  },
+  {
+   "t": 703,
+   "text": "Bravo."
+  },
+  {
+   "t": 704,
+   "text": "Vous avez vu le moldu et les pelus ?"
+  },
+  {
+   "t": 706,
+   "text": "Oui. Les pelus."
+  },
+  {
+   "t": 708,
+   "text": "Les pelus."
+  },
+  {
+   "t": 709,
    "text": "Les voyages, les voyages et les pelus."
   },
   {
-   "t": 712,
+   "t": 710,
    "text": "Un pelu et trois pelus."
   },
   {
-   "t": 714,
+   "t": 712,
    "text": "Bien sûr."
   },
   {
-   "t": 716,
+   "t": 714,
+   "text": "C'est d'accord."
+  },
+  {
+   "t": 715,
    "text": "Le mot pelu, enfin..."
   },
   {
-   "t": 718,
+   "t": 717,
    "text": "Les joueurs de foot."
   },
   {
+   "t": 719,
+   "text": "Le pelu, c'est un pelu."
+  },
+  {
    "t": 720,
-   "text": "Pelu, c'est un pelu."
+   "text": "Le pelu qui était extraordinaire, vraiment."
   },
   {
    "t": 722,
-   "text": "Pelu, qui était extraordinaire."
-  },
-  {
-   "t": 724,
    "text": "C'est adorable."
   },
   {
-   "t": 726,
-   "text": "Vous avez une légende insensée?"
+   "t": 723,
+   "text": "Euh..."
+  },
+  {
+   "t": 724,
+   "text": "Alors, vous savez qu'il y a une légende insensée."
+  },
+  {
+   "t": 727,
+   "text": "Mais non."
   },
   {
    "t": 728,
+   "text": "Vous l'avez tout de suite."
+  },
+  {
+   "t": 729,
    "text": "Mais non."
   },
   {
    "t": 730,
-   "text": "Vous n'avez pas le croire."
+   "text": "Oui ? Vous n'avez pas le croire."
+  },
+  {
+   "t": 731,
+   "text": "Non."
   },
   {
    "t": 732,
-   "text": "Non. Non."
+   "text": "Oui ? Sur les Sylexes ?"
+  },
+  {
+   "t": 733,
+   "text": "Non."
   },
   {
    "t": 734,
-   "text": "Sur les Sylex."
+   "text": "Oui, vous, c'est les fêtes. Vous avez une petite cheminée au litière."
   },
   {
    "t": 736,
-   "text": "Vous avez une petite cheminée."
+   "text": "Je vais faire du feu à l'ancienne."
+  },
+  {
+   "t": 737,
+   "text": "Oui."
   },
   {
    "t": 738,
-   "text": "Vous avez fait du feu à l'ancienne."
+   "text": "Vous n'avez pas de Sylexes."
   },
   {
-   "t": 740,
-   "text": "Vous en ferez du feu avec du Sylex."
+   "t": 739,
+   "text": "Jamais vous en ferez du feu avec du Sylexe."
+  },
+  {
+   "t": 741,
+   "text": "Ça, je ne sais pas."
   },
   {
    "t": 742,
-   "text": "Il faut des pierres"
+   "text": "Il faut, en fait, des pierres qui contiennent du fer."
   },
   {
-   "t": 744,
-   "text": "qui contiennent du fer."
-  },
-  {
-   "t": 746,
+   "t": 745,
    "text": "Sinon, ça ne fonctionne pas."
   },
   {
-   "t": 748,
-   "text": "Les pierres en question, c'est du..."
+   "t": 747,
+   "text": "Alors, les pierres en question, c'est du..."
+  },
+  {
+   "t": 749,
+   "text": "La marquassite, par exemple."
   },
   {
    "t": 750,
-   "text": "De la marcastite, par exemple."
+   "text": "La marquassite, très simple."
   },
   {
    "t": 752,
-   "text": "De la marcastite très sain."
+   "text": "Ou alors de la..."
   },
   {
    "t": 754,
    "text": "La pyrite."
   },
   {
+   "t": 755,
+   "text": "D'accord."
+  },
+  {
    "t": 756,
    "text": "Vous vous tombez sur une pyrite."
+  },
+  {
+   "t": 757,
+   "text": "Pourquoi ?"
   },
   {
    "t": 758,
    "text": "On a toujours un petit pyrite."
   },
   {
+   "t": 759,
+   "text": "On a toujours un petit pyrite."
+  },
+  {
    "t": 760,
-   "text": "Alors, c'est une anecdote intéressante."
+   "text": "Du coup, alors, cette anecdote intéressant, c'est quoi ?"
   },
   {
    "t": 762,
-   "text": "On dit toujours,"
+   "text": "On dit toujours, tiens, les hommes de cavernes,"
   },
   {
    "t": 764,
-   "text": "tiens, les hommes de cavernes, ils avaient du Sylex"
+   "text": "ils avaient deux Sylexes et ils tapaient comme ça"
   },
   {
    "t": 766,
-   "text": "et ils tapaient comme ça pour faire leur feu."
+   "text": "pour faire leur feu."
+  },
+  {
+   "t": 767,
+   "text": "Pas vrai."
   },
   {
    "t": 768,
-   "text": "Bien sûr, ils avaient un bréfi."
+   "text": "Bien sûr, ils avaient un bruit de pied."
   },
   {
-   "t": 770,
-   "text": "Puisque vous avez l'air"
+   "t": 769,
+   "text": "Alors, puisque vous avez l'air de vous ennuyé"
   },
   {
    "t": 772,
-   "text": "de vous ennuyer un peu en journée et le soir."
+   "text": "un petit peu en journée et le soir,"
   },
   {
    "t": 774,
-   "text": "Je vous propose de vous ennuyer le soir."
+   "text": "moi je vous propose d'aller voir la pièce de Mélanie Page."
   },
   {
    "t": 776,
-   "text": "Je suis ennuyée le soir."
+   "text": "Je suis ennuyé le soir."
+  },
+  {
+   "t": 777,
+   "text": "Oui, alors pardon."
   },
   {
    "t": 778,
-   "text": "Oui, alors, pardon."
+   "text": "Oui, oui."
   },
   {
    "t": 780,
-   "text": "Tu veux dire que tu es en train de critiquer"
+   "text": "Tu vois, c'est en train de critiquer."
+  },
+  {
+   "t": 781,
+   "text": "En fait, pas du tout."
   },
   {
    "t": 782,
-   "text": "un peu de palite."
+   "text": "Oui, alors on s'allait à Paris."
   },
   {
    "t": 784,
-   "text": "On dirait le temps tiré"
+   "text": "Le tantireste théâtre de la Madeline,"
   },
   {
    "t": 786,
-   "text": "dans ce théâtre de la Madeleine."
+   "text": "c'est jusqu'au 12 janvier, c'est sans l'île."
   },
   {
    "t": 788,
-   "text": "C'est jusqu'au 12 janvier."
+   "text": "C'est génial."
   },
   {
-   "t": 790,
-   "text": "Une pièce écrite et jouée par Philippe Le Louch."
+   "t": 789,
+   "text": "Une pièce écrite et jouée par Philippe Le Louch avec"
   },
   {
    "t": 792,
-   "text": "Avec Philippe Le Louch, évidemment."
+   "text": "Philippe Le Louch, évidemment,"
   },
   {
-   "t": 794,
+   "t": 793,
    "text": "David Brécourt, mais aussi Christian Vadim"
   },
   {
-   "t": 796,
+   "t": 795,
    "text": "et Mélanie Page."
   },
   {
-   "t": 798,
-   "text": "C'est génial, parce que vous avez"
+   "t": 796,
+   "text": "Alors c'est génial,"
+  },
+  {
+   "t": 797,
+   "text": "parce que vous avez un rôle de veuve joyeuse,"
   },
   {
    "t": 800,
-   "text": "un rôle de veuve joyeuse."
+   "text": "puisque c'est quatre copains"
   },
   {
    "t": 802,
-   "text": "Puisque c'est 4 copains qui se retrouvent"
+   "text": "qui se retrouvent autour de l'enterrement"
   },
   {
    "t": 804,
-   "text": "autour de l'enterrement d'un autre ami."
+   "text": "d'un autre ami."
   },
   {
-   "t": 806,
+   "t": 805,
    "text": "On pense que ça va être vraiment sombre."
   },
   {
+   "t": 807,
+   "text": "Et pourtant, c'est l'occasion"
+  },
+  {
    "t": 808,
-   "text": "Et pourtant, c'est l'occasion de révéler"
+   "text": "de révéler un peu ses rêves"
   },
   {
-   "t": 810,
-   "text": "une veuve et pas mal de beaux secrets."
+   "t": 809,
+   "text": "et pas mal de beaux secrets."
   },
   {
-   "t": 812,
-   "text": "Vous avez un rôle magnifique de veuve"
+   "t": 811,
+   "text": "Vous avez un rôle magnifique de veuve contente."
   },
   {
    "t": 814,
-   "text": "contente."
+   "text": "Alors, en tout cas, elle dit qu'elle a déjà fait son œil"
   },
   {
    "t": 816,
-   "text": "Elle a déjà fait son œil"
+   "text": "et qu'il faut passer à autre chose"
   },
   {
-   "t": 818,
-   "text": "et il faut passer à autre chose et penser à la vie future."
+   "t": 817,
+   "text": "et penser à la vie future."
+  },
+  {
+   "t": 819,
+   "text": "Voilà."
   },
   {
    "t": 820,
-   "text": "Même si le thème au départ"
+   "text": "Même si le thème au départ peut paraître un peu sombre,"
   },
   {
    "t": 822,
-   "text": "peut paraître un peu sombre,"
+   "text": "en fait, c'est vraiment une comédie."
   },
   {
    "t": 824,
-   "text": "c'est vraiment une comédie."
+   "text": "On rit beaucoup"
   },
   {
-   "t": 826,
-   "text": "On rit beaucoup et l'ambiance est extraordinaire."
+   "t": 825,
+   "text": "et l'ambiance est extraordinaire."
+  },
+  {
+   "t": 827,
+   "text": "Et ce s'appelle Le temps qui reste."
   },
   {
    "t": 828,
-   "text": "Et ça s'appelle le temps qui reste."
+   "text": "Et c'est jusqu'au 12 janvier,"
   },
   {
    "t": 830,
-   "text": "Et c'est jusqu'au 12 janvier au théâtre de la Madeleine."
+   "text": "au théâtre de la Madeline."
   },
   {
-   "t": 832,
-   "text": "Allez, 7 bonnes réponses pour Amy Lille."
+   "t": 831,
+   "text": "Allez, sept bonnes réponses"
+  },
+  {
+   "t": 833,
+   "text": "pour Émilie."
   },
   {
    "t": 834,
-   "text": "9 bonnes réponses."
+   "text": "Neuf bonnes réponses pour Alexandre."
   },
   {
-   "t": 836,
-   "text": "Pour Alexandre Savonnière."
+   "t": 837,
+   "text": "Ça veut dire..."
   },
   {
-   "t": 838,
-   "text": "Ça veut dire"
-  },
-  {
-   "t": 840,
-   "text": "qu'Alexandre a les 2 points de cette manche."
+   "t": 839,
+   "text": "Quelle Alexandre a les deux points de cette manche, Émilie."
   },
   {
    "t": 842,
-   "text": "Mais il y a pas de points."
+   "text": "Pour l'instant, vous n'avez pas de points."
   },
   {
    "t": 844,
-   "text": "Et vous, Alexandre, vous avez 3 points."
+   "text": "Et pour Alexandre, vous avez trois points."
   },
   {
    "t": 846,
-   "text": "Mais c'est un été de vie."
+   "text": "Mais ce n'est que début."
+  },
+  {
+   "t": 847,
+   "text": "Ça n'inquiète pas."
   },
   {
    "t": 848,
-   "text": "Là, c'est la manche 3."
+   "text": "Là, ça la mange trois."
   },
   {
-   "t": 853,
-   "text": "Mon mystère pour la manche 3,"
+   "t": 849,
+   "text": "Mon mystère pour la mange trois"
   },
   {
-   "t": 855,
-   "text": "à manche collective."
+   "t": 854,
+   "text": "mange collectif, vous le savez."
   },
   {
-   "t": 857,
+   "t": 856,
    "text": "Mon mystère, c'est donc"
   },
   {
+   "t": 858,
+   "text": "une succession de mots"
+  },
+  {
    "t": 859,
-   "text": "une succession de mots qui doivent vous"
+   "text": "qui doit vous..."
   },
   {
    "t": 861,
-   "text": "faire dégouer un mot."
+   "text": "Ah, mais il y aura un gros..."
   },
   {
    "t": 863,
-   "text": "Ah, mais alors, je vais y rendre un mot."
+   "text": "C'est que..."
   },
   {
-   "t": 865,
-   "text": "C'est dur."
+   "t": 866,
+   "text": "C'est quoi, des parents d'états enthousiastes,"
   },
   {
    "t": 867,
-   "text": "C'est quoi, des parents d'états enthousiastes ?"
+   "text": "en fait, on les dit beaucoup."
+  },
+  {
+   "t": 868,
+   "text": "Oui, en fait, non."
   },
   {
    "t": 869,
-   "text": "C'est là où vous dites,"
+   "text": "C'est là où vous dites"
+  },
+  {
+   "t": 870,
+   "text": "que vous avez tous les trous."
   },
   {
    "t": 871,
-   "text": "où vous dites que je vois très bien."
+   "text": "Vous voyez que je vous vois très bien."
+  },
+  {
+   "t": 872,
+   "text": "Attention, c'est parti."
   },
   {
    "t": 873,
-   "text": "C'est parti."
+   "text": "Si je vous dis bon, B-O-N."
   },
   {
    "t": 875,
-   "text": "Bon, B.O.N."
+   "text": "Rennes."
   },
   {
-   "t": 877,
-   "text": "Reine."
+   "t": 876,
+   "text": "Femmes."
+  },
+  {
+   "t": 878,
+   "text": "Salut."
   },
   {
    "t": 879,
-   "text": "Femme."
+   "text": "Oui."
+  },
+  {
+   "t": 880,
+   "text": "Cœur."
   },
   {
    "t": 881,
-   "text": "P.O.N."
+   "text": "Bravo."
+  },
+  {
+   "t": 882,
+   "text": "Non, porc."
   },
   {
    "t": 883,
-   "text": "Reine."
+   "text": "Ah, merde."
+  },
+  {
+   "t": 884,
+   "text": "Ça marche jusqu'à maintenant."
   },
   {
    "t": 885,
-   "text": "P.O.N."
+   "text": "Bon porc, arrivée à bon porc."
   },
   {
    "t": 887,
-   "text": "Reine."
+   "text": "Rennes."
+  },
+  {
+   "t": 888,
+   "text": "La reine de porc."
   },
   {
    "t": 889,
-   "text": "Le port de Reine."
+   "text": "Le porc de Rennes."
   },
   {
    "t": 891,
-   "text": "Le port de Reine."
+   "text": "Un porc de Rennes, bien entendu."
+  },
+  {
+   "t": 892,
+   "text": "Ah oui, un porc de Rennes."
   },
   {
    "t": 893,
-   "text": "Femme avoir une femme dans chaque port."
+   "text": "Femmes, avoir une femme dans chaque porc."
   },
   {
    "t": 895,
@@ -1701,51 +821,55 @@
   },
   {
    "t": 897,
-   "text": "Salut, le port salut, bien entendu."
+   "text": "Salut, le porc salut."
   },
   {
    "t": 899,
-   "text": "Je suis désolé, le point part dans ce cas-là,"
+   "text": "Je suis désolé, le point part dans ce cas-là, Alexandre."
   },
   {
-   "t": 901,
-   "text": "par exemple, vous pouvez celerarer."
+   "t": 902,
+   "text": "On retourne sur une nouvelle série de propositions de mots."
   },
   {
-   "t": 903,
-   "text": "On retourne sur une nouvelle série"
-  },
-  {
-   "t": 905,
-   "text": "de propositions de mots."
-  },
-  {
-   "t": 907,
+   "t": 906,
    "text": "Avec vent."
   },
   {
-   "t": 909,
+   "t": 908,
    "text": "Libre."
   },
   {
-   "t": 911,
-   "text": "Haut."
+   "t": 910,
+   "text": "O."
   },
   {
-   "t": 913,
+   "t": 911,
+   "text": "L.R."
+  },
+  {
+   "t": 912,
    "text": "Escal."
   },
   {
-   "t": 915,
-   "text": "Nuit."
+   "t": 914,
+   "text": "Nuites."
   },
   {
-   "t": 917,
+   "t": 915,
+   "text": "Oui."
+  },
+  {
+   "t": 916,
    "text": "Pas du tout."
   },
   {
+   "t": 917,
+   "text": "Je vais dire contre, mais pas du tout."
+  },
+  {
    "t": 919,
-   "text": "Ca marchait pour contrevent."
+   "text": "Ça marchait pour contrevent."
   },
   {
    "t": 921,
@@ -1757,1299 +881,1131 @@
   },
   {
    "t": 925,
-   "text": "Je suis dans un souci d'équité."
+   "text": "Oui, c'est vrai."
   },
   {
-   "t": 927,
+   "t": 926,
+   "text": "Moi, je suis dans un souci d'équité."
+  },
+  {
+   "t": 928,
    "text": "Voilà."
   },
   {
    "t": 929,
-   "text": "Un moment."
+   "text": "Un moment, je lui rappelle le respect pour Emélie."
   },
   {
-   "t": 931,
-   "text": "Je lui ai un peu de respect pour Emélie."
-  },
-  {
-   "t": 933,
+   "t": 932,
    "text": "C'est un peu l'esprit de Noël."
   },
   {
-   "t": 935,
-   "text": "On doit l'humilier, non, je ne pense pas."
+   "t": 933,
+   "text": "Est-ce que vraiment, on doit l'humilier, non, je ne pense pas."
   },
   {
-   "t": 937,
-   "text": "Ne me remercie pas."
+   "t": 936,
+   "text": "Et donc voilà, ne me remercie pas, Emélie."
   },
   {
-   "t": 939,
+   "t": 938,
    "text": "C'est bon pour cette fois."
   },
   {
-   "t": 941,
+   "t": 940,
    "text": "Le vol au vent."
   },
   {
-   "t": 943,
-   "text": "Libre pour le vol."
+   "t": 942,
+   "text": "Libre pour le vol libre."
   },
   {
-   "t": 945,
+   "t": 944,
    "text": "Sans moteur."
   },
   {
-   "t": 947,
-   "text": "Haut pour de haut vol."
+   "t": 945,
+   "text": "O."
   },
   {
-   "t": 949,
+   "t": 946,
+   "text": "Pour de haut vol."
+  },
+  {
+   "t": 947,
    "text": "Escal."
+  },
+  {
+   "t": 948,
+   "text": "Il s'agit de vol avec ou sans escale."
   },
   {
    "t": 951,
    "text": "Nuit."
   },
   {
+   "t": 952,
+   "text": "Vol de nuit, le fameux roman."
+  },
+  {
    "t": 953,
-   "text": "C'est un peu l'esprit de Saint-Exupéry."
+   "text": "De Saint-Exupéry."
   },
   {
    "t": 955,
-   "text": "Autre série de mots maintenant."
+   "text": "D'autres séries de mots, maintenant, avec travail."
   },
   {
-   "t": 957,
-   "text": "Avec travail."
-  },
-  {
-   "t": 959,
+   "t": 958,
    "text": "Bureau."
   },
   {
-   "t": 961,
+   "t": 960,
    "text": "Clé."
   },
   {
-   "t": 963,
+   "t": 962,
    "text": "Secours."
   },
   {
-   "t": 965,
+   "t": 963,
    "text": "Fidel."
   },
   {
-   "t": 967,
+   "t": 965,
    "text": "Observation."
   },
   {
-   "t": 969,
+   "t": 967,
    "text": "Comment ? Oui."
   },
   {
-   "t": 971,
-   "text": "Poste. Oui, on est fait."
+   "t": 969,
+   "text": "Poste."
   },
   {
-   "t": 973,
-   "text": "Poste de travail."
+   "t": 970,
+   "text": "Oui, on l'est fait."
+  },
+  {
+   "t": 972,
+   "text": "Poste de travail, bureau de poste."
   },
   {
    "t": 975,
-   "text": "Bureau de poste."
-  },
-  {
-   "t": 977,
    "text": "Poste clé."
   },
   {
-   "t": 979,
+   "t": 977,
    "text": "Secours, bien sûr, le poste de secours."
   },
   {
+   "t": 979,
+   "text": "Fidel, fidèle au poste."
+  },
+  {
    "t": 981,
-   "text": "Fidel."
+   "text": "Observation."
   },
   {
    "t": 983,
-   "text": "Poste de observation."
+   "text": "poste d'observation commandement le poste de commandement"
   },
   {
-   "t": 985,
-   "text": "Le poste de commandement."
-  },
-  {
-   "t": 987,
-   "text": "Magnifique."
-  },
-  {
-   "t": 989,
-   "text": "Dernier commissaire maintenant."
+   "t": 986,
+   "text": "magnifique dernier Coristère bataille"
   },
   {
    "t": 991,
-   "text": "Ordre."
+   "text": "voici maintenant ordre"
   },
   {
    "t": 993,
-   "text": "Carte."
+   "text": "carte"
   },
   {
-   "t": 995,
-   "text": "Chant."
+   "t": 994,
+   "text": "chant chahampe"
   },
   {
-   "t": 997,
-   "text": "Plan."
+   "t": 996,
+   "text": "cheveux"
+  },
+  {
+   "t": 998,
+   "text": "plan"
   },
   {
    "t": 999,
-   "text": "Bataille."
+   "text": "bataille en effet"
   },
   {
-   "t": 1001,
-   "text": "En effet."
+   "t": 1002,
+   "text": "c'est pas grave"
   },
   {
-   "t": 1003,
-   "text": "C'est pas grave."
+   "t": 1004,
+   "text": "ordre"
   },
   {
    "t": 1005,
-   "text": "Ordre."
+   "text": "se mettre en nombre de batailles"
   },
   {
    "t": 1007,
-   "text": "Bataille."
+   "text": "carte"
   },
   {
    "t": 1009,
-   "text": "Carte."
+   "text": "le jeu de carte bien sûr c'est la bataille"
   },
   {
    "t": 1011,
-   "text": "Bataille."
+   "text": "chant le chant de bataille cheveux les cheveux en bataille"
   },
   {
    "t": 1013,
-   "text": "Bataille."
+   "text": "bataille et sans plan"
   },
   {
    "t": 1015,
-   "text": "Plan."
+   "text": "c'est la bataille aussi c'est vrai"
   },
   {
    "t": 1017,
-   "text": "Bataille."
+   "text": "c'est vrai"
   },
   {
    "t": 1019,
-   "text": "C'est bon de revenir."
+   "text": "c'est bon toujours de revenir vers les classiques"
   },
   {
    "t": 1021,
-   "text": "Une bonne réponse pour Emily."
+   "text": "bien sûr les hommes en foutent"
   },
   {
    "t": 1023,
-   "text": "Et trois bonnes réponses pour Alexandre."
+   "text": "nous sommes à une bonne réponse pour Emily"
   },
   {
    "t": 1025,
-   "text": "Bravo."
+   "text": "et trois bonnes réponses pour Alexandre"
   },
   {
    "t": 1027,
-   "text": "C'est Alexandre qui grand les trois points."
+   "text": "c'est Alexandre qui grand les 3 points"
   },
   {
    "t": 1029,
-   "text": "Total pas de points pour Alexandre."
+   "text": "total pas de points pour l'instant pour Emily"
   },
   {
    "t": 1031,
-   "text": "Et six points pour Alexandre."
-  },
-  {
-   "t": 1033,
-   "text": "Allez on va jouer le Dico maintenant."
+   "text": "et 6 points pour Alexandre"
   },
   {
    "t": 1035,
-   "text": "C'est Dico."
+   "text": "alors on va jouer le dico maintenant"
   },
   {
    "t": 1037,
-   "text": "Et dans cette manche-carte, on commence avec vous."
+   "text": "c'est dico pédico"
   },
   {
    "t": 1042,
-   "text": "Emily, on va jouer avec le dictionnaire."
+   "text": "et dans cette manche-carte on commence"
   },
   {
    "t": 1044,
-   "text": "Je vous cite des mots à vous de me dire."
+   "text": "avec vous Emily on va jouer donc avec le dictionnaire"
   },
   {
    "t": 1046,
-   "text": "C'est le figure dans le dictionnaire."
+   "text": "je vous cite des mots à vous de me dire"
   },
   {
    "t": 1048,
-   "text": "Vous gardez la main tant que vous avez des bonnes réponses."
+   "text": "c'est le figure dans le dictionnaire ou pas"
   },
   {
    "t": 1050,
-   "text": "Sinon on passe."
+   "text": "vous gardez la main tant que vous avez des bonnes réponses"
   },
   {
    "t": 1052,
-   "text": "Adamien, vous êtes prête ?"
+   "text": "sinon on passe"
   },
   {
    "t": 1054,
-   "text": "Il faut."
+   "text": "Adamien vous êtes prête"
   },
   {
    "t": 1056,
-   "text": "Basribon."
+   "text": "top"
   },
   {
    "t": 1058,
-   "text": "Nazarde."
+   "text": "baribon"
   },
   {
    "t": 1060,
-   "text": "Dico."
+   "text": "pas dico"
   },
   {
    "t": 1062,
-   "text": "Menuset."
+   "text": "nazarde"
   },
   {
    "t": 1064,
-   "text": "Dico."
+   "text": "dico"
   },
   {
    "t": 1067,
-   "text": "Damiens."
+   "text": "menuza"
   },
   {
    "t": 1069,
-   "text": "Oui."
+   "text": "dico"
   },
   {
    "t": 1071,
-   "text": "Nazarde."
+   "text": "nazarde"
   },
   {
    "t": 1073,
-   "text": "Dico."
+   "text": "non pas dico"
   },
   {
    "t": 1075,
-   "text": "Menuset."
+   "text": "la lation"
   },
   {
    "t": 1077,
-   "text": "Non, pas Dico."
+   "text": "dico"
   },
   {
    "t": 1079,
-   "text": "La Lation."
+   "text": "dico"
   },
   {
    "t": 1083,
-   "text": "Dico."
+   "text": "jiboye"
   },
   {
    "t": 1085,
-   "text": "Coyo."
+   "text": "pas dico"
   },
   {
    "t": 1087,
-   "text": "Dico."
+   "text": "non, mélanie, baribon"
   },
   {
    "t": 1089,
-   "text": "Oui."
+   "text": "pas dico, oui"
   },
   {
    "t": 1091,
-   "text": "Giboilleux."
+   "text": "nazarde"
   },
   {
    "t": 1093,
-   "text": "Pas Dico."
+   "text": "menuza"
   },
   {
    "t": 1095,
-   "text": "Non."
+   "text": "la lation"
   },
   {
    "t": 1097,
-   "text": "Melanie."
+   "text": "dico"
   },
   {
    "t": 1099,
-   "text": "Oui."
+   "text": "jiboye"
   },
   {
    "t": 1101,
-   "text": "Giboilleux."
+   "text": "dico"
   },
   {
    "t": 1103,
-   "text": "Dico."
+   "text": "internisation"
   },
   {
    "t": 1105,
-   "text": "Internisation."
+   "text": "pas dico"
   },
   {
    "t": 1107,
-   "text": "Frontade."
+   "text": "frontade"
   },
   {
    "t": 1109,
-   "text": "Dico."
+   "text": "dico"
   },
   {
    "t": 1111,
-   "text": "Non."
+   "text": "non, Emily, baribon"
   },
   {
    "t": 1113,
-   "text": "Nazarde."
+   "text": "pas dico, oui, nazarde"
   },
   {
    "t": 1115,
-   "text": "Menuset."
+   "text": "menuza"
   },
   {
    "t": 1117,
-   "text": "Et ça fait trois bonnes réponses pour Emily."
+   "text": "et ça fait trois bonnes réponses pour Emily"
   },
   {
    "t": 1119,
-   "text": "C'est l'analyse."
+   "text": "c'est le mot"
   },
   {
    "t": 1121,
-   "text": "On va revenir sur ces mots en effet."
+   "text": "on va revenir sur ces mots en effet"
   },
   {
    "t": 1123,
-   "text": "Nazarde, c'est une petite chicnode sur le nez."
+   "text": "nazarde c'est une petite chique nôtre sur le nez"
   },
   {
    "t": 1125,
-   "text": "La Lation."
+   "text": "la lation"
   },
   {
    "t": 1127,
-   "text": "Une petite chanson."
+   "text": "ça pour le moment avec votre petit"
   },
   {
    "t": 1129,
-   "text": "Une petite chanson."
+   "text": "vous êtes en pleine vous avez rentré dans la période de la lation"
   },
   {
    "t": 1131,
-   "text": "C'est pour la maison."
+   "text": "c'est à dire de l'alaretre"
   },
   {
    "t": 1133,
-   "text": "C'est pour la maison."
+   "text": "de chanter en latin"
   },
   {
    "t": 1135,
-   "text": "On peut dire que ça maintenant."
+   "text": "c'est à dire que c'est avant que le langage soit actif"
   },
   {
    "t": 1137,
-   "text": "Mais ça, pour le moment,"
+   "text": "c'est trop mieux"
   },
   {
    "t": 1139,
-   "text": "avec votre petit, vous êtes en pleine."
+   "text": "c'est un beau croyo"
   },
   {
    "t": 1141,
-   "text": "Vous êtes en période de la Lation."
+   "text": "c'est un beau croyo"
   },
   {
    "t": 1143,
-   "text": "C'est un peu comme le baby."
+   "text": "c'est un beau croyo"
   },
   {
    "t": 1145,
-   "text": "C'est du Babyage."
+   "text": "c'est un beau croyo"
   },
   {
    "t": 1147,
-   "text": "C'est avant que le langage soit agréable."
+   "text": "c'est un beau croyo"
   },
   {
    "t": 1149,
-   "text": "Coyo."
+   "text": "c'est pointu"
   },
   {
    "t": 1151,
-   "text": "Coyo, on a le visuel."
+   "text": "c'est ça, le croyo"
   },
   {
    "t": 1153,
-   "text": "C'est une paise de bois,"
+   "text": "c'est bien sûr"
   },
   {
    "t": 1155,
-   "text": "un lieu où se trouve quantité logique bié et zabondin."
+   "text": "un lieu où se trouve quantité de bié"
+  },
+  {
+   "t": 1157,
+   "text": "c'est bien sûr"
   },
   {
    "t": 1159,
-   "text": "Trois bonnes réponses à égaler ou à battre Alexandre."
+   "text": "trois bonnes réponses a égaler ou à battre"
   },
   {
-   "t": 1162,
-   "text": "Voici votre liste de mots."
+   "t": 1161,
+   "text": "alexandre voici votre liste de mots"
   },
   {
    "t": 1163,
-   "text": "Prêt ?"
-  },
-  {
-   "t": 1164,
-   "text": "Prêt."
-  },
-  {
-   "t": 1164,
-   "text": "Top, c'est parti."
+   "text": "prêt"
   },
   {
    "t": 1165,
-   "text": "Grignage."
+   "text": "top c'est parti"
   },
   {
    "t": 1167,
-   "text": "Dicot."
-  },
-  {
-   "t": 1168,
-   "text": "Non."
+   "text": "grignage"
   },
   {
    "t": 1169,
-   "text": "Bruno. Grignage."
-  },
-  {
-   "t": 1170,
-   "text": "Pas Dicot."
+   "text": "bruno, grignage"
   },
   {
    "t": 1171,
-   "text": "Bien vu."
-  },
-  {
-   "t": 1172,
-   "text": "Noctiluc."
+   "text": "noctiluc"
   },
   {
    "t": 1173,
-   "text": "Pas Dicot."
-  },
-  {
-   "t": 1174,
-   "text": "Non."
+   "text": "padicot"
   },
   {
    "t": 1175,
-   "text": "Valérie Grignage."
-  },
-  {
-   "t": 1176,
-   "text": "Pas Dicot."
+   "text": "valérie, grignage"
   },
   {
    "t": 1177,
-   "text": "Oui."
-  },
-  {
-   "t": 1178,
-   "text": "Noctiluc."
+   "text": "noctiluc"
   },
   {
    "t": 1179,
-   "text": "Dicot."
+   "text": "matelette"
   },
   {
-   "t": 1179,
-   "text": "Oui."
+   "t": 1181,
+   "text": "matelette"
   },
   {
-   "t": 1180,
-   "text": "Matelette."
-  },
-  {
-   "t": 1182,
-   "text": "Dicot."
-  },
-  {
-   "t": 1184,
-   "text": "Non."
-  },
-  {
-   "t": 1184,
-   "text": "Alexandre."
+   "t": 1183,
+   "text": "noctiluc"
   },
   {
    "t": 1185,
-   "text": "Grignage."
-  },
-  {
-   "t": 1186,
-   "text": "Pas Dicot."
-  },
-  {
-   "t": 1186,
-   "text": "Oui."
+   "text": "noctiluc"
   },
   {
    "t": 1187,
-   "text": "Noctiluc."
-  },
-  {
-   "t": 1188,
-   "text": "Dicot."
-  },
-  {
-   "t": 1188,
-   "text": "Oui."
+   "text": "noctiluc"
   },
   {
    "t": 1189,
-   "text": "Matelette."
-  },
-  {
-   "t": 1190,
-   "text": "Pas Dicot."
+   "text": "matelette"
   },
   {
    "t": 1191,
-   "text": "Oui."
-  },
-  {
-   "t": 1192,
-   "text": "Inanité."
-  },
-  {
-   "t": 1192,
-   "text": "Dicot."
+   "text": "inanité"
   },
   {
    "t": 1193,
-   "text": "Oui."
+   "text": "menducation"
   },
   {
-   "t": 1194,
-   "text": "M'enducation."
-  },
-  {
-   "t": 1197,
-   "text": "Dicot."
+   "t": 1195,
+   "text": "dico"
   },
   {
    "t": 1197,
-   "text": "Oui."
-  },
-  {
-   "t": 1198,
-   "text": "Drolatique."
+   "text": "drlatique"
   },
   {
    "t": 1199,
-   "text": "Dicot."
-  },
-  {
-   "t": 1200,
-   "text": "Oui."
+   "text": "computorisé"
   },
   {
    "t": 1201,
-   "text": "Computorisé."
+   "text": "padicot"
   },
   {
-   "t": 1204,
-   "text": "Pas Dicot."
+   "t": 1203,
+   "text": "cofio"
   },
   {
-   "t": 1204,
-   "text": "Oui."
+   "t": 1205,
+   "text": "dico"
   },
   {
-   "t": 1206,
-   "text": "Cofio."
-  },
-  {
-   "t": 1208,
-   "text": "Dicot."
-  },
-  {
-   "t": 1208,
-   "text": "Non."
+   "t": 1207,
+   "text": "bruno"
   },
   {
    "t": 1209,
-   "text": "Bruno."
-  },
-  {
-   "t": 1210,
-   "text": "Grignage."
+   "text": "grignage"
   },
   {
    "t": 1211,
-   "text": "Pas Dicot."
-  },
-  {
-   "t": 1211,
-   "text": "Oui."
-  },
-  {
-   "t": 1212,
-   "text": "Noctiluc."
+   "text": "noctiluc"
   },
   {
    "t": 1213,
-   "text": "Dicot."
-  },
-  {
-   "t": 1214,
-   "text": "Oui."
+   "text": "matelette"
   },
   {
    "t": 1215,
-   "text": "Matelette."
-  },
-  {
-   "t": 1216,
-   "text": "Pas Dicot."
-  },
-  {
-   "t": 1216,
-   "text": "En effet."
+   "text": "padicot"
   },
   {
    "t": 1217,
-   "text": "Inanité."
-  },
-  {
-   "t": 1218,
-   "text": "Dicot."
+   "text": "inanité"
   },
   {
    "t": 1219,
-   "text": "Oui."
+   "text": "dico"
   },
   {
-   "t": 1220,
-   "text": "M'enducation."
+   "t": 1221,
+   "text": "menducation"
   },
   {
    "t": 1223,
-   "text": "M'enducation."
-  },
-  {
-   "t": 1224,
-   "text": "Dicot."
+   "text": "menducation"
   },
   {
    "t": 1225,
-   "text": "Ah !"
-  },
-  {
-   "t": 1226,
-   "text": "C'est quatre."
+   "text": "dico"
   },
   {
    "t": 1227,
-   "text": "Bonne réponse."
-  },
-  {
-   "t": 1228,
-   "text": "C'était Dicot."
+   "text": "c'est quatre bonnes réponses"
   },
   {
    "t": 1229,
-   "text": "M'enducation."
-  },
-  {
-   "t": 1229,
-   "text": "Ah oui."
-  },
-  {
-   "t": 1230,
-   "text": "Je l'ai dit."
+   "text": "c'était dico"
   },
   {
    "t": 1231,
-   "text": "Ah vous l'avez dit un petit peu bas."
+   "text": "vous l'avez dit un petit peu bas"
   },
   {
    "t": 1233,
-   "text": "Il a dit."
-  },
-  {
-   "t": 1234,
-   "text": "Il a dit."
-  },
-  {
-   "t": 1234,
-   "text": "Il a dit."
+   "text": "il est trop là"
   },
   {
    "t": 1235,
-   "text": "On le prend pas."
-  },
-  {
-   "t": 1235,
-   "text": "Dicot !"
+   "text": "on le prend"
   },
   {
    "t": 1237,
-   "text": "C'est comme ça."
-  },
-  {
-   "t": 1237,
-   "text": "Vous entendez quand je dis comme ça ?"
-  },
-  {
-   "t": 1238,
-   "text": "Bonne réponse."
+   "text": "c'est ça que vous entendez quand c'est pas grave"
   },
   {
    "t": 1239,
-   "text": "Bravo."
-  },
-  {
-   "t": 1240,
-   "text": "Revenons sur Noctiluc."
+   "text": "bonne réponse, bravo"
   },
   {
    "t": 1241,
-   "text": "Noctiluc."
-  },
-  {
-   "t": 1242,
-   "text": "C'est en fait."
+   "text": "revenons sur noctiluc"
   },
   {
    "t": 1243,
-   "text": "Tout ce qui est capable d'émettre une lueur dans l'obscurité, dans le monde animal,"
+   "text": "tout ce qui est capable"
+  },
+  {
+   "t": 1245,
+   "text": "d'émettre une lueur dans l'obscurité"
   },
   {
    "t": 1247,
-   "text": "comme le verluisant par exemple."
+   "text": "dans le monde animal comme le verluisant"
   },
   {
    "t": 1249,
-   "text": "Ce type de petit noctiluc."
-  },
-  {
-   "t": 1250,
-   "text": "Donc un noctiluc."
+   "text": "un noctiluc"
   },
   {
    "t": 1251,
-   "text": "L'inanité caractère de bien sûr de ce qui est vin."
+   "text": "l'inanité"
+  },
+  {
+   "t": 1253,
+   "text": "caractère de ce qui est vain"
   },
   {
    "t": 1255,
-   "text": "M'enducation, ça vient de m'enducarrer, manger."
+   "text": "menducation, ça vient de m'enducarrer"
   },
   {
-   "t": 1258,
-   "text": "C'est dans un point du physiologique."
+   "t": 1257,
+   "text": "manger"
   },
   {
    "t": 1259,
-   "text": "L'action de manger en fait."
-  },
-  {
-   "t": 1260,
-   "text": "D'accord."
+   "text": "l'action de manger"
   },
   {
    "t": 1261,
-   "text": "Drôlatique est un adjectif, tiré créatif."
+   "text": "drlatique"
   },
   {
-   "t": 1264,
-   "text": "Et pittoresque ne prend pas d'accent."
+   "t": 1263,
+   "text": "est un adjectif tiré créatif"
   },
   {
-   "t": 1266,
-   "text": "Contrairement à..."
+   "t": 1265,
+   "text": "et pittoresque ne prend pas d'accent"
   },
   {
    "t": 1267,
-   "text": "Drôlement."
+   "text": "contrairement à drôlement"
   },
   {
-   "t": 1268,
-   "text": "Qui suit drôl, drôlerie, drôles."
+   "t": 1269,
+   "text": "drôlerie"
   },
   {
    "t": 1271,
-   "text": "On retrouve ce mot dans le titre de Balzac."
+   "text": "on retrouve ce mot dans le titre de balzac"
   },
   {
    "t": 1273,
-   "text": "Les contes drôlatiques."
+   "text": "les comptes drlatiques"
   },
   {
    "t": 1275,
-   "text": "3 bonnes réponses pour Émilie."
+   "text": "3 bonnes réponses pour Emily"
   },
   {
-   "t": 1278,
-   "text": "5 bonnes réponses pour Alexandre."
+   "t": 1277,
+   "text": "5 bonnes réponses pour Alexandre"
   },
   {
-   "t": 1280,
-   "text": "Et 4 points de sèlement pour Rémihan Alexandre."
+   "t": 1279,
+   "text": "4 points de semenche pour William"
+  },
+  {
+   "t": 1281,
+   "text": "et Emily"
   },
   {
    "t": 1283,
-   "text": "Émilie, vous partez avec un petit œuf."
+   "text": "vous partez avec un petit oeuf"
   },
   {
    "t": 1285,
-   "text": "C'est pas pâque, pourtant."
+   "text": "c'est pas pâque, pourtant"
   },
   {
-   "t": 1286,
-   "text": "Un petit zéro."
-  },
-  {
-   "t": 1288,
-   "text": "En final."
+   "t": 1287,
+   "text": "un petit zéro en finale"
   },
   {
    "t": 1289,
-   "text": "Mais comme j'aime dire, rien n'est joué."
+   "text": "mais comme j'aime dire, rien n'est joué"
   },
   {
    "t": 1291,
-   "text": "Et vous Alexandre, vous avez 10 points."
+   "text": "et vous Alexandre, vous avez 10 points"
   },
   {
    "t": 1293,
-   "text": "Rien n'est joué pour vous non plus."
+   "text": "rien n'est joué pour vous non plus"
   },
   {
    "t": 1295,
-   "text": "Trimez pas trop Alexandre."
+   "text": "trimez pas trop Alexandre"
   },
   {
    "t": 1297,
-   "text": "Merci à vous tous."
-  },
-  {
-   "t": 1298,
-   "text": "Merci Mélipage."
+   "text": "merci à vous tous, merci Mélipage"
   },
   {
    "t": 1299,
-   "text": "Merci Daniel Tevlon."
+   "text": "merci à vous de vous donner"
   },
   {
-   "t": 1300,
-   "text": "Baléin Bag et Boudou Lyon."
+   "t": 1301,
+   "text": "merci"
   },
   {
-   "t": 1302,
-   "text": "Bonjour Vicky."
-  },
-  {
-   "t": 1304,
-   "text": "Bonne journée."
+   "t": 1303,
+   "text": "bonne réaction"
   },
   {
    "t": 1305,
-   "text": "A bientôt."
+   "text": "je connais pas moi ce gosse"
   },
   {
-   "t": 1310,
-   "text": "Je connais pas moi ce gosse."
+   "t": 1311,
+   "text": "roul roul roul"
   },
   {
-   "t": 1312,
-   "text": "Roule, roule, roule."
+   "t": 1313,
+   "text": "il n'est rien pour moi"
   },
   {
-   "t": 1314,
-   "text": "Il n'est rien pour moi."
+   "t": 1315,
+   "text": "pas le laisser comme ça tout de même"
   },
   {
    "t": 1318,
-   "text": "Pas le laisser comme ça tout de même."
+   "text": "j'ai pas venu en Allemagne pour jouer les bonnes d'enfants"
   },
   {
-   "t": 1320,
-   "text": "Je suis pas venu en Allemagne pour jouer les bonnes d'enfants."
+   "t": 1322,
+   "text": "je suis un trainer de l'équipe olympique de boxe"
   },
   {
    "t": 1324,
-   "text": "Je suis entraîneur de l'équipe olympique de Box."
+   "text": "et j'ai ma finale demain"
   },
   {
    "t": 1326,
-   "text": "J'ai ma finale demain."
+   "text": "alors je vais parler de train balais"
   },
   {
-   "t": 1327,
-   "text": "Alors je vais parler une train de balais."
+   "t": 1328,
+   "text": "à 200 km de muni pour s'apprendre un monde"
   },
   {
-   "t": 1329,
-   "text": "À 200 km de Munich pour s'apprendre un mot"
+   "t": 1330,
+   "text": "qui va demander un autographe dans un train"
   },
   {
-   "t": 1331,
-   "text": "pour m'admonder un autographe dans un train."
+   "t": 1332,
+   "text": "mais c'est pas mal"
   },
   {
-   "t": 1333,
-   "text": "Alors quoi, merde?"
+   "t": 1334,
+   "text": "derrière le bluff, bébel joue le père gagnant"
   },
   {
-   "t": 1335,
-   "text": "Bébel joue le père gagnant dans l'est des as."
+   "t": 1336,
+   "text": "dans l'est des ass"
   },
   {
-   "t": 1337,
-   "text": "Dimanche soir sur France 2."
+   "t": 1338,
+   "text": "dimanche soir sur france 2"
   },
   {
-   "t": 1339,
-   "text": "Avec Petit Billy, Giaourt Doudou Brassé au lait de chèvre."
+   "t": 1344,
+   "text": "avec petit Billy, Gautre"
   },
   {
    "t": 1346,
-   "text": "Profitez de votre soirée cinéma."
+   "text": "doublassé au lait de chèvre"
   },
   {
    "t": 1348,
-   "text": "Retrouvez votre film avec Weldom,"
+   "text": "profité de votre soirée cinéma"
   },
   {
    "t": 1350,
-   "text": "magasin de bricolage et entretien de la maison."
+   "text": "retrouver votre film avec Weldom"
   },
   {
    "t": 1352,
-   "text": "Retourons le parti de tout le monde à son mot à dire."
+   "text": "magasin de bricolage"
   },
   {
    "t": 1354,
-   "text": "Nous sommes avec le 2 candidats."
+   "text": "et entretien de la maison"
   },
   {
    "t": 1360,
-   "text": "Notre champion, bien sûr,"
+   "text": "regardons le plateau de tout le monde"
   },
   {
    "t": 1362,
-   "text": "Alexandre et Émilie."
+   "text": "à son mot à dire, nous sommes avec"
   },
   {
    "t": 1364,
-   "text": "Au terme de la manche précédente,"
+   "text": "nos deux candidats, notre champion"
   },
   {
    "t": 1366,
-   "text": "c'est Alexandre qui a eu le plus de points."
+   "text": "bien sûr Alexandre et Émile"
   },
   {
    "t": 1368,
-   "text": "Il est très important de se faire un grand tour."
+   "text": "au terme de la manche précédente"
   },
   {
    "t": 1370,
-   "text": "La manche précédente, c'est Alexandre qui a eu le plus de points."
+   "text": "c'est Alexandre qui a eu le plus de points"
   },
   {
-   "t": 1373,
-   "text": "C'est donc vous Alexandre qui allez commencer"
+   "t": 1372,
+   "text": "c'est donc vous Alexandre"
   },
   {
-   "t": 1375,
-   "text": "pour les 3 minutes de la finale."
+   "t": 1374,
+   "text": "qu'elle est commencée pour les 3 minutes"
   },
   {
-   "t": 1377,
-   "text": "Attention, bonne chance à tous les deux."
+   "t": 1376,
+   "text": "de la fidèle que voici"
   },
   {
-   "t": 1383,
-   "text": "C'est parti avec le A, article de mode"
+   "t": 1382,
+   "text": "attention, bonne chance à tous les deux"
   },
   {
-   "t": 1385,
-   "text": "qui complète l'habillement"
+   "t": 1384,
+   "text": "c'est parti avec le A"
   },
   {
-   "t": 1387,
-   "text": "comme un chapeau, une écharpe"
+   "t": 1386,
+   "text": "article de mode qui complète"
   },
   {
-   "t": 1389,
-   "text": "ou un sac."
+   "t": 1388,
+   "text": "l'habiment comme un chapeau, une écharpe"
   },
   {
-   "t": 1391,
-   "text": "Le B, cousin du Buf, originaire d'Afrique"
+   "t": 1390,
+   "text": "ou un sacsé soir"
   },
   {
-   "t": 1393,
-   "text": "ou d'Asie?"
+   "t": 1392,
+   "text": "le B, cousin du buff"
   },
   {
-   "t": 1395,
-   "text": "Bufle."
+   "t": 1394,
+   "text": "originaire d'Afrique ou d'Asie"
   },
   {
-   "t": 1397,
-   "text": "Le C, département Dombourg"
+   "t": 1396,
+   "text": "euuuh...buffle"
   },
   {
-   "t": 1399,
-   "text": "et la préfecture."
+   "t": 1398,
+   "text": "le C, département don Bourges"
   },
   {
-   "t": 1401,
-   "text": "Le chair."
+   "t": 1400,
+   "text": "et la préfecture"
   },
   {
-   "t": 1403,
-   "text": "Le D en grammaire, adjectif qualifiant"
+   "t": 1402,
+   "text": "le D en grammaire"
   },
   {
-   "t": 1405,
-   "text": "un verbe qui ne se conjugue pas"
+   "t": 1404,
+   "text": "adjectif qualifiant un verbe"
   },
   {
-   "t": 1407,
-   "text": "à toutes les personnes ou à tous les temps."
+   "t": 1406,
+   "text": "qui ne se conjugue pas à toutes les personnes"
   },
   {
-   "t": 1409,
-   "text": "Défectif."
+   "t": 1408,
+   "text": "ou à tous les temps"
   },
   {
-   "t": 1411,
-   "text": "Défectif."
+   "t": 1410,
+   "text": "définitif"
   },
   {
-   "t": 1413,
-   "text": "Enfin, ce serait mieux."
+   "t": 1412,
+   "text": "défectif"
   },
   {
-   "t": 1415,
-   "text": "Émilie, il donne la réplique"
+   "t": 1414,
+   "text": "serait mieux"
   },
   {
-   "t": 1417,
-   "text": "à Philippe Noiret dans le film"
+   "t": 1416,
+   "text": "Émile, il donne la réplique à Philippe"
   },
   {
-   "t": 1419,
-   "text": "Péréfi 100 2003."
+   "t": 1418,
+   "text": "nous arrêtons le film Péréfi 100 2003"
   },
   {
-   "t": 1423,
-   "text": "Vous voyez pas le film, LB,"
+   "t": 1420,
+   "text": "vous voyez pas le film"
   },
   {
-   "t": 1425,
-   "text": "parce qu'elle est le B. Alexandre le F,"
+   "t": 1424,
+   "text": "LB, parce qu'elle est le B"
   },
   {
-   "t": 1427,
-   "text": "au cours, ce cheval considéré comme le gagnant probable."
+   "t": 1426,
+   "text": "Alexandre le F, au cours"
   },
   {
-   "t": 1429,
-   "text": "Le favori."
+   "t": 1428,
+   "text": "ce cheval considéré comme le gagnant probable"
   },
   {
-   "t": 1431,
-   "text": "Le G, mélange de chocolat et de crème fraîche"
+   "t": 1430,
+   "text": "le G, mélange de chocolat et de crème fraîche"
   },
   {
-   "t": 1433,
-   "text": "et le garni les gâteaux comme l'opéra."
+   "t": 1432,
+   "text": "dont on garnit les gâteaux comme l'opéra"
   },
   {
-   "t": 1435,
-   "text": "Le Galache."
+   "t": 1434,
+   "text": "le Galache"
   },
   {
-   "t": 1437,
-   "text": "Le H, romancier américain, membre du courant"
+   "t": 1436,
+   "text": "le H, romanciaméricain"
   },
   {
-   "t": 1439,
-   "text": "de la génération perdue et prix Nobel de littérature"
+   "t": 1438,
+   "text": "membre du courant de la génération perdue"
   },
   {
-   "t": 1441,
-   "text": "en 1954."
+   "t": 1440,
+   "text": "et prix Nobel de littérature en 1954"
   },
   {
-   "t": 1443,
-   "text": "Le I, qualifie une voix distinctement"
+   "t": 1442,
+   "text": "le I, qualifie une voix distinctement perçue"
   },
   {
-   "t": 1445,
-   "text": "perçue par Louis"
+   "t": 1444,
+   "text": "par Louis"
   },
   {
-   "t": 1447,
-   "text": "ou un texte haisé à comprendre."
+   "t": 1446,
+   "text": "ou un texte aisé à comprendre"
   },
   {
-   "t": 1449,
-   "text": "Il..."
+   "t": 1448,
+   "text": "il..."
   },
   {
-   "t": 1452,
-   "text": "Attéligie."
+   "t": 1451,
+   "text": "athéligie"
   },
   {
-   "t": 1454,
-   "text": "Ce qui n'était pas tout à fait votre réponse."
+   "t": 1453,
+   "text": "ce qui était pas tout à fait votre réponse"
   },
   {
-   "t": 1456,
-   "text": "Émilie, le J, ceux de la couronne britannique"
+   "t": 1455,
+   "text": "et Billy, le J, ce de la courante"
   },
   {
-   "t": 1458,
-   "text": "se transmettent de génération en génération."
+   "t": 1457,
+   "text": "britannique se transmette de génération"
   },
   {
-   "t": 1460,
-   "text": "Les joyaux."
+   "t": 1459,
+   "text": "en génération"
   },
   {
-   "t": 1462,
-   "text": "Le L, rappeur français qui interprète le titre"
+   "t": 1461,
+   "text": "les joyaux"
   },
   {
-   "t": 1464,
-   "text": "intitulé « yeux-dises »"
+   "t": 1463,
+   "text": "le L, rappeur français qui interprète le titre"
   },
   {
-   "t": 1466,
-   "text": "sur l'album Flip."
+   "t": 1465,
+   "text": "intitulé, yeux-dise sur l'album Flip"
   },
   {
-   "t": 1468,
-   "text": "Euh..."
+   "t": 1467,
+   "text": "euh..."
   },
   {
-   "t": 1470,
-   "text": "L'artiste."
+   "t": 1469,
+   "text": "l'artiste"
   },
   {
-   "t": 1472,
+   "t": 1471,
+   "text": "l'homme-pal"
+  },
+  {
+   "t": 1473,
    "text": "Alexandre le M, gant ou carré de tissu isolant"
   },
   {
-   "t": 1474,
-   "text": "qui sert à saisir les plages chauds."
+   "t": 1475,
+   "text": "qui sert à saisir les plas chauds"
   },
   {
-   "t": 1476,
-   "text": "Une manique."
+   "t": 1477,
+   "text": "une manique"
   },
   {
-   "t": 1478,
-   "text": "Le N, tube de verre coloré dont on fait"
+   "t": 1479,
+   "text": "le N, tube de verre coloré dont on fait"
   },
   {
-   "t": 1480,
-   "text": "des enseignes lumineuses."
+   "t": 1481,
+   "text": "des enseignes lumineuses"
   },
   {
-   "t": 1482,
-   "text": "Des néons."
+   "t": 1483,
+   "text": "le néon"
   },
   {
-   "t": 1484,
-   "text": "Le O, se dit d'un homme susceptible"
+   "t": 1485,
+   "text": "le O, solidanome susceptible ou d'un cheval"
   },
   {
-   "t": 1486,
-   "text": "ou d'un cheval facilement effrayé."
+   "t": 1487,
+   "text": "un frayet"
   },
   {
-   "t": 1490,
-   "text": "Un homme fombre à jeu."
+   "t": 1491,
+   "text": "un nom de fond brajeux"
   },
   {
-   "t": 1492,
+   "t": 1493,
    "text": "Émilie Le P, nom de la soeur"
   },
   {
-   "t": 1494,
+   "t": 1495,
    "text": "de Nicolas dans l'émission"
   },
   {
-   "t": 1496,
-   "text": "Bonne nuit les petits."
+   "t": 1497,
+   "text": "Bonne Nuit Les Petits"
   },
   {
-   "t": 1498,
-   "text": "Le Q, selon l'expression"
+   "t": 1499,
+   "text": "le Q, selon l'expression"
   },
   {
-   "t": 1500,
+   "t": 1501,
    "text": "celle du cercle est un problème"
   },
   {
-   "t": 1502,
-   "text": "impossible à résoudre."
-  },
-  {
-   "t": 1504,
-   "text": "Avec un Q."
+   "t": 1503,
+   "text": "impossible à résoudre"
   },
   {
    "t": 1506,
-   "text": "La quadrature."
+   "text": "avec un Q"
   },
   {
    "t": 1508,
-   "text": "Alexandre le S,"
+   "text": "la quadrature"
   },
   {
    "t": 1510,
-   "text": "ville thermal belge"
+   "text": "Alexandre le S, ville"
   },
   {
    "t": 1512,
-   "text": "qui a donné son nom au bain"
+   "text": "thermal belge qui a donné son nom"
   },
   {
    "t": 1514,
-   "text": "à remous."
+   "text": "au bain à remous"
   },
   {
    "t": 1516,
-   "text": "Le T, quand il est modérateur,"
+   "text": "le T, quand il est modérateur"
   },
   {
    "t": 1518,
@@ -3057,51 +2013,51 @@
   },
   {
    "t": 1520,
-   "text": "qui est à la charge du patient."
+   "text": "qui est à la charge du patient"
   },
   {
    "t": 1522,
-   "text": "Le T, le W,"
+   "text": "le T, le W, petit marsupial"
   },
   {
    "t": 1524,
-   "text": "petit marsupial"
+   "text": "ou joueur de rugby australien"
   },
   {
    "t": 1526,
-   "text": "ou joueur de rugby australien."
+   "text": "le Wallaby"
   },
   {
    "t": 1528,
-   "text": "Le Z,"
+   "text": "le Z, d'honomatopé"
   },
   {
    "t": 1530,
-   "text": "de trois lettres que Joe Dacin"
+   "text": "de 3 lettres que Joe Dacin répète"
   },
   {
    "t": 1532,
-   "text": "répète dans la chanson sifflé sur la colline."
+   "text": "dans la chanson sifflé sur la colline"
   },
   {
    "t": 1534,
-   "text": "Le A, film avec Nicole Kidman"
+   "text": "Z, le A, film avec Nicole Kidman"
   },
   {
    "t": 1536,
-   "text": "se déroule en solide de Jersey"
+   "text": "se déroulant sur l'île de Jersey"
   },
   {
    "t": 1538,
-   "text": "dans un manoir hanté."
+   "text": "dans un manoir hanté"
   },
   {
    "t": 1540,
-   "text": "Les autres."
+   "text": "les autres"
   },
   {
    "t": 1542,
-   "text": "Le B, lampe"
+   "text": "le B, lampe"
   },
   {
    "t": 1544,
@@ -3109,35 +2065,35 @@
   },
   {
    "t": 1546,
-   "text": "immunis d'un long câble."
+   "text": "émuni d'un long câble"
   },
   {
    "t": 1548,
-   "text": "Une balladeuse."
+   "text": "une baladeuse"
   },
   {
    "t": 1550,
-   "text": "Oui."
+   "text": "oui"
   },
   {
    "t": 1552,
-   "text": "Le C, c'est le C de Musem"
+   "text": "le C, c'est le C de Musem"
   },
   {
    "t": 1554,
-   "text": "en parlant du Musée Marseillais."
+   "text": "en parlant du musée Marseillais"
   },
   {
    "t": 1556,
-   "text": "Musée contemporain."
+   "text": "un musée contemporain"
   },
   {
    "t": 1558,
-   "text": "Non, civilisation."
+   "text": "non, civilisation"
   },
   {
    "t": 1560,
-   "text": "Émilie Le D, elle peut être assurée"
+   "text": "et midi le D, elle peut être assurée"
   },
   {
    "t": 1562,
@@ -3145,71 +2101,71 @@
   },
   {
    "t": 1564,
-   "text": "ou administrative quand elle prend du temps en effet."
+   "text": "ou administrative quand elle prend du temps en effet"
   },
   {
    "t": 1566,
-   "text": "Un fin de 7,"
+   "text": "un fin de cette finale"
   },
   {
    "t": 1568,
-   "text": "finale."
+   "text": "24 points pour Alexandre"
   },
   {
    "t": 1570,
-   "text": "24 points pour Alexandre,"
+   "text": "notre champion confirmé"
   },
   {
    "t": 1572,
-   "text": "notre champion confirmé."
+   "text": "bon, ma chérie émue"
   },
   {
    "t": 1578,
-   "text": "Bon, ma chérie Émilie."
+   "text": "il y a des jours avec"
   },
   {
    "t": 1580,
-   "text": "Il y a des jours avec, il y a des jours sans."
+   "text": "il y a des jours sans"
   },
   {
    "t": 1582,
-   "text": "Bon, ça va bien tomber."
+   "text": "bon, ça va, attendez"
   },
   {
    "t": 1584,
-   "text": "Pas de drame non plus."
+   "text": "pas de drame non plus"
   },
   {
    "t": 1586,
-   "text": "J'espère que vous avez passé un bon moment."
+   "text": "j'espère que vous avez passé un bon moment"
   },
   {
    "t": 1588,
-   "text": "Et puis en plus, répartir."
+   "text": "et puis en plus, on est parti"
   },
   {
    "t": 1590,
-   "text": "A la chérie, regardez."
+   "text": "à Chécy, regardez"
   },
   {
    "t": 1592,
-   "text": "Êtes-vous prêts à changer vos habitudes ?"
+   "text": "êtes-vous prêts à changer vos habitudes"
   },
   {
    "t": 1594,
-   "text": "Biwell connect, l'expert français de la santé connectée"
+   "text": "B, well connect, l'expert français de la santé connectée"
   },
   {
    "t": 1596,
-   "text": "vous aide à devenir acteur de votre forme."
+   "text": "vous aide à devenir acteur de votre forme"
   },
   {
    "t": 1598,
-   "text": "Voilà pour vous, ma chérie."
+   "text": "voilà pour vous, ma chérie"
   },
   {
    "t": 1600,
-   "text": "À bientôt, notre champion Alexandre."
+   "text": "à bientôt, notre champion Alexandre"
   },
   {
    "t": 1602,
@@ -3217,35 +2173,35 @@
   },
   {
    "t": 1604,
-   "text": "pour cette quatrième victoire."
+   "text": "pour cette quatrième victoire"
   },
   {
    "t": 1606,
-   "text": "Bon."
+   "text": "mais..."
   },
   {
    "t": 1608,
-   "text": "11-11-11."
+   "text": "11, 11 au-delà non ?"
   },
   {
    "t": 1610,
-   "text": "Faisons ça."
+   "text": "alors voilà, très bien, parfait"
   },
   {
    "t": 1612,
-   "text": "Très bien, parfait."
+   "text": "on se retrouve très bientôt"
   },
   {
    "t": 1614,
-   "text": "On se retrouve très bientôt."
+   "text": "passer une bonne soirée sur France"
   },
   {
    "t": 1616,
-   "text": "Bonne soirée, c'est Dany"
+   "text": "tout de suite, c'est la vie avec"
   },
   {
    "t": 1618,
-   "text": "avec N'oubliez pas d'épargner."
+   "text": "n'oubliez pas, et t'arrêtes"
   }
  ],
  "ecran": []
