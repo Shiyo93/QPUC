@@ -514,5 +514,24 @@
     "Jean-Louis Barrault"
    ]
   }
+ },
+ {
+  "id": "mxb7t9e7",
+  "at": "2026-12-06T02:21:17.647Z",
+  "q": "En quelle année les Victoires de la Musiques furent-elles créées ?",
+  "a": "1985",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "année",
+    "Victoires de la Musiques",
+    "créées"
+   ],
+   "a": [
+    "1985"
+   ]
+  }
  }
 ]
