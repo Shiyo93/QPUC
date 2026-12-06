@@ -9,11 +9,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, "ecran2"); os.makedirs(OUT, exist_ok=True)
 NS = int(os.environ.get("NSHARDS") or 1); SH = int(os.environ.get("SHARD") or 0)
 CROP = os.environ.get("CROP", "")
+STEP = float(os.environ.get("STEP") or 2)
 IDX = json.load(open(os.path.join(TR, "index.json")))
 
 def hms(s):
     h, m, x = s.split(":"); return int(h) * 3600 + int(m) * 60 + int(x)
-def fmt(t): t = int(t); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
+def fmt(t): t = int(round(t)); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
 
 def window(vid):
     txt = open(os.path.join(TR, vid + ".txt"), encoding="utf-8").read()
@@ -75,20 +76,20 @@ def main():
         if not files: print("téléchargement impossible", r.stderr[-300:]); continue
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
         print("téléchargé en %d s" % (time.time() - T1), flush=True)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=1/2", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
-        ps = sorted(glob.glob(os.path.join(fr, "*.jpg"))); frames = [(a + 2 * i, p) for i, p in enumerate(ps)]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=%g" % (1 / STEP), "-q:v", "2", os.path.join(fr, "%05d.jpg")])
+        ps = sorted(glob.glob(os.path.join(fr, "*.jpg"))); frames = [(a + i * STEP, p) for i, p in enumerate(ps)]
         if not frames: print("aucune image"); continue
         # images d'exemple pour régler la lecture (une par minute environ)
         ex = os.path.join(OUT, "exemples"); os.makedirs(ex, exist_ok=True)
         for k in range(0, len(frames), max(1, len(frames) // 4))[:4]:
-            subprocess.run(["cp", frames[k][1], os.path.join(ex, "%s_%d.jpg" % (vid, frames[k][0]))])
-        kept = changed(frames)[:300]; print(len(frames), "images,", len(kept), "différentes", flush=True)
+            subprocess.run(["cp", frames[k][1], os.path.join(ex, "%s_%d.jpg" % (vid, int(frames[k][0])))])
+        kept = changed(frames)[:1500]; print(len(frames), "images,", len(kept), "différentes", flush=True)
         t0 = time.time()
         with Pool(4) as pool: res = pool.map(ocr_one, kept, chunksize=4)
         print('OCR en %d s' % (time.time() - t0), flush=True)
         qs = [t for t, x in res if "?" in x][:8]
         pm = dict(frames)
-        for t in qs: subprocess.run(["cp", pm[t], os.path.join(ex, "%s_q%d.jpg" % (vid, t))])
+        for t in qs: subprocess.run(["cp", pm[t], os.path.join(ex, "%s_q%d.jpg" % (vid, int(t)))])
         h = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", files[0]], capture_output=True, text=True).stdout.strip()
         print("résolution", h, flush=True)
         with open(dst, "w", encoding="utf-8") as f:

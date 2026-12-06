@@ -8,6 +8,9 @@ on:
       crop:
         description: "Zone à lire : haut,bas en fractions de la hauteur (ex. 0.55,0.95) ; vide = tout l'écran"
         default: ""
+      pas:
+        description: "Une image toutes les N secondes (0.5 = très fin)"
+        default: "2"
       refaire:
         description: "oui pour refaire les vidéos déjà relues"
         default: "non"
@@ -39,6 +42,7 @@ jobs:
           IDS: ${{ github.event.inputs.ids }}
           CROP: ${{ github.event.inputs.crop }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
+          STEP: ${{ github.event.inputs.pas }}
           NSHARDS: "4"
           SHARD: ${{ matrix.shard }}
         run: python tools/relire_ecran.py
