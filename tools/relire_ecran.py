@@ -39,7 +39,7 @@ def ocr_one(args):
     im = ImageOps.autocontrast(im, cutoff=1)
     tmp = path + ".o.png"; im.save(tmp)
     best = ""
-    for psm in ("6", "4"):
+    for psm in ("6",):
         r = subprocess.run(["tesseract", tmp, "-", "-l", "fra", "--psm", psm], capture_output=True, text=True).stdout
         lines = [l.strip() for l in r.splitlines() if len(re.findall(r"[A-Za-zÀ-ÿ]", l)) >= 4]
         s = " / ".join(lines)
@@ -52,7 +52,7 @@ def changed(frames):
     keep, prev = [], None
     for t, p in frames:
         im = Image.open(p).convert("L").resize((96, 54))
-        if prev is None or sum(ImageChops.difference(im, prev).getdata()) / (96 * 54) > 2.5: keep.append((t, p))
+        if prev is None or sum(ImageChops.difference(im, prev).getdata()) / (96 * 54) > 6: keep.append((t, p))
         prev = im
     return keep
 
@@ -73,15 +73,17 @@ def main():
         files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith((".json", ".part"))]
         if not files: print("téléchargement impossible", r.stderr[-300:]); continue
         fr = os.path.join(tmp, "f"); os.makedirs(fr)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=1", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
-        ps = sorted(glob.glob(os.path.join(fr, "*.jpg"))); frames = [(a + i, p) for i, p in enumerate(ps)]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=1/2", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
+        ps = sorted(glob.glob(os.path.join(fr, "*.jpg"))); frames = [(a + 2 * i, p) for i, p in enumerate(ps)]
         if not frames: print("aucune image"); continue
         # images d'exemple pour régler la lecture (une par minute environ)
         ex = os.path.join(OUT, "exemples"); os.makedirs(ex, exist_ok=True)
         for k in range(0, len(frames), max(1, len(frames) // 4))[:4]:
             subprocess.run(["cp", frames[k][1], os.path.join(ex, "%s_%d.jpg" % (vid, frames[k][0]))])
-        kept = changed(frames); print(len(frames), "images,", len(kept), "différentes", flush=True)
-        with Pool(4) as pool: res = pool.map(ocr_one, kept)
+        kept = changed(frames)[:300]; print(len(frames), "images,", len(kept), "différentes", flush=True)
+        t0 = time.time()
+        with Pool(4) as pool: res = pool.map(ocr_one, kept, chunksize=4)
+        print('OCR en %d s' % (time.time() - t0), flush=True)
         with open(dst, "w", encoding="utf-8") as f:
             f.write("# %s %s fenêtre %s -> %s\n" % (vid, e.get("label"), fmt(a), fmt(b)))
             last = ""
