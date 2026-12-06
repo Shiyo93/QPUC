@@ -29,7 +29,7 @@ def window(vid):
     last = max([t for t, _ in sp] or [1800]); return max(0, last - 1000), last
 
 def ocr_one(args):
-    path, t = args
+    t, path = args
     from PIL import Image, ImageOps
     im = Image.open(path).convert("L")
     if CROP:
