@@ -1,5 +1,10 @@
 {
- "coup_fatal": [],
+ "coup_fatal": [
+  {
+   "t": 1291,
+   "q": "En dd ar Emme UE MOVE LR?"
+  }
+ ],
  "intro": [],
  "url": "https://www.facebook.com/Tipere68/videos/10214665196396352/?idorvanity=1544969725524010",
  "label": "20/12/2018",
@@ -8,952 +13,40 @@
  "mise_en_ligne": "",
  "voix": [
   {
-   "t": 4,
-   "text": "Bonjour !"
-  },
-  {
-   "t": 6,
-   "text": "C'est nous qui vont d'assommer à l'hier, ça va être un peu sûr."
-  },
-  {
-   "t": 8,
-   "text": "Merci."
-  },
-  {
-   "t": 25,
-   "text": "Je suis heureux de vous retrouver en cette fin de journée."
-  },
-  {
-   "t": 28,
-   "text": "C'est vrai que le froid s'est installé sur la France."
-  },
-  {
-   "t": 31,
-   "text": "Et alors, tant que le cœur est chaud et que l'accueil est témical,"
-  },
-  {
-   "t": 36,
-   "text": "que peut bien faire le climat sur nos sentiments et notre morale ?"
-  },
-  {
-   "t": 41,
-   "text": "Rien."
-  },
-  {
-   "t": 42,
-   "text": "Et c'est pour ça d'ailleurs que vous êtes de plus en plus nombreux"
-  },
-  {
-   "t": 45,
-   "text": "à venir nous retrouver chaque jour des millions, des millions."
-  },
-  {
-   "t": 48,
-   "text": "Et on remercie votre fidélité et votre chaleur."
-  },
-  {
-   "t": 52,
-   "text": "Et pour vous récompenser, on vous offre un beau champion et il s'appelle Romain."
-  },
-  {
-   "t": 56,
-   "text": "Romain qui a 3 victoires, 5200 euros, 23 ans, pompiers volontaires, célibataires."
-  },
-  {
-   "t": 65,
-   "text": "Ça c'était au début du jeu."
-  },
-  {
-   "t": 67,
-   "text": "Depuis, ça défile."
-  },
-  {
-   "t": 70,
-   "text": "Il y a du courrier, il y a du courrier."
-  },
-  {
-   "t": 72,
-   "text": "Vous pouvez être très sollicité."
-  },
-  {
-   "t": 73,
-   "text": "On peut, on peut."
-  },
-  {
-   "t": 74,
-   "text": "Bon, cher Romain, vous n'avez pas à être seul à jouer, bien sûr, vous le savez."
-  },
-  {
-   "t": 78,
-   "text": "On vous présente Fanny, bienvenue Fanny."
-  },
-  {
-   "t": 80,
-   "text": "Bonjour Fanny."
-  },
-  {
-   "t": 81,
-   "text": "Je suis le teuf-sermière en service d'urgence,"
-  },
-  {
-   "t": 84,
-   "text": "les biais responsibles en sécurité avec vous."
-  },
-  {
-   "t": 86,
-   "text": "Vous habitez luré en or éloir."
-  },
-  {
-   "t": 88,
-   "text": "C'est ça."
-  },
-  {
-   "t": 89,
-   "text": "Ravie de jouer avec vous."
-  },
-  {
-   "t": 90,
-   "text": "Merci."
-  },
-  {
-   "t": 91,
-   "text": "Et Fanny pour bien vous accueillir."
-  },
-  {
-   "t": 92,
-   "text": "Un petit cadeau pour vous."
-  },
-  {
-   "t": 93,
-   "text": "Merci."
-  },
-  {
-   "t": 94,
-   "text": "Pour des fêtes gourmandes et chocolatées,"
-  },
-  {
-   "t": 95,
-   "text": "J.Bruj est heureux de vous offrir cet assortiment composé d'oursants en guimog,"
-  },
-  {
-   "t": 99,
-   "text": "de savoureuses écorces et de cerisettes."
-  },
-  {
-   "t": 101,
-   "text": "C'est cool."
-  },
-  {
-   "t": 102,
-   "text": "Mais Romain, vous n'allez pas jouer seul."
-  },
-  {
-   "t": 104,
-   "text": "Vous allez jouer avec Nathalie Coré et Philippe Le Lièvre."
-  },
-  {
-   "t": 107,
-   "text": "Et Comptier Voluntaire."
-  },
-  {
-   "t": 109,
-   "text": "Bravo, formidable."
-  },
-  {
-   "t": 110,
-   "text": "Quant à vous Fanny, c'est Armelle et Jérémy Crédeville."
-  },
-  {
-   "t": 117,
-   "text": "Je suis sûr qu'on va faire un alphabet."
-  },
-  {
-   "t": 120,
-   "text": "Quelque chose me dit que..."
-  },
-  {
-   "t": 122,
-   "text": "Euh, excusez-moi, je ne sais pas."
-  },
-  {
-   "t": 124,
-   "text": "En tout cas, ce qui est sûr, c'est qu'on fait une première mort."
-  },
-  {
-   "t": 130,
-   "text": "Alors, pour ce alphabet à thème,"
-  },
-  {
-   "t": 134,
-   "text": "nous allons vous proposer le thème le soleil, Fanny."
-  },
-  {
-   "t": 137,
-   "text": "Est-ce que ça vous inspire, vous aimez le soleil ?"
-  },
-  {
-   "t": 139,
-   "text": "J'adore."
-  },
-  {
-   "t": 140,
-   "text": "Fanny, attention, une minute trente."
-  },
-  {
-   "t": 142,
-   "text": "C'est parti avec le A dans la mythologie,"
-  },
-  {
-   "t": 143,
-   "text": "car ce les brûles en s'approchant du soleil."
-  },
-  {
-   "t": 146,
-   "text": "Passe."
-  },
-  {
-   "t": 147,
-   "text": "Armelle."
-  },
-  {
-   "t": 148,
-   "text": "Oui."
-  },
-  {
-   "t": 149,
-   "text": "Jérémy le B, passe-temps préféré du vacancier sous le soleil."
-  },
-  {
-   "t": 151,
-   "text": "Bronsette."
-  },
-  {
-   "t": 152,
-   "text": "Oui."
-  },
-  {
-   "t": 153,
-   "text": "Fanny, le C, terme familier pour un soleil de plomb."
-  },
-  {
-   "t": 156,
-   "text": "Le canyar."
-  },
-  {
-   "t": 157,
-   "text": "Oui."
-  },
-  {
-   "t": 158,
-   "text": "Le D, suceur de sang allergique au soleil."
-  },
-  {
-   "t": 160,
-   "text": "Rapour là."
-  },
-  {
-   "t": 161,
-   "text": "Armelle."
-  },
-  {
-   "t": 162,
-   "text": "Oui."
-  },
-  {
-   "t": 163,
-   "text": "Le E, c'est un des enfants du soleil"
-  },
-  {
-   "t": 164,
-   "text": "dans les dessins animés, les mystérieuses tédores."
-  },
-  {
-   "t": 166,
-   "text": "Oui."
-  },
-  {
-   "t": 167,
-   "text": "Le F, Fanny, il prend le soleil en slip bleu dans camping."
-  },
-  {
-   "t": 172,
-   "text": "Passe."
-  },
-  {
-   "t": 173,
-   "text": "Franck Dubost."
-  },
-  {
-   "t": 174,
-   "text": "Oui, Armelle."
-  },
-  {
-   "t": 175,
-   "text": "Le G, pour Laurent Bouzzi,"
-  },
-  {
-   "t": 176,
-   "text": "manière dont le soleil donne la même couleur aux gens."
-  },
-  {
-   "t": 179,
-   "text": "Fanny."
-  },
-  {
-   "t": 180,
-   "text": "Passe."
-  },
-  {
-   "t": 181,
-   "text": "Armelle."
-  },
-  {
-   "t": 182,
-   "text": "Gentiment."
-  },
-  {
-   "t": 183,
-   "text": "Oui."
-  },
-  {
-   "t": 184,
-   "text": "Le A, Jérémy, qualifia un établissement"
-  },
-  {
-   "t": 185,
-   "text": "où l'on fait une cure de soleil au bord de la mer."
-  },
-  {
-   "t": 187,
-   "text": "Émiplégiques."
-  },
-  {
-   "t": 188,
-   "text": "Non."
-  },
-  {
-   "t": 189,
-   "text": "Fanny."
-  },
-  {
-   "t": 190,
-   "text": "Passe."
-  },
-  {
-   "t": 191,
-   "text": "Armelle."
-  },
-  {
-   "t": 192,
-   "text": "C'est quoi la définition ?"
-  },
-  {
-   "t": 193,
-   "text": "Qualifia un établissement"
-  },
-  {
-   "t": 194,
-   "text": "où l'on fait une cure de soleil au bord de la mer."
-  },
-  {
-   "t": 197,
-   "text": "Vous voyez pas ?"
-  },
-  {
-   "t": 198,
-   "text": "Un hébergement."
-  },
-  {
-   "t": 199,
-   "text": "Non."
-  },
-  {
-   "t": 200,
-   "text": "Helio marin."
-  },
-  {
-   "t": 201,
-   "text": "Ah oui."
-  },
-  {
-   "t": 202,
-   "text": "Oui, le marin."
-  },
-  {
-   "t": 203,
-   "text": "Attention, nous reprenons car il nous reste 34 secondes quand même"
-  },
-  {
-   "t": 206,
-   "text": "et ça n'est pas rien."
-  },
-  {
-   "t": 207,
-   "text": "Non."
-  },
-  {
-   "t": 208,
-   "text": "Fanny."
-  },
-  {
-   "t": 209,
-   "text": "Je vous propose maintenant avec lui,"
-  },
-  {
-   "t": 210,
-   "text": "plus il est élevé, plus on est protégé du soleil."
-  },
-  {
-   "t": 212,
-   "text": "L'indice de protection."
-  },
-  {
-   "t": 213,
-   "text": "Oui."
-  },
-  {
-   "t": 214,
-   "text": "Le G, l'empire du soleil, le vent, Armelle."
-  },
-  {
-   "t": 216,
-   "text": "Le Japon."
-  },
-  {
-   "t": 217,
-   "text": "Oui."
-  },
-  {
-   "t": 218,
-   "text": "Jérémy le L, roi qui a choisi le soleil pour emblemes."
-  },
-  {
-   "t": 221,
-   "text": "Ah, c'est Louis."
-  },
-  {
-   "t": 223,
-   "text": "Oui."
-  },
-  {
-   "t": 224,
-   "text": "Non, Fanny."
-  },
-  {
-   "t": 225,
-   "text": "Ah, c'est l'autre."
-  },
-  {
-   "t": 226,
-   "text": "Ah, oui."
-  },
-  {
-   "t": 227,
-   "text": "Armelle."
-  },
-  {
-   "t": 228,
-   "text": "14."
-  },
-  {
-   "t": 229,
-   "text": "Oui."
-  },
-  {
-   "t": 230,
-   "text": "Le M, la ville la plus ensoleillée de France en 2017."
-  },
-  {
-   "t": 232,
-   "text": "C'est Marseille."
-  },
-  {
-   "t": 233,
-   "text": "Jérémy, oui."
-  },
-  {
-   "t": 234,
-   "text": "Le N dans cette chanson Brigitte Bardot veut l'être complètement."
-  },
-  {
-   "t": 236,
-   "text": "Fanny."
-  },
-  {
-   "t": 237,
-   "text": "Nuit au soleil."
-  },
-  {
-   "t": 238,
-   "text": "Oui."
-  },
-  {
-   "t": 239,
-   "text": "Le O, petit parasol portatif sous lequel on s'abrite au soleil."
-  },
-  {
-   "t": 242,
-   "text": "Oui, Armelle."
-  },
-  {
-   "t": 243,
-   "text": "Le P est-elle des panneaux qui transforment l'énergie solaire ?"
-  },
-  {
-   "t": 246,
-   "text": "Votovoltaïque."
-  },
-  {
-   "t": 247,
-   "text": "Votovoltaïque."
-  },
-  {
-   "t": 248,
-   "text": "Votovoltaïque."
-  },
-  {
-   "t": 249,
-   "text": "On est l'église et c'était Votovoltaïque."
-  },
-  {
-   "t": 251,
-   "text": "Le P, moi, le soleil."
-  },
-  {
-   "t": 252,
-   "text": "Je ne connais pas."
-  },
-  {
-   "t": 254,
-   "text": "Nous sommes maintenant avec Fanny à 13 bonnes réponses."
-  },
-  {
-   "t": 257,
-   "text": "Qu'en est-il de remarque ?"
-  },
-  {
-   "t": 258,
-   "text": "Eh bien, nous allons savoir dans un instant."
-  },
-  {
-   "t": 260,
-   "text": "Romain, vous, votre thème est la Lune."
-  },
-  {
-   "t": 262,
-   "text": "Vous regardez la Lune parfois ?"
-  },
-  {
-   "t": 264,
-   "text": "J'ai regardé la Lune, la Lune, les étoiles, tout ça."
-  },
-  {
-   "t": 267,
-   "text": "De lancer pas Philippe sur le sujet, s'il vous plaît."
-  },
-  {
-   "t": 269,
-   "text": "Non, parce que c'est étonnant la Lune."
-  },
-  {
-   "t": 271,
-   "text": "C'est regarder cet astre, enfin, ce satellite terrestre et se dire,"
-  },
-  {
-   "t": 275,
-   "text": "c'est fou."
-  },
-  {
-   "t": 276,
-   "text": "Je vois la même chose que regarder Napoléon, César."
-  },
-  {
-   "t": 280,
-   "text": "Louis XIV justement."
-  },
-  {
-   "t": 282,
-   "text": "Cléopâtre."
-  },
-  {
-   "t": 283,
-   "text": "Cléopâtre."
-  },
-  {
-   "t": 284,
-   "text": "C'est vrai."
-  },
-  {
-   "t": 285,
-   "text": "Et c'est quand même fou."
-  },
-  {
-   "t": 286,
-   "text": "Et même parce qu'à l'Obispo, puisqu'il l'a si bien chanté."
-  },
-  {
-   "t": 288,
-   "text": "Attention."
-  },
-  {
-   "t": 291,
-   "text": "La culture est au porte de votre maison."
-  },
-  {
-   "t": 295,
-   "text": "Nous allons maintenant..."
-  },
-  {
-   "t": 297,
-   "text": "Attends sur le paillasson."
-  },
-  {
-   "t": 299,
-   "text": "C'est parti, le A, Romain."
-  },
-  {
-   "t": 301,
-   "text": "Programme spatial qui a permis à l'homme de marcher sur la Lune."
-  },
-  {
-   "t": 304,
-   "text": "Apollo."
-  },
-  {
-   "t": 305,
-   "text": "Oui."
-  },
-  {
-   "t": 306,
-   "text": "Atelier le B, créé par Peyot, il est déposé par une cigarne,"
-  },
-  {
-   "t": 308,
-   "text": "il y a un soir de lune bleue."
-  },
-  {
-   "t": 310,
-   "text": "Le bébé."
-  },
-  {
-   "t": 311,
-   "text": "Oui."
-  },
-  {
-   "t": 312,
-   "text": "Le bébé sang."
-  },
-  {
-   "t": 313,
-   "text": "Non, Philippe."
-  },
-  {
-   "t": 314,
-   "text": "Romain, bébé, je trompe."
-  },
-  {
-   "t": 316,
-   "text": "Oui."
-  },
-  {
-   "t": 317,
-   "text": "Nathalie le C, pour lui, le soleil a rendez-vous avec la Lune."
-  },
-  {
-   "t": 320,
-   "text": "Chantrenais."
-  },
-  {
-   "t": 321,
-   "text": "Oui."
-  },
-  {
-   "t": 322,
-   "text": "Philippe, le D, ce que l'on ferait pour son,"
-  },
-  {
-   "t": 324,
-   "text": "ou ça, bien aimé."
-  },
-  {
-   "t": 326,
-   "text": "Oui, merci."
-  },
-  {
-   "t": 328,
-   "text": "Romain."
-  },
-  {
-   "t": 329,
-   "text": "Décrocher la Lune."
-  },
-  {
-   "t": 330,
-   "text": "La plus longue du XXIe siècle,"
-  },
-  {
-   "t": 332,
-   "text": "la eu lieu le 27 juillet dernier."
-  },
-  {
-   "t": 334,
-   "text": "Les clips lunaires."
-  },
-  {
-   "t": 335,
-   "text": "Oui."
-  },
-  {
-   "t": 336,
-   "text": "Philippe, le F, les deux demi-lunes qui forment notre postérieure."
-  },
-  {
-   "t": 339,
-   "text": "Le Fesse."
-  },
-  {
-   "t": 340,
-   "text": "Oui."
-  },
-  {
-   "t": 341,
-   "text": "Romain, le G, héros de cinéma un peu lunaire,"
-  },
-  {
-   "t": 344,
-   "text": "qui porte une chaussure noire."
-  },
-  {
-   "t": 346,
-   "text": "Le grand blond."
-  },
-  {
-   "t": 347,
-   "text": "Oui."
-  },
-  {
-   "t": 348,
-   "text": "Nathalie le H, elle est changeante chez une personne lunatique."
-  },
-  {
-   "t": 351,
-   "text": "Humeur."
-  },
-  {
-   "t": 352,
-   "text": "Oui."
-  },
-  {
-   "t": 353,
-   "text": "Philippe, le I, groupe à qui l'on doit la chanson,"
-  },
-  {
-   "t": 355,
-   "text": "j'ai demandé à la Lune."
-  },
-  {
-   "t": 357,
-   "text": "Un dossier."
-  },
-  {
-   "t": 358,
-   "text": "Oui."
-  },
-  {
-   "t": 359,
-   "text": "Romain, le L, il est tout poilu."
-  },
-  {
-   "t": 360,
-   "text": "Les soirs de pleine lune."
-  },
-  {
-   "t": 361,
-   "text": "J'avais pas compris."
-  },
-  {
-   "t": 362,
-   "text": "Oui, tout poilu."
-  },
-  {
-   "t": 363,
-   "text": "Nathalie."
-  },
-  {
-   "t": 364,
-   "text": "Oui."
-  },
-  {
-   "t": 365,
-   "text": "Mais arrêtez de frapper Romain."
-  },
-  {
-   "t": 366,
-   "text": "M, petit-être jaune qui tente de voler la Lune"
-  },
-  {
-   "t": 369,
-   "text": "dans moins moche et méchant."
-  },
-  {
-   "t": 371,
-   "text": "Des mini-moises."
-  },
-  {
-   "t": 372,
-   "text": "Oui."
-  },
-  {
-   "t": 373,
-   "text": "Non."
-  },
-  {
-   "t": 374,
-   "text": "Des mini-mini-o."
-  },
-  {
-   "t": 375,
-   "text": "Des mini-mini-o."
-  },
-  {
-   "t": 376,
-   "text": "Des cours, des petits cours."
-  },
-  {
-   "t": 377,
-   "text": "Nathalie, le N, Nénie-Farblanc également appelé Lune-Dô."
-  },
-  {
-   "t": 379,
-   "text": "Les nafféances."
-  },
-  {
-   "t": 381,
-   "text": "Oui."
-  },
-  {
-   "t": 382,
-   "text": "Non, nafféances."
-  },
-  {
-   "t": 383,
-   "text": "Le O pour vous, Philippe, album dans lequel Tintin"
-  },
-  {
-   "t": 386,
-   "text": "prépare son voyage sur la Lune."
-  },
-  {
-   "t": 388,
-   "text": "Objectif Lune."
-  },
-  {
-   "t": 389,
-   "text": "Oui, très bien."
-  },
-  {
-   "t": 390,
-   "text": "Romain, le P, dans le cœur de la Lune, il n'y a pas de film."
-  },
-  {
-   "t": 392,
-   "text": "Il n'y a rien qu'en vrai."
-  },
-  {
-   "t": 393,
-   "text": "Pau pied, pour pied volontaire."
-  },
-  {
-   "t": 397,
-   "text": "C'est gentil, c'est en même."
-  },
-  {
-   "t": 399,
-   "text": "J'ai essayé."
-  },
-  {
-   "t": 400,
-   "text": "C'est très gentil."
-  },
-  {
-   "t": 401,
-   "text": "Mais j'avoue que j'ai trop boulé sur cela."
-  },
-  {
-   "t": 405,
-   "text": "En Bruxellois, on dit, il a broubelé."
-  },
-  {
-   "t": 407,
-   "text": "J'ai broubelé."
-  },
-  {
-   "t": 408,
-   "text": "Alors, mais qu'est-ce que c'était la phrase que vous avez tenté ?"
-  },
-  {
-   "t": 410,
-   "text": "Vous voulez dire, dans Au clair de la Lune,"
-  },
-  {
-   "t": 412,
-   "text": "il n'a pas de plumes."
-  },
-  {
-   "t": 415,
-   "text": "Tiens-vous."
-  },
-  {
-   "t": 416,
-   "text": "On a mis j'enclose."
-  },
-  {
-   "t": 419,
-   "text": "Attention, allez."
-  },
-  {
-   "t": 420,
-   "text": "Maintenant, on est sérieux"
-  },
-  {
-   "t": 421,
-   "text": "parce que c'est une émission sérieuse, vous le savez."
-  },
-  {
-   "t": 422,
-   "text": "C'est pour cela que vous êtes là."
+   "t": 423,
+   "text": "C'est pour ça que vous êtes là."
   },
   {
    "t": 424,
    "text": "Fanny et Romain, vous avez chacun 13 bonnes réponses."
   },
   {
-   "t": 427,
+   "t": 428,
    "text": "Vous avez donc chacun un point."
   },
   {
-   "t": 431,
-   "text": "Allez, on va vous départager dans la manche 2."
+   "t": 429,
+   "text": "Allez on va vous départager dans la manche 2."
   },
   {
    "t": 433,
-   "text": "On va jouer avec les synonymes."
+   "text": "On va jouer avec le synonyme."
   },
   {
    "t": 434,
-   "text": "Le but du jeu est tout simple."
+   "text": "Le but du jeu est de tout ça."
   },
   {
    "t": 440,
-   "text": "Vous vous trouverez le synonyme du mot que je vais vous citer."
+   "text": "Vous vous trouvez le synonyme du mot que je vais vous citer."
   },
   {
    "t": 443,
-   "text": "Il y en aura plusieurs des mots."
+   "text": "Et il y en aura plusieurs des mots."
   },
   {
    "t": 444,
-   "text": "On commence avec vous, Fanny."
+   "text": "On commence avec vous Fanny."
   },
   {
    "t": 446,
@@ -965,7 +58,7 @@
   },
   {
    "t": 448,
-   "text": "Top, c'est parti."
+   "text": "Top c'est parti."
   },
   {
    "t": 449,
@@ -977,334 +70,326 @@
   },
   {
    "t": 452,
-   "text": "Oui. Armelle."
+   "text": "Oui."
   },
   {
    "t": 453,
-   "text": "Rival."
+   "text": "Armelle."
   },
   {
    "t": 454,
+   "text": "Rival."
+  },
+  {
+   "t": 457,
    "text": "Jérémy."
   },
   {
    "t": 457,
-   "text": "Adversaire."
+   "text": "Oui."
   },
   {
-   "t": 458,
-   "text": "Oui. Fanny."
+   "t": 459,
+   "text": "Fanny."
   },
   {
    "t": 459,
    "text": "Pro-ibé."
   },
   {
-   "t": 460,
-   "text": "Interdier."
+   "t": 461,
+   "text": "Interdire."
   },
   {
    "t": 461,
-   "text": "Oui. Armelle."
-  },
-  {
-   "t": 462,
-   "text": "Prômeneur."
-  },
-  {
-   "t": 463,
-   "text": "Flaneur."
-  },
-  {
-   "t": 464,
-   "text": "Oui. Jérémy."
-  },
-  {
-   "t": 465,
-   "text": "Cadeau."
-  },
-  {
-   "t": 466,
-   "text": "Présent."
-  },
-  {
-   "t": 467,
-   "text": "Oui. Fanny."
-  },
-  {
-   "t": 468,
-   "text": "Devaine."
-  },
-  {
-   "t": 469,
-   "text": "Passes."
-  },
-  {
-   "t": 470,
-   "text": "Armelle. Devaine."
-  },
-  {
-   "t": 471,
-   "text": "Hatchant."
-  },
-  {
-   "t": 472,
-   "text": "Poisse."
-  },
-  {
-   "t": 473,
-   "text": "Oui. Jérémy."
-  },
-  {
-   "t": 474,
-   "text": "Fanny."
-  },
-  {
-   "t": 475,
-   "text": "Déboîtement."
-  },
-  {
-   "t": 476,
-   "text": "Luxation."
-  },
-  {
-   "t": 477,
-   "text": "Oui. Armelle."
-  },
-  {
-   "t": 478,
-   "text": "Au maître."
-  },
-  {
-   "t": 479,
-   "text": "Oublier."
-  },
-  {
-   "t": 480,
    "text": "Oui."
   },
   {
-   "t": 481,
-   "text": "Jérémy."
-  },
-  {
-   "t": 482,
-   "text": "Obsolette."
-  },
-  {
-   "t": 483,
-   "text": "Crac."
-  },
-  {
-   "t": 484,
-   "text": "Fanny."
-  },
-  {
-   "t": 485,
-   "text": "Obsolette."
-  },
-  {
-   "t": 486,
+   "t": 463,
    "text": "Armelle."
   },
   {
-   "t": 488,
+   "t": 463,
+   "text": "Prômeneur."
+  },
+  {
+   "t": 465,
+   "text": "Flaneur."
+  },
+  {
+   "t": 465,
+   "text": "Oui."
+  },
+  {
+   "t": 467,
+   "text": "Jérémy."
+  },
+  {
+   "t": 467,
+   "text": "Cadeau."
+  },
+  {
+   "t": 469,
+   "text": "Présent."
+  },
+  {
+   "t": 469,
+   "text": "Oui."
+  },
+  {
+   "t": 471,
+   "text": "Fanny."
+  },
+  {
+   "t": 471,
+   "text": "Devaine."
+  },
+  {
+   "t": 473,
+   "text": "Passes."
+  },
+  {
+   "t": 473,
+   "text": "Armelle."
+  },
+  {
+   "t": 475,
+   "text": "Devaine."
+  },
+  {
+   "t": 475,
+   "text": "Pachant."
+  },
+  {
+   "t": 477,
+   "text": "Poisse."
+  },
+  {
+   "t": 477,
+   "text": "Oui."
+  },
+  {
+   "t": 479,
+   "text": "Jérémy."
+  },
+  {
+   "t": 479,
+   "text": "Fanny."
+  },
+  {
+   "t": 481,
+   "text": "Déboîtement."
+  },
+  {
+   "t": 481,
+   "text": "Luxation."
+  },
+  {
+   "t": 483,
+   "text": "Oui."
+  },
+  {
+   "t": 483,
+   "text": "Armelle."
+  },
+  {
+   "t": 485,
+   "text": "Oublier."
+  },
+  {
+   "t": 485,
+   "text": "Oui."
+  },
+  {
+   "t": 487,
+   "text": "Armelle."
+  },
+  {
+   "t": 487,
    "text": "Obsolette."
   },
   {
-   "t": 490,
+   "t": 489,
    "text": "C'est caduc."
+  },
+  {
+   "t": 489,
+   "text": "Caduc."
   },
   {
    "t": 491,
    "text": "Caduc."
   },
   {
-   "t": 492,
-   "text": "Caduc."
-  },
-  {
-   "t": 493,
+   "t": 491,
    "text": "On repart avec vous Fanny."
   },
   {
    "t": 495,
-   "text": "Oui."
-  },
-  {
-   "t": 496,
    "text": "Top."
   },
   {
-   "t": 497,
+   "t": 495,
    "text": "Tactre."
   },
   {
-   "t": 499,
+   "t": 497,
    "text": "Armelle."
   },
   {
-   "t": 500,
-   "text": "Tactre."
+   "t": 497,
+   "text": "Duc de massif."
   },
   {
-   "t": 501,
-   "text": "Dytomacie."
-  },
-  {
-   "t": 502,
+   "t": 499,
    "text": "Distinction."
   },
   {
-   "t": 503,
+   "t": 499,
    "text": "Non."
   },
   {
-   "t": 504,
+   "t": 501,
    "text": "C'était la délicatesse."
   },
   {
-   "t": 505,
+   "t": 501,
    "text": "On repart avec vous Fanny."
+  },
+  {
+   "t": 503,
+   "text": "Oui."
+  },
+  {
+   "t": 503,
+   "text": "Top."
+  },
+  {
+   "t": 505,
+   "text": "Mirage."
+  },
+  {
+   "t": 505,
+   "text": "Illusion."
   },
   {
    "t": 507,
    "text": "Oui."
   },
   {
-   "t": 508,
-   "text": "Top."
-  },
-  {
-   "t": 509,
-   "text": "Mirage."
-  },
-  {
-   "t": 510,
-   "text": "Illusion."
-  },
-  {
-   "t": 511,
-   "text": "Oui. Armelle."
-  },
-  {
-   "t": 512,
-   "text": "Perfide."
-  },
-  {
-   "t": 513,
-   "text": "Fébré."
-  },
-  {
-   "t": 514,
-   "text": "Leur."
-  },
-  {
-   "t": 515,
-   "text": "Courbe."
-  },
-  {
-   "t": 516,
-   "text": "Oui. Jérémy."
-  },
-  {
-   "t": 517,
-   "text": "Fanny."
-  },
-  {
-   "t": 518,
-   "text": "Implicite."
-  },
-  {
-   "t": 519,
+   "t": 507,
    "text": "Armelle."
   },
   {
-   "t": 520,
+   "t": 509,
+   "text": "Perfide."
+  },
+  {
+   "t": 509,
+   "text": "Fébré."
+  },
+  {
+   "t": 511,
+   "text": "Leur."
+  },
+  {
+   "t": 511,
+   "text": "Oui."
+  },
+  {
+   "t": 513,
    "text": "Jérémy."
   },
   {
+   "t": 513,
+   "text": "Fanny."
+  },
+  {
+   "t": 515,
+   "text": "Implicité."
+  },
+  {
+   "t": 515,
+   "text": "Fasse."
+  },
+  {
+   "t": 517,
+   "text": "Armelle."
+  },
+  {
+   "t": 517,
+   "text": "Jérémy."
+  },
+  {
+   "t": 519,
+   "text": "Tassite."
+  },
+  {
+   "t": 519,
+   "text": "Oui."
+  },
+  {
    "t": 521,
-   "text": "Tacite."
+   "text": "Fanny."
   },
   {
-   "t": 522,
-   "text": "Oui. Fanny."
-  },
-  {
-   "t": 523,
+   "t": 521,
    "text": "Perforé."
   },
   {
-   "t": 524,
-   "text": "Et c'était trouvé le sénat-nîmes de Perforé."
+   "t": 523,
+   "text": "Et c'était troué le sénatine de Perforé."
   },
   {
-   "t": 526,
-   "text": "C'était 11 bonnes réponses pour l'équipe de Fanny."
+   "t": 525,
+   "text": "Fassite."
   },
   {
-   "t": 528,
+   "t": 527,
+   "text": "11 bonnes réponses pour l'équipe de Fanny."
+  },
+  {
+   "t": 529,
    "text": "Merci beaucoup."
   },
   {
    "t": 529,
-   "text": "En évoquant rival adversaire,"
-  },
-  {
-   "t": 532,
-   "text": "c'est bien sûr penser à ce match incroyable"
+   "text": "En évoquant rival adversaire, c'est bien sûr pensé à ce match incroyable entre"
   },
   {
    "t": 535,
-   "text": "entre Mohammed Ali et Forman il y a quelques années de cela."
+   "text": "Mohamed Ali et Forman il y a quelques années de cela."
   },
   {
-   "t": 538,
-   "text": "Et vous parlez ainsi du trash talking."
+   "t": 539,
+   "text": "Et vous parlez ainsi du trash talking pour ceux qui ne connaissent pas la box."
   },
   {
-   "t": 541,
-   "text": "Pour ceux qui ne connaissent pas la box,"
+   "t": 543,
+   "text": "C'est une discipline en fait."
   },
   {
-   "t": 542,
-   "text": "le trash talking, c'est une discipline en fait."
+   "t": 545,
+   "text": "Alors avec Mohamed Ali qui est arrivé à son point le plus ultime qui était en fait"
   },
   {
-   "t": 546,
-   "text": "Alors avec Mohammed Ali qui est arrivé à son point le plus ultime,"
-  },
-  {
-   "t": 550,
-   "text": "qui était en fait l'idée d'utiliser des hyperboles"
-  },
-  {
-   "t": 554,
-   "text": "ou bien des figures de style pour déstabiliser son adversaire"
+   "t": 551,
+   "text": "l'idée d'utiliser des hyperbole ou bien des figures de style pour déstabiliser"
   },
   {
    "t": 557,
-   "text": "ou galvaliser ses propres troupes"
+   "text": "son adversaire ou galvaniser ses propres troupes en parlant de manière très provocatrice."
   },
   {
-   "t": 559,
-   "text": "en parlant de manière très provocatrice."
-  },
-  {
-   "t": 562,
-   "text": "Et Mohammed Ali, le fameux jour où il se trouve face à Forman,"
-  },
-  {
-   "t": 565,
-   "text": "lui avait dit ceci."
+   "t": 561,
+   "text": "Et Mohamed Ali, le fameux jour où il se trouve face à Forman, lui avait dit ceci."
   },
   {
    "t": 567,
    "text": "Écoutez."
   },
   {
-   "t": 568,
+   "t": 567,
    "text": "Démonstration."
   },
   {
@@ -1312,15 +397,15 @@
    "text": "C'était en anglais bien sûr."
   },
   {
-   "t": 570,
-   "text": "Je vole comme le papillon, pique comme la beille."
+   "t": 569,
+   "text": "Je vole comme le papillon, pique comme la beille, ses points ne peuvent pas toucher,"
   },
   {
    "t": 573,
-   "text": "Ces points ne peuvent pas toucher ce que ses yeux ne voient pas."
+   "text": "ce que ses yeux ne voient pas."
   },
   {
-   "t": 576,
+   "t": 575,
    "text": "Il lui a dit tout ça en lui mettant des coups de poing ?"
   },
   {
@@ -1328,31 +413,27 @@
    "text": "Juste avant."
   },
   {
-   "t": 580,
+   "t": 579,
    "text": "Non, juste avant."
   },
   {
    "t": 581,
-   "text": "Ah, juste avant il fait comme ça."
+   "text": "Ah, juste avant il fait comme ça et tout ça et après il t'apprend."
   },
   {
    "t": 583,
-   "text": "Après il a posé."
-  },
-  {
-   "t": 584,
    "text": "Et claque, un bourpif."
   },
   {
    "t": 585,
-   "text": "Évidemment le ton que l'autre comprenne ce qu'il venait de dire."
+   "text": "Bien évidemment le temps que l'autre comprenne ce qu'il venait de dire."
   },
   {
-   "t": 588,
-   "text": "Et oui, c'est pour ça qu'il n'est pas con, Mohammed Ali."
+   "t": 587,
+   "text": "Et oui, c'est pour ça qu'il n'est pas con Mohamed Ali."
   },
   {
-   "t": 590,
+   "t": 589,
    "text": "Il comprend le truc."
   },
   {
@@ -1360,8 +441,8 @@
    "text": "Ah oui, parce que moi je serais tétanisé."
   },
   {
-   "t": 592,
-   "text": "On se bat une réponse égale ou à battre Romain."
+   "t": 591,
+   "text": "On se bat une réponse égalée ou à battre Romain."
   },
   {
    "t": 595,
@@ -1369,14 +450,18 @@
   },
   {
    "t": 597,
-   "text": "Il y a l'onsie."
+   "text": "Il y a Nonsi."
   },
   {
-   "t": 598,
+   "t": 597,
    "text": "Top."
   },
   {
-   "t": 600,
+   "t": 599,
+   "text": "Il y a Yéne."
+  },
+  {
+   "t": 599,
    "text": "Benjamin."
   },
   {
@@ -1384,15 +469,15 @@
    "text": "Oui, Nathalie."
   },
   {
-   "t": 602,
-   "text": "Réciproque."
+   "t": 601,
+   "text": "Réciproc."
   },
   {
    "t": 603,
-   "text": "Mutuelle."
+   "text": "Mutuel."
   },
   {
-   "t": 604,
+   "t": 603,
    "text": "Oui, Philippe."
   },
   {
@@ -1400,103 +485,115 @@
    "text": "Églefin."
   },
   {
-   "t": 607,
+   "t": 605,
    "text": "Églefin."
   },
   {
-   "t": 608,
+   "t": 607,
    "text": "Églefin, oui."
   },
   {
-   "t": 610,
+   "t": 607,
    "text": "Romain."
   },
   {
-   "t": 611,
+   "t": 609,
    "text": "Cabillaud."
   },
   {
-   "t": 612,
+   "t": 609,
    "text": "Oui."
+  },
+  {
+   "t": 611,
+   "text": "Nathalie."
+  },
+  {
+   "t": 611,
+   "text": "La bacalao."
   },
   {
    "t": 613,
-   "text": "Nathalie."
-  },
-  {
-   "t": 614,
-   "text": "La bacalaon."
-  },
-  {
-   "t": 615,
    "text": "Désabusé."
   },
   {
-   "t": 616,
-   "text": "Désabusé."
-  },
-  {
-   "t": 617,
+   "t": 613,
    "text": "Désillusionné."
   },
   {
-   "t": 618,
+   "t": 615,
    "text": "Non, Philippe."
   },
   {
-   "t": 619,
+   "t": 615,
    "text": "Désenchanté."
   },
   {
-   "t": 620,
+   "t": 617,
    "text": "Oui, Romain."
   },
   {
+   "t": 617,
+   "text": "Dracognan."
+  },
+  {
+   "t": 619,
+   "text": "Drastique."
+  },
+  {
+   "t": 619,
+   "text": "Oui, Nathalie."
+  },
+  {
    "t": 621,
-   "text": "Draconien."
-  },
-  {
-   "t": 622,
-   "text": "Ehh, drastique."
-  },
-  {
-   "t": 623,
-   "text": "Oui."
-  },
-  {
-   "t": 624,
-   "text": "Nathalie."
-  },
-  {
-   "t": 625,
    "text": "Délasté."
   },
   {
-   "t": 626,
+   "t": 621,
    "text": "Allégez."
   },
   {
-   "t": 627,
+   "t": 623,
    "text": "Oui, Philippe."
   },
   {
-   "t": 628,
-   "text": "Monarche."
+   "t": 623,
+   "text": "Roi."
+  },
+  {
+   "t": 625,
+   "text": "Oui, Romain."
+  },
+  {
+   "t": 625,
+   "text": "Romain."
+  },
+  {
+   "t": 627,
+   "text": "Romain."
+  },
+  {
+   "t": 627,
+   "text": "Roi."
+  },
+  {
+   "t": 629,
+   "text": "Monarc."
   },
   {
    "t": 629,
    "text": "Oui, Romain."
   },
   {
-   "t": 630,
+   "t": 631,
    "text": "Bagnère."
   },
   {
    "t": 631,
-   "text": "Étonnard."
+   "text": "Et tendard."
   },
   {
-   "t": 632,
+   "t": 633,
    "text": "Oui, Nathalie."
   },
   {
@@ -1504,35 +601,39 @@
    "text": "Charpent."
   },
   {
-   "t": 634,
-   "text": "Aux saturs."
+   "t": 635,
+   "text": "Au Satur."
   },
   {
    "t": 635,
    "text": "Oui, Philippe."
   },
   {
-   "t": 636,
+   "t": 637,
    "text": "Investigation."
   },
   {
    "t": 637,
-   "text": "En qui est-ce qu'il..."
+   "text": "En..."
+  },
+  {
+   "t": 639,
+   "text": "Est-ce qu'il..."
   },
   {
    "t": 639,
    "text": "Romain."
   },
   {
-   "t": 640,
-   "text": "En tête."
+   "t": 641,
+   "text": "En fait."
   },
   {
    "t": 641,
    "text": "Oui, Nathalie."
   },
   {
-   "t": 642,
+   "t": 643,
    "text": "Entourage."
   },
   {
@@ -1540,7 +641,7 @@
    "text": "Entourage."
   },
   {
-   "t": 644,
+   "t": 645,
    "text": "Voisinage."
   },
   {
@@ -1548,11 +649,11 @@
    "text": "Oui, Philippe."
   },
   {
-   "t": 646,
+   "t": 647,
    "text": "Coach."
   },
   {
-   "t": 648,
+   "t": 647,
    "text": "Et Romain."
   },
   {
@@ -1560,7 +661,7 @@
    "text": "Entraîneur."
   },
   {
-   "t": 650,
+   "t": 649,
    "text": "Oui, Nathalie."
   },
   {
@@ -1568,15 +669,15 @@
    "text": "Nigo."
   },
   {
-   "t": 652,
+   "t": 651,
    "text": "Nigo."
   },
   {
    "t": 653,
-   "text": "N'imbessile."
+   "text": "Nimbécile."
   },
   {
-   "t": 654,
+   "t": 653,
    "text": "Philippe."
   },
   {
@@ -1584,15 +685,15 @@
    "text": "Romain."
   },
   {
-   "t": 656,
-   "text": "Éritage."
+   "t": 655,
+   "text": "Nier."
   },
   {
    "t": 657,
    "text": "Succession."
   },
   {
-   "t": 658,
+   "t": 657,
    "text": "Oui, Nathalie."
   },
   {
@@ -1600,67 +701,87 @@
    "text": "Riel."
   },
   {
-   "t": 660,
-   "text": "Et j'ai 14 bonnes réponses."
+   "t": 659,
+   "text": "Délasté."
   },
   {
-   "t": 662,
-   "text": "Bon pied."
-  },
-  {
-   "t": 663,
-   "text": "Allez."
-  },
-  {
-   "t": 664,
+   "t": 661,
    "text": "14 bonnes réponses."
   },
   {
-   "t": 666,
-   "text": "Vous survolez cette manche."
+   "t": 661,
+   "text": "Romain."
   },
   {
-   "t": 668,
+   "t": 663,
+   "text": "Romain."
+  },
+  {
+   "t": 663,
+   "text": "Allégez."
+  },
+  {
+   "t": 665,
+   "text": "14 bonnes réponses."
+  },
+  {
+   "t": 665,
+   "text": "Nous survolais cette manche."
+  },
+  {
+   "t": 667,
    "text": "Bravo."
   },
   {
-   "t": 669,
+   "t": 667,
    "text": "Superbe."
   },
   {
-   "t": 670,
+   "t": 669,
    "text": "C'est beau."
   },
   {
-   "t": 671,
+   "t": 669,
    "text": "C'est noble."
   },
   {
-   "t": 672,
+   "t": 671,
    "text": "Ah, c'est noble."
   },
   {
-   "t": 673,
-   "text": "Voilà, le mot juste toujours avec Philippe Le Lievre."
+   "t": 671,
+   "text": "Voilà."
   },
   {
-   "t": 676,
+   "t": 673,
+   "text": "Le mot juste toujours avec Philippe Le Lievre."
+  },
+  {
+   "t": 675,
    "text": "C'est noble."
   },
   {
+   "t": 675,
+   "text": "Je n'allais presque pas assez vite pour vous, j'avais l'impression."
+  },
+  {
    "t": 677,
-   "text": "Je l'ai cru que pas assez vite pour vous, j'avais l'impression."
+   "text": "Oui, oui."
   },
   {
    "t": 679,
-   "text": "C'est un conseil pour moi."
+   "text": "C'est bien."
   },
   {
-   "t": 680,
-   "text": "C'est à qu'on s'est entraîné des heures et des heures."
+   "t": 679,
+   "text": "C'est bien pour moi."
   },
   {
-   "t": 682,
+   "t": 681,
+   "text": "C'est à cause d'entraîner des heures et des heures."
+  },
+  {
+   "t": 681,
    "text": "On a un peu plus supporté."
   },
   {
@@ -1668,92 +789,76 @@
    "text": "Rappel."
   },
   {
-   "t": 684,
-   "text": "Par rapport à roi et monarque,"
+   "t": 683,
+   "text": "Rappel."
   },
   {
-   "t": 686,
-   "text": "la reine Elizabeth II est considérée comme le monarque"
+   "t": 685,
+   "text": "Mais il a pas eu de bonheur aussi."
   },
   {
-   "t": 688,
-   "text": "ayant le plus longtemps régné jusqu'à ce jour."
+   "t": 687,
+   "text": "En fait, par rapport à Roi et Monarch et la reine, Elizabeth II est considérée comme le"
   },
   {
-   "t": 690,
-   "text": "66 ans, je vous le rappelle."
+   "t": 691,
+   "text": "Monarch qui ayant le plus longtemps régné jusqu'à ce jour, 66 ans."
   },
   {
-   "t": 692,
-   "text": "Elle est montée sur le trône en 1952."
-  },
-  {
-   "t": 694,
-   "text": "En 1922."
+   "t": 693,
+   "text": "Je vous le rappelle."
   },
   {
    "t": 695,
-   "text": "Trampeau N'i Capité, à longs-mose."
+   "text": "Elle est montée sur le trône en 1952."
   },
   {
    "t": 699,
-   "text": "Anaxi, on dit."
+   "text": "Mais n'est-ce pas..."
   },
   {
    "t": 700,
-   "text": "Oui, c'est vrai."
+   "text": "Ah oui mais Apropos Nicarapitais."
   },
   {
-   "t": 701,
-   "text": "C'est une homélergie constitutionnelle."
+   "t": 702,
+   "text": "Anne-Naxxie, mon don est vit."
   },
   {
    "t": 703,
-   "text": "Oui."
+   "text": "Oui, c'est vrai."
   },
   {
    "t": 704,
-   "text": "Mais en fin,"
+   "text": "C'est une homélergie constitutionnelle."
   },
   {
    "t": 705,
-   "text": "il semblerait que ce ne soit pas le monarque"
+   "text": "On ne sait jamais."
   },
   {
-   "t": 707,
-   "text": "qui a régné le plus longtemps."
-  },
-  {
-   "t": 709,
-   "text": "Non."
+   "t": 706,
+   "text": "Mais enfin, il semblerait que ce ne soit pas le Monarch qui a régné le plus longtemps."
   },
   {
    "t": 710,
-   "text": "Qui est-ce donc?"
+   "text": "Non."
   },
   {
    "t": 711,
-   "text": "C'est Sobouza."
+   "text": "Et qui est ce don?"
   },
   {
    "t": 712,
-   "text": "Sobouza II pour être très précis."
+   "text": "Ce Bousa, ce Bousa II pour être très précis."
   },
   {
-   "t": 714,
-   "text": "Il était pas non plus là."
-  },
-  {
-   "t": 716,
+   "t": 715,
    "text": "Le père du Firicou."
   },
   {
-   "t": 718,
-   "text": "Il est monté sur le trône en 1899."
-  },
-  {
-   "t": 722,
-   "text": "Il avait 4 mois le petit mignon."
+   "t": 717,
+   "text": "Il est monté sur le trône en 1899. Il avait 4 mois le petit mignon."
   },
   {
    "t": 724,
@@ -1777,222 +882,310 @@
   },
   {
    "t": 735,
-   "text": "C'est lui qui a arraché quasiment de ses dents."
+   "text": "C'est lui qui a arraché quasiment de ses dents"
   },
   {
-   "t": 740,
-   "text": "L'indépendance de son pays, le Sois-Illand."
+   "t": 739,
+   "text": "l'indépendance de son pays, le Sois-Illand,"
   },
   {
    "t": 742,
-   "text": "Pendant que la reine, bien sûr, était déjà en train de régner."
+   "text": "pendant que la reine, bien sûr, était déjà en train de régner,"
   },
   {
    "t": 745,
-   "text": "Puisque c'était dans 1968."
+   "text": "puisque c'était dans 1968."
   },
   {
    "t": 748,
-   "text": "C'est celui, en fait, le roi qui a le plus longtemps régné."
+   "text": "Donc voilà, c'est celui, en fait, le roi qui a le plus longtemps"
   },
   {
-   "t": 752,
+   "t": 751,
+   "text": "régné pour le moment sur la terre."
+  },
+  {
+   "t": 753,
    "text": "Et comment s'appelait-il ?"
   },
   {
    "t": 754,
-   "text": "Sobouza II."
+   "text": "Saubouza II."
+  },
+  {
+   "t": 755,
+   "text": "Saubouza II."
   },
   {
    "t": 756,
-   "text": "C'est à placer dans un dîner."
+   "text": "Non, parce que ça, c'est à placer dans un dîner,"
   },
   {
-   "t": 758,
-   "text": "Ça fait tout de suite."
+   "t": 757,
+   "text": "ça fait tout de suite, ça passe son nom."
+  },
+  {
+   "t": 759,
+   "text": "Saubouza II."
   },
   {
    "t": 760,
-   "text": "Sobouza II."
+   "text": "Saubouza II."
+  },
+  {
+   "t": 761,
+   "text": "Saubouza II."
   },
   {
    "t": 762,
-   "text": "Si vous faites Sobouza I, il avait régné très peu de temps."
+   "text": "Parce que si vous faites Saubouza I,"
+  },
+  {
+   "t": 763,
+   "text": "il avait régné très peu de temps."
   },
   {
    "t": 764,
-   "text": "On a même pas eu le temps d'apprendre son nom."
+   "text": "Oui, très peu de temps."
+  },
+  {
+   "t": 765,
+   "text": "Une dix entrées."
+  },
+  {
+   "t": 766,
+   "text": "On a même eu le temps d'apprendre son nom."
   },
   {
    "t": 767,
-   "text": "Sobouza II."
+   "text": "Saubouza II."
+  },
+  {
+   "t": 768,
+   "text": "Oui, voilà."
   },
   {
    "t": 769,
-   "text": "Merci Olivier. 11 bonnes réponses pour Fanny."
+   "text": "Merci beaucoup Olivier."
   },
   {
-   "t": 772,
-   "text": "14 bonnes réponses pour Romain."
+   "t": 770,
+   "text": "Et 11 bonnes réponses pour Fanny, 14 bonnes réponses"
+  },
+  {
+   "t": 773,
+   "text": "pour Mal et 2 points de cette manche."
   },
   {
    "t": 774,
-   "text": "Je vous reviens."
+   "text": "Je vous reviens de Romain Fanny pour un point."
   },
   {
    "t": 776,
-   "text": "Et vous, Romain, vous remet les 3."
+   "text": "Bien mérité, mon gars."
   },
   {
-   "t": 779,
+   "t": 777,
+   "text": "Et pour Romain, on remet les 3."
+  },
+  {
+   "t": 781,
    "text": "Passons à la manche 3."
   },
   {
    "t": 782,
-   "text": "Attention, les mots composés, c'est ce que je vais vous proposer maintenant."
+   "text": "Attention, les mots composés,"
+  },
+  {
+   "t": 791,
+   "text": "c'est ce que je vais vous proposer maintenant."
   },
   {
    "t": 793,
-   "text": "Vous le savez à la maison, vous allez avoir à l'écran."
+   "text": "Vous le savez à la maison, vous allez avoir à l'écran,"
   },
   {
    "t": 795,
-   "text": "Bien sûr, les initiales de ces mots composés."
+   "text": "bien sûr, les initiales de ces mots composés,"
   },
   {
-   "t": 798,
-   "text": "Une petite définition."
+   "t": 797,
+   "text": "une petite définition,"
   },
   {
-   "t": 800,
-   "text": "Vous avez quand même des gens sympas."
+   "t": 799,
+   "text": "parce qu'on est quand même des gens sympas,"
   },
   {
-   "t": 802,
-   "text": "Et puis vous me retrouvez tout ça."
+   "t": 801,
+   "text": "et puis vous me retrouvez tout ça."
   },
   {
-   "t": 804,
-   "text": "Attention, si je vous dis à toute vitesse."
+   "t": 801,
+   "text": "Attention, je vous dis à toute vitesse,"
   },
   {
-   "t": 806,
-   "text": "En effet, c'est d'un."
+   "t": 805,
+   "text": "en effet, c'est d'en va."
   },
   {
-   "t": 808,
+   "t": 807,
    "text": "Allez, on y va."
   },
   {
-   "t": 811,
+   "t": 809,
    "text": "Maux composés maintenant."
   },
   {
-   "t": 813,
+   "t": 812,
    "text": "Laissez passer pour le musée Oui Fanny."
   },
   {
    "t": 815,
-   "text": "Armelle."
+   "text": "Mon fil."
   },
   {
-   "t": 817,
-   "text": "Oui en effet."
+   "t": 816,
+   "text": "Oui, en effet."
+  },
+  {
+   "t": 818,
+   "text": "Bravo."
   },
   {
    "t": 819,
-   "text": "Maintenant si je vous dis provisions en prévision."
+   "text": "Maintenant, si je vous dis provisions en prévision,"
+  },
+  {
+   "t": 827,
+   "text": "oui."
   },
   {
    "t": 828,
    "text": "En cas."
   },
   {
-   "t": 830,
-   "text": "En effet."
+   "t": 829,
+   "text": "Voilà, en effet."
+  },
+  {
+   "t": 831,
+   "text": "Bravo."
   },
   {
    "t": 832,
    "text": "Premier."
   },
   {
-   "t": 836,
-   "text": "Poste militaire."
+   "t": 833,
+   "text": "Oui, c'est par là-bas."
+  },
+  {
+   "t": 835,
+   "text": "Reposte militaire."
+  },
+  {
+   "t": 837,
+   "text": "Oui."
   },
   {
    "t": 838,
-   "text": "Une contre-offensive."
-  },
-  {
-   "t": 840,
    "text": "En effet."
   },
   {
-   "t": 842,
-   "text": "Quoi?"
+   "t": 839,
+   "text": "Mais si vous dites pas prêt."
   },
   {
-   "t": 844,
-   "text": "Je vous entends."
+   "t": 841,
+   "text": "Quoi ?"
+  },
+  {
+   "t": 842,
+   "text": "N'avez pas dit prêt."
+  },
+  {
+   "t": 843,
+   "text": "Concentre-toi."
+  },
+  {
+   "t": 845,
+   "text": "N'avez pas dit prêt feu."
   },
   {
    "t": 846,
-   "text": "Je vous en dis préfeuille."
+   "text": "Moi, je ne l'en ai pas, j'étais commencée."
   },
   {
    "t": 848,
-   "text": "Mais il faut que je dise préfeuille à chaque fois."
+   "text": "À première manche, il a dit prêt."
+  },
+  {
+   "t": 849,
+   "text": "Mais il faut que je dise prêt feu à chaque fois ?"
   },
   {
    "t": 850,
-   "text": "Non, je ne sais pas."
+   "text": "Non, je sais pas, mais elle m'a dit un petit truc,"
   },
   {
    "t": 852,
-   "text": "Vous dites un petit truc comme ça."
+   "text": "comme ça, moi, ça me fait un point de repère."
+  },
+  {
+   "t": 853,
+   "text": "Ok."
   },
   {
    "t": 854,
-   "text": "Je me fais un point de repère."
+   "text": "Ah, d'accord."
+  },
+  {
+   "t": 855,
+   "text": "On y va."
   },
   {
    "t": 856,
-   "text": "Alors si je dis par exemple attention."
+   "text": "Alors, si je dis par exemple, attention."
   },
   {
    "t": 858,
-   "text": "Mais non, je dis attention."
+   "text": "Non, mais je dis attention."
   },
   {
-   "t": 860,
-   "text": "Mais dites « Préfeux » ça va l'aider."
+   "t": 859,
+   "text": "Mais elle dit prêt feu, ça va l'aider."
+  },
+  {
+   "t": 861,
+   "text": "Prêt feu."
   },
   {
    "t": 862,
-   "text": "Préfeux."
+   "text": "Bon, prêt feu."
   },
   {
-   "t": 863,
-   "text": "Bon. Préfeux."
+   "t": 864,
+   "text": "Alors, film qui le dure généralement."
   },
   {
-   "t": 865,
-   "text": "Alors."
-  },
-  {
-   "t": 866,
-   "text": "Film qui le dit au généralement."
+   "t": 867,
+   "text": "Ah, ah, ah."
   },
   {
    "t": 868,
-   "text": "Courmétrage."
+   "text": "Cour métrage."
   },
   {
    "t": 869,
-   "text": "En effet, pas plus de 20 minutes, le courmétrage."
+   "text": "En effet."
   },
   {
-   "t": 871,
+   "t": 870,
+   "text": "Pas plus de 20 minutes, le cour métrage."
+  },
+  {
+   "t": 872,
    "text": "Il y a une technique."
   },
   {
@@ -2001,10 +1194,14 @@
   },
   {
    "t": 876,
-   "text": "Il y a du galon."
+   "text": "Il a été médaillé, moi."
   },
   {
    "t": 878,
+   "text": "Il y a du galon."
+  },
+  {
+   "t": 879,
    "text": "Ah oui."
   },
   {
@@ -2013,19 +1210,23 @@
   },
   {
    "t": 882,
-   "text": "Oui, dites « OK »."
+   "text": "Oui, dis-tu ok."
   },
   {
    "t": 883,
+   "text": "Dis-tu ok."
+  },
+  {
+   "t": 884,
    "text": "En effet."
   },
   {
    "t": 886,
-   "text": "Là ça va me nourrir."
+   "text": "Là, ça va me m'émergner."
   },
   {
    "t": 888,
-   "text": "Ah oui, j'ai oublié « Préfeux »."
+   "text": "Ah oui, j'ai oublié, prêt feu."
   },
   {
    "t": 891,
@@ -2037,31 +1238,35 @@
   },
   {
    "t": 894,
-   "text": "Tout ce que j'ai joué sur ce dernier, me composé."
+   "text": "Tout ce que je joue sur ce dernier, me composer."
   },
   {
    "t": 896,
-   "text": "On a le stress, arrête, Jérémy."
+   "text": "Je suis pas en palmustresse."
+  },
+  {
+   "t": 897,
+   "text": "J'arrête, je l'ai mis."
   },
   {
    "t": 898,
-   "text": "Préfeux."
+   "text": "Prêt feu."
   },
   {
    "t": 899,
-   "text": "Canidie du crépuscule."
+   "text": "Candidate du crépuscule."
   },
   {
    "t": 901,
-   "text": "Comment ?"
+   "text": "Oui."
   },
   {
    "t": 902,
-   "text": "Ah non."
+   "text": "Comment ?"
   },
   {
    "t": 903,
-   "text": "Qui ?"
+   "text": "Ah non."
   },
   {
    "t": 904,
@@ -2069,78 +1274,94 @@
   },
   {
    "t": 905,
-   "text": "Non, Chialou."
+   "text": "Clermine."
   },
   {
    "t": 906,
-   "text": "Chialou."
+   "text": "Ah non."
   },
   {
    "t": 907,
-   "text": "Canidie du crépuscule."
+   "text": "Chialoue."
+  },
+  {
+   "t": 908,
+   "text": "Ah oui."
   },
   {
    "t": 909,
-   "text": "On a le nom du cabinet."
+   "text": "Candidate du crépuscule."
+  },
+  {
+   "t": 910,
+   "text": "Je suis pas enthermée."
   },
   {
    "t": 911,
-   "text": "Cabinette du crépuscule."
+   "text": "Dites-vous, du cabinet du crépuscule."
   },
   {
    "t": 913,
-   "text": "Vous savez, on dit entre chien et loup, quand le soleil tombe comme ça."
+   "text": "Vous savez, on dit entre chien et lou,"
+  },
+  {
+   "t": 915,
+   "text": "quand le soleil tombe comme ça."
   },
   {
    "t": 916,
-   "text": "La nuit, vous savez que le crépuscule, ça désigne autant le matin que le soir."
+   "text": "La nuit, la claire."
+  },
+  {
+   "t": 917,
+   "text": "Et vous savez, Le Crépuscule,"
+  },
+  {
+   "t": 919,
+   "text": "ça désigne autant le matin que le soir."
   },
   {
    "t": 921,
-   "text": "Je l'ignore."
+   "text": "Je l'ignorais."
   },
   {
    "t": 923,
-   "text": "Alors que l'aube, par exemple, ne qu'éffique que le matin."
+   "text": "Oui."
+  },
+  {
+   "t": 924,
+   "text": "Alors que l'aube par exemple,"
+  },
+  {
+   "t": 925,
+   "text": "que le matin."
   },
   {
    "t": 927,
-   "text": "C'est donc Chialou, vous avez pas la bonne réponse."
+   "text": "Bien, c'est donc chien Lou, vous avez pas la bonne réponse et vous donnez donc dans ce cas là,"
   },
   {
-   "t": 930,
-   "text": "Et vous donnez donc dans ce cas-là la possibilité à Romain de remporter cette manche."
+   "t": 932,
+   "text": "la possibilité à Romain de remporter cette manche."
   },
   {
    "t": 934,
-   "text": "Total."
-  },
-  {
-   "t": 935,
-   "text": "Romain remporte donc trois points."
+   "text": "Total, Romain remporte dans le 3 points."
   },
   {
    "t": 937,
-   "text": "Vous pour le beugir."
+   "text": "Vous pour le 2 ans."
   },
   {
    "t": 938,
-   "text": "Canidie, vous avez un point jusqu'à présent."
-  },
-  {
-   "t": 940,
-   "text": "Et Romain en total, ici, ce matin."
+   "text": "Fanny, vous avez un point jusqu'à présent et Romain en total ici ce matin."
   },
   {
    "t": 943,
-   "text": "Allez, une chouette surprise maintenant autour de la conjugaison."
+   "text": "Allez, une chouette surprise maintenant autour de la conviviaison, c'est la manche 4."
   },
   {
-   "t": 948,
-   "text": "C'est la manche 4."
-  },
-  {
-   "t": 953,
+   "t": 950,
    "text": "C'est rigolo, c'est rigolo pour nous."
   },
   {
@@ -2153,26 +1374,18 @@
   },
   {
    "t": 957,
-   "text": "C'est ça qui intéresse."
+   "text": "C'est ça qui est intéressant."
   },
   {
    "t": 958,
-   "text": "C'est pas simple."
-  },
-  {
-   "t": 959,
    "text": "On va jouer aux associations."
   },
   {
    "t": 960,
-   "text": "À vous de trouver dans la liste que j'ai vous donnée,"
+   "text": "A vous de trouver dans la liste que je vais vous donner la liste des formes conjugées du verbe bouillir."
   },
   {
-   "t": 962,
-   "text": "la liste des formes conjugées du verbe bouillir."
-  },
-  {
-   "t": 965,
+   "t": 966,
    "text": "Parce qu'on va commencer avec vous."
   },
   {
@@ -2181,19 +1394,7 @@
   },
   {
    "t": 970,
-   "text": "Ahah."
-  },
-  {
-   "t": 971,
-   "text": "Ahah."
-  },
-  {
-   "t": 972,
-   "text": "Voici le verbe bouillir conjugé."
-  },
-  {
-   "t": 975,
-   "text": "Voici votre liste."
+   "text": "Voilà le verbe bouillir conjugé, voici votre liste."
   },
   {
    "t": 976,
@@ -2201,23 +1402,15 @@
   },
   {
    "t": 980,
-   "text": "Tu bouillis, il boue, je bouillis."
+   "text": "Tu bouis, il boue, je bouis."
   },
   {
    "t": 984,
-   "text": "Nous avons bouillis, ils auraient bouillis,"
-  },
-  {
-   "t": 987,
-   "text": "que vous suciez bouillis, bouillant, ce que vous bouilliez."
+   "text": "Nous avons bouillis, ils auraient bouillis, que vous suciez bouillis bouillant ce que vous bouilliez."
   },
   {
    "t": 991,
    "text": "Voilà, moi je vais rembourser mes études à mes parents."
-  },
-  {
-   "t": 993,
-   "text": "Ahah."
   },
   {
    "t": 994,
@@ -2225,11 +1418,7 @@
   },
   {
    "t": 996,
-   "text": "Tant que vous avez les bonnes réponses, Fanny,"
-  },
-  {
-   "t": 998,
-   "text": "vous conservez la main, vous êtes prêtes ?"
+   "text": "Tant que vous avez les bonnes réponses Fanny, vous conservez la main, vous êtes prête ?"
   },
   {
    "t": 999,
@@ -2244,23 +1433,19 @@
    "text": "Passer antérieure."
   },
   {
-   "t": 1004,
-   "text": "Euh, que vous suciez ce bouillis ?"
-  },
-  {
-   "t": 1006,
-   "text": "Non."
+   "t": 1005,
+   "text": "Que vous usez ce bouillis ?"
   },
   {
    "t": 1007,
-   "text": "Ahah."
+   "text": "Non."
   },
   {
    "t": 1008,
    "text": "Armelle, passe antérieure."
   },
   {
-   "t": 1009,
+   "t": 1010,
    "text": "J'ai bouillis."
   },
   {
@@ -2293,7 +1478,7 @@
   },
   {
    "t": 1022,
-   "text": "Conditionnelle passée."
+   "text": "Conditionnelle, passer."
   },
   {
    "t": 1025,
@@ -2309,7 +1494,7 @@
   },
   {
    "t": 1030,
-   "text": "Il boue."
+   "text": "Il bout."
   },
   {
    "t": 1031,
@@ -2321,7 +1506,7 @@
   },
   {
    "t": 1033,
-   "text": "Vous avez embouillé."
+   "text": "Nous avons bouillis."
   },
   {
    "t": 1034,
@@ -2333,7 +1518,7 @@
   },
   {
    "t": 1037,
-   "text": "Vous bouilliez."
+   "text": "Je vous bouillis."
   },
   {
    "t": 1038,
@@ -2341,10 +1526,14 @@
   },
   {
    "t": 1040,
-   "text": "Participe présent, en bouillant."
+   "text": "Participe présent."
   },
   {
    "t": 1042,
+   "text": "En bouillant."
+  },
+  {
+   "t": 1043,
    "text": "Oui."
   },
   {
@@ -2353,43 +1542,55 @@
   },
   {
    "t": 1045,
-   "text": "Bravo, Armelle, il restait le subjonctif plus que parfait"
+   "text": "Bravo Armelle."
   },
   {
-   "t": 1054,
-   "text": "que vous suciez, bouillis."
+   "t": 1050,
+   "text": "Il restait le subjonctif plus que parfait."
+  },
+  {
+   "t": 1053,
+   "text": "Que vous usiez bouillis."
+  },
+  {
+   "t": 1055,
+   "text": "Moi, j'ai bouillis."
   },
   {
    "t": 1056,
-   "text": "Moi, j'aime bien le pour le..."
+   "text": "Là, parfaite du subjonctif."
   },
   {
    "t": 1058,
-   "text": "La parfaite du subjonctif, je trouve que c'est magnifique."
+   "text": "Je trouve que c'est magnifique."
+  },
+  {
+   "t": 1059,
+   "text": "Il faut le réhabiliter."
   },
   {
    "t": 1060,
-   "text": "Il faut le réhabiliter, vous avez raison."
-  },
-  {
-   "t": 1062,
    "text": "La plus belle phrase est dans Saint Simon."
   },
   {
    "t": 1062,
-   "text": "Ah oui."
+   "text": "Oui."
   },
   {
-   "t": 1064,
-   "text": "Une dame s'appelle la marquise de Castres qui parlait très bien français"
+   "t": 1063,
+   "text": "Il dit d'une dame, c'est la marquise de Castres, qui parlait très bien français."
   },
   {
    "t": 1066,
-   "text": "et dit, jamais on eut cru qu'elle suit mieux que par les Français."
+   "text": "Il dit, jamais on eut cru qu'elle suit mieux que par les français."
   },
   {
-   "t": 1072,
-   "text": "Je l'ai juste, il boue."
+   "t": 1070,
+   "text": "C'est chelisseur."
+  },
+  {
+   "t": 1071,
+   "text": "Moi, j'avais juste il bout."
   },
   {
    "t": 1072,
@@ -2400,107 +1601,123 @@
    "text": "Donc, ça m'arrange."
   },
   {
-   "t": 1078,
+   "t": 1076,
+   "text": "Oui."
+  },
+  {
+   "t": 1077,
    "text": "Aussi."
   },
   {
-   "t": 1082,
+   "t": 1078,
    "text": "Un carton plein pour Fanny de la part d'Armel, Romain."
   },
   {
-   "t": 1088,
+   "t": 1087,
    "text": "Est-ce qu'on peut prendre éventuellement un Joker ?"
   },
   {
-   "t": 1091,
+   "t": 1090,
    "text": "Non."
   },
   {
-   "t": 1092,
-   "text": "Ou appeler quelqu'un, parce que moi j'ai de plus de Armelle."
+   "t": 1091,
+   "text": "Ou appeler quelqu'un."
   },
   {
-   "t": 1094,
-   "text": "Vous allez jouer avec le verbe prendre, ça tombe bien ?"
+   "t": 1092,
+   "text": "J'ai du bien."
+  },
+  {
+   "t": 1093,
+   "text": "Je vais jouer avec le verbe prendre."
+  },
+  {
+   "t": 1095,
+   "text": "Ça tombe bien."
+  },
+  {
+   "t": 1096,
+   "text": "Pas le Joker."
   },
   {
    "t": 1097,
-   "text": "Voilà."
+   "text": "On vous donne prendre."
   },
   {
    "t": 1098,
    "text": "On pense avec la concentration."
   },
   {
-   "t": 1100,
-   "text": "D'accord ?"
+   "t": 1099,
+   "text": "D'accord."
   },
   {
-   "t": 1102,
+   "t": 1100,
+   "text": "Non."
+  },
+  {
+   "t": 1101,
    "text": "Ecoutez, voici votre liste du verbe prendre conjugué à diverses formes."
   },
   {
-   "t": 1108,
+   "t": 1107,
    "text": "Il prire."
   },
   {
-   "t": 1109,
+   "t": 1108,
    "text": "J'aurais pris."
   },
   {
-   "t": 1111,
-   "text": "Je prendrais que tu prisses."
+   "t": 1110,
+   "text": "Je prendrais que tu prises."
   },
   {
-   "t": 1113,
-   "text": "Nous avions pris, que nous ayons pris,"
+   "t": 1112,
+   "text": "Nous avions pris que nous ayons pris, que vous preniez, quelle eu-pris vous preniez."
   },
   {
-   "t": 1117,
-   "text": "que vous preniez,"
-  },
-  {
-   "t": 1118,
-   "text": "qu'elle eut pris, vous preniez."
-  },
-  {
-   "t": 1122,
+   "t": 1120,
    "text": "Romain, vous êtes prêts ?"
   },
   {
-   "t": 1124,
-   "text": "Il n'y a pas pris."
+   "t": 1123,
+   "text": "Il y a pas pris."
+  },
+  {
+   "t": 1125,
+   "text": "Il y a pas pris."
   },
   {
    "t": 1126,
-   "text": "Il n'y a pas pris."
+   "text": "Il y a pris."
   },
   {
    "t": 1127,
-   "text": "Vous priez."
+   "text": "Qui lui prit ?"
   },
   {
    "t": 1128,
-   "text": "Qui lui prie ?"
+   "text": "Non, on n'a pas pris."
   },
   {
    "t": 1129,
    "text": "Romain, top, c'est parti."
   },
   {
-   "t": 1131,
+   "t": 1130,
    "text": "Indicatif plus que parfait."
   },
   {
-   "t": 1133,
+   "t": 1132,
    "text": "Nous avions pris."
   },
   {
-   "t": 1135,
+   "t": 1136,
    "text": "Oui."
   },
   {
-   "t": 1136,
+   "t": 1137,
    "text": "Pas c'est simple."
   },
   {
@@ -2513,7 +1730,7 @@
   },
   {
    "t": 1143,
-   "text": "Natalie, Indicatif plus que parfait."
+   "text": "Natalie, indicatif plus que parfait."
   },
   {
    "t": 1145,
@@ -2528,171 +1745,199 @@
    "text": "Pas c'est simple."
   },
   {
-   "t": 1149,
+   "t": 1148,
    "text": "C'est simple."
   },
   {
-   "t": 1150,
+   "t": 1149,
    "text": "Pas c'est simple."
+  },
+  {
+   "t": 1150,
+   "text": "Armelle, c'est simple."
   },
   {
    "t": 1151,
-   "text": "Armelle, elle est bonne, elle est simple."
+   "text": "Natalie, faut répondre."
   },
   {
-   "t": 1153,
-   "text": "Natalie, il faut répondre."
-  },
-  {
-   "t": 1155,
+   "t": 1152,
    "text": "Oui, mais non, mais c'est..."
   },
   {
-   "t": 1157,
+   "t": 1154,
    "text": "Que..."
   },
   {
-   "t": 1158,
+   "t": 1155,
    "text": "J'aurais pris."
+  },
+  {
+   "t": 1156,
+   "text": "Non."
+  },
+  {
+   "t": 1157,
+   "text": "Philippe, indicatif plus que parfait."
   },
   {
    "t": 1159,
-   "text": "Non."
+   "text": "Alors je crois que c'est que tu prises."
   },
   {
-   "t": 1160,
-   "text": "Philippe, Indicatif plus que parfait."
+   "t": 1161,
+   "text": "Oui."
   },
   {
    "t": 1162,
-   "text": "Alors je crois que c'est que tu prisses."
-  },
-  {
-   "t": 1164,
-   "text": "Non, c'est juste en dessous."
-  },
-  {
-   "t": 1166,
-   "text": "Romain, Indicatif plus que parfait."
-  },
-  {
-   "t": 1169,
-   "text": "Du coup, je l'ai perdu."
-  },
-  {
-   "t": 1171,
-   "text": "J'aurais pris."
-  },
-  {
-   "t": 1172,
-   "text": "Non plus."
-  },
-  {
-   "t": 1173,
    "text": "Non."
   },
   {
+   "t": 1163,
+   "text": "C'est juste en dessous."
+  },
+  {
+   "t": 1164,
+   "text": "Romain, indicatif plus que parfait."
+  },
+  {
+   "t": 1167,
+   "text": "Du coup, je l'ai perdu."
+  },
+  {
+   "t": 1169,
+   "text": "J'aurais pris."
+  },
+  {
+   "t": 1170,
+   "text": "Non."
+  },
+  {
+   "t": 1171,
+   "text": "Non."
+  },
+  {
+   "t": 1172,
+   "text": "Natalie, indicatif plus que parfait."
+  },
+  {
+   "t": 1173,
+   "text": "Nous avions pris."
+  },
+  {
    "t": 1174,
-   "text": "Natalie, Indicatif plus que parfait."
-  },
-  {
-   "t": 1176,
-   "text": "Nous avons pris."
-  },
-  {
-   "t": 1177,
    "text": "Oui."
   },
   {
-   "t": 1178,
+   "t": 1175,
    "text": "Pas c'est simple."
   },
   {
-   "t": 1179,
-   "text": "Vous l'utilisez, on l'utilise assez souvent."
+   "t": 1176,
+   "text": "Vous l'utilisez..."
   },
   {
-   "t": 1181,
+   "t": 1177,
+   "text": "On l'utilise assez souvent."
+  },
+  {
+   "t": 1179,
    "text": "Oui, tous les jours."
   },
   {
+   "t": 1180,
+   "text": "Non, non, vraiment, c'est un indice."
+  },
+  {
    "t": 1182,
-   "text": "Non, vraiment, ça n'a un indice."
+   "text": "Faut jouer, Natalie, parce que là vous perdez."
   },
   {
    "t": 1184,
-   "text": "Euh..."
-  },
-  {
-   "t": 1185,
-   "text": "Faut jouer, Natalie, parce que là vous perdez le temps."
-  },
-  {
-   "t": 1187,
    "text": "Oui."
   },
   {
-   "t": 1188,
+   "t": 1185,
    "text": "Futur antérieur."
   },
   {
-   "t": 1189,
+   "t": 1186,
    "text": "Ça me stresse, ça me rappelle l'école."
   },
   {
+   "t": 1188,
+   "text": "Il prit."
+  },
+  {
+   "t": 1189,
+   "text": "Oui."
+  },
+  {
+   "t": 1190,
+   "text": "Oui."
+  },
+  {
    "t": 1191,
-   "text": "Il prire."
+   "text": "Ça me rappelle l'école."
   },
   {
    "t": 1192,
-   "text": "Il prire."
+   "text": "Il prit."
   },
   {
    "t": 1193,
-   "text": "Non mais..."
+   "text": "Je vous dis."
   },
   {
    "t": 1194,
-   "text": "Il prire."
+   "text": "Bien sûr."
   },
   {
    "t": 1195,
-   "text": "Deux, c'est pas mal."
+   "text": "Non mais..."
   },
   {
    "t": 1196,
-   "text": "Nos amis, prire le train."
+   "text": "Deux, c'est pas mal."
   },
   {
    "t": 1197,
-   "text": "Bien sûr."
+   "text": "Nos amis, prit le train."
   },
   {
    "t": 1198,
-   "text": "Il prire le train."
-  },
-  {
-   "t": 1199,
-   "text": "Oui, dans le langage vraiment courant, je crois que..."
-  },
-  {
-   "t": 1202,
-   "text": "On a les gens, on a les gens, disons plutôt, ils ont pris."
-  },
-  {
-   "t": 1204,
-   "text": "Mais si c'est pas heureux..."
-  },
-  {
-   "t": 1206,
-   "text": "On utilise un peu le passier simple dans ma vie."
-  },
-  {
-   "t": 1208,
    "text": "Bien sûr."
   },
   {
+   "t": 1199,
+   "text": "Il prit le train."
+  },
+  {
+   "t": 1200,
+   "text": "Oui, dans le langage, vraiment courant, je crois que..."
+  },
+  {
+   "t": 1203,
+   "text": "Les gens, les gens disent plutôt qu'ils ont pris."
+  },
+  {
+   "t": 1205,
+   "text": "Merci, c'est pas heureux."
+  },
+  {
+   "t": 1206,
+   "text": "On l'utilise pas un peu."
+  },
+  {
+   "t": 1207,
+   "text": "Il est un peu fascinant dans ma vie."
+  },
+  {
    "t": 1209,
+   "text": "Bien sûr."
+  },
+  {
+   "t": 1210,
    "text": "Ça fait deux bonnes réponses pour les cibles de Romain."
   },
   {
@@ -2700,20 +1945,16 @@
    "text": "C'est pas grave."
   },
   {
-   "t": 1213,
+   "t": 1214,
    "text": "Alors, on revient s'il vous plaît, sur cette conjugaison,"
   },
   {
-   "t": 1217,
-   "text": "qui était donc une énorme foirade de votre côté,"
+   "t": 1218,
+   "text": "qui était donc une énorme foirade de votre procès."
   },
   {
    "t": 1220,
-   "text": "il faut bien le dire,"
-  },
-  {
-   "t": 1221,
-   "text": "avec toute ta mythique que je vous porte."
+   "text": "Il faut bien dire, avec toute ta mythique, je vous porte."
   },
   {
    "t": 1223,
@@ -2721,11 +1962,7 @@
   },
   {
    "t": 1224,
-   "text": "Le passier simple est donc, il prit, en effet,"
-  },
-  {
-   "t": 1226,
-   "text": "pour le futur antérieur."
+   "text": "Le passé simple est donc, il prit, en effet, pour le futur antérieur."
   },
   {
    "t": 1228,
@@ -2733,31 +1970,51 @@
   },
   {
    "t": 1229,
-   "text": "Si j'aurais pris, en effet, pas j'aurais,"
+   "text": "Il aurait pris."
+  },
+  {
+   "t": 1230,
+   "text": "Si j'aurais pris."
+  },
+  {
+   "t": 1231,
+   "text": "On le fait pas."
   },
   {
    "t": 1232,
-   "text": "mais j'aurais pris."
+   "text": "J'aurais, mais j'aurais pris."
   },
   {
    "t": 1234,
-   "text": "Je prendrai, ça c'est le conditionnel présent,"
+   "text": "Je prendrai..."
+  },
+  {
+   "t": 1236,
+   "text": "Ça, c'est le conditionnel présent."
   },
   {
    "t": 1238,
-   "text": "que tu prises, c'est le subjonctif, un parfait,"
+   "text": "Que tu prises, c'est le subjonctif."
+  },
+  {
+   "t": 1241,
+   "text": "Parfait."
   },
   {
    "t": 1242,
-   "text": "que nous ayons pris, c'est le subjonctif passé."
+   "text": "Que nous ayons pris, c'est le subjonctif passé."
+  },
+  {
+   "t": 1245,
+   "text": "Oui."
   },
   {
    "t": 1246,
-   "text": "Quelut pris, c'est le subjonctif plus que parfait,"
+   "text": "Quelle eu prise, c'est le subjonctif plus que parfait."
   },
   {
    "t": 1249,
-   "text": "que vous preniez, c'est le subjonctif présent."
+   "text": "Que vous preniez, c'est le subjonctif présent."
   },
   {
    "t": 1255,
@@ -2765,7 +2022,7 @@
   },
   {
    "t": 1256,
-   "text": "Et vous preniez, ça c'est l'indicatif, un parfait."
+   "text": "Et vous preniez, ça, c'est l'indicatif imparfait."
   },
   {
    "t": 1259,
@@ -2777,67 +2034,91 @@
   },
   {
    "t": 1261,
-   "text": "Deux bonnes réponses, le carton plein."
+   "text": "Neuf bonnes réponses."
   },
   {
    "t": 1262,
-   "text": "Pour Fanny, les quatre points de cette manche vous reviennent."
+   "text": "Le carton plein pour Fanny."
+  },
+  {
+   "t": 1263,
+   "text": "Les quatre points de séance, je vous reviens."
   },
   {
    "t": 1265,
-   "text": "Fanny, ça vous permet de partir en finale,"
+   "text": "Fanny, ça vous permet de partir."
   },
   {
    "t": 1267,
-   "text": "avec cinq points et Romain avec six points."
+   "text": "En finale, avec cinq points."
   },
   {
-   "t": 1270,
-   "text": "Voilà."
+   "t": 1268,
+   "text": "Et pour Romain, avec six points."
   },
   {
    "t": 1271,
-   "text": "Voici maintenant, venez le temps d'une courte pause"
+   "text": "Voilà."
+  },
+  {
+   "t": 1272,
+   "text": "Il a maintenant venu le temps d'une courte pause."
   },
   {
    "t": 1274,
-   "text": "et après, ce sera la finale."
+   "text": "Et après, ce sera la finale."
   },
   {
    "t": 1275,
-   "text": "Merci Armel, à Jérémy Trédil, merci."
+   "text": "Merci Armel."
+  },
+  {
+   "t": 1276,
+   "text": "J'irai mitraille mille."
   },
   {
    "t": 1278,
-   "text": "À Nathalie Coré et à Philippe Le Lievre."
+   "text": "Merci."
   },
   {
-   "t": 1281,
-   "text": "Merci, ma fille, à tout de suite."
+   "t": 1279,
+   "text": "À Nathalie Coréa, Philippe Le Lébre."
+  },
+  {
+   "t": 1282,
+   "text": "Merci, ma fille."
+  },
+  {
+   "t": 1283,
+   "text": "À tout de suite."
   },
   {
    "t": 1284,
-   "text": "Sommetit soir."
+   "text": "Samedi soir."
   },
   {
    "t": 1286,
-   "text": "On y est, c'est au revoir, c'est l'heure."
+   "text": "On y est, c'est au bain, c'est l'heure."
   },
   {
-   "t": 1290,
-   "text": "Nous déclarons, cette demi-finale, ouverte."
+   "t": 1291,
+   "text": "Nous déclarons cette demi-final."
   },
   {
    "t": 1293,
-   "text": "Du talent, ils en ont dans la voix,"
+   "text": "Ouvrte."
   },
   {
-   "t": 1295,
-   "text": "dans les jambes ou au bout des doigts."
+   "t": 1294,
+   "text": "Du talent, ils en ont dans la voie, dans les jambes,"
+  },
+  {
+   "t": 1297,
+   "text": "ou au bout des doigts."
   },
   {
    "t": 1298,
-   "text": "Quatorze jeunes artistes âgés de dix à seize ans"
+   "text": "14 jeunes artistes âgés de 10 à 16 ans"
   },
   {
    "t": 1301,
@@ -2849,11 +2130,15 @@
   },
   {
    "t": 1305,
-   "text": "c'est un jury de professionnels qu'ils vont devoir convaincre."
+   "text": "c'est un jury de professionnels"
   },
   {
-   "t": 1313,
-   "text": "Complètement ébloui."
+   "t": 1307,
+   "text": "qu'ils vont devoir convaincre."
+  },
+  {
+   "t": 1312,
+   "text": "Je me suis complètement éblouillie."
   },
   {
    "t": 1314,
@@ -2868,84 +2153,92 @@
    "text": "Je suis très touchée."
   },
   {
-   "t": 1321,
-   "text": "Prodige, saison 5, la demi-finale."
+   "t": 1322,
+   "text": "Prodige, saison 5, la demi-final."
   },
   {
    "t": 1325,
-   "text": "Présenté par Daphne Burky, samedi soir à 21h, sur France 2."
+   "text": "Présenté par Daphne Burky,"
   },
   {
-   "t": 1329,
-   "text": "Dimituel, donne-le-là, apprédige."
+   "t": 1327,
+   "text": "samedi soir à 21h, sur France 2."
+  },
+  {
+   "t": 1330,
+   "text": "Dimituel, tel le la."
+  },
+  {
+   "t": 1337,
+   "text": "À Prodige."
   },
   {
    "t": 1338,
-   "text": "C'est l'heure de la finale avec nos deux candidats."
+   "text": "C'est l'heure de la finale."
   },
   {
-   "t": 1347,
+   "t": 1346,
+   "text": "Avec nos 2 candidats."
+  },
+  {
+   "t": 1348,
    "text": "Ils avons notre champion."
   },
   {
-   "t": 1349,
-   "text": "Romain, 3 victoires pour l'instant, 5200 euros face à lui."
+   "t": 1350,
+   "text": "Romain, 3 victoires pour l'instant."
   },
   {
-   "t": 1353,
-   "text": "C'est Fanny."
+   "t": 1352,
+   "text": "5200 euros face à lui."
   },
   {
    "t": 1354,
+   "text": "C'est Fanny."
+  },
+  {
+   "t": 1355,
    "text": "Romain, vous avez 6 points."
   },
   {
-   "t": 1356,
+   "t": 1357,
    "text": "C'est vous qui prenez la main."
   },
   {
-   "t": 1358,
+   "t": 1359,
    "text": "Les cares avec Fanny n'est pas grands."
   },
   {
-   "t": 1360,
+   "t": 1361,
    "text": "Il n'y a qu'un point de différence."
   },
   {
-   "t": 1362,
-   "text": "C'est pas comme si vous étiez dans une zone de très grand confort."
+   "t": 1363,
+   "text": "C'est pas comme si vous étiez"
   },
   {
    "t": 1365,
-   "text": "Bonne chance à vous deux."
-  },
-  {
-   "t": 1366,
-   "text": "Voici les 3 minutes."
+   "text": "dans une zone de très grand confort."
   },
   {
    "t": 1367,
-   "text": "Avec l'être à Romain, solide ou liquide,"
+   "text": "Bonne chance à vous deux."
+  },
+  {
+   "t": 1373,
+   "text": "Voici les 3 minutes."
   },
   {
    "t": 1375,
-   "text": "toute substance qui nourrit un être vivant."
-  },
-  {
-   "t": 1378,
-   "text": "Aliment."
-  },
-  {
-   "t": 1379,
-   "text": "Oui."
+   "text": "Le B,"
   },
   {
    "t": 1380,
-   "text": "Le B, acronym qui désigne le diplôme d'état non professionnel"
+   "text": "qui désigne le diplôme d'état non professionnel"
   },
   {
    "t": 1383,
-   "text": "d'animateur au centre de loisir"
+   "text": "d'animateur au centre de loisirs"
   },
   {
    "t": 1385,
@@ -2953,31 +2246,23 @@
   },
   {
    "t": 1387,
-   "text": "Bafa."
+   "text": "Le C, médecin et l'étanimatrice"
   },
   {
-   "t": 1388,
-   "text": "Oui."
+   "t": 1390,
+   "text": "du magazine de la santé"
   },
   {
-   "t": 1389,
-   "text": "Le C, médecin et l'étanimatrice du magazine de la santé"
-  },
-  {
-   "t": 1391,
+   "t": 1392,
    "text": "sur France 5 en continue depuis 1999."
   },
   {
    "t": 1395,
-   "text": "Carrère d'Encos."
-  },
-  {
-   "t": 1396,
-   "text": "Oui."
+   "text": "Carère d'encoce."
   },
   {
    "t": 1397,
-   "text": "Le D, fonction d'un logiciel de traitement d'image"
+   "text": "Le D,"
   },
   {
    "t": 1399,
@@ -2992,12 +2277,12 @@
    "text": "Non, le détourage."
   },
   {
-   "t": 1406,
-   "text": "Fanny le E, qualifie un lait contenant moins de 0,5 % de matière grasse."
+   "t": 1407,
+   "text": "Fanny, le E, qualifie un lait contenant moins de 0,5% de matière grasse."
   },
   {
-   "t": 1412,
-   "text": "Écrémé."
+   "t": 1411,
+   "text": "Et crémé."
   },
   {
    "t": 1413,
@@ -3009,7 +2294,7 @@
   },
   {
    "t": 1417,
-   "text": "Francis Lyon."
+   "text": "Francilien."
   },
   {
    "t": 1419,
@@ -3017,11 +2302,11 @@
   },
   {
    "t": 1420,
-   "text": "Le G, comédie policière de 2003 avec Stomy Bugsy"
+   "text": "Le G, comédie policière de 2003"
   },
   {
-   "t": 1424,
-   "text": "et Titov dans les rôles T3."
+   "t": 1423,
+   "text": "avec Stomy Bugsy et Titov dans les rôles Tetra."
   },
   {
    "t": 1426,
@@ -3033,19 +2318,23 @@
   },
   {
    "t": 1430,
-   "text": "Romain H, reine du piano à bretel qui nous a quitté en 2018."
+   "text": "Romain H, reine du piano à bretel"
   },
   {
-   "t": 1434,
-   "text": "Ornerre."
+   "t": 1433,
+   "text": "qui nous a quitté en 2018."
   },
   {
    "t": 1435,
-   "text": "Oui."
+   "text": "Ornerre."
   },
   {
    "t": 1436,
-   "text": "Le I, oiseau et chassier, il est sacré dans la mythologie égyptienne."
+   "text": "Oui."
+  },
+  {
+   "t": 1437,
+   "text": "Le I, oiseau et chassier les sacrés dans les mythologies égyptiennes."
   },
   {
    "t": 1440,
@@ -3057,115 +2346,115 @@
   },
   {
    "t": 1442,
-   "text": "Le J, orlalois américain poursuivie par le queluc"
+   "text": "Le G, or la loi américain poursuivie par Le Quiluc"
   },
   {
-   "t": 1444,
+   "t": 1445,
    "text": "dans l'album qui porte son nom."
   },
   {
-   "t": 1446,
-   "text": "Avec Agin."
-  },
-  {
-   "t": 1448,
-   "text": "Jouns."
+   "t": 1447,
+   "text": "Avec Agil."
   },
   {
    "t": 1449,
-   "text": "James, Jesse James."
+   "text": "Jounes."
+  },
+  {
+   "t": 1450,
+   "text": "James."
   },
   {
    "t": 1451,
-   "text": "Fanny le L, mot d'argot pour dire"
+   "text": "Jesse James."
   },
   {
-   "t": 1453,
-   "text": "une porte."
-  },
-  {
-   "t": 1454,
-   "text": "C'est une lourde."
+   "t": 1452,
+   "text": "Fanny le L, mot d'argot pour dire une porte."
   },
   {
    "t": 1455,
+   "text": "C'est une lourde."
+  },
+  {
+   "t": 1459,
    "text": "Romain le M, le nom d'une rivière en juine"
   },
   {
-   "t": 1460,
+   "t": 1461,
    "text": "ou d'un état américain."
   },
   {
-   "t": 1461,
-   "text": "Maine, Maine."
+   "t": 1463,
+   "text": "Maine."
   },
   {
-   "t": 1462,
+   "t": 1464,
    "text": "Oui."
   },
   {
-   "t": 1463,
-   "text": "Le H, sportive, Tchaikovsky, souvent qualifié"
+   "t": 1465,
+   "text": "Le N, sportive, tchécoslovak,"
   },
   {
-   "t": 1466,
-   "text": "le plus grand champion de l'histoire du tennis."
-  },
-  {
-   "t": 1469,
-   "text": "Navratilova."
+   "t": 1467,
+   "text": "souvent qualifié de plus grande championne de l'histoire du tennis."
   },
   {
    "t": 1470,
-   "text": "Oui."
+   "text": "Navratilova."
   },
   {
-   "t": 1471,
-   "text": "Le O, c'est le O de O, N, U."
+   "t": 1472,
+   "text": "Oui."
   },
   {
    "t": 1473,
-   "text": "Organisation."
-  },
-  {
-   "t": 1474,
-   "text": "Oui."
+   "text": "Le O, c'est le O de O-N-U."
   },
   {
    "t": 1475,
+   "text": "Organisation."
+  },
+  {
+   "t": 1476,
+   "text": "Oui."
+  },
+  {
+   "t": 1477,
    "text": "Le P, c'est dit de l'èvre charnuse essentielle."
   },
   {
-   "t": 1478,
+   "t": 1480,
    "text": "Pulpeuse."
   },
   {
-   "t": 1479,
+   "t": 1481,
    "text": "Oui."
   },
   {
-   "t": 1480,
-   "text": "Le R, il peut divler la terre dans le jardin."
+   "t": 1482,
+   "text": "Le R, il peut divler la terre dans le jardin"
   },
   {
-   "t": 1484,
-   "text": "Ou symboliser un échec amoureux."
-  },
-  {
-   "t": 1487,
-   "text": "Un rato."
+   "t": 1485,
+   "text": "ou symboliser un échec amoureux."
   },
   {
    "t": 1488,
-   "text": "Oui."
+   "text": "Un râteau."
   },
   {
    "t": 1489,
-   "text": "Le S, star des champignons japonais."
+   "text": "Oui."
   },
   {
-   "t": 1491,
-   "text": "Il est aussi appelé l'entin du chêne."
+   "t": 1490,
+   "text": "Le R, le star des champignons japonais,"
+  },
+  {
+   "t": 1492,
+   "text": "il est aussi appelé l'entin du chêne."
   },
   {
    "t": 1494,
@@ -3177,39 +2466,35 @@
   },
   {
    "t": 1496,
-   "text": "C'est un chocou-chocou-moku, un truc comme ça."
+   "text": "C'est un chococou chocou moquou, un truc comme ça."
   },
   {
    "t": 1499,
-   "text": "Non, c'est shitake, tout simplement."
+   "text": "Non, c'est shiitake, tout simplement."
   },
   {
-   "t": 1501,
-   "text": "Fanny le T, célèbre nom à topper de Scarletto Ara."
+   "t": 1502,
+   "text": "Fanny le T, célèbre nom à topper de Scarletto Ara,"
   },
   {
    "t": 1505,
-   "text": "Dans le film, autant n'emporte le vent."
+   "text": "dans le film, autant n'emporte le vent."
   },
   {
    "t": 1507,
-   "text": "Toc."
+   "text": "Tak."
   },
   {
    "t": 1510,
-   "text": "Tarratatar."
-  },
-  {
-   "t": 1511,
-   "text": "C'est Nagui qui a écrit les dialogues."
+   "text": "Tata Tata, sénague qui a écrit les dialogues."
   },
   {
    "t": 1513,
-   "text": "Romain le V, compositeur baroque et tarte."
+   "text": "Romain Levet, compositeur baroque italien,"
   },
   {
-   "t": 1515,
-   "text": "Compositeur baroque italien surnommé le prêtre roue à Venise."
+   "t": 1516,
+   "text": "surnommé le prêtre rou à Venise."
   },
   {
    "t": 1518,
@@ -3233,7 +2518,7 @@
   },
   {
    "t": 1525,
-   "text": "Le A, tout le contraire de S.P."
+   "text": "Le A, tout le contraire de S'impétique."
   },
   {
    "t": 1527,
@@ -3249,7 +2534,7 @@
   },
   {
    "t": 1533,
-   "text": "Baldacain."
+   "text": "Baldakin."
   },
   {
    "t": 1534,
@@ -3257,7 +2542,7 @@
   },
   {
    "t": 1535,
-   "text": "Le C, actrice française de Scarletto Ara."
+   "text": "Le C, actrice française de Scarletto Ara, en 2008."
   },
   {
    "t": 1538,
@@ -3281,7 +2566,15 @@
   },
   {
    "t": 1544,
-   "text": "Le E, qualifie une espèce végétale ou animal caractéristique d'une région bien délimitée."
+   "text": "Maintenant la pucée."
+  },
+  {
+   "t": 1545,
+   "text": "Le E, qualifie une espèce, végétale"
+  },
+  {
+   "t": 1547,
+   "text": "ou animal, caractéristique d'une région bien délimitée."
   },
   {
    "t": 1550,
@@ -3321,7 +2614,7 @@
   },
   {
    "t": 1569,
-   "text": "Il est lui."
+   "text": "Il est lu, hein."
   },
   {
    "t": 1572,
@@ -3329,15 +2622,15 @@
   },
   {
    "t": 1573,
-   "text": "Il trace."
+   "text": "Trasse."
   },
   {
    "t": 1574,
-   "text": "Oui c'est ça."
+   "text": "Oui, c'est ça."
   },
   {
    "t": 1575,
-   "text": "Il est la main."
+   "text": "Il faut pas lui laisser la main."
   },
   {
    "t": 1576,
@@ -3349,26 +2642,22 @@
   },
   {
    "t": 1578,
-   "text": "Bon, vous n'allez pas repartir sans rien."
+   "text": "Il n'y a rien de ça."
   },
   {
    "t": 1579,
-   "text": "C'est la vie."
+   "text": "Il faut y y regarder."
   },
   {
    "t": 1580,
-   "text": "Il fallait y regarder."
-  },
-  {
-   "t": 1581,
-   "text": "Vous gagnez un casque GVC pour des heures de musique sans fil ainsi qu'un caméscope"
+   "text": "Vous gagnez un casque GVC pour des heures de musique sans fil, ainsi qu'un caméscope étanché"
   },
   {
    "t": 1584,
-   "text": "étanché anti-shock idéal pour vos vacances en famille."
+   "text": "anti-shock idéal pour vos vacances en famille."
   },
   {
-   "t": 1586,
+   "t": 1587,
    "text": "Voilà pour vous."
   },
   {
@@ -3377,11 +2666,11 @@
   },
   {
    "t": 1589,
-   "text": "Merci."
+   "text": "À bientôt."
   },
   {
    "t": 1590,
-   "text": "Romain, notre champion une nouvelle fois."
+   "text": "Romain, notre champion, une nouvelle fois."
   },
   {
    "t": 1592,
@@ -3389,14 +2678,10 @@
   },
   {
    "t": 1596,
-   "text": "Pierre."
-  },
-  {
-   "t": 1597,
    "text": "Bon."
   },
   {
-   "t": 1598,
+   "t": 1597,
    "text": "On se donne rendez-vous demain."
   },
   {
@@ -3405,7 +2690,7 @@
   },
   {
    "t": 1601,
-   "text": "Il sera là."
+   "text": "Parfait."
   },
   {
    "t": 1602,
@@ -3417,15 +2702,11 @@
   },
   {
    "t": 1604,
-   "text": "Ce sera une bonne soirée."
-  },
-  {
-   "t": 1605,
-   "text": "C'est de suite."
+   "text": "D'ici là, passez une bonne soirée."
   },
   {
    "t": 1606,
-   "text": "Senagui avec oublier pas les paroles."
+   "text": "C'est Nagui avec Noubier Panéparole."
   }
  ],
  "ecran": []
