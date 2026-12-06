@@ -550,5 +550,22 @@
     "Ivanka"
    ]
   }
+ },
+ {
+  "id": "mxb7vop0",
+  "at": "2026-12-06T02:23:10.788Z",
+  "q": "Quel journaliste, décédé en janvier 2025, a créé l’hebdomadaire Marianne ?",
+  "a": "Jean-François Kahn",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "l’hebdomadaire Marianne"
+   ],
+   "a": [
+    "Jean-François Kahn"
+   ]
+  }
  }
 ]
