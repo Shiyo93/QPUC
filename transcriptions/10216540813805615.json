@@ -1,0 +1,2221 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1811,
+   "q": "Quel mot commencant par un \"C\" désigne le mélange de fumier et de matières minérales ?"
+  },
+  {
+   "t": 1829,
+   "q": "Dans quel département se situe la ville de Foix ?"
+  },
+  {
+   "t": 1845,
+   "q": "Combien d'enfants Beyoncé et Jay-Z ont-ils ?"
+  },
+  {
+   "t": 1849,
+   "q": "Comment s'appelle l'actrice qui incarne le capitaine Marleau dans la série du même nom ?"
+  },
+  {
+   "t": 1855,
+   "q": "Quel vin doux est associé Rivesaltes et Frontignan ?"
+  },
+  {
+   "t": 1861,
+   "q": "Que vous dit un Italien qui prononce \"arrivederci\" ?"
+  },
+  {
+   "t": 1869,
+   "q": "Quel poisson pouvant planer au-dessus de l'eau porte le même nom qu'un missile français ?"
+  },
+  {
+   "t": 1891,
+   "q": "Quel peintre d'origine toscane a peint \"la Dame l'hermine\" ?"
+  },
+  {
+   "t": 1907,
+   "q": "À. A quel groupe australien doit-on \"Beds Are Burning\" ?"
+  },
+  {
+   "t": 1913,
+   "q": "Quelle est la couleur d'une pilule de Viagra ?"
+  },
+  {
+   "t": 1955,
+   "q": "En mars 1244, quelle forteresse cathare finit par tomber aux mains des croisés ?"
+  },
+  {
+   "t": 1989,
+   "q": "Quel Pied Nickelé porte un nom qui rime avec \"guignol\" ?"
+  },
+  {
+   "t": 1997,
+   "q": "Dans une célèbre pièce de théâtre, qui est amoureux de Juliette ?"
+  },
+  {
+   "t": 2009,
+   "q": "Combien de sommets possède un cube ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/Tipere68/videos/10216540813805615/?idorvanity=1544969725524010",
+ "label": "03/09/2019",
+ "titre": "Facebook",
+ "date_emission": "2019-09-03",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1408,
+   "text": "Vient-je t'emmène ?"
+  },
+  {
+   "t": 1410,
+   "text": "Bréha la France !"
+  },
+  {
+   "t": 1412,
+   "text": "Gary l'Orioménie, Corfu la Grèce"
+  },
+  {
+   "t": 1414,
+   "text": "Édiparie l'Italie"
+  },
+  {
+   "t": 1416,
+   "text": "Lampedusa l'Espagne"
+  },
+  {
+   "t": 1418,
+   "text": "Spitzberg la Dormège"
+  },
+  {
+   "t": 1420,
+   "text": "Boa Vista le Cap Verre"
+  },
+  {
+   "t": 1422,
+   "text": "Aurélien, viens-je t'emmène"
+  },
+  {
+   "t": 1427,
+   "text": "sur une île mais laquelle ?"
+  },
+  {
+   "t": 1429,
+   "text": "Corfu"
+  },
+  {
+   "t": 1431,
+   "text": "Corfu c'est la Grèce"
+  },
+  {
+   "t": 1433,
+   "text": "Corfu c'est la Grèce"
+  },
+  {
+   "t": 1435,
+   "text": "C'est les Ilyoniennes"
+  },
+  {
+   "t": 1437,
+   "text": "Les chaînes"
+  },
+  {
+   "t": 1439,
+   "text": "L'île de Bréha"
+  },
+  {
+   "t": 1441,
+   "text": "en France"
+  },
+  {
+   "t": 1443,
+   "text": "Oui !"
+  },
+  {
+   "t": 1445,
+   "text": "Ce sont les côtes d'armes or"
+  },
+  {
+   "t": 1447,
+   "text": "Qu'est-ce que c'est beau"
+  },
+  {
+   "t": 1449,
+   "text": "Un jour j'irai à Bréha"
+  },
+  {
+   "t": 1451,
+   "text": "avec Paul"
+  },
+  {
+   "t": 1453,
+   "text": "L'île de Sky au Royaume-Uni"
+  },
+  {
+   "t": 1455,
+   "text": "c'est les Ébrides"
+  },
+  {
+   "t": 1457,
+   "text": "c'est au nord de l'écoche"
+  },
+  {
+   "t": 1459,
+   "text": "Exactement, c'est exactement au nord de l'écoce"
+  },
+  {
+   "t": 1461,
+   "text": "Ça marche"
+  },
+  {
+   "t": 1463,
+   "text": "Ça marche, ça marche"
+  },
+  {
+   "t": 1465,
+   "text": "Aurélien"
+  },
+  {
+   "t": 1467,
+   "text": "Aurélien"
+  },
+  {
+   "t": 1469,
+   "text": "Lampedusa"
+  },
+  {
+   "t": 1471,
+   "text": "Lampedusa"
+  },
+  {
+   "t": 1473,
+   "text": "Le Paul la D'Acec Pouc qui se rebelle"
+  },
+  {
+   "t": 1475,
+   "text": "C'est une île italienne"
+  },
+  {
+   "t": 1477,
+   "text": "Ça l'on a cueillé les migrants d'ailleurs"
+  },
+  {
+   "t": 1479,
+   "text": "Ah !"
+  },
+  {
+   "t": 1481,
+   "text": "Les îles L'Iparie"
+  },
+  {
+   "t": 1483,
+   "text": "avec sous-préfecture L'Iparie elle-même"
+  },
+  {
+   "t": 1485,
+   "text": "en Italie"
+  },
+  {
+   "t": 1487,
+   "text": "Oui, c'est une île qui s'appelle L'Iparie"
+  },
+  {
+   "t": 1489,
+   "text": "et l'ensemble des îles c'est les îles L'Iparie aussi"
+  },
+  {
+   "t": 1491,
+   "text": "Oh Dieu"
+  },
+  {
+   "t": 1493,
+   "text": "Et Spitzberg c'est l'île qui a"
+  },
+  {
+   "t": 1495,
+   "text": "du Paul Nord, c'est en Norvège"
+  },
+  {
+   "t": 1497,
+   "text": "et Boa Vista c'est"
+  },
+  {
+   "t": 1499,
+   "text": "l'archipel du Cap Verre"
+  },
+  {
+   "t": 1501,
+   "text": "Ok, et ben moi je vais y aller"
+  },
+  {
+   "t": 1504,
+   "text": "Malheureusement c'est Aurélien qui passe au rouge"
+  },
+  {
+   "t": 1511,
+   "text": "Est-ce qu'il y a Aurélien ?"
+  },
+  {
+   "t": 1513,
+   "text": "C'est la deuxième fois"
+  },
+  {
+   "t": 1515,
+   "text": "Je ne sais pas, vous en parlez mais maintenant je vous aborderai le sujet"
+  },
+  {
+   "t": 1517,
+   "text": "C'est pas grave, je vais récupérer les..."
+  },
+  {
+   "t": 1519,
+   "text": "les sous"
+  },
+  {
+   "t": 1521,
+   "text": "D'accord, qui choisissez-vous Aurélien"
+  },
+  {
+   "t": 1523,
+   "text": "Soit vous avez Michel de Trois"
+  },
+  {
+   "t": 1525,
+   "text": "soit Paul de Grenoble"
+  },
+  {
+   "t": 1527,
+   "text": "Ce sont des titres maintenant honorifiques"
+  },
+  {
+   "t": 1529,
+   "text": "Alors"
+  },
+  {
+   "t": 1531,
+   "text": "alors, d'ailleurs"
+  },
+  {
+   "t": 1533,
+   "text": "nous avions les pays qui vous ont"
+  },
+  {
+   "t": 1535,
+   "text": "réussi Aurélien, vous en souvenez"
+  },
+  {
+   "t": 1537,
+   "text": "Maintenant"
+  },
+  {
+   "t": 1539,
+   "text": "qui sont les gens bons ?"
+  },
+  {
+   "t": 1541,
+   "text": "Ah ben ce sont des bons gens"
+  },
+  {
+   "t": 1543,
+   "text": "On a un Jean"
+  },
+  {
+   "t": 1545,
+   "text": "Paul Good"
+  },
+  {
+   "t": 1547,
+   "text": "On a un Jean"
+  },
+  {
+   "t": 1549,
+   "text": "Louis Aubert"
+  },
+  {
+   "t": 1551,
+   "text": "On a un Jean Pierre Raffarin"
+  },
+  {
+   "t": 1553,
+   "text": "Ou on a un Jean"
+  },
+  {
+   "t": 1555,
+   "text": "Marie Poiré"
+  },
+  {
+   "t": 1557,
+   "text": "Cheikh Richel"
+  },
+  {
+   "t": 1559,
+   "text": "Qui a été Premier Ministre"
+  },
+  {
+   "t": 1561,
+   "text": "de Jacques Chirac"
+  },
+  {
+   "t": 1563,
+   "text": "Je dirais Jean Pierre Raffarin"
+  },
+  {
+   "t": 1565,
+   "text": "Jean-Luc"
+  },
+  {
+   "t": 1567,
+   "text": "Est-ce que vous en êtes sûre"
+  },
+  {
+   "t": 1569,
+   "text": "mon cher Michel ?"
+  },
+  {
+   "t": 1571,
+   "text": "C'est mon dernier mot Jean-Luc"
+  },
+  {
+   "t": 1573,
+   "text": "C'est la bonne réponse"
+  },
+  {
+   "t": 1575,
+   "text": "Oui Michel"
+  },
+  {
+   "t": 1577,
+   "text": "est en coup fatal"
+  },
+  {
+   "t": 1579,
+   "text": "Désolé pour Aurélien"
+  },
+  {
+   "t": 1581,
+   "text": "mais je crois que vous allez être grompés"
+  },
+  {
+   "t": 1583,
+   "text": "Car on vous offre"
+  },
+  {
+   "t": 1585,
+   "text": "Et alors là on se marque pas de vous"
+  },
+  {
+   "t": 1587,
+   "text": "C'est un super smartphone"
+  },
+  {
+   "t": 1589,
+   "text": "d'une super marque"
+  },
+  {
+   "t": 1591,
+   "text": "que même mes enfants aimerait bien pour vous"
+  },
+  {
+   "t": 1593,
+   "text": "dire, regardez"
+  },
+  {
+   "t": 1595,
+   "text": "Écran 13, double"
+  },
+  {
+   "t": 1597,
+   "text": "carte ici, double appareil"
+  },
+  {
+   "t": 1599,
+   "text": "photo, vous ne rêvez pas"
+  },
+  {
+   "t": 1601,
+   "text": "bien, aussi votre nouveau smartphone"
+  },
+  {
+   "t": 1603,
+   "text": "pour bien attaquer cette remplie"
+  },
+  {
+   "t": 1605,
+   "text": "Et mon cher Aurélien, tenez, regardez"
+  },
+  {
+   "t": 1607,
+   "text": "le matin vous boirez votre petit café"
+  },
+  {
+   "t": 1609,
+   "text": "tranquille ou billo"
+  },
+  {
+   "t": 1611,
+   "text": "en pensant à nous, je vous remercie"
+  },
+  {
+   "t": 1613,
+   "text": "pour le petit café"
+  },
+  {
+   "t": 1615,
+   "text": "c'était super sympa"
+  },
+  {
+   "t": 1617,
+   "text": "merci à vous"
+  },
+  {
+   "t": 1619,
+   "text": "et sans plus attendre, vous le savez"
+  },
+  {
+   "t": 1621,
+   "text": "c'est le coco fatal"
+  },
+  {
+   "t": 1627,
+   "text": "Venez vous aussi"
+  },
+  {
+   "t": 1629,
+   "text": "vous amusez, c'est la rentrée"
+  },
+  {
+   "t": 1631,
+   "text": "samedi 7 septembre prochain"
+  },
+  {
+   "t": 1633,
+   "text": "joie, bonheur, ascension, séjour de sélection"
+  },
+  {
+   "t": 1635,
+   "text": "pour les villes de Besançon, Lyon et Bordeaux"
+  },
+  {
+   "t": 1637,
+   "text": "vite, inscription 0 à 49"
+  },
+  {
+   "t": 1639,
+   "text": "34 50 20"
+  },
+  {
+   "t": 1641,
+   "text": "bien sûr, mythefin.fr pour participer"
+  },
+  {
+   "t": 1643,
+   "text": "Et donc vous êtes vite bien, je participe"
+  },
+  {
+   "t": 1645,
+   "text": "avec Jean-Luc, tranquille"
+  },
+  {
+   "t": 1647,
+   "text": "c'est une histoire un peu particulière"
+  },
+  {
+   "t": 1649,
+   "text": "j'aime bien vos histoires, à chaque fois"
+  },
+  {
+   "t": 1651,
+   "text": "vous avez des histoires de se sourd particulière"
+  },
+  {
+   "t": 1653,
+   "text": "vous avez accompagné les dernières années"
+  },
+  {
+   "t": 1655,
+   "text": "de vie de ma"
+  },
+  {
+   "t": 1657,
+   "text": "belle maman"
+  },
+  {
+   "t": 1659,
+   "text": "je suis un peu ému"
+  },
+  {
+   "t": 1661,
+   "text": "attendez, rien que d'en parler"
+  },
+  {
+   "t": 1663,
+   "text": "je suis aussi un peu"
+  },
+  {
+   "t": 1665,
+   "text": "vous êtes là, nous sommes là, dites-moi"
+  },
+  {
+   "t": 1667,
+   "text": "et bien elle nous a quitté"
+  },
+  {
+   "t": 1669,
+   "text": "depuis un an et demi, elle a eu"
+  },
+  {
+   "t": 1671,
+   "text": "une très grave maladie"
+  },
+  {
+   "t": 1673,
+   "text": "il y a l'accès qui s'est énormément occupé"
+  },
+  {
+   "t": 1675,
+   "text": "tout la journée et tous les jours"
+  },
+  {
+   "t": 1677,
+   "text": "de la semaine"
+  },
+  {
+   "t": 1679,
+   "text": "il fallait bien un peu meubler"
+  },
+  {
+   "t": 1681,
+   "text": "pendant l'heure du repas, c'était les 12 coups de midi"
+  },
+  {
+   "t": 1683,
+   "text": "et moi je ne connaissais pas les missions"
+  },
+  {
+   "t": 1685,
+   "text": "et plusieurs fois"
+  },
+  {
+   "t": 1687,
+   "text": "j'allais les voir le midi"
+  },
+  {
+   "t": 1689,
+   "text": "et j'essaye toujours de"
+  },
+  {
+   "t": 1691,
+   "text": "faire rire les gens"
+  },
+  {
+   "t": 1693,
+   "text": "je racontais les bêtises à chaque fois"
+  },
+  {
+   "t": 1695,
+   "text": "et ça verrait que je le trouvais"
+  },
+  {
+   "t": 1697,
+   "text": "de temps en temps, pas mal de petites réponses"
+  },
+  {
+   "t": 1699,
+   "text": "et elle disait toujours Michel"
+  },
+  {
+   "t": 1701,
+   "text": "à la télé les 12 coups de midi"
+  },
+  {
+   "t": 1703,
+   "text": "donc c'est une promesse"
+  },
+  {
+   "t": 1705,
+   "text": "que je lui ai faite"
+  },
+  {
+   "t": 1707,
+   "text": "ma chérie m'a inscrit, j'ai passé les sélection"
+  },
+  {
+   "t": 1709,
+   "text": "je suis là aujourd'hui"
+  },
+  {
+   "t": 1711,
+   "text": "je vous félicite, regardez Jésus-Embraje"
+  },
+  {
+   "t": 1713,
+   "text": "c'est un énorme plaisir"
+  },
+  {
+   "t": 1715,
+   "text": "bravo, et je sais qu'il y a beaucoup de personnes"
+  },
+  {
+   "t": 1717,
+   "text": "qui sont dans ce cas là le midi"
+  },
+  {
+   "t": 1719,
+   "text": "et on est là pour vous, ne l'oubliez pas"
+  },
+  {
+   "t": 1721,
+   "text": "c'est très très émouvant"
+  },
+  {
+   "t": 1725,
+   "text": "parce qu'on est là pour le bien"
+  },
+  {
+   "t": 1727,
+   "text": "et je pense"
+  },
+  {
+   "t": 1729,
+   "text": "qu'il y a beaucoup de gens qui sont hospitalisés"
+  },
+  {
+   "t": 1731,
+   "text": "et qui sont en compagnie"
+  },
+  {
+   "t": 1733,
+   "text": "et on rythme la cadence"
+  },
+  {
+   "t": 1735,
+   "text": "du repas et on le sait"
+  },
+  {
+   "t": 1737,
+   "text": "sachez que ce soit en hôpital, en clinique"
+  },
+  {
+   "t": 1739,
+   "text": "en maison de retraite, on est également"
+  },
+  {
+   "t": 1741,
+   "text": "là pour vous tous les jours"
+  },
+  {
+   "t": 1743,
+   "text": "pour apporter du bonheur, de la joie"
+  },
+  {
+   "t": 1745,
+   "text": "et puis en plus regardez Paul"
+  },
+  {
+   "t": 1747,
+   "text": "il a envie de rigoler en plus"
+  },
+  {
+   "t": 1749,
+   "text": "ben oui mais c'est pas drôle"
+  },
+  {
+   "t": 1751,
+   "text": "je suis en train de me demander"
+  },
+  {
+   "t": 1753,
+   "text": "est-ce qu'après ça il va lancer la pub"
+  },
+  {
+   "t": 1755,
+   "text": "c'est une interrogation"
+  },
+  {
+   "t": 1757,
+   "text": "moi je pense qu'après ça il y a la pub"
+  },
+  {
+   "t": 1762,
+   "text": "chaque midi de personnes"
+  },
+  {
+   "t": 1764,
+   "text": "extraordinaires nous accompagnent"
+  },
+  {
+   "t": 1766,
+   "text": "outre toute l'équipe qui me suit"
+  },
+  {
+   "t": 1783,
+   "text": "depuis toutes ces années"
+  },
+  {
+   "t": 1785,
+   "text": "accueillons aujourd'hui sur notre plateau"
+  },
+  {
+   "t": 1787,
+   "text": "l'homme de 3 Michel de 3"
+  },
+  {
+   "t": 1789,
+   "text": "Paul n'est pas de 7"
+  },
+  {
+   "t": 1791,
+   "text": "non"
+  },
+  {
+   "t": 1793,
+   "text": "Paul est de Grenoble"
+  },
+  {
+   "t": 1798,
+   "text": "Paul, Michel est de ouf"
+  },
+  {
+   "t": 1800,
+   "text": "Paul est de Grenoble"
+  },
+  {
+   "t": 1802,
+   "text": "Paul est de Grenoble"
+  },
+  {
+   "t": 1804,
+   "text": "Paul, Michel est de ouf"
+  },
+  {
+   "t": 1806,
+   "text": "oui et bonne chose Michel"
+  },
+  {
+   "t": 1808,
+   "text": "bonne chance à toi Paul"
+  },
+  {
+   "t": 1810,
+   "text": "Paul on commence avec vous"
+  },
+  {
+   "t": 1812,
+   "text": "top quelle est la capitale de la jordanie"
+  },
+  {
+   "t": 1814,
+   "text": "Ehm, Ahman"
+  },
+  {
+   "t": 1816,
+   "text": "oui Michel"
+  },
+  {
+   "t": 1818,
+   "text": "top"
+  },
+  {
+   "t": 1820,
+   "text": "quel mot commençant par un C désigne le mélange"
+  },
+  {
+   "t": 1822,
+   "text": "de fumier et de matière minérale"
+  },
+  {
+   "t": 1824,
+   "text": "compost"
+  },
+  {
+   "t": 1826,
+   "text": "oui Paul"
+  },
+  {
+   "t": 1828,
+   "text": "top qui a fondé l'ami du peuple"
+  },
+  {
+   "t": 1830,
+   "text": "en 1789"
+  },
+  {
+   "t": 1832,
+   "text": "marat"
+  },
+  {
+   "t": 1834,
+   "text": "marat"
+  },
+  {
+   "t": 1836,
+   "text": "Michel"
+  },
+  {
+   "t": 1838,
+   "text": "top dans quel département se situe la ville de"
+  },
+  {
+   "t": 1840,
+   "text": "foie, ariège"
+  },
+  {
+   "t": 1842,
+   "text": "excellent, folle"
+  },
+  {
+   "t": 1844,
+   "text": "top"
+  },
+  {
+   "t": 1846,
+   "text": "quel est le nom de l'agent secret 007"
+  },
+  {
+   "t": 1848,
+   "text": "james bonde"
+  },
+  {
+   "t": 1850,
+   "text": "oui Michel"
+  },
+  {
+   "t": 1852,
+   "text": "top"
+  },
+  {
+   "t": 1854,
+   "text": "combien d'enfants Beyoncé et Jay-Z ont-ils"
+  },
+  {
+   "t": 1856,
+   "text": "4 3"
+  },
+  {
+   "t": 1858,
+   "text": "comment s'appelle l'actrice qui incarne la capitaine Marlowe"
+  },
+  {
+   "t": 1860,
+   "text": "dans la série du même nom"
+  },
+  {
+   "t": 1862,
+   "text": "ça m'échappe je le passe"
+  },
+  {
+   "t": 1864,
+   "text": "Corinne Masiero"
+  },
+  {
+   "t": 1866,
+   "text": "quelle vin doux est associé à Rives Alt et Frontignant"
+  },
+  {
+   "t": 1868,
+   "text": "rosé"
+  },
+  {
+   "t": 1870,
+   "text": "le muscat"
+  },
+  {
+   "t": 1872,
+   "text": "que vous dire un italien qui prononce"
+  },
+  {
+   "t": 1874,
+   "text": "Arrivederci"
+  },
+  {
+   "t": 1876,
+   "text": "excellent"
+  },
+  {
+   "t": 1878,
+   "text": "Paul"
+  },
+  {
+   "t": 1880,
+   "text": "top"
+  },
+  {
+   "t": 1882,
+   "text": "pour le poisson pouvant planer au dessus de l'eau porte le même nom qu'un missile français"
+  },
+  {
+   "t": 1884,
+   "text": "exaucé"
+  },
+  {
+   "t": 1886,
+   "text": "oui Michel"
+  },
+  {
+   "t": 1888,
+   "text": "top"
+  },
+  {
+   "t": 1890,
+   "text": "quel acteur italien s'auto proclamé"
+  },
+  {
+   "t": 1892,
+   "text": "Aldo La Classe"
+  },
+  {
+   "t": 1894,
+   "text": "bien sûr"
+  },
+  {
+   "t": 1896,
+   "text": "Paul"
+  },
+  {
+   "t": 1898,
+   "text": "oui"
+  },
+  {
+   "t": 1900,
+   "text": "top"
+  },
+  {
+   "t": 1902,
+   "text": "quelle peintre d'origine toscane a peint la dame"
+  },
+  {
+   "t": 1904,
+   "text": "à l'ermine"
+  },
+  {
+   "t": 1906,
+   "text": "euh..."
+  },
+  {
+   "t": 1908,
+   "text": "leonard princip"
+  },
+  {
+   "t": 1910,
+   "text": "Michel"
+  },
+  {
+   "t": 1912,
+   "text": "top"
+  },
+  {
+   "t": 1914,
+   "text": "en 2013 qu'elle amoure des chiens a réalisé le film"
+  },
+  {
+   "t": 1916,
+   "text": "pas Nicolas Vanie"
+  },
+  {
+   "t": 1918,
+   "text": "a quel groupe australien doit-on"
+  },
+  {
+   "t": 1920,
+   "text": "bed are burning"
+  },
+  {
+   "t": 1922,
+   "text": "pas midnight oil"
+  },
+  {
+   "t": 1924,
+   "text": "quelle est la couleur d'une pilule de viagra"
+  },
+  {
+   "t": 1926,
+   "text": "bleu"
+  },
+  {
+   "t": 1928,
+   "text": "ça vous savez"
+  },
+  {
+   "t": 1930,
+   "text": "ça vous savez"
+  },
+  {
+   "t": 1932,
+   "text": "c'est bien Michel"
+  },
+  {
+   "t": 1934,
+   "text": "c'est une bonne réponse"
+  },
+  {
+   "t": 1936,
+   "text": "merci"
+  },
+  {
+   "t": 1938,
+   "text": "pas de la même couleur clash mise"
+  },
+  {
+   "t": 1940,
+   "text": "le jean aussi"
+  },
+  {
+   "t": 1943,
+   "text": "ah ouais entre les deux"
+  },
+  {
+   "t": 1945,
+   "text": "chapeaux aussi"
+  },
+  {
+   "t": 1947,
+   "text": "non pas trop le chapeau"
+  },
+  {
+   "t": 1949,
+   "text": "vous voyez"
+  },
+  {
+   "t": 1951,
+   "text": "Aldo La Classe"
+  },
+  {
+   "t": 1953,
+   "text": "je vais l'enlever mais je vous l'offrirai quand même"
+  },
+  {
+   "t": 1955,
+   "text": "ah c'est gentil"
+  },
+  {
+   "t": 1957,
+   "text": "il a peu de garde"
+  },
+  {
+   "t": 1959,
+   "text": "Paul"
+  },
+  {
+   "t": 1961,
+   "text": "top"
+  },
+  {
+   "t": 1963,
+   "text": "en mars 1244"
+  },
+  {
+   "t": 1965,
+   "text": "quelle fort de reste catar finit par tomber"
+  },
+  {
+   "t": 1967,
+   "text": "aux mains des croisés"
+  },
+  {
+   "t": 1969,
+   "text": "mon ségure"
+  },
+  {
+   "t": 1971,
+   "text": "il était déjà la"
+  },
+  {
+   "t": 1973,
+   "text": "cette époque là"
+  },
+  {
+   "t": 1975,
+   "text": "qu'est ce que c'est que cette histoire des croisades"
+  },
+  {
+   "t": 1977,
+   "text": "c'était la forture est catar par excellence"
+  },
+  {
+   "t": 1979,
+   "text": "mon ségure et elle est tombée"
+  },
+  {
+   "t": 1981,
+   "text": "elle est tombée par"
+  },
+  {
+   "t": 1983,
+   "text": "il y a le comte de toulouse et le roi de france"
+  },
+  {
+   "t": 1985,
+   "text": "comte les français"
+  },
+  {
+   "t": 1987,
+   "text": "le comte toulouse était comte le roi de france"
+  },
+  {
+   "t": 1989,
+   "text": "oui bah oui"
+  },
+  {
+   "t": 1991,
+   "text": "merci Paul"
+  },
+  {
+   "t": 1993,
+   "text": "Michel"
+  },
+  {
+   "t": 1995,
+   "text": "top"
+  },
+  {
+   "t": 1997,
+   "text": "quel pied ni clé portait un nom qui rime avec guignol"
+  },
+  {
+   "t": 1999,
+   "text": "un croque guignol"
+  },
+  {
+   "t": 2001,
+   "text": "ça c'est fort c'est bravo c'est une bointure"
+  },
+  {
+   "t": 2003,
+   "text": "Paul"
+  },
+  {
+   "t": 2005,
+   "text": "top"
+  },
+  {
+   "t": 2007,
+   "text": "dans une célèbre pièce de théâtre qui est amoureux de Juliette"
+  },
+  {
+   "t": 2009,
+   "text": "Roméo"
+  },
+  {
+   "t": 2011,
+   "text": "oui ça va"
+  },
+  {
+   "t": 2013,
+   "text": "ça va verra on est"
+  },
+  {
+   "t": 2015,
+   "text": "Michel"
+  },
+  {
+   "t": 2017,
+   "text": "top combien de sommets possède un cube"
+  },
+  {
+   "t": 2019,
+   "text": "euh"
+  },
+  {
+   "t": 2021,
+   "text": "4"
+  },
+  {
+   "t": 2023,
+   "text": "8"
+  },
+  {
+   "t": 2025,
+   "text": "oh la la Paul reste"
+  },
+  {
+   "t": 2027,
+   "text": "maître domini"
+  },
+  {
+   "t": 2029,
+   "text": "un super"
+  },
+  {
+   "t": 2031,
+   "text": "un super cadeau tour"
+  },
+  {
+   "t": 2033,
+   "text": "super Michel de Troyes"
+  },
+  {
+   "t": 2035,
+   "text": "Michel potasio"
+  },
+  {
+   "t": 2037,
+   "text": "filistère voici un week-end"
+  },
+  {
+   "t": 2039,
+   "text": "sur mesure au fort de la mer"
+  },
+  {
+   "t": 2041,
+   "text": "avec 2, 3 ou 4"
+  },
+  {
+   "t": 2043,
+   "text": "vous pourrez choisir parmi plus de 2 sans destination"
+  },
+  {
+   "t": 2045,
+   "text": "ouais je vous l'aime avec plaisir"
+  },
+  {
+   "t": 2047,
+   "text": "je sais pas comment vous dire j'ai été très touché"
+  },
+  {
+   "t": 2049,
+   "text": "très ému"
+  },
+  {
+   "t": 2051,
+   "text": "parce que voilà c'est"
+  },
+  {
+   "t": 2053,
+   "text": "des moments comme ça un peu suspendu"
+  },
+  {
+   "t": 2055,
+   "text": "on rencontre de belles personnes"
+  },
+  {
+   "t": 2057,
+   "text": "je suis sûr que vous êtes une belle personne au fond de vous"
+  },
+  {
+   "t": 2059,
+   "text": "c'est gentil"
+  },
+  {
+   "t": 2061,
+   "text": "soyez très heureux avec votre pack 7"
+  },
+  {
+   "t": 2063,
+   "text": "j'ai un faitfani"
+  },
+  {
+   "t": 2065,
+   "text": "je vous souhaite beaucoup d'amour à tous les deux"
+  },
+  {
+   "t": 2067,
+   "text": "et on a une pensée bien évidemment pour votre maman"
+  },
+  {
+   "t": 2069,
+   "text": "voilà parce qu'elle regardait tous les jours"
+  },
+  {
+   "t": 2071,
+   "text": "et il a relevé le défi"
+  },
+  {
+   "t": 2073,
+   "text": "et je suis toujours très ému dans ces cas là"
+  },
+  {
+   "t": 2075,
+   "text": "de penser à ceux qui sont là"
+  },
+  {
+   "t": 2077,
+   "text": "même s'ils sont plus là ils sont là"
+  },
+  {
+   "t": 2079,
+   "text": "voilà ne l'oubliez pas"
+  },
+  {
+   "t": 2081,
+   "text": "je suis très très chappaud"
+  },
+  {
+   "t": 2083,
+   "text": "oui voilà un chapeau haut et tenez votre meugle"
+  },
+  {
+   "t": 2085,
+   "text": "merci à vous"
+  },
+  {
+   "t": 2087,
+   "text": "merci beaucoup"
+  },
+  {
+   "t": 2091,
+   "text": "et destination maintenant"
+  },
+  {
+   "t": 2093,
+   "text": "l'étoile où il ne reste plus"
+  },
+  {
+   "t": 2095,
+   "text": "7 cases sur ma petite tablette"
+  },
+  {
+   "t": 2097,
+   "text": "7 cases"
+  },
+  {
+   "t": 2104,
+   "text": "seulement"
+  },
+  {
+   "t": 2106,
+   "text": "3680 le mot midi"
+  },
+  {
+   "t": 2108,
+   "text": "au 71313"
+  },
+  {
+   "t": 2110,
+   "text": "là c'est important à la fin de l'émission"
+  },
+  {
+   "t": 2112,
+   "text": "l'étoile s'élèvera"
+  },
+  {
+   "t": 2114,
+   "text": "à 33152 euros"
+  },
+  {
+   "t": 2116,
+   "text": "et apparemment"
+  },
+  {
+   "t": 2118,
+   "text": "Paul il nous tarde"
+  },
+  {
+   "t": 2120,
+   "text": "je veux un coup de l'oeil"
+  },
+  {
+   "t": 2122,
+   "text": "qu'est ce qu'il a qui le tracasse"
+  },
+  {
+   "t": 2124,
+   "text": "non mais c'est avant-hier"
+  },
+  {
+   "t": 2126,
+   "text": "je fais deux fautes"
+  },
+  {
+   "t": 2128,
+   "text": "hier je fais une faute"
+  },
+  {
+   "t": 2130,
+   "text": "là c'est zéro"
+  },
+  {
+   "t": 2135,
+   "text": "mesdames et messieurs, Paul aujourd'hui"
+  },
+  {
+   "t": 2137,
+   "text": "zéro faute je ne savais pas"
+  },
+  {
+   "t": 2139,
+   "text": "si ça c'est clair, net et précis"
+  },
+  {
+   "t": 2143,
+   "text": "alors là c'est un battant"
+  },
+  {
+   "t": 2145,
+   "text": "de chez battant"
+  },
+  {
+   "t": 2147,
+   "text": "concentré"
+  },
+  {
+   "t": 2149,
+   "text": "alors"
+  },
+  {
+   "t": 2151,
+   "text": "donc elle le langue"
+  },
+  {
+   "t": 2153,
+   "text": "bonjour se dit-il"
+  },
+  {
+   "t": 2155,
+   "text": "en espagnol"
+  },
+  {
+   "t": 2157,
+   "text": "en italien"
+  },
+  {
+   "t": 2159,
+   "text": "en espagnol"
+  },
+  {
+   "t": 2161,
+   "text": "derrière le hôte"
+  },
+  {
+   "t": 2163,
+   "text": "en portugais"
+  },
+  {
+   "t": 2165,
+   "text": "non"
+  },
+  {
+   "t": 2167,
+   "text": "et"
+  },
+  {
+   "t": 2169,
+   "text": "bonjour"
+  },
+  {
+   "t": 2171,
+   "text": "bonjour"
+  },
+  {
+   "t": 2173,
+   "text": "en italien et en portugais"
+  },
+  {
+   "t": 2175,
+   "text": "bon dia"
+  },
+  {
+   "t": 2177,
+   "text": "deuxième question"
+  },
+  {
+   "t": 2179,
+   "text": "quel animal est la fauvette"
+  },
+  {
+   "t": 2182,
+   "text": "d'un petit tigre"
+  },
+  {
+   "t": 2184,
+   "text": "l'autre"
+  },
+  {
+   "t": 2186,
+   "text": "l'autre"
+  },
+  {
+   "t": 2191,
+   "text": "un oiseau"
+  },
+  {
+   "t": 2193,
+   "text": "derrière l'autre"
+  },
+  {
+   "t": 2195,
+   "text": "il y a un petit oiseau"
+  },
+  {
+   "t": 2197,
+   "text": "et c'est tout à fait pas une réponse"
+  },
+  {
+   "t": 2206,
+   "text": "en france quelle fonction"
+  },
+  {
+   "t": 2208,
+   "text": "occupe le garde des sauts"
+  },
+  {
+   "t": 2210,
+   "text": "porte-parole du gouvernement"
+  },
+  {
+   "t": 2212,
+   "text": "président du sénat"
+  },
+  {
+   "t": 2214,
+   "text": "l'autre"
+  },
+  {
+   "t": 2216,
+   "text": "l'autre, ministre de la justice"
+  },
+  {
+   "t": 2218,
+   "text": "derrière l'autre"
+  },
+  {
+   "t": 2220,
+   "text": "ministre de la justice"
+  },
+  {
+   "t": 2222,
+   "text": "et la bonne réponse"
+  },
+  {
+   "t": 2224,
+   "text": "avant dernière question"
+  },
+  {
+   "t": 2226,
+   "text": "dans la bande dessinée"
+  },
+  {
+   "t": 2235,
+   "text": "Spirou est vêtue d'un uniforme"
+  },
+  {
+   "t": 2237,
+   "text": "soir"
+  },
+  {
+   "t": 2239,
+   "text": "de policier"
+  },
+  {
+   "t": 2241,
+   "text": "de pompier"
+  },
+  {
+   "t": 2243,
+   "text": "l'autre"
+  },
+  {
+   "t": 2245,
+   "text": "je vais dire l'autre"
+  },
+  {
+   "t": 2247,
+   "text": "il est en costume rouge"
+  },
+  {
+   "t": 2250,
+   "text": "dire un"
+  },
+  {
+   "t": 2252,
+   "text": "petit oiseau"
+  },
+  {
+   "t": 2254,
+   "text": "je sais plus comment on appelle"
+  },
+  {
+   "t": 2256,
+   "text": "le royaume unis"
+  },
+  {
+   "t": 2258,
+   "text": "il y a"
+  },
+  {
+   "t": 2260,
+   "text": "groom"
+  },
+  {
+   "t": 2262,
+   "text": "il est en rouge"
+  },
+  {
+   "t": 2264,
+   "text": "avec le chapeau"
+  },
+  {
+   "t": 2266,
+   "text": "attention 3680"
+  },
+  {
+   "t": 2271,
+   "text": "le mot midi au 71313"
+  },
+  {
+   "t": 2273,
+   "text": "pour partager aujourd'hui"
+  },
+  {
+   "t": 2275,
+   "text": "10 000 euros"
+  },
+  {
+   "t": 2277,
+   "text": "ce sont les mêmes numéros"
+  },
+  {
+   "t": 2279,
+   "text": "pour tenter"
+  },
+  {
+   "t": 2281,
+   "text": "cette énorme édition"
+  },
+  {
+   "t": 2283,
+   "text": "pour tenter"
+  },
+  {
+   "t": 2285,
+   "text": "cette énorme étoile mystérieuse"
+  },
+  {
+   "t": 2287,
+   "text": "à plus de 33 000 euros"
+  },
+  {
+   "t": 2289,
+   "text": "ce sont les mêmes numéros"
+  },
+  {
+   "t": 2291,
+   "text": "que vous voyez ici inscrit"
+  },
+  {
+   "t": 2293,
+   "text": "pour avoir"
+  },
+  {
+   "t": 2295,
+   "text": "un 13ème mois"
+  },
+  {
+   "t": 2297,
+   "text": "à vie"
+  },
+  {
+   "t": 2299,
+   "text": "je dis bien à vie"
+  },
+  {
+   "t": 2301,
+   "text": "quel que soit votre âge"
+  },
+  {
+   "t": 2303,
+   "text": "c'est également le 3680"
+  },
+  {
+   "t": 2305,
+   "text": "ou le mot midi au 713"
+  },
+  {
+   "t": 2307,
+   "text": "aujourd'hui vous devez faire exploser le standard"
+  },
+  {
+   "t": 2309,
+   "text": "parce qu'il y a encore plus de chance"
+  },
+  {
+   "t": 2311,
+   "text": "pour cette dernière question"
+  },
+  {
+   "t": 2313,
+   "text": "les 4 saisons"
+  },
+  {
+   "t": 2315,
+   "text": "de Vivaldi"
+  },
+  {
+   "t": 2317,
+   "text": "est un ensemble"
+  },
+  {
+   "t": 2319,
+   "text": "de concertos pour"
+  },
+  {
+   "t": 2322,
+   "text": "piano, violon"
+  },
+  {
+   "t": 2328,
+   "text": "l'autre pour violon"
+  },
+  {
+   "t": 2334,
+   "text": "comme ça"
+  },
+  {
+   "t": 2336,
+   "text": "derrière l'autre"
+  },
+  {
+   "t": 2339,
+   "text": "ah flute"
+  },
+  {
+   "t": 2341,
+   "text": "non c'est violon"
+  },
+  {
+   "t": 2343,
+   "text": "traversière"
+  },
+  {
+   "t": 2345,
+   "text": "non plus"
+  },
+  {
+   "t": 2347,
+   "text": "pour qu'il ne reste"
+  },
+  {
+   "t": 2349,
+   "text": "que 2 cases"
+  },
+  {
+   "t": 2351,
+   "text": "sur l'étoile mystérieuse"
+  },
+  {
+   "t": 2353,
+   "text": "je fais que l'écouter"
+  },
+  {
+   "t": 2355,
+   "text": "si je me trouve je suis débile"
+  },
+  {
+   "t": 2357,
+   "text": "c'est la Vivaldi"
+  },
+  {
+   "t": 2361,
+   "text": "écoute cette musique en plus"
+  },
+  {
+   "t": 2367,
+   "text": "j'écoute bien cette musique en plus"
+  },
+  {
+   "t": 2369,
+   "text": "je connais un peu"
+  },
+  {
+   "t": 2371,
+   "text": "ça va"
+  },
+  {
+   "t": 2373,
+   "text": "ça y est lâchez-vous"
+  },
+  {
+   "t": 2378,
+   "text": "lâchez-vous de Vivaldi"
+  },
+  {
+   "t": 2380,
+   "text": "3680 le mot midi au 713"
+  },
+  {
+   "t": 2382,
+   "text": "la grande culture"
+  },
+  {
+   "t": 2384,
+   "text": "de bol"
+  },
+  {
+   "t": 2386,
+   "text": "c'est bon coup de maître"
+  },
+  {
+   "t": 2388,
+   "text": "voilà"
+  },
+  {
+   "t": 2390,
+   "text": "on est très heureux c'est un sans-faux d'aujourd'hui"
+  },
+  {
+   "t": 2392,
+   "text": "Pierre de bol"
+  },
+  {
+   "t": 2394,
+   "text": "et il faut le dire quand c'est bien il faut le dire"
+  },
+  {
+   "t": 2396,
+   "text": "ça n'est pas trop mais"
+  },
+  {
+   "t": 2398,
+   "text": "eh ben là ça va bien bien bien"
+  },
+  {
+   "t": 2400,
+   "text": "et c'est même très très bien ce coup de maître"
+  },
+  {
+   "t": 2402,
+   "text": "vous récompense"
+  },
+  {
+   "t": 2404,
+   "text": "et nous récompense ça y est on a la tête"
+  },
+  {
+   "t": 2406,
+   "text": "dans l'étoile"
+  },
+  {
+   "t": 2413,
+   "text": "attention attention"
+  },
+  {
+   "t": 2415,
+   "text": "c'est un événement puisque la coupe"
+  },
+  {
+   "t": 2417,
+   "text": "du monde de basket se passe en chine"
+  },
+  {
+   "t": 2419,
+   "text": "en plus aujourd'hui la frangio"
+  },
+  {
+   "t": 2421,
+   "text": "eh bien cadeau"
+  },
+  {
+   "t": 2423,
+   "text": "oui pour soutenir les bleus lors du mondial de basket"
+  },
+  {
+   "t": 2425,
+   "text": "on se fait tout ce basket avec ce panier"
+  },
+  {
+   "t": 2427,
+   "text": "qu'on suit aussi bien pour les petits que pour les grands"
+  },
+  {
+   "t": 2429,
+   "text": "il est hyper facile à monter"
+  },
+  {
+   "t": 2431,
+   "text": "on le monte en 10 minutes et il n'y a pas besoin d'outils"
+  },
+  {
+   "t": 2433,
+   "text": "réglable en hauteur"
+  },
+  {
+   "t": 2435,
+   "text": "de 2m43m5 il est mobile grâce à ces 2 roues"
+  },
+  {
+   "t": 2437,
+   "text": "et on vous offre évidemment"
+  },
+  {
+   "t": 2439,
+   "text": "les ballons pour jouer"
+  },
+  {
+   "t": 2441,
+   "text": "à l'heure de la compétition de 149 euros"
+  },
+  {
+   "t": 2443,
+   "text": "oui t'as venu la peaule"
+  },
+  {
+   "t": 2445,
+   "text": "bonjour"
+  },
+  {
+   "t": 2447,
+   "text": "on va essayer"
+  },
+  {
+   "t": 2449,
+   "text": "on va bien voir"
+  },
+  {
+   "t": 2451,
+   "text": "t'es né hop"
+  },
+  {
+   "t": 2453,
+   "text": "si vous êtes valets puisqu'on joue contre la journée"
+  },
+  {
+   "t": 2455,
+   "text": "ils sont pas trop complets"
+  },
+  {
+   "t": 2457,
+   "text": "alors attends si vous êtes prêts ou pas"
+  },
+  {
+   "t": 2459,
+   "text": "allez-y allez-y"
+  },
+  {
+   "t": 2461,
+   "text": "va va"
+  },
+  {
+   "t": 2463,
+   "text": "attention"
+  },
+  {
+   "t": 2467,
+   "text": "alors sinon dans l'étoile"
+  },
+  {
+   "t": 2469,
+   "text": "il y a le réveil matin"
+  },
+  {
+   "t": 2471,
+   "text": "qui fait le café"
+  },
+  {
+   "t": 2473,
+   "text": "les consoles de jeu, le mobilier de jardin, l'assort metière"
+  },
+  {
+   "t": 2475,
+   "text": "et ses revolants, l'équipement plongé"
+  },
+  {
+   "t": 2477,
+   "text": "la caméra sportive, la planche à la bande d'arcades"
+  },
+  {
+   "t": 2479,
+   "text": "le foie à pizza, la valise"
+  },
+  {
+   "t": 2481,
+   "text": "le canot et de place, c'est monte le bijou"
+  },
+  {
+   "t": 2483,
+   "text": "le drone avec le smartphone, la télé 4k"
+  },
+  {
+   "t": 2485,
+   "text": "et la voiture higrude"
+  },
+  {
+   "t": 2487,
+   "text": "valeur de l'étoile"
+  },
+  {
+   "t": 2489,
+   "text": "33152 euros"
+  },
+  {
+   "t": 2491,
+   "text": "je passe une journée moi"
+  },
+  {
+   "t": 2493,
+   "text": "je passe une journée moi"
+  },
+  {
+   "t": 2495,
+   "text": "je passe une journée moi"
+  },
+  {
+   "t": 2497,
+   "text": "voici le tout score"
+  },
+  {
+   "t": 2499,
+   "text": "le tout score"
+  },
+  {
+   "t": 2501,
+   "text": "le tout score"
+  },
+  {
+   "t": 2504,
+   "text": "oh lala"
+  },
+  {
+   "t": 2508,
+   "text": "c'est vrai, il n'y a plus que 2ka Intellerm"
+  },
+  {
+   "t": 2510,
+   "text": "alors regarde bien ou tout les éléments"
+  },
+  {
+   "t": 2513,
+   "text": "on a dit qu'il y avait le drapeau"
+  },
+  {
+   "t": 2515,
+   "text": "de monaco, c'est ça, il y a un disco bol"
+  },
+  {
+   "t": 2517,
+   "text": "ça se passe en grece, il y a un petit discriminant"
+  },
+  {
+   "t": 2519,
+   "text": "il y a quelques éléments"
+  },
+  {
+   "t": 2521,
+   "text": "après savoir proposer Alain Delon"
+  },
+  {
+   "t": 2525,
+   "text": "morgen"
+  },
+  {
+   "t": 2527,
+   "text": "Belle-Ou-Tch"
+  },
+  {
+   "t": 2528,
+   "text": "Hum hum"
+  },
+  {
+   "t": 2529,
+   "text": "Et c'est la bonne réponse"
+  },
+  {
+   "t": 2532,
+   "text": "Découte"
+  },
+  {
+   "t": 2533,
+   "text": "Pour 33 152 euros de cadeau"
+  },
+  {
+   "t": 2543,
+   "text": "C'est..."
+  },
+  {
+   "t": 2544,
+   "text": "Ay ay ay garamba"
+  },
+  {
+   "t": 2548,
+   "text": "Garambe garambe"
+  },
+  {
+   "t": 2549,
+   "text": "Merci monsieur Paul"
+  },
+  {
+   "t": 2550,
+   "text": "Vous êtes très bons aujourd'hui"
+  },
+  {
+   "t": 2552,
+   "text": "Oui"
+  },
+  {
+   "t": 2553,
+   "text": "A part au panier de basket"
+  },
+  {
+   "t": 2554,
+   "text": "Je peux essayer"
+  },
+  {
+   "t": 2556,
+   "text": "On va essayer"
+  },
+  {
+   "t": 2559,
+   "text": "Ok"
+  },
+  {
+   "t": 2560,
+   "text": "Alors là"
+  },
+  {
+   "t": 2561,
+   "text": "Alors là"
+  },
+  {
+   "t": 2562,
+   "text": "Attention"
+  },
+  {
+   "t": 2564,
+   "text": "Allons-y Paul"
+  },
+  {
+   "t": 2565,
+   "text": "On va essayer"
+  },
+  {
+   "t": 2566,
+   "text": "Allons-y allons-y allons-y"
+  },
+  {
+   "t": 2568,
+   "text": "Vous êtes prêts?"
+  },
+  {
+   "t": 2569,
+   "text": "Allez-y"
+  },
+  {
+   "t": 2571,
+   "text": "Et votre cagnotte Paul T.M. a 548 euros"
+  },
+  {
+   "t": 2583,
+   "text": "Je suis nul"
+  },
+  {
+   "t": 2584,
+   "text": "Mais"
+  },
+  {
+   "t": 2585,
+   "text": "Oh je suis au point"
+  },
+  {
+   "t": 2592,
+   "text": "Oh je suis nul"
+  },
+  {
+   "t": 2593,
+   "text": "Je suis nul"
+  },
+  {
+   "t": 2594,
+   "text": "Je suis nul"
+  }
+ ],
+ "ecran": []
+}
