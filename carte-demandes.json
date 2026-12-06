@@ -567,5 +567,20 @@
     "Jean-François Kahn"
    ]
   }
+ },
+ {
+  "id": "mxb7wfeg",
+  "at": "2026-12-06T02:23:45.400Z",
+  "q": "Quelle actrice née à Tunis, incarne Jill McBain, principal rôle féminin du western Il était une fois dans l’ouest ?",
+  "a": "CARDINALE (CLAUDIA)",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "CARDINALE (CLAUDIA"
+   ]
+  }
  }
 ]
