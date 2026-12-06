@@ -495,5 +495,24 @@
     "ILONA SMET"
    ]
   }
+ },
+ {
+  "id": "mxb7nzra",
+  "at": "2026-12-06T02:17:11.878Z",
+  "q": "Qui était le directeur du théâtre de l'Odéon en mai 1968?",
+  "a": "Jean-Louis Barrault",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "directeur",
+    "théâtre",
+    "l'Odéon"
+   ],
+   "a": [
+    "Jean-Louis Barrault"
+   ]
+  }
  }
 ]
