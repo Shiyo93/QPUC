@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: voix
+  group: facebook
   cancel-in-progress: false
 jobs:
   voix:

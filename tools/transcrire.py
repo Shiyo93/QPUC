@@ -317,7 +317,7 @@ for url, label in todo:
             for s in speech: f.write("[%s] %s\n" % (fmt(s["t"]), s["text"]))
         done_n += 1
         index[vid] = {"date_diag": diag, "url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
-        if "facebook" in url: time.sleep(random.randint(20, 60))   # pause entre deux vidéos, pour ne pas ressembler à un robot
+        if "facebook" in url: time.sleep(random.randint(60, 120))   # pause entre deux vidéos, pour ne pas ressembler à un robot
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
         if NSHARDS > 1:
