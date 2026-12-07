@@ -1,173 +1,213 @@
-# 10216393279517350 14/08/2019 fenêtre 0:31:49 -> 0:43:05 (Whisper medium)
-[0:31:52] Une émission extraordinaire en compagnie aujourd'hui de la belle Sarah de WikiWikiPaul !
-[0:32:01] On s'est amusé, on arrive, mais là maintenant le moment est à la concentration.
+# 10216393279517350 14/08/2019 fenêtre 0:29:19 -> 0:43:05 (Whisper medium)
+[0:29:19] Une réalité extraordinaire au coup fatal, Paul d'un côté et Sarah de l'autre.
+[0:29:29] Alors écoutez, vous êtes allée en sélection, oui mais où alors ?
+[0:29:34] Alors je suis allée en sélection à Paris, parce qu'en fait mon amoureux ici présent est fan de jeux télé depuis qu'il a genre deux ans.
+[0:29:42] Moi c'est pas ma culture, du coup je comprenais pas du tout. Du coup je me suis dit, si je vais à une sélection avec lui, je vais essayer de comprendre sa passion, puis ça va être cool.
+[0:29:49] C'est important dans un couple d'essayer de comprendre ce qui passionne l'autre.
+[0:29:53] Donc je suis allée à la sélection, puis j'ai passé le premier tour, puis lui non.
+[0:29:59] Puis j'ai passé le second tour. En fait je me suis éclatée devant la caméra parce que,
+[0:30:03] bah comme vous voyez, je ne suis pas trop timide.
+[0:30:05] Ah c'est vrai, ça c'est vrai.
+[0:30:07] On a vu.
+[0:30:09] Du coup je me suis bien amusée.
+[0:30:11] Et du coup j'ai été sélectionnée.
+[0:30:15] Alors vous allez dire à nos téléspectateurs,
+[0:30:17] Regardez, il y a un petit... Voilà, ça s'appelle un petit prompteur.
+[0:30:21] Vous qui habitez Bruxelles, etc., etc.
+[0:30:23] Venez, jouez, tout ça, il y a des sélections, tout ça.
+[0:30:26] Donc, allez-y pour nos téléspectateurs, vous improvisez.
+[0:30:28] D'accord. Alors, bonjour, mesdames et messieurs qui nous regardez.
+[0:30:32] Vous qui habitez à La Roche-sur-Yon, à Metz,
+[0:30:35] venez le samedi 24 août pour être sélectionné pour les 12 coups de midi.
+[0:30:40] Vous pourrez devenir un prochain maître de midi.
+[0:30:43] Venez le samedi 24 août ou appelez au 0149 34 50 20 ou sur myitf1.fr
+[0:30:51] Il y a également Bruxelles !
+[0:30:53] Voilà !
+[0:30:54] J'oublie Bruxelles !
+[0:30:55] Non mais il n'y a pas de soucis !
+[0:30:57] Donc inscrivez-vous à 0149 34 50 20 ou myitf1.fr
+[0:31:03] J'avais que myit en fait !
+[0:31:06] Allô ?
+[0:31:07] Allô t'es un petit jaune d'œuf ?
+[0:31:10] C'était une imitation de Maïté !
+[0:31:12] Faites revenir à ce loup !
+[0:31:18] Tout le monde fait être infiable !
+[0:31:20] Non, non, non, c'est une journée
+[0:31:22] totalement particulière !
+[0:31:24] Ça va, Sarah ?
+[0:31:27] Vous savez quoi ?
+[0:31:29] On va marquer une petite pause, vous pouvez le dire à nos téléspectateurs,
+[0:31:31] ça nous fera du bien !
+[0:31:33] Donc, petite pause pub !
+[0:31:35] Merci !
+[0:31:37] Une émission
+[0:31:53] extraordinaire en compagnie aujourd'hui
+[0:31:55] Aujourd'hui, de la belle Sarah, de WikiWiki Paul.
+[0:32:03] On s'est amusé, on arrive, mais là maintenant, le moment est à la concentration.
 [0:32:09] Paul, est-ce que l'on est prêt ?
-[0:32:11] Oui, oui.
-[0:32:13] Paul, top ! Quel département côtier de la région Aquitaine porte le numéro 40 ?
+[0:32:12] Oui, oui.
+[0:32:14] Paul, top !
+[0:32:16] Quel département côtier de la région Aquitaine porte le numéro 40 ?
 [0:32:20] Les Landes.
-[0:32:21] Bien joué, Sarah.
-[0:32:23] Dans sa version française, quelle langue d'aura l'exploratrice apprend-elle aux enfants ?
+[0:32:22] Bien joué, Sarah.
+[0:32:23] Oui.
+[0:32:24] Dans sa version française, quelle langue d'aura l'exploratrice apprend-elle aux enfants ?
 [0:32:29] L'anglais ?
 [0:32:31] Oui, c'était l'anglais.
 [0:32:32] Dans Meurs un autre jour, quelle actrice sort de l'eau en bikini orange ?
 [0:32:36] Passe.
 [0:32:37] Allez, Béry !
 [0:32:38] Quel petit os situé dans la tête est le seul os du squelette à ne pas être rattaché à un autre ?
-[0:32:43] Le tympan.
+[0:32:43] Le tympan ?
 [0:32:44] L'os hyoïde.
 [0:32:45] Quel sirop mélange-t-on au pastis pour obtenir un perroquet ?
 [0:32:48] Le sirop de grenazine.
-[0:32:50] Mente !
-[0:32:51] Ça, que signifie le C du sigle SNCF ?
-[0:32:55] Pass.
-[0:32:56] Chemin de fer, qui a composé les musiques de l'album 100% de Johnny Hallyday ?
+[0:32:50] Mente, que signifie le C du sigle SNCF ?
+[0:32:54] Pass.
+[0:32:55] Chemin de fer, qui a composé des musiques de l'album 100% de Johnny Hallyday ?
 [0:33:01] Pass.
-[0:33:02] David Hallyday, quelles guerres opposèrent les Perses et les Grecs au 5ème siècle
-[0:33:06] avant Jésus-Christ ?
+[0:33:02] David Hallyday, quelles guerres opposèrent les Perses et les Grecs au Vème siècle avant Jésus-Christ ?
 [0:33:07] Pass.
 [0:33:08] Les guerres médiques, quelle est la capitale de la Russie ?
 [0:33:11] Moscou.
-[0:33:12] Oui ! J'avais dit le franc anglais, je pouvais pas accepter le franc, c'est
-[0:33:21] l'anglais, je suis désolé.
-[0:33:22] C'est pas grave.
-[0:33:23] Et dès qu'on aura Thune, ça décale tout.
+[0:33:12] Oui ! J'avais dit le franc anglais, je pouvais pas accepter le franc, c'est de l'anglais, je suis désolé.
+[0:33:22] Mais dès qu'on aura Thune, ça décale tout.
 [0:33:25] Ah oui, normal, il n'y a pas de soucis.
 [0:33:28] Paul.
 [0:33:29] Top !
 [0:33:30] Quel pays a pour capitale Tim Fou ?
 [0:33:33] Le Bouton.
-[0:33:35] Oh la la la, ça va.
-[0:33:43] Top !
-[0:33:44] Sous quel sigle est plus connu le Short Message Service ?
-[0:33:48] The Pass.
+[0:33:39] Oh là là là là là là.
+[0:33:41] Ça va.
+[0:33:44] Top !
+[0:33:45] Sous quel sigle est plus connu le Short Message Service ?
 [0:33:50] SMS.
-[0:33:51] Quel nom de jeu de cartes veut dire un en italien ?
-[0:33:54] Uno.
-[0:33:55] Paul.
-[0:34:01] Paul, top !
-[0:34:03] Kelle Thérèse donne son nom à un roman d'Emile Zola
-[0:34:06] Raquin
-[0:34:08] Excellent
-[0:34:10] Sarah
+[0:33:52] Quel nom de jeu de carte veut dire 1 en italien ?
+[0:33:55] Uno.
+[0:33:56] Paul. Top !
+[0:34:03] Kelle Thérèse donne son nom à un roman d'Emile Zola.
+[0:34:07] Raquin.
+[0:34:08] Excellent.
+[0:34:11] Sarah. Oui.
 [0:34:12] Top !
-[0:34:13] Quel humoriste révélé par le stand-up a incarné Largo Winch au cinéma
-[0:34:16] Paul
-[0:34:17] C'était Thomas Sisslet à qui l'on fouette un très bel anniversaire
-[0:34:21] Et elle a tout tenté Sarah
-[0:34:23] Et bravo d'avoir osé venir comme ça
-[0:34:26] Avoir eu le courage, parce qu'il faut avoir du courage
-[0:34:29] de se présenter devant les caméras de Didier Fres, mais Paul reste le plus fort.
-[0:34:36] Wiki-Paul reviendra demain.
-[0:34:46] En you, en rouleau, j'ai surpris le demi.
-[0:34:49] Pour satisfaire nos envies d'aventure, Sarah, voici une nouvelle chance de partir en vacances.
-[0:34:54] Un week-end authentique de trois jours, c'est pour deux personnes ou c'est pour eux, pour Jean-Baptiste.
-[0:34:59] Ah oui, c'est un petit week-end de trois jours.
-[0:35:00] Je vous embrasse et vous savez quoi ? A bientôt !
-[0:35:05] Moi je vous propose quelque chose, vu que vous êtes au premier loge ici.
+[0:34:13] Quel humoriste révélé par le stand-up a incarné Largo Winch au cinéma.
+[0:34:16] Paul.
+[0:34:17] C'était Thomas Sisley à qui on prouait un très bel anniversaire.
+[0:34:22] Et elle a tout tenté, Sarah.
+[0:34:24] Et bravo d'avoir osé venir comme ça,
+[0:34:27] avoir eu le courage, parce qu'il faut avoir du courage
+[0:34:30] se présenter devant les caméras de Vidier-Fres, mais Paul reste le plus fort, Wiki-Paul reviendra
+[0:34:38] demain.
+[0:34:39] En you, en rouleau et sur piloterie, pour satisfaire nos envies d'aventure, Sarah,
+[0:34:51] voici une nouvelle chance de partir en vacances, un week-end authentique de trois
+[0:34:55] jours, c'est pour deux personnes ou c'est pour deux, pour Jean-Baptiste.
+[0:34:58] Ah oui, c'est un petit week-end de trois jours.
+[0:35:00] Je vous embrasse.
+[0:35:02] Vous savez quoi ?
+[0:35:04] Moi, je vous propose quelque chose,
+[0:35:06] vu que vous êtes au premier loge ici.
 [0:35:08] On va rester ici pour le coup de maître.
-[0:35:10] Comme ça vous êtes au premier loge pour voir un coup de maître.
-[0:35:14] Peut-être réalisé par Paul aujourd'hui à 20 000 euros.
-[0:35:17] Voilà, voilà, c'est très bien.
-[0:35:20] Coup de mètre !
-[0:35:28] C'est sympa non ?
-[0:35:29] Oui oui.
-[0:35:31] Oui, je suis resté concentré.
-[0:35:33] Oui, parce que de temps en temps, ça a tendance à déconcentrer Paul.
-[0:35:37] Il y a des fois, quand il y a un manque de concentration, c'est comme la bougie qui se rallume,
-[0:35:43] et ça s'éteint un petit peu, et après ça reprend...
-[0:35:46] D'accord, c'est important de savoir comment ça se passe aussi.
-[0:35:50] Et c'est toujours allumé.
-[0:35:52] Merci.
-[0:35:58] Quelle région de France est appelée Braise dans sa langue locale ?
-[0:36:04] La Corse, la Normandie, l'autre.
-[0:36:10] C'est l'autre, c'est la Bretagne.
+[0:35:10] Comme ça, vous êtes au premier loge
+[0:35:12] pour voir un coup de maître,
+[0:35:14] réalisé par Paul, aujourd'hui à 20 000 euros.
+[0:35:16] Voilà, c'est très bien.
+[0:35:18] Coup de maître !
+[0:35:20] C'est sympa, non ?
+[0:35:28] Oui, oui.
+[0:35:30] Oui, je suis resté concentré.
+[0:35:32] Oui, parce que de temps en temps, ça a tendance à déconcentrer, Paul.
+[0:35:36] Il y a des fois, quand il y a un manque de concentration,
+[0:35:39] c'est comme la bougie qui se rallume et ça s'éteint un petit peu,
+[0:35:43] et après, ça reprend.
+[0:35:45] D'accord, c'est important de savoir comment ça se passe aussi.
+[0:35:49] C'est toujours allumé.
+[0:35:51] Merci.
+[0:35:53] Quelle région de France est appelée Braise dans sa langue locale ?
+[0:36:04] La Corse.
+[0:36:06] La Normandie, l'autre.
+[0:36:10] C'est l'autre. C'est la Bretagne.
 [0:36:12] Corsica, c'est la Corse.
-[0:36:16] Derrière l'autre.
-[0:36:18] La Bretagne est la bonne réponse.
+[0:36:14] Derrière l'autre.
+[0:36:17] La Bretagne est la bonne réplique.
 [0:36:24] Dans quel sport frappe-t-on une petite balle blanche posée sur un T?
 [0:36:28] Le hockey sur gazon.
 [0:36:32] Le golf.
 [0:36:34] L'autre.
 [0:36:36] Le golf.
-[0:36:38] Il y a le criquet.
-[0:36:40] Bonne réponse.
-[0:36:49] Quel numéro désigne un parfum que Marilyn Monroe disait porter pour dormir ?
-[0:36:55] Le numéro 3.
-[0:36:57] Le numéro 5.
-[0:36:59] L'autre.
-[0:37:01] Le numéro 5.
-[0:37:03] Derrière l'autre.
-[0:37:05] Il y a le numéro 7.
-[0:37:09] Numéro 5 de...
-[0:37:19] Chanel.
-[0:37:21] Je ne savais pas.
-[0:37:23] J'ai dit 5, c'est entre 3 et 7.
-[0:37:25] Moi quand je ne sais pas, je prends celui du milieu.
-[0:37:27] Eh ben ça c'est fait.
-[0:37:29] Vous l'aviez le numéro 5 Sarah ?
-[0:37:31] Oui, je savais que c'était Chanel.
-[0:37:33] Paul ?
-[0:37:35] Je ne mets jamais de parfum.
-[0:37:37] Rire
-[0:37:39] Moi je me lève de mon lit,
-[0:37:41] je m'en vais.
-[0:37:43] Rire
-[0:37:45] Je me coiffe à la limite,
-[0:37:47] mais j'abandonne parce que c'est trop...
-[0:37:49] mes cheveux ils sont mi crépus mi long alors tu te remets ils se remettent à leur place alors
-[0:37:56] même avec de l'eau alors c'est comme ça
-[0:37:59] Déjà allé au maquillage avant de venir
-[0:38:04] Ah oui alors on va parler du maquillage parce que c'est vrai qu'on est obligé pour éviter de briller tout ça de mettre
-[0:38:09] un peu de poudre. C'est pas grave si je brille
-[0:38:14] C'est vrai qu'il est brillant naturellement ce garçon
-[0:38:16] Il y a des trucs que je ne comprends pas.
-[0:38:21] Ben oui, ça fait partie des codes.
-[0:38:24] Oui, mais comme on ne donne pas une explication rationnelle...
+[0:36:38] Derrière l'autre.
+[0:36:40] criquet. Bonne réponse. Quel numéro maintenant désigner un parfum que
+[0:36:52] Marilyn Monroe disait porter pour dormir ? Le numéro 3, le numéro 5, l'autre.
+[0:37:02] Le numéro 5. Derrière l'autre, il y a le numéro 7. Numéro 5 de Chanel.
+[0:37:20] Oui, je savais pas. J'ai dit 5, c'est entre 3 et 7. Moi quand je sais pas, je prends celui du milieu.
+[0:37:27] Eh ben ça c'est fait. Vous l'aviez le numéro 5 Sarah ?
+[0:37:30] Ben oui, je savais que c'était Chanel en fait.
+[0:37:32] Aïe aïe aïe. Paul ?
+[0:37:34] Je mets jamais de parfum rien du tout alors.
+[0:37:39] Moi je me lève de mon lit, je m'en vais. Voilà.
+[0:37:44] Je me coiffe à la limite, mais bon, j'abandonne parce que c'est trop...
+[0:37:49] Mes cheveux, ils sont mi-crépus, mi-lons, alors ils se remettent à leur place, alors...
+[0:37:55] Même avec de l'eau, alors c'est comme ça.
+[0:37:59] Déjà, aller au maquillage avant de venir.
+[0:38:02] Ah ouais, alors on va parler du maquillage, parce que c'est vrai qu'on est obligé
+[0:38:07] pour éviter de briller, tout ça, de mettre un peu de poudre.
+[0:38:10] C'est pas grave si je brille.
+[0:38:14] C'est vrai qu'il est brillant naturellement ce garçon, merci.
+[0:38:19] Il y a des trucs que je comprends pas.
+[0:38:22] Ça fait partie des codes.
+[0:38:25] Comme on me donne pas une explication rationnelle.
 [0:38:29] Disons que ça évite d'avoir des aspérités, il faut qu'on soit assez uniforme.
 [0:38:35] Quand on a des boutons, on essaye de les maquiller un peu.
-[0:38:39] Ah oui, mais il y a la limite. Mais moi, je n'ai rien à faire.
-[0:38:43] Sans plus attendre, vous l'avez bien compris, chers téléspectateurs, la question suivante
-[0:38:52] est, avec la position debout, dans quelle autre position les bi-athlètes tirent-ils ?
-[0:39:02] Assise, agenouillé, l'autre sur le ventre, ils sont sur le ventre et ils tirent, tirent
+[0:38:38] Ah oui, mais limite. Mais moi, j'ai rien à faire avec lui, s'il vous plaît.
+[0:38:44] Ouais, ouais, ouais, ouais, ouais, ouais.
+[0:38:47] Sans plus attendre, vous l'aviez bien compris, chers téléspectateurs, la question suivante est...
+[0:38:54] Avec la position debout, virgule, dans quelle autre position les bi-athlètes tirent-ils ?
+[0:39:02] Assise, a genouillé, l'autre sur le ventre, ils sont sur le ventre et ils tirent, tirent
 [0:39:19] coucher, tirent debout, je regarde le biathlon avec mon père, je connais tous les biathlètes
 [0:39:25] du monde.
-[0:39:26] derrière l'autre il y a un coucher et oui et c'est une bonne réponse
-[0:39:39] dernière question pour un coup de maître à 20 000 euros
-[0:39:50] concentré pourquoi Henri IV est-il resté sur le seuil de Notre-Dame lors
-[0:39:56] de la cérémonie de mariage qui l'unit à marguerite de Valois il était
-[0:40:02] protestants il avait fait un pari l'autre et ben je pense que c'est parce
-[0:40:11] qu'il ne s'était pas encore converti au cathoïcisme donc j'y ai parce qu'il est
-[0:40:15] protestant derrière l'autre il était agoraphob ah non il faisait beaucoup
-[0:40:24] de sorties donc je pense pas qu'il est moi aussi je fais des sorties mais
-[0:40:28] c'est pas pareil lui il est roi de France
-[0:41:05] Vous allez être tirés au sort et avoir une rentrée comme jamais, une fin d'été fantastique, grâce à 12 coups de midi !
-[0:41:18] Voici la glaciaire de votre vie !
-[0:41:21] Du haut de ses 20 litres, elle maintient vos repas et boissons frais pendant 72 heures !
-[0:41:26] Oui !
-[0:41:26] Et en plus, elle vous permet d'écouter de la musique !
-[0:41:28] Mais non !
-[0:41:29] Grâce à son enceinte qui fonctionne en Bluetooth !
-[0:41:31] Oui !
-[0:41:32] 15 heures d'autonomie, un éclairage LED à l'intérieur, un compartiment pour ranger vos objets précieux,
-[0:41:36] Bord USB, charge pour le smartphone, valeur de la glaciaire du Turfu, 150 euros.
-[0:41:42] C'est une très belle glaciaire du futur.
-[0:41:46] Alors sinon, dans l'étoile longue là, la machine à soda, la caméra sportive,
-[0:41:51] le canot est de place, la bande arcade, l'enceinte intelligente, le distributeur pour chat,
-[0:41:55] la valise high-tech, les bijoux, la télé 4K et la voiture hydride.
-[0:41:59] Valeur de l'étoile, 25 854 euros.
-[0:42:02] Et dans cette frénésie générale, sous les yeux de Sarah, voici les 12 coups de Mini.
-[0:42:10] Alors, on a proposé Russell Gros, Gérard Butler, Christian Clavier, Marina Fox,
-[0:42:15] Stéphane Rousseau, Gérard Depardieu, Édouard Baer, Daniel Autoy, Adrien Fraud, Nicole Klitman.
-[0:42:20] Aujourd'hui, on se dit...
-[0:42:24] Je vais dire Gérard Junio.
-[0:42:28] Des comptes !
-[0:42:30] 1, 2, 3 !
-[0:42:33] Est-ce que c'est Gérard Junio ?
-[0:42:40] Ce serait plutôt sympa quand même, ça me pratique.
-[0:42:43] Il faut vraiment que ce soit très chanteux.
+[0:39:26] Derrière l'autre, il y a… Couché ! Et oui ! Et c'est une bonne réponse !
+[0:39:38] Dernière question pour un coup de maître à 20 000 euros.
+[0:39:51] Concentré.
+[0:39:52] Pourquoi Henri IV est-il resté sur le seuil de Notre-Dame lors de la cérémonie de
+[0:39:57] mariage qu'il unit à Marguerite de Valois ?
+[0:39:59] il était protestant il avait fait un pari l'autre et ben je pense que c'est
+[0:40:11] parce qu'il s'était pas encore converti au cathoïcisme donc j'y vais parce qu'il
+[0:40:15] est protestant derrière l'autre il était agoraphobe
+[0:40:22] ah ouais non il faisait beaucoup de sorties donc je pense pas qu'il est
+[0:40:26] moi aussi je fais des sorties mais c'est pas pareil et lui il est roi de France
+[0:41:06] et à avoir une rentrée comme jamais une fin d'été fantastique
+[0:41:09] grâce aux 12 coups de minis et cadeaux !
+[0:41:18] Voici la Glacière de votre vie !
+[0:41:21] Duo de ses vins tu lis,
+[0:41:23] très le maintien vos repas et boissons
+[0:41:24] au frais pendant 72 heures
+[0:41:26] et en plus elle vous permet d'écouter de la musique
+[0:41:28] grâce à son enceinte qui fonctionne en Bluetooth !
+[0:41:31] 15 heures d'autonomie, un éclairage LED à l'intérieur,
+[0:41:34] un compartiment pour ranger vos objets précieux,
+[0:41:36] bord USB, charge pour le smartphone,
+[0:41:39] Valeurs de la glaciaire du Turfus, 150 euros.
+[0:41:43] C'est une très belle glaciaire du futur.
+[0:41:47] Sinon, dans l'étoile longue, la machine à soda, la caméra sportive,
+[0:41:52] le canot est de place, la bande arcade, l'enceinte intelligente,
+[0:41:55] le distributeur pour chat, la valise high-tech, les bijoux,
+[0:41:58] la télé 4K et la voiture hydride.
+[0:42:00] Valeurs de l'étoile, 25 854 euros.
+[0:42:03] Et dans cette frénésie générale, sous les yeux de Sarah,
+[0:42:07] C'est ici les 12 coups de Mini !
+[0:42:11] Alors on a proposé Russell Gros, Gérard Butler,
+[0:42:15] Christian Clavier, Marina Fox,
+[0:42:17] Stéphane Rousseau, Gérard Depardieu, Édouard Baer,
+[0:42:19] Daniel O'Toole, Catherine Fraud, Nicole Klitman.
+[0:42:21] Aujourd'hui, on se dit...
+[0:42:25] Euh, je vais dire... Gérard Juniu.
+[0:42:29] Des comptes !
+[0:42:31] 5, 4, 3...
+[0:42:37] Est-ce que c'est Gérard Junio ?
+[0:42:40] Ce serait plutôt sympa quand même. Sympathique.
+[0:42:43] Il faut vraiment que ce soit très chanteux aussi.
 [0:42:45] Gérard Junio...
 [0:42:47] Non, ce n'est pas lui.
 [0:42:49] Très très heureux d'avoir partagé de bonnes ondes aujourd'hui.
-[0:42:53] Avec Paul, avec Sarah, avec les candidats,
-[0:42:56] Les candidats avec chaud et crottes nez, c'était un grand plaisir.
-[0:43:00] Merci Dylan, Sarah, Caroline, merci surtout à vous !
+[0:42:53] Avec Paul, avec Sarah, avec les candidats, avec Chaudet-Crotenet.
+[0:42:58] C'était un grand plaisir.
+[0:43:00] Merci Dylan, Sarah, Caroline. Merci surtout à vous.

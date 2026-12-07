@@ -1,109 +1,119 @@
-# 10215352317773957 26/03/2019 fenêtre 0:31:43 -> 0:37:09 (Whisper medium)
-[0:31:43] Je vais dire Le Commandant Cousteau.
-[0:31:45] Vous répondez vite, Adrien.
-[0:31:47] Ça vous parle ?
-[0:31:49] Je pense que c'était un film sur les fonds marins.
-[0:31:51] Oui.
-[0:31:53] Et Adrien, vos connaissances sont récompensées !
-[0:31:59] Adrien de Gradignan, 20.
-[0:32:05] Allez, encore ! Fatal face à Benoît Bravo, Marise.
-[0:32:09] Marise, voici pour vous la montre connectée avec son micro et son parleur intégré.
-[0:32:14] Un petit coup d'œil sur votre poignet, vous pourrez gérer toutes vos activités.
-[0:32:17] Je vous dis bravo pour être venu et avoir fait ce joli parcours avec nous.
-[0:32:22] Merci à vous Marise et Adrien.
-[0:32:25] Elle va très heureux de se retrouver en coup fatal.
-[0:32:34] Vous êtes venu avec qui alors ici ?
-[0:32:36] Avec ma meilleure amie Camilla.
-[0:32:38] D'accord, elle s'appelle Camilla.
-[0:32:40] Elle est là-bas, toute mémie. Elle est devenue de Gradignan aussi ?
-[0:32:44] Oui.
-[0:32:45] Merci d'avoir fait ce déplacement ensemble.
-[0:32:48] Faites pourquoi pas vous aussi cette démarche et venez nous retrouver.
+# 10215352317773957 26/03/2019 fenêtre 0:29:13 -> 0:37:09 (Whisper medium)
+[0:29:13] Ah oui, il est sur la table. Qu'est-ce qu'il fait sur la table, le chien ?
+[0:29:17] Ben évidemment, c'est pour ça qu'il l'avait pas.
+[0:29:20] Adrien, vous passez à l'orange, normalement le chien n'est pas sur la table.
+[0:29:24] Bon, question ! Quelle ville rime avec le nom du pays dans lequel elle se trouve ?
+[0:29:29] Técar, Gouton, Solchi, Néant, Ribély, Managua, Ceres.
+[0:29:38] N'importe où la peau change de couleur, à rien c'est avant.
+[0:29:47] Je dirais Téhéran.
+[0:29:49] Téhéran, c'est la capitale de...
+[0:29:53] L'Iran.
+[0:29:54] L'Iran, bravo.
+[0:29:56] Voilà, ça arrive.
+[0:29:58] Marise c'est d'accord d'accord c'est l'un oh la la qu'est ce qu'il y a Benoît
+[0:30:07] oh la la la la la la la la la non ben non ben non d'accord la capitale du
+[0:30:13] bangladesh c'est le bangladesh et bing la déche
+[0:30:18] coutance en france dans la manche coutance est en france
+[0:30:25] Sochi en Russie, Rimini en Italie, Managua, Nicaragua, oui c'est ça Nicaragua,
+[0:30:33] Ceres en Grèce, malheureusement ben ils ont pas son rouge,
+[0:30:39] aïe aïe aïe, Ceres c'était en Grèce et c'est pas Ceres parce que là c'est en
+[0:30:44] Espagne, le Jerez, Marise qui était rouge dis, du R, aïe aïe aïe galame, et là
+[0:30:52] ma chère Maryse, qui choisire le A, le B, le B ou le A.
+[0:30:58] Je crois que je vais prendre Adrien, il a plus d'argent sur son coteur.
+[0:31:02] Tiens, tu parles.
+[0:31:04] Je suis une femme intéressée.
+[0:31:06] C'est pas folle la guêve.
+[0:31:08] Adrien, second et dernier duel de la matinée.
+[0:31:11] Tout à l'heure, nous avions...
+[0:31:13] C'est du pareil, on m'aime.
+[0:31:16] Alors là, on les aime et on les a aimés.
+[0:31:19] C'était des personnalités préférées des Français.
+[0:31:22] Le commandant Cousteau, Labépierre, Yannick Noah, Zinedine Zidane, Adrien qui a obtenu une palme d'or au festival de Cannes pour le film Le Monde du silence co-réalisé avec Louis Malle.
+[0:31:42] Je vais dire le commandant Cousteau.
+[0:31:44] Vous répondez vite Adrien, on vous parle.
+[0:31:48] Je pense que c'était un film sur les fonds marins.
+[0:31:51] Et Adrien, vos connaissances sont récompensées de gradignan 20.
+[0:32:04] Allez, encore, Fata, Alpha, ça, Benoît, bravo, Maryse.
+[0:32:09] Maryse, voici pour vous la montre connectée avec son micro et son parleur intégré.
+[0:32:13] Un petit coup d'œil sur votre poignet, vous pourrez gérer toutes vos activités.
+[0:32:16] Je vous dis bravo pour être venus et avoir fait ce joli parcours avec nous.
+[0:32:21] avec nous, merci à vous Marais et Adrien, et ben très heureux de se retrouver en coup
+[0:32:27] fatal.
+[0:32:28] Vous êtes venu avec qui alors ici ? Avec ma meilleure amie Camilla.
+[0:32:38] D'accord, elle s'appelle Camilla, elle est là-bas, toute mémie, elle est devenue
+[0:32:42] de Grand-Denis aussi ? Oui.
+[0:32:44] Merci d'avoir fait ce déplacement ensemble, faites pourquoi pas vous aussi cette démarche
+[0:32:50] et venez nous retrouver.
 [0:32:52] Besançon, Perpignan, Brest, votre heure de gloire est venue.
-[0:32:57] Samedi prochain, 30 mars, les élections sont à vos pieds
-[0:33:00] et vous implore, messeigneurs, de venir les honorer
-[0:33:03] pour briguer le poste si convoité de maître de midi,
-[0:33:06] 34,52 ou le site MyTF1.fr
+[0:32:56] Samedi prochain, 30 mars, les sélections sont à vos pieds et vous implore, mes seigneurs,
+[0:33:01] de venir les honorer pour briguer le poste si convoité de maître de midi 0149 3450
+[0:33:08] ou le site mytf1.fr
 [0:33:10] Benoît, nous commençons avec vous.
-[0:33:12] Top ! Que manque-t-il sur le visage du sphinx de Gizeh en Egypte ?
-[0:33:16] Le nez.
-[0:33:18] Adrien.
-[0:33:20] Top ! En 2010, quelle chanteuse a fait un carton avec son album Bretonne ?
-[0:33:25] Noël Leroy.
-[0:33:27] Il est rapide, là il est rapide. Benoît.
-[0:33:30] Top ! En 1980, à quelle chanteuse de soul ?
-[0:33:34] Doit-on le tube Upside Down ?
-[0:33:36] Dinaros.
-[0:33:38] Excellent.
-[0:33:40] Adrien.
-[0:33:42] Top ! Comment se prénomme le héros du roman
-[0:33:44] Belle du Seigneur d'Albert Cohen ?
+[0:33:12] Top !
+[0:33:13] Que manque-t-il sur le visage du sphinx de Gizeh en Egypte ?
+[0:33:16] Le nez !
+[0:33:18] Adrien !
+[0:33:20] Top !
+[0:33:21] En 2010, quelle chanteuse a fait un carton avec son album Bretonne ?
+[0:33:25] Il est rapide. Benoît, en 1980, à quel chanteuse de Soule doit-on le tube Upside Down?
+[0:33:36] Dina Ross.
+[0:33:38] Excellent. Adrien.
+[0:33:41] Comment se prénomme le héros du roman Belle du Seigneur d'Albert Cohen?
 [0:33:46] Pass.
-[0:33:48] Solal. Quel autre nom du caribou est l'homonyme
-[0:33:50] de la femme du roi ?
+[0:33:47] Solal. Quel autre nom du caribou est l'homonyme de la femme du roi?
+[0:33:51] Pass.
 [0:33:52] Pass.
-[0:33:54] Ren. Que désigne le M
-[0:33:56] de FMI ?
-[0:33:58] Pass aussi.
-[0:34:00] Monétaire. Qui incarnait James Bond
-[0:34:02] Piers Brosnan.
-[0:34:04] Pass.
-[0:34:05] Timothy Dalton.
-[0:34:06] Complétez ce proverbe.
-[0:34:07] La culture, c'est comme la confiture.
-[0:34:09] Moins on en a plus.
-[0:34:12] Pass.
-[0:34:13] On l'étale.
-[0:34:14] Quel nom de département français signifie la vallée close?
-[0:34:19] La Vaucluse.
-[0:34:20] Non.
-[0:34:21] Mais si, faites-vous conscience.
-[0:34:23] Il n'y a pas de souci.
-[0:34:25] Ça se passe très bien.
-[0:34:27] Benora.
-[0:34:29] Top.
-[0:34:30] Quel acteur britannique joue le cerveau dans le film avec Jean-Paul Belmondo et Boorville ?
+[0:33:53] Rennes.
+[0:33:54] Que désigne le M de FMI?
+[0:33:57] Pass aussi.
+[0:33:58] Fonds monétaire.
+[0:33:59] Qui incarnait James Bond juste avant Pierce Brosnan?
+[0:34:03] Pass.
+[0:34:04] Timothy Dalton.
+[0:34:05] Compléter ce proverbe, la culture c'est comme la confiture, moins on en a plus.
+[0:34:11] Pass.
+[0:34:12] On l'étale.
+[0:34:13] Quel nom de département français signifie la vallée Close?
+[0:34:18] La Vaucluse?
+[0:34:19] Non.
+[0:34:20] Mais si, faites-vous confiance, il n'y a pas de soucis, ça se passe très bien, Benoît Noir.
+[0:34:28] Top !
+[0:34:29] Quel acteur britannique joue le cerveau dans le film avec Jean-Paul Belmondo et Bourville ?
 [0:34:34] David Niven.
-[0:34:36] Oh là, alors ça c'est...
-[0:34:38] Est-ce que ça... Il faut l'avoir David Niven, hein ?
-[0:34:41] Ah oui !
-[0:34:43] Ah oui ! À chaque fois ça faisait...
-[0:34:47] Ah oui, c'est ça !
-[0:34:49] Cervo trop lourd.
-[0:34:51] Ah oui, le cerveau, il avait le cerveau trop lourd.
-[0:34:53] Je me rappelle très très bien.
-[0:34:55] Adrien, pop !
-[0:34:57] Le sport basile-bolis est-il réputé ?
-[0:35:00] L'athlétisme ?
-[0:35:01] Le football !
-[0:35:02] Qui est la femme de Bernard-Henri Lévy ?
+[0:34:36] Oh là, alors ça c'est... Est-ce que ça, il faut l'avoir David Niven.
+[0:34:42] Ah oui ? Ah oui, à chaque fois ça fait... Ah oui, c'est ça ?
+[0:34:48] C'est votre lourd.
+[0:34:49] Ah oui le cerveau, il avait le cerveau trop lourd. Je me rappelle très très bien, Adrien.
+[0:34:56] Dans quel sport Basile Bolli est-il réputé ?
+[0:35:00] L'athlétisme.
+[0:35:01] Le football, qui est la femme de Bernard-Henri Lévy ?
 [0:35:05] Je sais pas.
-[0:35:06] Ariel Dombal !
-[0:35:07] Quel prénom porte la petite sœur de Kylie Minogue ?
+[0:35:06] Ariel Dombal, quel prénom porte la petite sœur de Kylie Minogue ?
 [0:35:10] Pass.
-[0:35:11] Dany !
-[0:35:12] Quel métal se dit silver en anglais ?
+[0:35:11] Dany, quel métal se dit silver en anglais ?
 [0:35:14] L'argent.
-[0:35:15] L'argent est une bonne réponse mais c'est effectivement la pub qui nous fait gagner de l'argent.
-[0:35:21] Heure à bonheur de vous avoir.
-[0:35:37] Parmi nous, il est venu avec sa meilleure amie Adrien.
-[0:35:40] Adrien est venu, bien sûr, de la Gironde, avec Camilia, belle Camilia, merci Camilia d'être là, sachez que ça me touche à chaque fois, vraiment, que vous soyez déplacés de Bordeaux ensemble tous les deux, vous avez 18 ans, je suis sincèrement touché, et puis alors là, lui, il touche, il touche et il fait mouche, c'est Benoît Delon, ce qui est parmi nous, Benoît, c'était à vous, top !
-[0:36:10] Comment l'empereur Constantin a-t-il rebaptisé Byzance en 330 après Jésus-Christ ?
-[0:36:16] Constantinople
-[0:36:17] Constantine
-[0:36:18] Ça va Adrien ?
-[0:36:20] Ça va
-[0:36:22] Adrien
-[0:36:23] Top ! Chez quel professionnel se fait-on faire un balayage ?
-[0:36:27] Et alors là on s'est fait balayer, c'était par un coiffeur chez un coiffeur
-[0:36:31] Benoît, reste maître de mini !
-[0:36:35] Je vais saigner quand même hein
-[0:36:42] Et c'est pas en moi que tu me portes...
-[0:36:45] Cadeau, cadeau, cadeau, bien évidemment !
-[0:36:47] Adrien, Jacouzis, Pau-Sona, Chalème à Noir où encore 5 étoiles.
-[0:36:52] Voici pour deux personnes un week-end bien-être dans la région de Ventjoie.
-[0:36:57] Vous choisissez l'endroit, le lieu, la personne.
-[0:37:01] Peut-être avec Belle, Camilla, qui sait ?
-[0:37:03] En tout cas, c'était super aller là.
+[0:35:15] L'argent est une bonne réponse, mais c'est effectivement la pub qui nous fait gagner de l'argent.
+[0:35:22] Un bonheur à bonheur de vous avoir parmi nous. Il est venu avec sa meilleure amie Adrien.
+[0:35:40] Il est venu, bien sûr, de la Gironde avec Camilia. Belle Camilia. Merci Camilia d'être là.
+[0:35:47] Sachez que ça me touche chaque fois, vraiment, que vous soyez déplacés de Bordeaux ensemble tous les deux.
+[0:35:54] vous avez 18 ans, je suis sincèrement touché et puis alors là, lui il touche, il touche et il fait mouche.
+[0:35:59] C'est Benoît Delance qui est parmi nous ! Benoît, c'était à vous.
+[0:36:09] Top ! Comment l'empereur Constantin a-t-il rebaptisé Bizance en 330 après Jésus-Christ ?
+[0:36:16] Constantinople.
+[0:36:17] Constantine, ça va Adrien ?
+[0:36:19] Ca va
+[0:36:21] Adrien
+[0:36:23] Top ! Chez quelle
+[0:36:25] professionnelle se fait-on faire un balayage
+[0:36:27] et alors là on s'est fait balayer
+[0:36:29] c'était par un coiffeur, chez un coiffeur
+[0:36:31] Benoît
+[0:36:33] reste maître de mini
+[0:36:35] J'ai faigné quand même
+[0:36:42] mais c'est vers moi
+[0:36:44] tu me fous, tu me fous
+[0:36:46] cadeau, cadeau, cadeau, bien évidemment
+[0:36:48] Adrien, Jacuzzi, spa ou sauna
+[0:36:50] A Chalam, à Noire, ou encore 5 étoiles, voici pour deux personnes, un week-end bien-être dans la région de votre choix.
+[0:36:57] Vous choisissez l'endroit, le lieu, la personne, peut-être avec Belle, Camilla, qui sait. En tout cas, c'était super aller là.
 [0:37:06] Ben moi aussi, je suis très content d'être là.
-[0:37:07] Le bonjour à tous.

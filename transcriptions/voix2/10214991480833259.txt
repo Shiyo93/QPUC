@@ -1,81 +1,111 @@
-# 10214991480833259 02/02/2019 fenêtre 0:31:49 -> 0:36:21 (Whisper medium)
-[0:31:49] Ton Tonka, Ton Tonka, Ton Tonka, Ton Tonka, Ton Tonka.
-[0:31:53] Pub ! Ha !
-[0:31:55] Merci, merci. Sous les yeux d'Odile, notre crêpière aujourd'hui, effectivement, c'est la chandeleur.
-[0:32:13] Et puis, quoi de plus délicieux que de recevoir un ami à midi aujourd'hui samedi
-[0:32:18] qui est passé nous faire coucou sur le plateau.
-[0:32:20] Quand on parle de spécialité culinaire, des petits plats en équilibre.
-[0:32:24] Il est beau, il est grand, il est merveilleux, il est majestueux.
-[0:32:27] et il est Laurent Mariotte !
-[0:32:29] On est en plein coup fatal
+# 10214991480833259 02/02/2019 fenêtre 0:29:19 -> 0:36:21 (Whisper medium)
+[0:29:19] Maintenant, des mandats.
+[0:29:21] Qui dit mandat, dit président.
+[0:29:23] Président de la République,
+[0:29:25] Président de l'Assemblée,
+[0:29:27] Président du Sénat,
+[0:29:29] Président de la Cour des Comptes,
+[0:29:33] Rémi,
+[0:29:35] En France,
+[0:29:37] Qui est le chef suprême des armées ?
+[0:29:44] Président de l'Assemblée ?
+[0:29:48] Le public a l'air d'accord.
+[0:29:52] C'est une mauvaise réponse !
+[0:29:56] Morgan va continuer notre émission et ça rentrerait que 30 000 euros !
+[0:30:01] Voici pour vous une montre connectée avec une microphone et haut-parleur intégrée.
+[0:30:08] Et d'un seul coup d'œil sur votre poignet, vous pourrez gérer toutes vos activités.
+[0:30:13] On va faire président de la République, on va se faire une accolade.
+[0:30:17] Ouh ! Je suis désolé, mais merci d'être venu avec papa, avec maman, avec les mamies.
+[0:30:23] Rémi était là à midi ! Merci Rémi ! Et maintenant, voici le coup, mais pas n'importe quel coup, le coup fatal !
+[0:30:37] Sélection, sélection !
+[0:30:39] Nevers contre la Roche sur Lyon !
+[0:30:41] Oyez, oyez !
+[0:30:42] Bravo Jean, venez participer à nos sélections samedi 9 février prochain !
+[0:30:46] Inscrivez-vous au 0149 34 50 20 ou bien sur le site mytf1.fr et devenez peut-être notre maître chéri !
+[0:30:54] La Morgane, en ce jour de la Chambre de l'heure, elle est contente, elle a fait sauter tous les candidats.
+[0:30:59] Il en reste plus qu'un, mais faites attention avant de le faire sauter lui.
+[0:31:03] Il est assez costaud intellectuellement.
+[0:31:05] Benoît, est-ce que vous êtes prêt ?
+[0:31:07] Prêt Jean-Luc.
+[0:31:08] Top ! Quels aliments sont la chanterelle et la girole ?
+[0:31:11] Les champignons.
+[0:31:12] Oui. Morgane.
+[0:31:14] Top ! De quel pays un Croat est-il un habitant ?
+[0:31:17] La Croatie.
+[0:31:18] Oui.
+[0:31:20] Benoît.
+[0:31:21] A qui était dédiée la chanson maréchal nous voilà
+[0:31:26] maréchal pétain
+[0:31:28] oui
+[0:31:29] excellent morgane
+[0:31:32] Dans quelle réplique de cockpit prend en place lors d'un stage pour maîtriser sa peur de l'avion un avion
+[0:31:38] un simulateur de vol à quelle divinité grecque correspond le saturne des romains
+[0:31:43] chronos de quel instrument ringo star jouait-il au sein des beatles de la batterie
+[0:31:51] Et puis quoi de plus délicieux que de recevoir un ami à midi aujourd'hui samedi qui est
+[0:32:19] passé nous faire coucou sur le plateau quand on parle de spécialité culinaire des petits
+[0:32:23] plats en équilibre il est beau il est grand il est merveilleux il est majestueux il est
+[0:32:28] Laurent Marioz !
+[0:32:30] On est en plein coup fatal
 [0:32:34] si vous venez de nous rejoindre
 [0:32:36] à l'issue de cette petite pause
 [0:32:38] en compagnie d'une belle Bretonne
 [0:32:40] du prénom de Mangan
-[0:32:43] d'un beau lançois
-[0:32:45] du prénom de Benoît
-[0:32:47] et Benoît c'était à vous de jouer
-[0:32:51] je rappelle à nos téléspectateurs
-[0:32:53] que vous jouez pour une 17ème participation
-[0:32:57] Top ! Qui a écrit Germinal et le ventre de Paris ?
-[0:33:01] Zola.
-[0:33:02] Zola oui. Morgan.
-[0:33:05] Top ! Quel tissu vert au nom dérivé du mot feutre recouvre les tables des casinos ?
+[0:32:44] d'un beau lançois
+[0:32:46] du prénom de Benoît !
+[0:32:48] Et Benoît, c'était à vous de jouer !
+[0:32:52] Je rappelle à nos téléspectateurs
+[0:32:54] que vous jouez pour une 17ème participation
+[0:32:58] Qui a écrit Germinal et le ventre de Paris ?
+[0:33:02] Zola.
+[0:33:03] Zola oui.
+[0:33:04] Morgane.
+[0:33:06] Quel tissu vert au nom dérivé du mot feutre recouvre les tables des casinos ?
 [0:33:11] De la feutrine.
-[0:33:12] Tout simplement. Benoît.
-[0:33:15] Top ! Quel golfe borde le Bangladesh ?
-[0:33:19] Je passe.
-[0:33:20] Le golfe du Bengale. Quel type d'énergie une dynamo fournit-elle ?
+[0:33:12] Tout simplement.
+[0:33:14] Benoît.
+[0:33:16] Quel golfe borde le Bangladesh ?
+[0:33:20] Je passe.
+[0:33:21] Le golfe du Bengale.
+[0:33:23] Quel type d'énergie une dynamo fournit-elle ?
 [0:33:25] De l'électricité.
-[0:33:26] Oui. Morgane.
-[0:33:29] Pop.
-[0:33:30] Quel français les américains appelaient-ils ?
+[0:33:27] Oui, Morgane, pop !
+[0:33:30] Quel français les Américains appelaient-ils ?
 [0:33:32] The Last Chanter ou le Frank Sinatra français ?
 [0:33:35] Je passe.
-[0:33:37] Charles Azevour.
+[0:33:37] Charles Azevour !
 [0:33:39] Que signifie le T de TSF ?
-[0:33:42] Télévision.
-[0:33:43] Télégraphique.
+[0:33:42] Télévision ?
+[0:33:43] Télégraphie !
 [0:33:45] De quelle couleur est majoritairement le costume de Deadpool ?
-[0:33:48] Rouge.
-[0:33:49] Oui.
-[0:33:50] Benoît.
-[0:33:54] Pop.
-[0:33:55] Qui est le père de Martin Aubry ?
-[0:33:57] Jacques Delors.
-[0:33:58] Oui. Morgane.
-[0:34:02] Pop ! Quel est le nom du réalisateur auquel Thierry Hardison s'adresse quand il dit Magnéto Serge ?
-[0:34:07] Pass.
-[0:34:09] Serge Calfon ! Dans Les Liaisons dangereuses de Stephen Fingers, qui interprète le rôle de Madame de Tourvel.
-[0:34:15] Pass.
-[0:34:16] Michel Pfeiffer.
-[0:34:18] Et c'est Benoît qui reste maître de midi !
-[0:34:23] Cadicado pour Morgane !
-[0:34:30] Morgane, les 12 coups sont aux petits soins avec Mouspa, Sonia, Jacuzzi.
-[0:34:35] Voici un week-end bien-être pour deux personnes dans le château ou l'hôtel 5 étoiles de votre chouette.
-[0:34:41] Ça s'est bien passé ?
+[0:33:48] Rouge ?
+[0:33:49] Oui !
+[0:33:50] Benoît, pop !
+[0:33:54] Qui est le père de Martin Aubry ?
+[0:33:56] Jacques Delors.
+[0:33:57] Alors, oui, Morgane, qu'est-ce que c'est le nom du réalisateur auquel Thierry Hardis
+[0:34:05] s'adresse quand il dit Magnéto Serge ? Serge Calfaut, dans Les délaisons dangereuses
+[0:34:12] de Stephen Fingers, qui interprète le rôle de Madame de Tourvel ? Michel Pfeiffer,
+[0:34:19] et c'est Bedouin qui reste maître de midi ! Cadi-Cado pour Morgane !
+[0:34:31] Morgane, les 12 coups sont aux petits soins. Avec vous, spa, sauna, jacuzzi.
+[0:34:36] Voici un week-end bien-être pour deux personnes dans le château ou l'hôtel 5 étoiles de votre chouette.
+[0:34:42] Ça s'est bien passé ?
 [0:34:43] C'est génial.
 [0:34:44] Mais vraiment, je fais en marche arrière, vous allez voir.
-[0:34:46] Regardez, vous allez me dire, il faut faire en marche avant.
+[0:34:46] Regardez, vous allez voir, il faut faire en marche avant.
 [0:34:48] Vous voyez, ça fait... Oui, c'est bien.
-[0:34:50] Je vous permets de vous embrasser.
-[0:34:52] Vous gagnez un Laurent Mariotte pour le week-end.
+[0:34:51] Jean-Bernier, je vous embrassez.
+[0:34:52] Vous gagnez un Laurent-Mariotte pour le week-end.
 [0:34:54] C'est-à-dire que c'est merveilleux.
-[0:34:56] Lolo, je te présente Morgane.
-[0:34:59] Tu vas pouvoir parler cuisine tranquillement, installez-vous là, parce que c'est la dernière
-[0:35:03] ligne droite de notre émission, tu la suives, prends ton petit micro qui est là, toi qui
-[0:35:09] connaît l'émission c'est un coup de maître.
-[0:35:11] Je sais que c'est le coup de maître et qu'il est très fort, il est très fort.
-[0:35:14] Alors en plus, alors tu vas venir avec moi, parce que là c'est important, là on va
-[0:35:20] offrir les impôts à un téléspectateur pendant toute l'année, alors viens là,
-[0:35:25] tu te donnes tout ce que tu as, tout, d'accord, alors écoute bien parce qu'il
-[0:35:28] il y aura un tirage au sort en fin d'émission là aujourd'hui samedi et on va
-[0:35:33] offrir les impôts pendant un an à un téléspectateur c'est à toi moi ce
-[0:35:37] samedi je me repose c'est énorme on parle beaucoup d'impôts en ce moment et
-[0:35:40] vous en avez assez alors on va donc vous en débarrasser
-[0:35:45] voilà des impôts des impôts bien entendu on va régler tous vos impôts
-[0:35:49] pour 2019 impôts sur le revenu impôt foncier taxe d'habitation c'est beau
-[0:35:54] pour participer au tirage au sort vous appelez le 36 80 vous envoyez
-[0:35:58] le mot midi au 7 13 13 et on paye tous les impôts et on paye tous les impôts
-[0:36:02] si c'est Lolo qui le dit c'est vrai merci donc on va rejoindre Aurelien nous on parle des coups de maître
-[0:36:10] avec une première question au Monopoly dans quel endroit des
+[0:34:57] Je te présente Morian, tu vas pouvoir parler cuisine tranquillement, installez-vous là parce que c'est la dernière ligne droite de notre émission.
+[0:35:06] Tu la suives, prends ton petit micro qui est là. Toi qui connais l'émission, c'est un coup de maître.
+[0:35:11] Je sais que c'est le coup de maître et qu'il est très fort.
+[0:35:14] En plus, tu vas venir avec moi parce que là c'est important, là on va offrir les impôts à un téléspectateur pendant toute l'année.
+[0:35:24] Alors viens là, tu te donnes tout ce que tu as.
+[0:35:26] tout ce que tu as. Écoute bien parce qu'il va y avoir un tirage au sort en fin d'émission là aujourd'hui samedi et on va offrir les impôts pendant un an à un téléspectateur, c'est à toi, moi c'est samedi, je me repose.
+[0:35:38] C'est énorme, on parle beaucoup d'impôts en ce moment et vous en avez assez, on va donc vous en débarrasser, on va régler tous vos impôts pour 2019.
+[0:35:50] 19 impôts sur le revenu impôt foncier taxe d'habitation c'est beau pour
+[0:35:55] participer au tirage au sort vous appelez le 36 80 vous envoyez le mot
+[0:35:58] midi au 7 13 13 et on paye tous les impôts
+[0:36:02] si c'est Lolo qui le dit c'est vrai merci donc on va rejoindre Morian nous on parle du coup de maître
+[0:36:10] avec une première question aux monopolies dans quel endroit des
+[0:36:20] Sous-titres réalisés para la communauté d'Amara.org

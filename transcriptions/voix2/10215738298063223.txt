@@ -1,108 +1,147 @@
-# 10215738298063223 18/05/2019 fenêtre 0:31:43 -> 0:37:33 (Whisper medium)
-[0:31:43] On dit un petit mot à Claude ? Bonne chance Claude, c'est le rituel.
-[0:31:54] Attention, Paul, prêt ? Prêt.
+# 10215738298063223 18/05/2019 fenêtre 0:29:13 -> 0:37:33 (Whisper medium)
+[0:29:13] Un festival de Paul ou un festival de Claude ?
+[0:29:17] Je vais prendre Claude.
+[0:29:19] Claude, la Sécurité Sociale en prend un coup.
+[0:29:25] Alors, second et dernier duel de la matinée.
+[0:29:29] Claude, tout à l'heure nous avions Babubi, Obu.
+[0:29:34] Babubi, Obu.
+[0:29:37] Alors les Babubis, eh bien, sont partis.
+[0:29:41] Les obus, on peut les trouver à Rouen, à Amiens, à Beauvais, à Rennes.
+[0:29:52] À votre avis, Claude, dans quelle ville Jeanne d'Arc fut-elle brûlée en 1431 ?
+[0:29:58] Je pense que Jeanne d'Arc a été brûlée à Rouen.
+[0:30:02] Je me retourne vers notre référence.
+[0:30:05] La Bêpe Cochon, si je me souviens bien.
+[0:30:08] En 1931, elle a été arrêtée vers Compiègne et jugée et brûlée à Rouen.
+[0:30:15] Ça correspondrait avec la réponse de Claude ?
+[0:30:17] Oui, c'est Rouen.
+[0:30:18] Son accusateur, c'était la Baie Cochon.
+[0:30:20] Oui, Pierre Cochon, c'est ça.
+[0:30:22] C'est la bonne réponse !
+[0:30:27] Mais effectivement, Claude fait un parcours magnifique.
+[0:30:30] Désolé pour Noémie, qui a eu un revers de sué nagué,
+[0:30:35] qui va pouvoir swinguer grâce à cette enceinte.
+[0:30:39] Noémie, enceinte canard, dino, lapin, cactus ou licorne,
+[0:30:42] voici pour vous une enceinte lumineuse et en plus à l'éplouton.
+[0:30:46] C'est beau d'avoir une enceinte lumineuse.
+[0:30:49] Merci à vous et Claude va tenter le coup fatal.
+[0:31:00] Venez jouer avec nous.
+[0:31:02] Besançon, Bastia, Calais, à vous les sélections samedi 25 mai.
+[0:31:07] Bonne humeur et connaissance au programme de devenu maître, peut-être, en appelant le 0149 3459
+[0:31:13] ou bien en allant sur mytf1.fr pour vous inscrire.
+[0:31:17] Claude, un petit mot à Paul parce que Paul a un rituel.
+[0:31:20] Je l'ai dit tout à l'heure, il est impressionnant de par ses connaissances et de par son calme, son savoir.
+[0:31:26] Et j'aimerais être aussi fort que lui pour arriver à le battre.
+[0:31:29] Alors je ne sais pas si c'est le calme qui le...
+[0:31:31] Oui, je sais ce que j'allais dire. Je ne sais pas si je suis calme, mais je ne suis que bouillé.
+[0:31:35] Mais on peut dire, quand même, contrairement à ce que je suis à côté, il y a quand même plutôt un calme intérieure, plus que d'habitude, là, parce qu'en plus...
+[0:31:43] Oui, c'est fou, fou, tout ça !
+[0:31:45] Voilà !
+[0:31:47] On dit un petit mot à Claude ?
+[0:31:49] Oui, bonne chance Claude !
+[0:31:50] Merci Paul !
+[0:31:51] C'est le rituel !
+[0:31:53] Attention, Paul, prêt ?
+[0:31:57] Prêt !
+[0:31:58] Top !
 [0:31:59] Dans quelle équipe américaine de basketball, Tony Parker a-t-il joué de 2001 à 2018 ?
-[0:32:05] Miami. San Antonio. Quelle est la monnaie de l'Allemagne ? L'euro.
-[0:32:12] Simplement les spurs de Saint-Antonio pour Tony Parker.
-[0:32:17] Claude, top ! Dans quel film Franck Dubosc campent-il le rôle de Didier Travolta ?
-[0:32:23] Camping.
-[0:32:25] Disco ! Quel animal enragé fait peur à Jean-Marie Bigard dans un de ses sketchs ?
-[0:32:30] Jean le Souris.
-[0:32:32] Bon anniversaire à Jean-Marie Bigard.
-[0:32:36] Paul, top ! Qui est l'auteur de Cro-Blan ?
-[0:32:41] J'ai déjà Claude Donne.
-[0:32:43] Claude, top !
-[0:32:45] Quel animal donne son nom à la ride verticale située entre les deux sourcils ?
-[0:32:50] Le lion.
+[0:32:04] Miami. San Antonio. Quelle est la monnaie de l'Allemagne?
+[0:32:09] L'euro. Tout simplement, les spurs de San Antonio pour Tony Parker.
+[0:32:16] Claude, dans quel film Franck Dubosc campe-t-il le rôle de Didier Travolta?
+[0:32:22] Camping. Disco. Quel animal enragé fait peur à Jean-Marie Bigard dans un de ses sketchs?
+[0:32:29] Bon anniversaire à Jean-Marie Bigard.
+[0:32:35] Paul, top ! Qui est l'auteur de Cro-Blanc ?
+[0:32:40] Jacqueline Donne.
+[0:32:42] Claude, top ! Quel animal donne son nom à la ride verticale située entre les deux sourcils ?
+[0:32:49] Le lion.
 [0:32:53] C'est une bonne réponse.
-[0:32:55] Ça me revenu.
-[0:32:57] Et en plus c'est mon signe du zodiac.
-[0:33:00] Et voilà, c'est ça, la ride du lion.
-[0:33:03] Moi c'est marrant, j'ai la ride du scorpion.
-[0:33:06] Mesdames et Messieurs, bonjour du côté de Roquefort, la Védoule, et bien tout va pour
-[0:33:24] le mieux puisque Monsieur Claude est dans la place.
-[0:33:27] Grenoble se porte super bien parce que Monsieur Paul le shérif est toujours debout.
-[0:33:34] Eh bien Paul, c'était à nous si l'on est prêt.
-[0:33:40] Me suis prêt.
+[0:32:55] Et en plus c'est moi aussi du zodiaque.
+[0:32:59] Et voilà, c'est ça, la rite du lion.
+[0:33:02] Moi c'est marrant, j'ai la rite du scorpion.
+[0:33:20] Mesdames et messieurs, bonjour du côté de Rockfort, la Védoule.
+[0:33:23] Et tout va pour le mieux puisque Monsieur Claude est dans la place.
+[0:33:28] Grenoble se porte super bien parce que Monsieur Paul le shérif est toujours debout.
+[0:33:35] Et bien, Paul, c'était à nous, si l'on est prêt ?
+[0:33:40] Je suis prêt.
 [0:33:41] Top !
 [0:33:42] Quelle est la capitale de la Turquie ?
 [0:33:44] Ankara.
 [0:33:45] Ça, ça va.
-[0:33:47] Claude, top.
-[0:33:49] A quel réalisateur doit-on les griffes de la nuit ?
-[0:33:52] 15.
-[0:33:53] Wes Craven.
-[0:33:54] Selon le proverbe,
-[0:33:55] lequel animal ne faut-il pas vendre la peau avant de l'avoir tué ?
+[0:33:47] Claude ?
+[0:33:48] Top !
+[0:33:49] À quel réalisateur doit-on les griffes de la nuit ?
+[0:33:52] Wes Craven.
+[0:33:53] Selon le proverbe, lequel animal ne faut-il pas vendre la peau avant de l'avoir tué ?
 [0:33:58] L'ours.
 [0:33:59] Oui.
-[0:34:00] Paul, top.
-[0:34:02] Dans quel sport s'est illustré Richard Viranck ?
-[0:34:06] Le cyclisme.
+[0:34:00] Paul ?
+[0:34:01] Top !
+[0:34:02] Dans quel sport s'est-il illustré Richard Viranque ?
+[0:34:05] Euh... le cyclisme.
 [0:34:08] Un grand coup de pédale.
-[0:34:11] Là, il a fallu pédaler.
-[0:34:13] Claude, top.
+[0:34:10] Là, il a fallu pédaler.
+[0:34:12] Claude ?
+[0:34:13] Top !
 [0:34:15] Quelle actrice tient le rôle de Lapa en 1995 ?
-[0:34:19] Fandon Moner
-[0:34:20] Marie-Gilain
+[0:34:19] Brandon Boiler.
+[0:34:20] Marie-Gilain.
 [0:34:21] Dans quel pays africain le Nil rejoint-il la mer ?
-[0:34:25] L'Égypte
-[0:34:26] Très bien !
-[0:34:27] Paul Pop
-[0:34:30] Qui a écrit la pièce Alceste en 438 avant Jésus-Christ ?
-[0:34:35] 438 avant Jésus-Christ, je passe
-[0:34:37] Euripide
-[0:34:38] Dans quel sport Boris Becker a-t-il été numéro 1 mondial ?
-[0:34:41] Ténis
-[0:34:42] Rue
-[0:34:44] Claude, top !
+[0:34:25] L'Égypte.
+[0:34:26] Très bien.
+[0:34:27] Paul ?
+[0:34:28] Top !
+[0:34:29] Qui a écrit la pièce Alceste en 438 avant Jésus-Christ ?
+[0:34:34] 438 avant Jésus-Christ, je passe.
+[0:34:37] Euripide. Dans quel sport Boris Becker a-t-il été numéro 1 mondial ?
+[0:34:41] Ténis.
+[0:34:42] Oui.
+[0:34:43] Claude.
+[0:34:44] Oui.
+[0:34:45] Top.
 [0:34:46] Quel chanteur était surnommé le Kid de Minéapolis ?
-[0:34:50] Pass.
-[0:34:51] Prince, à quelle boisson le diobacus est-il associé ?
+[0:34:50] Passe.
+[0:34:51] Prince.
+[0:34:52] À quelle boisson le diobacus est-il associé ?
 [0:34:55] Le veille.
 [0:34:56] Ça tu sais.
-[0:34:59] Paul, prêt ?
-[0:35:01] Je suis prêt.
-[0:35:02] Top !
-[0:35:03] Dans quel département se trouve la grotte de Lascaux ?
-[0:35:06] La Meuse.
-[0:35:08] La Dordogne.
-[0:35:09] Quelle unité de masse est abrégée par les deux lettres KG ?
-[0:35:13] Kilogram.
-[0:35:16] Lascaux dans la Meuse.
+[0:34:57] Paul, prêt ?
+[0:35:00] Je suis prêt.
+[0:35:02] Dans quel département se trouve la grotte de Lascaux ?
+[0:35:05] La Meuse.
+[0:35:08] La Dordogne. Quelle unité de masse est abrégée par les deux lettres KG ?
+[0:35:12] Kilogram. Lascaux dans la Meuse.
 [0:35:18] Non, Lascaux en Dordogne.
-[0:35:20] Dans le 24.
-[0:35:22] Claude, top !
-[0:35:24] De quel réalisateur l'écrivain
-[0:35:26] Nathalie Reims a-t-elle été
-[0:35:28] la dernière compagne ?
-[0:35:30] Claude Béry !
-[0:35:32] À quel élément chimique le symbole HG
-[0:35:34] correspondait-il ?
-[0:35:36] Mercure.
-[0:35:38] Mercure.
-[0:35:40] Bravo Paul !
-[0:35:42] Paul, qui avait en plus votre éponge, reste maître de mini !
-[0:35:48] Merci à Claude, qui va pouvoir partir en voyage avec son épouse.
-[0:35:57] Claude, pour vous Bastide, Chalam, maison d'hôtes, voici pour 3 à 6 personnes, 3 jours de rêve, pour toute votre famille, vous pourrez partir avec votre épouse, avec tout le monde.
-[0:36:07] On s'est régalé ! Merci Claude !
+[0:35:21] Dans le 24.
+[0:35:23] Claude, top !
+[0:35:25] De quel réalisateur, l'écrivain Nathalie Reims, a-t-elle été la dernière compagne ?
+[0:35:31] Claude Béry !
+[0:35:32] À quel élément chimique le symbole HG correspondait-il ?
+[0:35:37] Mercure.
+[0:35:38] H-G ?
+[0:35:39] Mercure.
+[0:35:40] C'était le Mercure, bravo Paul !
+[0:35:42] Oh là là et Paul, qui avait en plus votre éponge, reste maître de mini !
+[0:35:49] Le Mercure est encore fixe, merci à Claude !
+[0:35:53] qui va pouvoir partir en voyage avec son épouse.
+[0:35:57] Claude, pour vous, Bastide, Chalam, maison d'hôte, voici pour 3 à 6 personnes, 3 jours de rêve,
+[0:36:04] pour toute votre famille, vous pourrez partir avec votre épouse, avec tout le monde.
+[0:36:08] On s'est régalé ? Merci Claude !
 [0:36:13] Paul, est-ce qu'on est prêt pour un coup de maître ?
 [0:36:15] Je suis prêt.
 [0:36:16] Eh bien, le voici !
-[0:36:24] Et n'oubliez pas qu'à partir d'aujourd'hui,
-[0:36:27] Mesdames et Messieurs, et cependant 10 jours,
-[0:36:29] La moitié des gains remportés par notre maître,
-[0:36:32] au demidi, en coup de maître,
-[0:36:34] vont s'incrémenter dans une super cagnole
-[0:36:37] qui va vous être offerte le jour de la fête des mères,
-[0:36:40] le dimanche 26 mai.
-[0:36:41] Alors de quoi gâter, bien sûr, Maman ?
-[0:36:44] Et je dois vous avouer que nous vous réservons
-[0:36:47] d'autres surprises. Je pense que vous pouvez me faire confiance. On va en reparler, mais
-[0:36:52] surtout, inscrivez-vous au 36,80, envoyez le mot midi au 7,13,13. Les mamans, les enfants,
-[0:36:59] même les papas, vous allez être gâtés comme jamais le jour de la fête des mères.
-[0:37:03] Tirage au sort le dimanche 26 mai. Et maintenant, Paul, première question pour le cou de maître?
-[0:37:11] Oui. Selon l'expression « quelle faute » évoque-t-on pour relativiser son manque
-[0:37:17] Est-ce que c'est la faute à pas de chance ou la faute à pas de velours ou l'autre ?
-[0:37:26] La faute à pas de chance ?
-[0:37:28] Derrière l'autre, il y a... c'est la faute à Voltaire.
+[0:36:24] Et n'oubliez pas qu'à partir d'aujourd'hui, mesdames et messieurs, et cependant 10 jours,
+[0:36:29] La moitié des gains remportés par notre maître de midi en coups de maître
+[0:36:35] vont s'incrémenter dans une super gagneuse qui va vous être offerte
+[0:36:38] le jour de la fête des mères le dimanche 26 mai.
+[0:36:41] Alors de quoi gâter bien sûr maman ?
+[0:36:44] Et je dois vous avouer que nous vous réservons d'autres surprises.
+[0:36:49] Je pense que vous pouvez me faire confiance.
+[0:36:50] On va en reparler mais surtout inscrivez-vous au 36.80
+[0:36:54] Envoyez le bon midi au 7 13 13, les mamans, les enfants, même les papas, vous allez être gâtés comme jamais le jour de la fête des mères.
+[0:37:03] Tirage au sort le dimanche 26 mai.
+[0:37:07] Et maintenant, Paul, première question pour le Coup de Maître ?
+[0:37:11] Oui.
+[0:37:12] Selon l'expression « Quelle faute » évoque-t-on pour relativiser son manque de veine ?
+[0:37:18] Est-ce que c'est la faute à pas de chance ?
+[0:37:21] ou la faute a pas de velours ou l'autre.
+[0:37:26] La faute a pas de chance ?
+[0:37:27] Derrière l'autre, il y a... c'est la faute à Voltaire.

@@ -1,166 +1,211 @@
-# 10214150279003739 04/10/2018 fenêtre 0:31:38 -> 0:42:36 (Whisper medium)
-[0:31:38] Chaque midi, on s'amuse, on chante, c'est l'anniversaire de Julien Clérard.
-[0:31:42] Aujourd'hui, bon anniversaire à Monsieur Julien Clérard.
-[0:31:45] S'il vous plait !
-[0:31:46] Oh ! Julien Clérard, la, la, la, la.
-[0:31:49] Marilie, oui.
-[0:31:51] Et on s'amuse avec Julien, on chante, on s'amuse.
-[0:31:53] On rit.
-[0:31:54] Julien, notre boulanger, maître boulanger de midi.
-[0:31:59] Notre maître plombier potentiel s'appelle Sébastien, il est plombier.
-[0:32:05] Et Sébastien, c'était à vous deux de jouer, en vous remerciant encore. Vous êtes venu avec qui aujourd'hui ?
+# 10214150279003739 04/10/2018 fenêtre 0:29:08 -> 0:42:36 (Whisper medium)
+[0:29:08] A réussi à Jennifer.
+[0:29:14] La cité, la ville en Italie.
+[0:29:26] Julien, à votre avis, où se trouve le Colisée ?
+[0:29:28] Je vais dire Rome.
+[0:29:32] Sur le Boulanger, ça va ?
+[0:29:34] Ça va.
+[0:29:36] Et c'est la bonne réponse !
+[0:29:40] Toutes les mémoires sont bonnes à prendre, désolé pour Berle, Jennifer qui repart aux Teilles en Ardèche avec vos cadeaux.
+[0:29:50] Jennifer, c'est la parfaite panoplie, voici pour vous un sac à dos anti-vol, un conférencier et le meute collector des 12 coups de midi.
+[0:29:56] C'était super sympa, ça valait pour le retour, tout va bien ?
+[0:29:59] Oui, ça va.
+[0:30:00] Vous êtes régalés, on s'est vraiment régalés, merci encore d'être venus jusqu'à nous, et puis voilà, de belles belles choses.
+[0:30:07] N'oubliez pas d'envoyer le bonjour à toutes les pièces de Génie.
+[0:30:10] J'y manquerais pas.
+[0:30:11] Merci à vous, c'était un bonheur d'avoir Génie Fersette quand même !
+[0:30:16] Et oui, voici le coup à Fatal !
+[0:30:20] Allez, jouez !
+[0:30:25] Paris, Calais, Marseille, réveillez-vous et courrez jusqu'à nos sélections
+[0:30:29] qui sont installées chez vous samedi 13 octobre,
+[0:30:32] devenu maître peut-être, rappelez le 01 49 34 50 20
+[0:30:36] et bien allez sur le site mytf1.fr
+[0:30:39] Un plombier contre un boulanger !
+[0:30:41] Non mais c'est bien quand même !
+[0:30:43] Il y a des travaux manuels.
+[0:30:45] Mais bien sûr !
+[0:30:46] Et là c'est un petit peu des travaux un peu intellectuels
+[0:30:49] parce qu'il faut répondre vite, aller chercher dans sa mémoire.
+[0:30:51] Il ne faut pas trop réfléchir.
+[0:30:53] Julien, jusque là tout va.
+[0:30:55] Jusque là tout va.
+[0:30:56] Vous avez 30 000 euros à votre compteur Julien.
+[0:30:59] Êtes-vous prêts ?
+[0:31:00] Je suis prêt.
+[0:31:01] Top !
+[0:31:02] Qui a chanté Sion Chanté en 1972 ?
+[0:31:05] Pass.
+[0:31:06] Julien Claire !
+[0:31:08] Dans quelle ville d'Auvergne se trouve le quartier du vieux Mont-Ferrand ?
+[0:31:11] Claire-Mont-Ferrand.
+[0:31:13] C'est Julien Claire, vous ne connaissez pas Sion Chanté ?
+[0:31:15] Si, si, je connais, très bien en plus.
+[0:31:17] Écoutez !
+[0:31:18] Sion Chanté, Sion Chanté
+[0:31:37] Chaque midi, on s'amuse, on chante, c'est l'anniversaire de Julien Claire.
+[0:31:41] Aujourd'hui, bon anniversaire à Monsieur Julien Pierre.
+[0:31:44] Jules, vous pleurez !
+[0:31:46] Et on s'amuse avec Julien, on chante, on s'amuse, on rit.
+[0:31:53] Julien, notre boulanger, maître boulanger de milliers, notre maître plombier potentiel
+[0:32:01] s'appelle Sébastien, il est plombier.
+[0:32:04] Et Sébastien, c'était à vous de jouer, en vous remerciant.
+[0:32:11] Encore, vous êtes venu avec qui aujourd'hui ?
 [0:32:12] La petite femme qui est là-bas dans le public.
-[0:32:14] Bonjour ma petite femme, elle s'appelle ?
-[0:32:16] Sandra.
-[0:32:17] Bonjour Sandra, bravo et merci à vous deux d'être là. Sébastien, top !
-[0:32:22] Après 17 ans de loyaux services, quelle chanteuse déçue vient de quitter les enfoirés ?
-[0:32:27] Vas-y.
-[0:32:28] Hélène Segarra, au-dessus des roues d'un vélo, quelle protection évite les projections d'eau ?
-[0:32:33] Garde-boue.
-[0:32:34] Garde-boue !
-[0:32:36] Repos !
-[0:32:40] Julien, top !
-[0:32:42] Quel nom de serpent désigne aussi un tour de cou en plume ?
-[0:32:45] Un baobab ? Non pas du tout !
-[0:32:47] Top ! Un baobab !
-[0:32:49] Un bois !
-[0:32:51] Un baobab c'est énorme au tour du cou !
-[0:32:54] Comme un bois !
-[0:32:56] C'est la mercredi, la grande soirée qui sort avec son baobab !
-[0:33:01] Un bois ?
+[0:32:15] Bonjour ma petite femme, elle s'appelle ?
+[0:32:17] Sandra.
+[0:32:18] Sandra, bravo et merci à vous deux d'être là.
+[0:32:21] Sébastien, top !
+[0:32:23] Après 17 ans de loyaux services, quelle chanteuse déçue vient de quitter les enfoirés ?
+[0:32:28] Vas-y.
+[0:32:29] Hélène Segarra, au-dessus des roues d'un vélo, quelle protection évite les projections
+[0:32:34] d'eau ?
+[0:32:35] Garde au bout.
+[0:32:36] Garde au bout !
+[0:32:37] Repos.
+[0:32:39] Julien, top !
+[0:32:40] Quel nom de serpent désigne aussi un tour de cou en plume ?
+[0:32:45] Un baobab ?
+[0:32:46] Non pas du tout.
+[0:32:47] Un baobab ! Un baobab, c'est énorme autour du cou !
+[0:32:55] Comme un verre-dit, la grande zoa qui sort avec son baobab !
+[0:33:02] Un bois ?
 [0:33:03] Rappelez-vous la musique !
-[0:33:05] Mardi, la grande soie, mais c'est bijoux, c'est chinchilla
-[0:33:12] Et puis à minuit, la grande soie, autour du cou se met un boa
-[0:33:19] Un boa Julien, et non pas un baobab
+[0:33:05] Quand vient le mardi, la grande zoa
+[0:33:08] Mais ses bijoux, ses chinchillas
+[0:33:11] Et son boa
+[0:33:12] Et puis à minuit
+[0:33:13] Et puis vers minuit
+[0:33:14] La grande zoa
+[0:33:16] Autour du cou se met un Boah
+[0:33:19] Un Boah Julien ! Et non pas un Baobab !
 [0:33:23] Je me suis précipité
 [0:33:24] Excusez-moi, j'ai fait une petite parenthèse Julien
 [0:33:26] Vous êtes prêts pour la suite ?
 [0:33:28] Oui, prêt
 [0:33:29] Bon, ça se voit pour hein
-[0:33:31] Top ! Quel sport a fait la renommée de Fabien Barthèse ?
-[0:33:34] Le football.
-[0:33:35] Oui.
-[0:33:36] Sébastien.
-[0:33:37] Top !
+[0:33:30] Top ! Quel sport a fait la renommée de Fabien Barthèse ?
+[0:33:34] Le football
+[0:33:35] Oui !
+[0:33:36] Sébastien ! Top !
 [0:33:38] De quel poste Laura Flessel a-t-elle démissionné en septembre dernier ?
-[0:33:42] Ministère des Sports.
-[0:33:44] Oui.
-[0:33:45] Julien.
-[0:33:46] Top !
-[0:33:47] S'ils ne sont pas des bretelles, quel accessoire empêche un pantalon de tomber ?
-[0:33:51] Des ceintures.
-[0:33:52] Oui.
-[0:33:53] Sébastien.
-[0:33:54] Top !
+[0:33:42] Ministère des Sports
+[0:33:44] Oui, Julien, top !
+[0:33:47] Si ce ne sont pas des bretelles, quels accessoires empêchent un pantalon de tomber ?
+[0:33:51] Des ceintures ?
+[0:33:52] Oui !
+[0:33:53] Sébastien, top !
 [0:33:55] Dans la mythologie grecque, qui est la mère du dieu Hermès ?
 [0:33:59] Hera.
-[0:34:00] Maïa.
+[0:34:00] Maïa !
 [0:34:01] Quel type de dépotoir désigne également ce qu'on prend si on met les doigts dans une prise ?
+[0:34:07] Pass.
 [0:34:07] Une décharge !
-[0:34:09] Dans l'œuvre de Pagnol, quel lien de famille unijord de florettes a Manon des Sources ?
-[0:34:14] Sa fille.
-[0:34:16] Oui. Non, non, vous prenez une décharge, mais vu que vous êtes plombier, vous ne saviez pas.
-[0:34:20] Ben non, on coupe le courant à chaque fois, on n'intervient que sur l'autre.
-[0:34:22] Ben évidemment !
-[0:34:24] Julia.
-[0:34:25] Top ! Quelles substances sont la spécialité d'un endocrinologue ?
-[0:34:31] Les hormones. Quelles parties charnues d'un visage peuvent être qualifiées de pulpeuses ?
+[0:34:09] Dans l'œuvre de Pagnole, quel lien de famille uni jour de florette
+[0:34:12] A Manon des Sources.
+[0:34:14] Safi.
+[0:34:16] Oui, normalement vous prenez une décharge, mais vu que vous êtes plombier, vous ne saviez pas.
+[0:34:20] Non, on coupe le courant à chaque fois, on n'intervient que sur l'autre.
+[0:34:22] Mais évidemment.
+[0:34:24] Julien.
+[0:34:26] Quelles substances sont la spécialité d'un endocrinologue ?
+[0:34:30] Les hormones.
+[0:34:32] Quelles parties charnues d'un visage peuvent être qualifiées de pulpeuses ?
 [0:34:36] Les lèvres.
-[0:34:41] Tu fais se dire les joues, c'est resté et j'ai ressorti les lèvres.
+[0:34:38] T'as failli dire les joues, c'est resté et j'ai ressorti les lèvres.
 [0:34:46] Tout va bien.
-[0:34:49] Sébastien. Top !
-[0:34:51] Quel synonyme de croquants qualifie les détails grivois d'une histoire coquine ?
-[0:34:57] Croustillants ! De quelles couleurs sont les feuilles du basilic commun ?
-[0:35:03] Vous l'aviez en plus ? Il n'est pas sorti.
+[0:34:48] Sébastien, top !
+[0:34:50] Quel synonyme de croquant qualifie les détails grivois d'une histoire coquine ?
+[0:34:55] Croustillant ! De quelle couleur sont les feuilles du basilic commun ?
+[0:35:01] Vert.
+[0:35:02] Vous l'aviez en plus ?
+[0:35:03] Oui monsieur.
+[0:35:04] Il n'est pas sorti.
+[0:35:05] Ben non.
+[0:35:06] Julien. Top !
 [0:35:08] Quel trio comique Chico, Harpo et Groucho ont-ils formé ?
-[0:35:14] Les Marx Brothers ? Non mais il n'y a pas de problème.
-[0:35:17] ça marche. Sébastien. Top !
+[0:35:12] Les Frères Marx.
+[0:35:14] Les Marx Brothers ? Non mais y'a pas de problème.
+[0:35:17] Ça Marx.
+[0:35:19] Sébastien.
+[0:35:21] Top !
 [0:35:22] Quel romancier anglaise a créé le personnage de Miss Marple ?
-[0:35:25] Agatha Christie ! Selon l'expression,
-[0:35:29] quels organes n'attend pas dans la poche quand on est très vigilant ?
-[0:35:32] Les oursins. Les yeux, les oursins dans les poches !
-[0:35:36] Les organes, les oursins !
-[0:35:41] C'est propreux, les oursins.
-[0:35:43] Entre le bambam autour du cou et les oursins dans les poches,
-[0:35:46] on est bien monté aujourd'hui.
-[0:35:48] Notre maître boulanger reste maître de minis !
-[0:36:01] Vous ressourcez et profitez de l'air du lage !
-[0:36:05] Voici un week-end en montagne pour 2, 3 ou 4 personnes, Sébastien,
-[0:36:09] à choisir parmi 160 destinations.
-[0:36:11] Vous avez été super !
-[0:36:12] J'ai essayé et on a beaucoup partagé.
-[0:36:15] Super, continuez comme ça merci.
-[0:36:16] Ouais, on va continuer avec plaisir, avec bonheur
-[0:36:19] Et peut-être même le plaisir pour notre boulanger.
+[0:35:28] Agatha Christie !
+[0:35:29] Selon l'expression, quels organes n'a-t-on pas dans la poche quand on est très vigilant ?
+[0:35:33] Les oursins.
+[0:35:34] Les yeux ! Les oursins dans les poches !
+[0:35:37] Les organes, les oursins, entre le baobab autour du cou et les oursins dans les poches, on est bien monté aujourd'hui.
+[0:35:48] Notre maître boulanger reste maître de midi !
+[0:36:00] Sept, sept, sept, sept, gallo, gallo !
+[0:36:02] Et profiter de l'air du lage !
+[0:36:05] Voici un week-end en Bretagne pour deux, trois ou quatre personnes, Sébastien, à choisir parmi 160 destinations.
+[0:36:11] Ça a été super. J'ai essayé et on a beaucoup partagé.
+[0:36:14] Super. Continuez comme ça, merci.
+[0:36:16] On va continuer avec plaisir, avec bonheur et peut-être même le plaisir pour notre boulanger.
 [0:36:22] Vous l'avez bien compris, 30 000 euros à partager peut-être aujourd'hui.
-[0:36:34] À l'approche des vacances de la Toussaint,
-[0:36:36] on a décidé de vous faire un cadeau extraordinaire.
-[0:36:40] On va vous offrir les vacances dont vous rêvez.
-[0:36:43] Chaque année, pendant 5 ans,
-[0:36:46] on vous offre vos vacances tout frais payées à deux ou en famille.
-[0:36:51] C'est ça en fait.
-[0:36:53] Et si vous avez des enfants, tout ça chaque année, c'est vous qui choisissez la destination, on s'occupe de tout.
-[0:36:59] Alors le tirage au sort, c'est dimanche, vous appelez tout de suite le 36,80, vous vous envoyez le mot midi au 7, 13, 13,
-[0:37:07] on s'occupe de vos vacances pendant 5 ans, moi je trouve ça magnifique, plus aucun souci de se dire voilà,
-[0:37:13] vous choisissez la destination, on s'occupe du reste, je trouve ça merveilleux, merveilleux.
-[0:37:19] Alors attention, là je vous fais prendre conscience de l'importance de la somme aujourd'hui, ce sont 30 000 euros, donc peut-être 15 000 euros pour nos téléspectateurs en plus, c'est très important.
-[0:37:33] Dans une voiture, comment appelle-t-on la manette qui sert à changer de vitesse ? Le bâton de vitesse, la tige de vitesse ou l'autre ?
-[0:37:49] Je dirais l'autre.
-[0:37:50] J'ai une copine qui est dans les pièces détachées. Jennifer, est-ce que vous avez un ordre d'idée ?
-[0:37:59] Oui, c'est l'autre.
-[0:38:03] Derrière l'autre, il y a le levier de vitesse. Oh, et c'est la bonne réponse.
-[0:38:10] Bravo à vous deux, bravo. Merci Jennifer. Comme ça, vous voyez que ça rentre.
-[0:38:15] Oui.
-[0:38:17] Deuxième question.
-[0:38:19] Généralement, quelle est la forme d'une boîte de thon ?
-[0:38:24] Soit la boîte est rectangulaire, triangulaire ou l'autre ?
-[0:38:31] Il y a un autre, ronde, circulaire.
-[0:38:36] Boîte de thon, c'est rond ?
-[0:38:40] Boîte de thon, c'est rond, ben oui !
-[0:38:50] Question suivante.
-[0:38:52] Entre quelle commune se situent les calanques ?
-[0:38:57] Marseille et Cassis.
-[0:38:59] Lyon et Prunier.
+[0:36:28] À l'approche des vacances de La Toussaint, on a décidé de vous faire un cadeau extraordinaire.
+[0:36:40] On va vous offrir les vacances dont vous rêvez, chaque année, pendant 5 ans, on vous offre vos vacances tout frais, payés à deux ou en famille !
+[0:36:51] C'est ça en fait !
+[0:36:53] Si vous avez des enfants, tout ça, chaque année, c'est vous qui choisissez la destination, on s'occupe de tout.
+[0:36:59] Alors le tirage au sort, c'est dimanche, vous appelez tout de suite le 3680, vous vous envoyez le mot MIDI au 713N, on s'occupe de vos vacances pendant 5 ans.
+[0:37:09] Moi je trouve ça magnifique, plus aucun souci de se dire voilà, vous choisissez la destination, on s'occupe du reste.
+[0:37:16] Je trouve ça merveilleux, merveilleux.
+[0:37:18] Alors attention, là je vous fais prendre conscience de l'importance de la somme aujourd'hui.
+[0:37:24] Ce sont 30 000 euros, donc peut-être 15 000 euros pour nos téléspectateurs en plus.
+[0:37:30] C'est très important.
+[0:37:32] Dans une voiture, comment appelle-t-on la manette qui sert à changer de vitesse ?
+[0:37:36] Le bâton de vitesse, la tige de vitesse, ou l'autre ?
+[0:37:49] Je dis à l'autre.
+[0:37:51] J'ai une copine qui est dans les pièces détachées.
+[0:37:57] Jennifer, est-ce que vous avez un ordre d'idée ?
+[0:38:00] Oui, c'est l'autre.
+[0:38:03] Derrière l'autre, il y a le levier de vitesse.
+[0:38:08] Oh et c'est la bonne réponse. Bravo à vous deux, bravo. Merci Jennifer. Comme ça vous voyez que ça rentre.
+[0:38:16] Deuxième question. Généralement quelle est la forme d'une boîte de thon? Soit la boîte est rectangulaire, triangulaire ou l'autre?
+[0:38:31] L'autre, circulaire.
+[0:38:35] Brette de Thon, Séran.
+[0:38:39] Brette de Thon, Séran, ben oui.
+[0:38:42] Question suivante.
+[0:38:51] Entre quelle commune se situent les Calanques ?
+[0:38:56] Marseille et Cassis.
+[0:38:58] Lyon et Prunier.
 [0:39:01] L'autre.
 [0:39:03] Marseille et Cassis.
-[0:39:05] Derrière l'autre il y a...
-[0:39:09] Paris et Cerisier.
-[0:39:13] L'équipe éditoriale est en train de partir dans le cacahuète.
-[0:39:15] Marseille et Calan.
+[0:39:04] Derrière l'autre, il y a Paris et Cerisier.
+[0:39:10] L'équipe éditoriale est en train de partir dans le cacahuète.
+[0:39:15] Marseille, l'écalant.
 [0:39:19] Magnifique.
 [0:39:22] Question suivante, que signifie le nom Belette?
-[0:39:24] Belette.
-[0:39:26] B-E-L-E de T-E-S.
-[0:39:28] Une belle petite bête.
-[0:39:32] est-ce une bête bélicueuse ou l'autre je dirais l'autre d'un à l'autre
-[0:39:43] il y a une bête bondissante et non c'est une belle petite bête c'est la
-[0:39:55] belette alors je suis un petit peu triste parce qu'on perd un euro mais il
-[0:39:59] reste quand même 3000 euros à partager avec vous n'oubliez pas de
-[0:40:02] vous inscrire au 3680 pour partager cette somme et peut-être on ne sait
-[0:40:07] jamais un petit sms de si deux là de momidi au 7 13 13 vous permettrait également de participer
-[0:40:14] au tirage au sort de la belle étoile qui commence à être bien découverte ultime question de quoi
-[0:40:23] un bookmaker est-il un spécialiste des livres des paris l'autre des paris derrière l'autre
-[0:40:36] Un bookmaker peut être un spécialiste des books.
-[0:40:42] Je râle pour la belle petite bête parce que c'était 30 000 euros.
-[0:40:48] C'est une bonne réponse, enfin bravo à Monsieur le Boulanger,
-[0:40:51] notre maître Boulanger Trini.
-[0:40:53] 3 000 euros à partager avec vous.
-[0:40:56] Effectivement, inscrivez-vous.
-[0:40:58] C'est quand même une très belle zone, 1 500 euros.
-[0:41:00] Et puis quatre cases se sont emballées sur l'Etoile Mystérieuse.
-[0:41:04] Des menons.
-[0:41:12] Afin de laisser libre cours à vos talents capillaire,
-[0:41:15] Voici un sèche-cheveux équipé d'un moteur de 2100 watts pour un séchage ultra rapide.
-[0:41:21] Un fer à boucler avec un revêtement en céramique disposant de 4 temps de pose réglable.
-[0:41:26] Un coffret lisseur composé d'un lisseur à vapeur et d'un mini lisseur pratique à transporter avec soi.
-[0:41:31] Un lisseur à vapeur, oui !
-[0:41:34] Et deux brosses à cheveux dont une spéciale brushing.
-[0:41:37] Valeurs du salon, de coiffure maison, 456 euros.
-[0:41:46] Le panier de baskets, les percussions, le barbecue, la caméra à 360°,
-[0:41:52] le jardin à l'intérieur, les consoles de jeu, la machine à pâte,
-[0:41:56] la platine et ses vinyles, la tablette, le home cinema, la télé 4K,
-[0:41:59] le dîner gastronomique, le week-end à Paris, le vélo pliable et la voiture.
-[0:42:03] Ça a commencé à être très très fort, plus de 30 000 euros, 30 140 euros, là c'est vraiment de très beaux cadeaux, surtout concentrez-vous, nos téléspectateurs évidemment ont besoin de tous ces cadeaux, ils croient en vous Monsieur le Boulanger, c'est à vous.
-[0:42:19] Regardons donc, alors comme vous le disiez si justement, il y a un temps avec l'effigie
-[0:42:25] de la Reine d'Angleterre, on est d'accord, donc il s'agit de voyages avec des roches,
-[0:42:31] des rochers, un oiseau qui s'est envolé, une enveloppe, une espèce de map monde.
+[0:39:26] Belette, B-E-L-E de T-E, est-ce une belle petite bête?
+[0:39:32] Est-ce une bête bélicueuse ou l'autre?
+[0:39:38] Je dirais l'autre.
+[0:39:40] Derrière l'autre.
+[0:39:42] Il y a une bête bondissante.
+[0:39:46] et non c'est une belle petite bête c'est la belette alors je suis un petit
+[0:39:57] peu triste parce qu'on perd un euro mais il reste quand même 3000 euros à
+[0:40:01] partager avec vous n'oubliez pas de vous inscrire au 36.81 pour partager
+[0:40:04] cette somme et peut-être on ne sait jamais un petit sms de si deux là de
+[0:40:10] momidi au 7 13 13 vous permettrait également de
+[0:40:13] participer au tirage au sort de la belle étoile qui commence à être
+[0:40:17] bien découverte. Ultime question de quoi un bookmaker est-il un spécialiste ? Des livres ? Des
+[0:40:32] paris ? L'autre ? Des paris ? Derrière l'autre ? Un bookmaker peut être un spécialiste des
+[0:40:41] books. Je râle pour la belle petite bête parce que c'était 30 000 euros. C'est une bonne
+[0:40:49] Enfin bravo à Monsieur le Boulanger, notre maître boulanger juridique, 3000 euros à partager avec vous.
+[0:40:56] Effectivement, inscrivez-vous, c'est quand même une très belle zone, 1500 euros, et puis 4 cases se sont emballées sur l'Etoile Mystérieuse des...
+[0:41:12] Afin de laisser libre cours à vos talents capillaires, voici un sèche-cheveux équipé d'un moteur de 2100 watts pour un séchage ultra-rapide,
+[0:41:20] Un fer à boucler avec un revêtement en céramique disposant de quatre temps de pause réglable.
+[0:41:25] Un coffret lisseur composé d'un lisseur à vapeur et d'un mini lisseur pratique à transporter avec soi.
+[0:41:30] Un lisseur à vapeur, oui.
+[0:41:33] Et deux brosses à cheveux dont une spéciale brushing.
+[0:41:36] Valeurs du salon de coiffure maison, 456 euros.
+[0:41:40] Ouais, bref !
+[0:41:45] Le panier de baskets, les percussions, le barbecue, la caméra à 360 degrés, le jardin d'intérieur, les consoles de jeux, la machine à pâte, la platine et ses vinyles, la tablette, l'homme cinéma, la télé 4K, le dîner gastronomique, le week-end à Paris, le vélo pliable et la voiture.
+[0:42:02] C'est commencé à être très très fort, plus de 30 000 euros.
+[0:42:05] 30 140 euros.
+[0:42:06] Là c'est vraiment de très beaux cadeaux.
+[0:42:10] Surtout concentrez-vous.
+[0:42:12] Nos téléspectateurs, évidemment, ont besoin de tous ces cadeaux.
+[0:42:16] Ils croient en vous, Monsieur le Boulanger, c'est à vous.
+[0:42:19] Regardons donc.
+[0:42:21] Alors comme vous le disiez, si justement, il y a un temps avec l'effigie de la Reine d'Angleterre,
+[0:42:26] on est d'accord, donc il s'agit de voyages avec des robes, des rochers,
+[0:42:31] un oiseau qui s'est envolé, une enveloppe, une espèce de map monde !

@@ -1,115 +1,169 @@
-# 10215284126229211 16/03/2019 fenêtre 0:31:39 -> 0:41:31 (Whisper medium)
-[0:31:39] L'objet Gèche Patti, chevauchetelle, sensuellement dans le clip Etienne.
-[0:31:43] La chaise ?
-[0:31:45] Rappelez-vous cette chanson, allez-y, allez-y, allez-y.
-[0:31:47] Etienne, Etienne, Etienne.
-[0:31:57] La chaise !
-[0:32:17] Je suis ravi de vous avoir aujourd'hui en ce joli week-end.
-[0:32:21] Cet après-midi, France-Italie, enfin Italie-France.
-[0:32:25] Et aujourd'hui, nous avons Vétramontou, la haute Samoa Gautien.
-[0:32:30] Et de l'autre côté, ce n'est pas Saint-Etienne, mais L'Anse-Benoît !
-[0:32:38] Écoutez, jusque-là, ça va très très bien. Alors bon, on a bien répondu sur Guesh Patil, dont c'est l'anniversaire aujourd'hui.
-[0:32:51] C'est à vous, Gauthier, en rappelant quand même qu'il joue pour une 59e participation en face.
-[0:32:57] Gauthier, prêt ?
-[0:32:59] Prêt.
-[0:33:00] En 1983, dans le film homonyme qui interprète la femme de mon pote, Isabelle Huppert.
-[0:33:08] Quel prénom est commun à De Niro et Bidochon ?
-[0:33:11] Je passe.
-[0:33:14] Robert !
-[0:33:15] Quelle Miss France a repris ses études de médecine dès la fin de son règne fin 2013 ?
-[0:33:23] Je passe.
-[0:33:24] Marie de l'Orphelin ! Dans quel département se trouve la ville de Nantes ?
-[0:33:28] La Loire.
-[0:33:29] La Loire Atlantique !
-[0:33:31] Qui a écrit Ivanoé en 1819 ?
-[0:33:35] Aucune idée, je passe.
-[0:33:37] Walter Scott.
-[0:33:39] Quel est l'instrument de prédilection d'André Rieu ?
-[0:33:41] La guitare.
-[0:33:44] Le violon. Avec quel acteur américain Kelly Preston est-elle marié ?
-[0:33:48] Douglas.
-[0:33:53] John Travolta.
-[0:33:55] En Formule 1, quel tour de préparation les pilotes font-ils avant le début de la course ?
-[0:33:59] Tour de chocs.
-[0:34:04] Ça va ? Super.
-[0:34:06] Attention, attention, Benoît.
+# 10215284126229211 16/03/2019 fenêtre 0:29:09 -> 0:41:31 (Whisper medium)
+[0:29:09] Benoît qui est venu seul, car il est seul depuis deux ans.
+[0:29:13] Et oui.
+[0:29:14] Antoine, qui choisissez-vous ?
+[0:29:17] J'aime bien gagner, mais si je dois perdre, j'ai envie de perdre face au maître de midi.
+[0:29:21] Donc je vais choisir Benoît.
+[0:29:29] Tout à l'heure, nous avions les thèmes.
+[0:29:32] Par Hugo, peut-être de trop.
+[0:29:36] Ça me fait penser évidemment à par Hugo, peut-être de vaut.
+[0:29:39] Hugo, vous avez réussi maintenant, peut-être de trop.
+[0:29:45] Ah, bah oui, alors là, après un bon repas, c'est peut-être de trop.
+[0:29:49] Une île flottante, un tiramisu, un banana split, un baba au rhum.
+[0:30:00] À votre avis, quel dessert parmi ces quatre ?
+[0:30:05] Et le titre d'un tube de Lio.
+[0:30:12] Oui, c'est le Banana Split.
+[0:30:18] Et c'est la bonne éponce.
+[0:30:23] Benoît se retrouve avec 30 000 euros à son compteur, oui !
+[0:30:40] Voici pour vous la montre connectée avec son gros son au parleur intégré.
+[0:30:44] Un simple coup d'œil sur votre poignet et vous pourrez gérer toutes vos activités.
+[0:30:48] Embrassez Patrick, souhaitez-lui la fête, de la part de Jean-Luc, parce que c'est à Saint-Patrick demain, vous avez été une belle personne.
+[0:30:56] Salut Jean ! Super ! Vraiment, votre très bonne mentalité aujourd'hui, au Nouveau School de Lille, voici le coup fatal !
+[0:31:11] Lance, Poitiers, Dax !
+[0:31:14] Oyez, oyez, braves gens, vous qui habitez Lance, dit Benoît-Ville, Poitiers ou Dax, samedi 23 mars prochain !
+[0:31:21] Oui !
+[0:31:21] Venez, venez, participez, inscrivez-vous au 0149 345
+[0:31:26] Vous pouvez aller sur le site mytf1.fr
+[0:31:30] Gauthier, est-ce que vous êtes prêts ?
+[0:31:31] Commençons avec Benoît
+[0:31:33] Je suis prêt
+[0:31:34] Vous êtes prêt ?
+[0:31:35] Benoît, top !
+[0:31:37] En 1987, quel objet guêche, pâtit, chevauchetelle sensuellement dans le clip Etienne ?
+[0:31:43] Chaises ?
+[0:31:44] Rappelez-vous cette chanson, allez-y, allez-y, allez-y
+[0:31:47] Etienne, Etienne, Etienne
+[0:31:49] Je suis ravi de vous avoir aujourd'hui dans ce joli week-end.
+[0:32:21] Cet après-midi France-Italie, enfin Italie-France, et aujourd'hui nous avons Vétravontou, la haute Savoie-Gautier.
+[0:32:30] D'autre côté, ce n'est pas Saint-Etienne, mais Lance-Benoît.
+[0:32:38] Écoutez, jusque là, ça va très très bien, alors bon, on a bien répondu sur Gueshpati dont c'est l'anniversaire aujourd'hui.
+[0:32:52] C'est à vous Gauthier, en rappelant quand même qu'il joue pour une 59e participation en face.
+[0:32:59] Gauthier, prêt ?
+[0:33:00] Prêt.
+[0:33:01] Bop !
+[0:33:02] En 1983, dans le film homonyme, qui interprète la femme de mon pote ?
+[0:33:06] Je passe.
+[0:33:07] Isabelle Huppert, quel prénom est commun à Deniro et Bidochon ?
+[0:33:13] Je passe.
+[0:33:14] Quel Miss France a repris ses études de médecine dès la fin de son règne fin 2013 ?
+[0:33:20] Hum... Je passe.
+[0:33:23] Marie de l'Orphelin, dans quel département se trouve la ville de Nantes ?
+[0:33:27] La Loire.
+[0:33:29] La Loire Atlantique, qui a écrit Ivanoe en 1819 ?
+[0:33:34] Aucune idée, je passe.
+[0:33:36] Walter Scott, quel est l'instrument de prédilection d'André Rieu ?
+[0:33:40] La guitare.
+[0:33:44] Le violon !
+[0:33:45] Avec quel acteur américain Kelly Preston est-elle marié ?
+[0:33:49] Douglas
+[0:33:52] John Travolta
+[0:33:53] En formule 1, quels tours de préparation les pilotes font-ils avant le début de la course ?
+[0:33:58] Tour de chocs
+[0:33:59] Ça va ?
+[0:34:04] Super
+[0:34:05] Attention, attention, Benoît
 [0:34:09] Pop ! Quel acteur incarne Luke Skywalker dans la guerre des étoiles ?
-[0:34:14] Marc Amile.
-[0:34:15] Il tombe dans le mêle.
-[0:34:19] Bautier.
-[0:34:20] Quelle saison succède à l'hiver ?
+[0:34:13] Marc Amile
+[0:34:15] Il tombe dans le mille
+[0:34:18] Gauthier. Top ! Quelle saison succède à l'hiver ?
 [0:34:27] Après l'hiver, c'est le printemps.
-[0:34:30] C'était là ?
-[0:34:31] C'était là. Il va y avoir une cagnotte de printemps dont on va parler dans un instant pour l'heure.
-[0:34:36] Benoît reste maître de minuit à la télévision, cadeau cadeau pour l'excellent Gauthier de Vétra Montour
-[0:34:52] Gauthier, Jacuzzi, Spa, sauna, chalet, main noire, 5 étoiles, voici pour vous pour Anastasia, un week-end bien-être dans la région de votre choix
-[0:35:00] 1, 2, 3, 4, 5 étoiles. Avec votre femme, vous allez vous régaler. Anastasia est là.
-[0:35:07] Et bravo pour ce travail qui est extraordinaire. Merci à vous.
-[0:35:11] Et là, on va tenter de sauver gigantesque mirovolante de 30 000 euros pour aujourd'hui samedi.
-[0:35:19] Accrochez-vous, accrochez-vous, la cagnotte de printemps s'élève à 78 150 euros.
-[0:35:32] nous sommes aujourd'hui samedi 16 mars d'accord on avait bien compris dans quatre jours c'est le 20 mars c'est le jour du
-[0:35:43] printemps ok donc mercredi prochain 36 80 ou le mot midi au 7 13 16 envoyer un sms envoyer deux sms
-[0:35:53] téléphoner car vous allez être tiré au sort mercredi cagnotte mérifique aujourd'hui peut-être
-[0:36:02] 30 000 euros à partager attention concentration selon l'expression quand
-[0:36:10] on est une personne de mon sens on dit qu'on a les pieds soit dans les nuages
-[0:36:16] soit au mur soit ailleurs ailleurs on a plutôt les pieds sur terre
-[0:36:25] On a les pieds sur terre.
-[0:36:29] C'est une bonne réponse.
-[0:36:31] Là, essayez bien de vous concentrer.
-[0:36:36] Parce que pour nos téléspectateurs, c'est une chance incommensurable, incroyable.
-[0:36:41] Imaginez-vous l'importance de cette cagnotte de printemps.
+[0:34:30] C'était là. Il va y avoir une cagnotte de printemps dont on va parler dans un instant pour l'heure.
+[0:34:35] Benoît reste maître de minuit !
+[0:34:40] Parcours extraordinaire des Hauts-de-France à la télévision.
+[0:34:45] Merci beaucoup, merci beaucoup.
+[0:34:47] Cadeau, cadeau pour l'excellent Gauthier de Vutra Montour.
+[0:34:52] Gauthier, Jacuzzi, Spa, sauna, chalet, main noire, 5 étoiles.
+[0:34:56] Voici pour vous, pour Anastasia, un week-end bien-être dans la région de votre choix.
+[0:35:00] 1, 2, 3, 4, 5 étoiles.
+[0:35:04] Avec votre femme, vous allez vous régaler.
+[0:35:06] Anastasia est là.
+[0:35:08] Et bravo pour ce travail qui est extraordinaire.
+[0:35:10] Merci beaucoup.
+[0:35:11] Merci à vous.
+[0:35:13] Et là, on va tenter que nous sommes gigantesques, mirobolantes, de 30 000 euros pour aujourd'hui, samedi.
+[0:35:25] Accrochez-vous, accrochez-vous, la cagnotte de printemps s'élève à 78 150 euros.
+[0:35:37] Nous sommes aujourd'hui samedi 16 mars.
+[0:35:40] D'accord, on l'avait bien compris. Dans quatre jours, c'est le 20 mars, c'est le jour du printemps.
+[0:35:44] ok donc mercredi prochain 36 80 ou le mot midi au 7 13 16 envoyer un sms envoyer
+[0:35:53] deux sms téléphoner car vous allez être viré au sort mercredi cagnotte
+[0:35:58] mérifique aujourd'hui peut-être 30 000 euros à partager attention
+[0:36:06] concentration selon l'expression quand on est une personne de bon sens on dit
+[0:36:11] Si qu'on a les pieds soit dans les nuages, soit au mur, soit ailleurs.
+[0:36:22] Ailleurs, on a plutôt les pieds sur terre.
+[0:36:25] On a les pieds sur terre, c'est une bonne réponse.
+[0:36:34] Là, essayez bien de vous concentrer parce que pour nos téléspectateurs,
+[0:36:38] c'est une chance incommensurable, incroyable.
+[0:36:42] Imaginez-vous l'importance de cette cagnotte de printemps.
 [0:36:46] Dans une de ses chansons, Sylvie Vartan chante
-[0:36:48] « Qu'est-ce qui fait pleurer ? »
-[0:36:50] Les brunes.
-[0:36:54] Les blondes.
-[0:36:56] L'autre.
+[0:36:48] Qu'est-ce qui fait pleurer ?
+[0:36:50] Les brunes
+[0:36:54] Les blondes
+[0:36:56] L'autre
 [0:36:58] Qu'est-ce qui fait pleurer les blondes ?
-[0:37:00] Derrière l'autre ?
-[0:37:03] Les russes ?
-[0:37:05] C'est...
-[0:37:09] Oui !
-[0:37:24] En France, quel est l'autre nom d'une mairie ?
-[0:37:26] L'auberge de ville ?
-[0:37:31] L'hôtel de ville ?
-[0:37:33] L'autre de ville ?
-[0:37:36] L'hôtel de ville.
-[0:37:38] Est-ce qu'il y a d'art de ville derrière ?
-[0:37:42] Non.
+[0:37:00] Derrière l'autre
+[0:37:04] Les russes
+[0:37:06] C'est oui !
+[0:37:09] En France, quel est l'autre nom d'une mairie ?
+[0:37:26] L'auberge de ville
+[0:37:30] l'hôtel de ville, l'hôtel de ville, l'hôtel de ville.
+[0:37:38] L'hôtel de ville.
+[0:37:40] Est-ce qu'il y a d'art de ville derrière ?
+[0:37:42] Euh, non.
 [0:37:44] Il y a le gîte de ville.
-[0:37:46] Et les 30 000 euros sont toujours là. Là, c'est fort. Toujours autant de concentration.
-[0:37:54] Avant, dernière question. Comment s'intitule la chanson avec laquelle Amir Haddad a représenté la France à l'Eurovision ?
-[0:38:04] J'ai cherché. J'ai trouvé. L'autre.
-[0:38:11] C'est J'ai Cherché ?
-[0:38:13] Amir, et ce soir au Zénith, là pour l'instant c'est vous qui êtes au Zénith.
+[0:37:46] Et les 30 000 euros sont toujours là.
+[0:37:50] Là c'est fort.
+[0:37:52] Toujours autant de concentration.
+[0:37:54] Avant dernière question,
+[0:37:56] on commence à tituler la chanson avec laquelle
+[0:37:58] Amir Haddad a représenté la France à l'Eurovision.
+[0:38:04] J'ai cherché.
+[0:38:07] J'ai trouvé.
+[0:38:10] L'autre.
+[0:38:12] C'est j'ai cherché ?
+[0:38:14] Amir est ce soir au Zénith.
+[0:38:16] Là pour l'instant c'est vous qui êtes au Zénith.
 [0:38:19] Est-ce que j'ai cherché ou j'ai perdu ?
-[0:38:25] Et c'est encore une bonne réplique.
-[0:38:30] Alors là, Amir vient les finir 6ème à ce concours de l'Eurovision,
-[0:38:42] mais qui fait une carrière extraordinaire.
-[0:38:45] Ce soir au Zénith c'est un bonheur, en plus c'est un enchantement cet homme.
-[0:38:48] On a eu la chance de le rencontrer ici au 12 de midi.
-[0:38:52] Et là c'est toute une histoire pour la dernière question. Qu'est-ce que le
-[0:38:59] mouvement d'Adda ? Un théorème de physique, un mouvement artistique et l'autre ?
-[0:39:10] Ça me semble correspondre à un mouvement artistique. Derrière l'autre, il y a une
-[0:39:20] une allure de cheval pour 30.000 euros pour faire monter une cagnotte de
-[0:39:31] printemps à 93.150 euros pour un téléspectateur le mouvement dada
-[0:39:47] effectivement le mouvement dada c'est le dadaïsme Z
-[0:39:54] oui c'est le dadaïsme, un mouvement intellectuel et artistique qui est apparu à New York et à Zurich
-[0:39:59] et s'est diffusé en Europe jusqu'en 1923.
-[0:40:02] Là, je suis vraiment très très très heureux pour vous, certes.
-[0:40:05] Extraordinaire, mais extraordinaire !
-[0:40:09] Parce que là, la cagnotte, je ne sais pas si vous vous rendez compte,
-[0:40:12] mais pour pied de prof, voilà.
-[0:40:16] Et pour un prof, avoir 318 383 euros de 15 et de canons.
-[0:40:25] Et pour nos téléspectateurs, la cagnotte de printemps
-[0:40:27] qui s'élève à 93 150 euros. Vraiment, appelez, appelez, envoyez le mot video 7 13 13,
-[0:40:34] appelez le 36 80, on est très très heureux. Et 5 cases en plus se sont envolées de l'étoile !
-[0:40:41] Des cadeaux Samon Selle !
-[0:40:48] Alors là, énorme cadeau, tout un pack high-tech pour tous les vadrouilleurs.
-[0:40:52] Alors tout d'abord, un smartphone résistant à l'eau, l'humidité, la poussière,
-[0:40:56] les températures extrêmes. Ensuite une enceinte qui résistait aussi à l'eau et au choc,
-[0:41:00] Elle est autonome 8 heures, une caméra sportive qui filme en 4K et qui se commande par la voix,
-[0:41:06] une montre connectée qui, en plus d'indicateur, vous permettra de suivre votre rythme cardiaque,
-[0:41:11] écouter de la musique, gérer votre planning, une tablette tactile de 10 pouces, légère et toute fine,
-[0:41:17] complètement transportable, et enfin un casque Bluetooth sans fil, autonome 17 heures.
-[0:41:23] Valeur de l'équipement complet, 1505 euros.
+[0:38:25] Et encore une bonne réplique.
+[0:38:31] Alors là, Amir Piré finit 6ème à ce concours de l'Eurovision
+[0:38:43] mais qui fait une carrière extraordinaire.
+[0:38:45] Ce soir au Génit, c'est un bonheur.
+[0:38:47] En plus, c'est un enchantement, cet homme.
+[0:38:49] On a eu la chance de le rencontrer ici au 12e midi.
+[0:38:53] Et là, c'est toute une histoire pour la dernière question.
+[0:38:57] Qu'est-ce que le mouvement d'Ada ?
+[0:39:03] Un théorème de physique ?
+[0:39:06] Un mouvement artistique ?
+[0:39:09] et l'autre
+[0:39:11] ça me semble correspondre à un mouvement artistique
+[0:39:17] derrière l'autre
+[0:39:19] il y a une allure de cheval
+[0:39:23] pour 30 000 euros
+[0:39:27] pour faire monter une cagnotte
+[0:39:31] de printemps à 93 150 euros
+[0:39:35] pour un téléspectateur
+[0:39:37] le mouvement Dada
+[0:39:41] C'est le Dadaïsme !
+[0:39:50] Effectivement, le mouvement Dada, c'est le Dadaïsme Z !
+[0:39:53] Oui, c'est le Dadaïsme, un mouvement intellectuel et artistique
+[0:39:56] qui est apparu à New York et à Zurich
+[0:39:58] et s'est diffusé en Europe jusqu'en 1923.
+[0:40:01] Là, je suis vraiment très très très heureux pour vous,
+[0:40:04] certes extraordinaire, mais extraordinaire !
+[0:40:08] Parce que là, la cagnotte, je ne sais pas si vous vous rendez compte,
+[0:40:12] mais pour pied de prof, voilà,
+[0:40:15] Et pour apprendre, avoir 318 383 euros de gains et de cadeaux.
+[0:40:24] Et pour noter les spectateurs, la cagnotte de printemps qui s'élève à 93 1150 euros.
+[0:40:30] Vraiment, appelez, appelez, envoyez le mot video 7 13 13, appelez le 36 80.
+[0:40:35] On est très très heureux. Et 5 cases en plus se sont envolées de l'étoile !
+[0:40:46] Et les cadeaux Samoncelle !
+[0:40:48] Alors l'énorme cadeau, tout un pack high tech pour tous les vadrouilleurs.
+[0:40:52] Alors tout d'abord un smartphone résistant à l'eau, l'humidité, la poussière, les températures extrêmes.
+[0:40:57] Ensuite une enceinte qui résistait aussi à l'eau et au choc.
+[0:41:00] Elle est autonome 8 heures.
+[0:41:02] Une caméra sportive qui filme en 4K et qui se commande par la voix.
+[0:41:06] Une montre connectée qui, en plus d'un indicator, vous permettra de suivre votre rythme cardiaque,
+[0:41:11] écouter de la musique, gérer votre planning.
+[0:41:13] Une tablette tactile de 10 pouces, légère et toute fine pour un sentiment transportable.
+[0:41:19] Et enfin un casque Bluetooth sans fil, autonome 17 heures.
+[0:41:23] Valeur de l'équipement complet, 1505 E3.
 [0:41:27] Mon dieu, mon dieu, mon dieu, mais qu'est-ce que c'est beau !

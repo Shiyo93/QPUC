@@ -1,79 +1,100 @@
-# 10211443101912284 08/07/2019 fenêtre 0:31:45 -> 0:38:01 (Whisper medium)
-[0:31:45] Qui a écrit Le Lièvre et la Torture ?
-[0:31:51] Jean de la Fontaine.
+# 10211443101912284 08/07/2019 fenêtre 0:29:15 -> 0:38:01 (Whisper medium)
+[0:29:15] Et là, apparemment, il y a virée totale. Mathias, vous êtes le seul à être ouvert.
+[0:29:21] Question ! Quelle oeuvre est bien associée au pays actuel où l'essentiel de son action se déroule ?
+[0:29:48] Danemark. Paul est à l'orange. Attention à vous.
+[0:29:54] Roméo et Juliette en Italie. Bien joué à Véronne.
+[0:29:58] Lorraine. 1984. Royaume-Uni. George Orwell. Oui. Londres exactement.
+[0:30:07] Mathias. Hamlet. Danemark. Hamlet. Danemark. Shakespeare. Oui.
+[0:30:15] M. R. Rolana
+[0:30:18] L'action se déroule
+[0:30:20] L'étranger en Algérie
+[0:30:22] L'étranger Camus
+[0:30:24] Oui
+[0:30:26] Laurine
+[0:30:30] Zadigue en Russie
+[0:30:32] Zadigue, Russie
+[0:30:34] est une mauvaise réponse
+[0:30:36] Elle déroule à Babylon
+[0:30:38] Aïe aïe aïe
+[0:30:40] Alors que le Cid
+[0:30:42] C'est bien l'Espagne
+[0:30:44] Et le Tambour
+[0:30:46] Lauren, je suis en train de me dire que ça y est, vous êtes dans le rouge.
+[0:30:53] Et qui est des rouges ?
+[0:30:56] C'est la deuxième fois, c'est la dernière fois, c'est le dernier duel de la matinée.
+[0:31:01] Entre P et M. Le M et le P. Vous choisissez qui ?
+[0:31:06] Je vais choisir Mathias. Il s'en doutait.
+[0:31:10] Vous avez un côté râleur bien français qu'on aime bien.
+[0:31:13] Oh là là, ça y est, je suis pris en doué !
+[0:31:17] Mathias, tout à l'heure nous avions les très très bons thèmes.
+[0:31:19] Les vieux créats, la ferme.
+[0:31:21] Les vieux créats, la ferme.
+[0:31:25] Alors la ferme a réussi à Lorraine.
+[0:31:27] Maintenant les vieux créats.
+[0:31:31] Ah, ce sont des hommes de la création.
+[0:31:33] Jean de la Fontaine.
+[0:31:35] Sacha Guittery.
+[0:31:39] Jean de la Bruyère.
+[0:31:41] Jacques Prévert, Mathias, qui a écrit Le Lièvre et la Tortue ?
+[0:31:53] Jean de la Fontaine.
 [0:31:55] En êtes-vous sûr ?
 [0:31:57] Oui.
-[0:31:59] C'est la bonne réponse !
-[0:32:01] Mais oui, bravo Mathias, qui est en finale.
-[0:32:07] Pour Laureen, un superbe appareil photo.
-[0:32:11] Laureen, en couleur ou en noir et blanc, vous pourrez immortaliser votre société grâce à cet appareil photo.
-[0:32:16] Alors il a un flash intégré, il est hyper tendant, c'est hyper louche.
-[0:32:20] Il y a un hyper estival pour vous et un bon été à vous pour l'instant.
-[0:32:25] C'est la finale, c'est la finale, c'est le coup fatal.
-[0:32:39] Mathias, attention, attention, ce n'est pas évident, mais êtes-vous prêt ?
+[0:31:59] C'est la bonne réponse ! Mathias qui est en finale.
+[0:32:08] Pour Lorraine, un superbe appareil photo.
+[0:32:12] Lorraine en couleur ou en noir et blanc, vous pourrez immortaliser votre vie grâce à cet appareil photo.
+[0:32:16] Alors il a un flash intégré, il est hyper tendant, c'est hyper loucheux.
+[0:32:20] Il y a un hyper, hyper estival pour vous et un bon été à vous pour l'instant.
+[0:32:25] C'est la finale, c'est la finale, c'est le, c'est le, c'est le coup fatal.
+[0:32:33] Mathias, attention, attention, ce n'est pas évident, mais êtes-vous prêt ?
 [0:32:43] Je suis prêt.
 [0:32:44] Prêt à dégainer ?
 [0:32:45] Prêt à dégainer.
 [0:32:46] Paul, est-ce qu'on est concentré ?
 [0:32:48] Oui, oui, oui.
-[0:32:50] Bien, attention, 60 secondes messieurs, Paul, pop !
-[0:32:56] Quel acteur américain incarne Rambo et Rocky à l'écran ?
-[0:32:59] Stallone, c'est son anniversaire aujourd'hui.
-[0:33:08] J'en étais sûr.
-[0:33:10] Je pense que c'était il y a deux jours, mais j'en suis pas sûr.
-[0:33:17] Vous êtes l'anniversaire de...
-[0:33:20] C'était le 6 juillet.
-[0:33:22] C'était le 6 juillet, et on est le 8, je suis désolé.
-[0:33:24] Il a deux jours de dégâlage.
-[0:33:26] Non mais j'aurais essayé parce que c'est beaucoup de fois,
-[0:33:31] on dit bon anniversaire à Nathalie Bay, à Stalone, à Julien Doré,
-[0:33:37] donc je me suis dit peut-être sur un malentendu.
+[0:32:49] bien attention 60 secondes messieurs Paul pop quel acteur américain incarne
+[0:32:57] Rambeau et Rocky à l'écran ? Stallone c'est son anniversaire aujourd'hui
+[0:33:08] j'en étais sûr je pense que c'était il ya deux jours mais je n'en suis pas
+[0:33:16] sûr vous êtes l'anniversaire de c'était le 6 juillet c'était le 6 juillet et on
+[0:33:23] On est le 8, je suis désolé, il a deux jours de dégâts à jour.
+[0:33:26] Non mais j'aurais su parce que c'est beaucoup de fois, on dit bon anniversaire à Nathalie
+[0:33:34] Bay, à Starrone, à Julien Doré, donc je me suis dit peut-être, c'est vraiment
+[0:33:39] mal entendu.
 [0:33:40] Mais c'était il y a deux jours.
 [0:33:42] Ça va trop loin là Mathias.
-[0:33:44] Vous voyez j'ai deux trois petites gouttes, je vais aller les éponger, je reviens.
-[0:33:49] Mesdames et messieurs, je suis actuellement en pleine mer.
-[0:34:05] Il y a une tempête de bonne humeur aujourd'hui, grâce effectivement au grand Mathias qui est tout là-bas.
-[0:34:14] J'aperçois effectivement, après 71 jours de mer, que, eh bien oui, oui, oui, oui, Paul est toujours dans la tempête !
-[0:34:25] Extraordinaire ! Moi je trouve que c'est quand même assez merveilleux.
-[0:34:30] Est-ce que ça va bien Mathias ? Est-ce que vous êtes en pleine forme Mathias ?
-[0:34:34] Je suis en pleine forme tout à fait.
-[0:34:35] Est-ce que vous passez un bon moment, Mathias ? Mathias, vous m'entendez, ou pas ?
+[0:33:44] Vous voyez, j'ai deux trois petites gouttes, je vais aller les éponger, je reviens.
+[0:33:48] Mesdames et messieurs, je suis actuellement en pleine mer.
+[0:34:05] Il y a une tempête de bonne humeur aujourd'hui grâce effectivement au grand Mathias qui est tout là-bas.
+[0:34:14] J'aperçois effectivement, après 71 jours de mer, que eh bien oui, oui, oui, oui, Paul est toujours dans la tempête !
+[0:34:26] Extraordinaire ! Moi je trouve que c'est quand même assez merveilleux.
+[0:34:31] Est-ce que ça va bien Mathias ? Est-ce que vous êtes en pleine forme Mathias ?
+[0:34:35] Je suis en pleine forme tout à fait.
+[0:34:36] Est-ce que vous passez un bon moment, Mathias ?
+[0:34:38] Mathias, vous m'entendez ou pas ?
 [0:34:40] Un peu trop, ouais.
-[0:34:41] Un peu trop, oui.
-[0:34:42] Je vous remercie.
-[0:34:43] Paul, est-ce que tout va bien ?
-[0:34:44] Non, non.
-[0:34:45] Déjà, c'est fort avec le micro, mais là...
-[0:34:46] Merci.
-[0:34:47] Je voudrais qu'on applaudisse, évidemment.
-[0:34:48] Le public !
-[0:34:49] Ça va très bien.
-[0:34:50] Bon, ça fait du bien.
-[0:34:51] Quel bel été, ça va être comme ça pendant tout l'été.
-[0:34:52] Ça va bien.
-[0:34:53] Bon, Paul, on est là.
-[0:34:54] On est bien.
-[0:34:55] C'était un Mathias.
-[0:34:56] Mathias, vous êtes prêt ?
-[0:34:57] Oui.
-[0:34:58] Merci encore d'être là.
-[0:34:59] Merci.
-[0:35:00] On est là, on est bien. C'était à Mathias.
-[0:35:03] Mathias, vous êtes prêt ?
-[0:35:04] Oui.
-[0:35:05] Merci encore de ce fair-play de cette bonne humeur.
+[0:34:42] Paul, est-ce que tout va bien ?
+[0:34:44] Déjà, c'est fort avec le micro, mais là...
+[0:34:48] Merci. Je voudrais qu'on applaudisse, évidemment. Le public !
+[0:34:52] Ça va très bien.
+[0:34:54] Bon, ça fait du bien.
+[0:34:56] Quel bel été, ça va être comme ça pendant tout l'été.
+[0:34:58] Ça va bien.
+[0:35:00] Bon, Paul, on est là, on est bien. C'était un Mathias.
+[0:35:02] Mathias, vous êtes prêt ?
+[0:35:04] Vous êtes prêts ? Merci encore de se faire plaider de cette bonne humeur.
 [0:35:08] C'est très agréable d'être à vos côtés.
 [0:35:10] Mathias, top !
-[0:35:11] Quel est le prénom de l'ange gardien incarné par Mimie Mathie ?
+[0:35:12] Quel est le prénom de l'ange gardien incarné par Mimi Mathie ?
 [0:35:14] Joséphine.
-[0:35:15] C'est l'anniversaire de ma Mimie.
-[0:35:18] Je t'embrasse, ma Mimie.
+[0:35:16] C'est l'anniversaire de ma Mimi.
+[0:35:18] Je t'embrasse ma Mimi.
 [0:35:20] Bisous.
 [0:35:22] Paul.
-[0:35:24] Quelle est la capitale du Tibet ?
-[0:35:26] Lhasa.
-[0:35:29] Excellent. Merci Mathias. Top !
-[0:35:34] Quel prêtre, détective et le héros des romans policiers signé Chesterton ?
+[0:35:24] Top !
+[0:35:25] Quelle est la capitale du Tibet ?
+[0:35:27] Lassa.
+[0:35:29] Excellent.
+[0:35:31] Merci.
+[0:35:33] Top ! Quel prêtre, détective et le héros des romans policiers signé Chesterton ?
 [0:35:39] Je passe.
 [0:35:40] Le Père Brown.
 [0:35:41] Quel télécrochet a révélé la chanteuse Jennifer en 2001 ?
@@ -82,39 +103,44 @@
 [0:35:48] Dans la série Hélène et les garçons, comment s'appelle l'amoureux de Johanna ?
 [0:35:52] Luc.
 [0:35:53] Cri cri !
-[0:35:54] Quel médecin est appelé familièrement Gineco ?
+[0:35:54] Quel médecin est appelé familièrement gynéco ?
 [0:35:58] Je passe.
-[0:35:58] Gynécologue, quel écrivain épousa Marilyn Monroe en 1956 ?
+[0:35:59] Gynécologue !
+[0:36:00] Quel écrivain épousa Marilyn Monroe en 1956 ?
 [0:36:03] Je passe.
-[0:36:04] Arthur Miller, de quel pays Crocodile d'Indie est-il originaire ?
-[0:36:10] La Suède.
-[0:36:11] Australie, quel album de Tintin a un champignon géant sur sa couverture ?
-[0:36:16] Je passe.
-[0:36:16] L'Étoile Mystérieuse, quel top modèle star des années 90 est surnommé la Panthère Noire ?
-[0:36:23] Je passe.
-[0:36:24] Naomi Campbell, selon l'expression, quand on est mort et enterré, à combien de pieds sous terre est-on ?
-[0:36:32] 6 pieds sous terre ! Jojo, Paul n'est pas mort et reste maître !
+[0:36:04] Arthur Miller.
+[0:36:05] De quel pays crocodile d'Indie est-il originaire ?
+[0:36:09] Suède.
+[0:36:10] Australie.
+[0:36:11] Quel album de Tintin a un champignon géant sur sa couverture ?
+[0:36:15] Je passe.
+[0:36:16] L'étoile mystérieuse.
+[0:36:17] Quel top modèle star des années 90 et surnommé la panthère noire ?
+[0:36:22] Je passe.
+[0:36:23] Naomi Campbell.
+[0:36:24] Et Campbell, selon l'expression, quand on est mort et enterré, à combien de pieds sous-terre est-on ?
+[0:36:32] 6 pieds sous-terre ! Jojo, Paul n'est pas mort, et reste maître Vinnie !
 [0:36:42] Mathias, cadeau !
-[0:36:44] Mathias, Tipeee, Péniche, Cabane ou encore Roulotte pour assoudir toutes vos envies de nature et d'aventure.
-[0:36:50] Nous vous offrons un magnifique week-end authentique de 3 jours.
-[0:36:53] C'est pour 2 personnes et c'est aussi pour un été enchanté.
-[0:36:56] Vous avez été super.
-[0:36:58] Merci beaucoup.
-[0:36:59] Mais c'est vrai ! Vous êtes amusés ?
-[0:37:01] Ouais, c'était super.
-[0:37:02] Un bel été à vous.
-[0:37:03] C'est gentil.
-[0:37:04] Et plein de belles choses pour votre carrière professionnelle.
-[0:37:07] C'est gentil. Merci beaucoup.
-[0:37:10] Et Paul tente un nouveau coup de maître.
-[0:37:14] Une cagnotte de l'été qui ne cesse de grimper, une cagnotte de l'été qui va peut-être même
-[0:37:27] avoisiner les 250 000 euros tellement ça va vite, car on répond, répond elle s'élève
-[0:37:34] déjà aujourd'hui à 42 400 euros, et elle va monter, monter, monter, 36 80, le mot
-[0:37:42] au midi, également, au 7h13, par texto.
-[0:37:46] Première question.
-[0:37:48] Comment appelle-t-on l'interruption momentanée
-[0:37:50] de la respiration?
-[0:37:52] Lapnée.
-[0:37:55] Lacmée.
+[0:36:44] Mathias, Tipi, Péniche, Cabane, encore Roulotte pour assoudir toutes vos envies de nature et d'aventure.
+[0:36:49] et bien nous vous offrons un magnifique week-end authentique de 3 jours
+[0:36:52] c'est pour deux personnes et c'est aussi pour un été enchanté
+[0:36:56] C'était super !
+[0:36:57] Merci beaucoup !
+[0:36:58] Mais c'est vrai !
+[0:36:59] Ça me fait plaisir !
+[0:37:00] Vous êtes amusé ?
+[0:37:01] Ouais ! C'était super !
+[0:37:02] Un bel été à vous !
+[0:37:03] Vous êtes génial !
+[0:37:04] Et plein de belles choses pour votre carrière professionnelle !
+[0:37:06] C'est gentil ! Merci beaucoup !
+[0:37:08] Et Paul tente un nouveau coup de mette !
+[0:37:16] Une cagnotte de l'été qui ne cesse de grimper !
+[0:37:24] une cagnotte de l'été qui va peut-être même avoisiner les 250 000 euros tellement ça va vite
+[0:37:31] car on répond on répond elle s'élève déjà aujourd'hui à 42 400 euros et elle va monter
+[0:37:38] monter monter 36 80 le mot midi également 7 terres 13 par texto première question comment
+[0:37:48] Comment appelle-t-on l'interruption momentanée de la respiration ?
+[0:37:52] L'apnée.
+[0:37:55] L'ac-mée.
 [0:37:57] L'autre.
-[0:37:59] Derrière l'autre, il y a...
+[0:37:59] Derrière l'autre il y a...

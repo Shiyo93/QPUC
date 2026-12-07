@@ -1,146 +1,170 @@
-# 10214513480883559 28/11/2018 fenêtre 0:31:31 -> 0:38:07 (Whisper medium)
-[0:31:31] Top ! Sous quel nom connait-on mieux la chanteuse Tamara Marthe ?
-[0:31:35] Je passe.
-[0:31:36] Schaïm ! Dans le ciel, que sont les moutons ?
-[0:31:39] Des nuages.
-[0:31:41] Oui ! Schaïm !
-[0:31:43] Je ne savais pas du tout.
-[0:31:44] C'est l'anniversaire de Schaïm aujourd'hui.
-[0:31:46] 34.
-[0:31:47] Je lui souhaite un très bon anniversaire.
-[0:31:48] Ben oui.
-[0:31:49] Florence.
-[0:31:51] Top ! Dans un rébu, quelle danse obtient-on quand trois chats sont dessinés ?
-[0:31:56] Je passe.
-[0:31:57] Le cha-cha-cha !
-[0:31:58] Selon l'expression par-dessus quel membre fait-on quelque chose avec désinvolture ?
-[0:32:03] Par-dessus la jambe ?
-[0:32:05] Et oui, parce que par-dessus les temps, c'était pas la même question.
-[0:32:08] Bonne heure et sur le plateau des 12 coups de milieu en compagnie de Clérac, ici même de l'antégaron de Dorian !
-[0:32:29] Magnifique ! Vous êtes venu avec qui, Dorian ?
-[0:32:33] Bien reçu, je suis venu avec ma maman qui est juste ici dans le public.
-[0:32:36] Elle s'appelle ?
-[0:32:37] Yanny.
-[0:32:38] Bonjour Yanny, comment allez-vous Yanny ?
-[0:32:40] Ça va ?
-[0:32:41] Ça va ? Qu'est-ce que vous faites comme travail ?
+# 10214513480883559 28/11/2018 fenêtre 0:29:01 -> 0:38:07 (Whisper medium)
+[0:29:01] C'est le sein de bluetooth. Très bien. Vous allez pouvoir danser.
+[0:29:04] Je suis heureuse. Et merci pour le rock'n'roll et pour...
+[0:29:07] 3 mètres de boudin vous avez acheté. C'est énorme.
+[0:29:10] Mais c'était bon quand même.
+[0:29:12] Attendez, attendez. C'était super bon de passer cette émission à votre compagnie.
+[0:29:15] Merci beaucoup. Beaucoup de bonheur. Merci.
+[0:29:17] De belles fêtes de fin d'année. Ok.
+[0:29:19] Moi je vais être obligé de vous laisser dire un truc à faire.
+[0:29:21] Ouais, ok. Ok. Ok.
+[0:29:23] Vous embrassez tout le monde à la vilette ? Ah oui.
+[0:29:25] Ok, on embrasse tout le monde à la vilette.
+[0:29:27] Allez. C'est parti.
+[0:29:29] et c'est le coup fatal venez jouer avec nous samedi 8 décembre venez fêter la
+[0:29:41] joie venez fêter la bonne humeur si vous habitez avignon blois ou encore
+[0:29:44] besançon les sélections sont là spécialement pour inscription au 0 1
+[0:29:49] 49 34 à 59 ou alors sur le site vanettefans.fr
+[0:29:53] dominique je vous adore vous êtes en plein milieu tout seul non mais c'est
+[0:29:58] magnifique vous êtes toute seule en plein milieu vous voulez pas rejoindre
+[0:30:01] un ami je suis très bien on vous aime énormément dominique on applaudit très
+[0:30:06] fort dominique merci beaucoup dorian oui nous commençons avec notre maître
+[0:30:13] dominique je vous fais prendre conscience quand même de l'importance
+[0:30:16] de votre cagnotte puisque vous avez gagné ce duel 30 000 euros c'est
+[0:30:22] énorme est ce que vous êtes prête je suis prête top quelle équipe de
+[0:30:26] ligue 1 le gardien de but italien john Luigi Buffon a-t-il
+[0:30:30] rejointe cet été je passe PSG quel Paul était le bassiste des Beatles je passe Paul McCartney
+[0:30:39] dans le sud de la France que signifie le verbe pégé je passe coller selon l'expression de
+[0:30:45] quelle partie du corps retire ton les verts quand on arrache un secret à quelqu'un attendez
+[0:30:50] il ya des choses quand même que vous devriez savoir ce soir PSG Liverpool on est en plein
+[0:30:58] Tom, tu savais PSG Bouffonne ?
+[0:31:01] Oui, bien sûr.
+[0:31:02] Bien noué, G. Bouffonne. Votre fils le savait ?
+[0:31:04] Oui.
+[0:31:05] Aïe, aïe, aïe, aïe. Dorian ?
+[0:31:07] Oui.
+[0:31:08] Top !
+[0:31:09] Quelle actrice est l'héroïne du film de Luc Besson,
+[0:31:11] Les Extraordinaires Aventures d'Adèle Blansec ?
+[0:31:14] Je passe.
+[0:31:15] Louise Bourgoin.
+[0:31:16] Quelle herbe aromatique peut être douce, verte ou poivrée ?
+[0:31:19] La menthe.
+[0:31:20] Oui !
+[0:31:21] Florence.
+[0:31:23] Top !
+[0:31:24] Quelle pièce de vaisselle est un mug ?
+[0:31:26] Celle est un mug, une tasse, et ben voilà ! Dorian, oui, pop !
+[0:31:32] Sous quel nom connait-on mieux la chanteuse Tamara Marte ?
+[0:31:35] Je passe, Shyme !
+[0:31:37] Dans le ciel, que sont les moutons ?
+[0:31:39] Des nuages ?
+[0:31:41] Oui, Shyme !
+[0:31:43] Je ne le savais pas du tout !
+[0:31:44] C'est l'anniversaire de Shyme aujourd'hui !
+[0:31:46] 34 !
+[0:31:47] Eh ben je lui souhaite un très bon anniversaire !
+[0:31:48] Eh ben oui !
+[0:31:50] Florence, top !
+[0:31:52] Dans un rébu, quelle danse obtient-on quand trois chats sont dessinés ?
+[0:31:55] dessiné ? Je passe. Le cha-cha-cha ! Selon l'expression par-dessus, quel membre fait-on
+[0:32:00] quelque chose avec désinvolture ? Par-dessus la jambe ? Et oui, parce que par-dessus
+[0:32:06] les temps ! C'était pas la même question.
+[0:32:08] L'heure est sur le plateau des douze coups de milieu en compagnie de Clérac, ici
+[0:32:26] même de l'antégaron de Dorian ! Magnifique ! Vous êtes venu avec qui, Dorian ? Bien
+[0:32:34] reçu, je suis venu avec ma maman, qui est juste ici dans le public. Elle s'appelle ?
+[0:32:38] Yannick, bonjour Yannick, comment allez-vous Yannick, ça va ?
+[0:32:42] Oui.
+[0:32:43] Qu'est-ce que vous faites comme travail ?
 [0:32:44] Aide à domicile.
-[0:32:45] Aide à domicile. Vous pouvez être fiers de votre fils, madame.
-[0:32:47] Bravo à vous.
-[0:32:48] Et puis un face à Dorian Florence,
-[0:32:51] mère de deux enfants qui sont fiers d'homme
-[0:32:55] qui a poussé sa maman au test à l'air.
-[0:32:58] Florence, non mais...
-[0:33:01] Dorian, est-ce que vous êtes prêt ?
-[0:33:05] Je suis prêt, Jean-Luc.
-[0:33:06] Pop !
-[0:33:07] Quel sel met-on traditionnellement dans le jus de tomate ?
-[0:33:10] Je passe.
-[0:33:11] Le sel de céleri.
-[0:33:12] Dans quel sport Roger Federer est-il un virtuose ?
-[0:33:15] Le tennis.
-[0:33:16] Il paraît.
-[0:33:17] Il paraît très oui.
-[0:33:18] Il paraît qu'il est très très bon.
-[0:33:19] Flo, vous êtes prête ?
-[0:33:20] Je suis prête.
-[0:33:22] Le sigle SNCF signifie Société nationale des ?
-[0:33:25] Chemin de France.
+[0:32:45] Aide à domicile, vous pouvez être fiers de votre fils madame, bravo à vous.
+[0:32:49] Et puis un face à Dorian Florence, mère de deux enfants qui sont fiers.
+[0:32:55] Tom, qui a poussé sa maman à test à l'air.
+[0:32:59] Florence, non mais...
+[0:33:01] Dorian est-ce que vous êtes prêts ?
+[0:33:05] Je suis prêt Jean-Luc.
+[0:33:07] Top ! Quel sel met-on traditionnellement dans le jus de tomate ?
+[0:33:11] Euh, je passe.
+[0:33:12] Le sel de céleri. Dans quel sport Roger Federer est-il un virtuose ?
+[0:33:16] Le tennis.
+[0:33:17] Il paraît, hein ?
+[0:33:18] Il paraît très, oui. Il paraît qu'il est très très bon.
+[0:33:20] Flo, vous êtes prête ?
+[0:33:21] Je suis prête.
+[0:33:22] Top !
+[0:33:23] Le sigle SNCF signifie Société Nationale des...
+[0:33:26] Genres de France.
 [0:33:27] De fer !
-[0:33:28] Dans une expression, à quel jeune animal comparte-on une personne au caractère très doux ?
-[0:33:33] Un lapin.
-[0:33:34] Un agneau !
-[0:33:35] En anglais, quel membre de la famille un enfant appelle-t-il mum ?
-[0:33:39] La maman.
-[0:33:40] Doux comme un lapin.
-[0:33:42] C'est mignon, c'est doux un lapin aussi.
+[0:33:28] De fer !
+[0:33:29] Dans une expression, à quel jeune animal compartons une personne au caractère très doux ?
+[0:33:34] Un lapin.
+[0:33:35] Un agneau !
+[0:33:36] En anglais, quel membre de la famille, un enfant, appelle-t-il m'homme ?
+[0:33:40] La maman.
+[0:33:41] Doux comme un lapin.
+[0:33:43] C'est mignon, c'est doux un lapin aussi.
 [0:33:44] Mais c'est doux comme un agneau.
-[0:33:46] Ça va les flancs.
-[0:33:48] Dorian, il y a quelque chose à jouer là.
-[0:33:50] Oui, il y a quelque chose à faire. On y croit Jean-Luc.
-[0:33:54] C'est pas moi qui joue.
-[0:33:58] Non, c'est moi qui joue, mais on y croit quand même, c'est vous qui me posez les questions.
-[0:34:02] Vous êtes prêts ?
+[0:33:46] Oui, je sais.
+[0:33:47] Ça va les flancs.
+[0:33:49] Dorian, il y a quelque chose à jouer là.
+[0:33:51] Oui, il y a quelque chose à faire. On y croit Jean-Luc.
+[0:33:57] C'est pas moi qui joue.
+[0:33:58] Ah ben non, c'est moi qui joue mais on y croit quand même, c'est vous qui me posez les questions.
+[0:34:01] Ben ouais, vous êtes prêts ?
 [0:34:03] Je suis prêt.
 [0:34:04] Dorian, top !
 [0:34:06] De quel groupe au top dans les années 80, Jim Kerr était-il le chanteur ?
-[0:34:10] Les Beatles.
-[0:34:12] Dans quel département la ville de Tionville se situe-t-elle?
+[0:34:11] Les Beatles ?
+[0:34:12] Simple Minds !
+[0:34:13] Dans quel département la ville de Tionville se situe-t-elle ?
 [0:34:16] Je passe.
-[0:34:17] Moselle, quels mots anglais désigne un gâteau au fromage?
+[0:34:17] Moselle !
+[0:34:18] Quel mot anglais désigne un gâteau au fromage ?
 [0:34:21] Cheesecake.
-[0:34:22] You speak English?
+[0:34:22] You speak English ?
 [0:34:23] Yes, of course. I used to live in London for nine months.
 [0:34:30] Oh, il y a maman comme elle est fière.
 [0:34:34] Et là, elle se dit, it is my son.
-[0:34:38] Yes, I am.
-[0:34:39] Yes.
-[0:34:40] Hello, ma'am.
-[0:34:41] And what did you do in England during nine months?
+[0:34:37] Yes I am !
+[0:34:39] Hello mom !
+[0:34:41] And what did you do in England during 9 months ?
 [0:34:45] Bon, je veux parler en français, c'est plus simple.
-[0:34:47] J'étais, on va dire, je faisais un stage pour mon école,
-[0:34:50] donc je travaillais dans une agence de recrutement.
+[0:34:47] Je faisais un stage pour mon école, donc je travaillais dans une agence de recrutement.
 [0:34:53] Super sympa !
-[0:34:54] Très très très sympa, en effet.
-[0:34:56] Merci.
+[0:34:54] Très très très sympa en effet.
+[0:34:56] Merci !
 [0:34:57] Florence, prête ?
-[0:34:59] Oui.
-[0:35:00] Top !
-[0:35:01] Si ce n'est avec des billets, avec quoi paye-t-on quand on règle en espèces ?
-[0:35:04] Une pièce.
+[0:34:59] Top !
+[0:35:00] Si ce n'est avec des billets, avec quoi paye-t-on quand on règle en espèces ?
+[0:35:04] Une caisse !
 [0:35:05] Bonne réponse !
-[0:35:06] Une pièce, c'était dur.
-[0:35:10] Dorian ?
-[0:35:11] Oui ?
-[0:35:12] Vous avez de l'avance ?
+[0:35:06] La pièce était dure.
+[0:35:10] Dorian, vous avez de l'avance ?
 [0:35:13] Oui.
 [0:35:14] Si vous répondez bien, vous savez ce qui se passe ?
-[0:35:16] Qu'est-ce qui se passe ?
-[0:35:17] Je suis maître de midi.
+[0:35:16] Je suis maître de midi.
 [0:35:24] Je vous aime déjà vous.
 [0:35:26] Merci beaucoup, mais moi aussi je vous aime beaucoup Jean-Luc.
 [0:35:28] Non mais moi plus.
-[0:35:29] Non, moi plus.
 [0:35:30] Oui mais moi je ne vous connaissais pas.
 [0:35:32] Ah c'est vrai.
-[0:35:34] Doréon prêt ?
+[0:35:34] Dorian prêt ?
 [0:35:35] Oui.
 [0:35:37] Top ! De quel vent Roger Hanin subit-il le coup dans un film de 1979 ?
-[0:35:41] Je passe.
-[0:35:42] Si Rocco, au golf, quel mot anglais désigne le petit socle qui surélève la balle au départ d'un trou ?
-[0:35:48] Le chi.
-[0:35:58] Attendez, ce n'est pas terminé car il reste 26 centièmes de secondes pour Vlandes.
-[0:36:04] Vous êtes prête ?
-[0:36:05] Oui, je vais essayer.
-[0:36:06] Top !
-[0:36:07] Quel ministère porte le surnom de...
-[0:36:09] Merci.
-[0:36:10] C'était le ministère des Finances.
-[0:36:13] Doréan de Clérac, en Lotte-et-Garonne, devient maître de midi.
-[0:36:24] 21 ans au supermarché de Clérac.
-[0:36:30] Florence repart avec 1000 euros et un superbe week-end.
+[0:35:41] Je passe. Si Roncaud, au golfe, quel mot anglais désigne le petit socle qui surélève la balle au départ d'un trou ? Le chi.
+[0:35:48] Fin d'avance ! Attendez, c'est pas terminé car il reste 26 centièmes de secondes pour Vlandes.
+[0:36:03] Vous êtes prête ? Oui, je vais essayer. Top ! Quel ministère porte le surnom de ? Merci.
+[0:36:10] C'était le ministère des finances d'Orient, de Clérac, en Lotte-et-Garonne, devient maître de midi !
+[0:36:22] Restez à Nord, au supermarché de Clérac !
+[0:36:31] Florence repart avec 1000 euros et un superbe week-end !
 [0:36:36] Florence, à vous les moulins, les pastilles et les maisons de maîtres.
-[0:36:39] Voici pour deux personnes un week-end raffiné à je veux dire parmi 350 destinations.
-[0:36:44] C'est jour off part avec le calendrier de l'Armand des Douze Coupes.
-[0:36:47] Bienvenue avec vos enfants, c'est un plaisir.
-[0:36:51] Il est déjà parti Clérac, il est à gauche, il est à droite.
+[0:36:39] Voici donc deux personnes. Un week-end raffiné à je veux dire parmi 350 destinations.
+[0:36:44] Des jours offerts avec le calendrier de l'avent des douze coupes.
+[0:36:47] Le bonheur avec vos enfants. C'est un plaisir.
+[0:36:51] Il est déjà parti Clérac, il est à gauche et à droite.
 [0:36:54] Il a envahi le plateau. 21 ans, je suis très heureux pour vous.
 [0:36:58] Merci beaucoup.
 [0:36:59] Regardez maman qui est super émue.
-[0:37:03] Magnifique. Yanny, c'est beau ou pas ?
-[0:37:07] Elle est émue maman !
-[0:37:09] C'est normal, quand tu vois son fils gagner et puis surtout peut-être beaucoup d'argent, c'est jamais.
-[0:37:13] Franchement c'est merveilleux.
-[0:37:15] C'est le coup de maître !
-[0:37:22] Et je rappelle que pour la première fois dans l'histoire des 12 coups de midi,
+[0:37:01] Magnifique ! Yannie, c'est beau ou pas ? Elle est émue maman !
+[0:37:08] C'est normal, quand tu vois son fils gagner et puis surtout peut-être beaucoup d'argent, c'est jamais.
+[0:37:12] Franchement, c'est merveilleux !
+[0:37:14] C'est le coup de maître !
+[0:37:16] Et je rappelle que pour la première fois dans l'histoire des 12 coups de maître,
 [0:37:25] et bien on va vous faire gagner 100 chèques, 100 chèques de 1000 euros !
-[0:37:33] 100 personnes vont se partager 100 000 euros pour gâter ce que vous aimez pour ces belles fêtes de fin d'année qui sont là.
-[0:37:41] Et bien que l'évite le 3680, vous envoyez le mot MIDI par texto au 7 13 13, tirage au sort vendredi.
-[0:37:50] Attendez, vous l'imaginez, l'année d'envoyer dans deux jours, on ne sait jamais.
-[0:37:54] 100 chèques de 1000 euros pour avoir plein de cadeaux au pied du sapin, dépêchez-vous.
-[0:37:59] Vous êtes prêts ?
-[0:38:00] Je suis prêt Jean-Luc.
-[0:38:01] Ça se voit.
-[0:38:02] Allez.
-[0:38:03] Première question.
-[0:38:04] De quel personnage...
+[0:37:32] 100 personnes vont se partager 100 000 euros pour gâter ce que vous aimez pour ces belles fêtes de fin d'année qui sont là.
+[0:37:40] Et bien, prenez vite le 36.80 où vous envoyez le mot MIDI par texto au 7 13 13, tirage au sort vendredi.
+[0:37:49] Attendez, vous l'imaginez, l'année n'a pas duré dans deux jours, vous n'en voyez pas, on ne sait jamais.
+[0:37:53] 100 chèques de 1000 euros pour avoir plein de cadeaux au pied du sapin, dépêchez-vous. Vous êtes prêts ?
+[0:37:59] Je suis prêt Jean-Luc.
+[0:38:00] Ça se voit.
+[0:38:01] Allez, première question. De quel personnage...

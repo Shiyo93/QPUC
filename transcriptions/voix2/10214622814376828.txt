@@ -1,61 +1,100 @@
-# 10214622814376828 13/12/2018 fenêtre 0:31:50 -> 0:35:50 (Whisper medium)
-[0:31:50] Son baiser de Fort-de-France. La Compagnie Créole. Evidemment. Tristan. Top !
-[0:31:56] En 1954, quel célèbre abbé lance un vibrant appel, commençant par Mes amis au secours.
-[0:32:03] L'abbé Pierre. Oui. Vous connaissez son nom, non ? Henri Grosse. Il est fort.
+# 10214622814376828 13/12/2018 fenêtre 0:29:20 -> 0:35:50 (Whisper medium)
+[0:29:20] Envoyez le bonjour à Saint-Laurent-en-Grand-Vaud, c'était super cool et vous embrasser toutes les mobilières que vous croisez.
+[0:29:29] Merci à vous, bonne fête le fin d'année et Marie va tenter de détrôner Christophe.
+[0:29:36] Depuis ce mois de décembre, les cadeaux de Noël s'avancent petit à petit.
+[0:29:49] Le traîneau du Père Noël commence à reganger de cadeaux
+[0:29:54] et aujourd'hui, en ce 12-12, un nouveau cadeau mazette !
+[0:29:58] Mais oui !
+[0:30:00] Oui, le cadeau du 12 décembre.
+[0:30:01] Le 12ème, ils seront tous offerts le samedi 22 décembre
+[0:30:06] lors de la grande soirée des 12 trous de Noël.
+[0:30:09] Mais c'est ce qui va être beau !
+[0:30:11] Nous vous réservons une soirée de rire autour de la cheminée,
+[0:30:15] une soirée festive.
+[0:30:17] On va s'amuser avec des bêtisiers, avec de grands invités, avec de grands maîtres de midi.
+[0:30:22] Ce sera donc samedi 22 décembre, où l'on ouvrira bien évidemment tous les cadeaux,
+[0:30:28] car le Père Noël sera sur notre plateau en avant première !
+[0:30:44] Ce sera super !
+[0:30:45] En tous les cas, Marie, je vous souhaite bonne chance.
+[0:30:47] Merci.
+[0:30:47] Attention, il est fort et rapide le Tristan.
+[0:30:51] Quelle heure associe-t-on généralement à un bain de mer nocturne ?
+[0:30:54] Minuit.
+[0:30:55] Oui, Marie.
+[0:30:58] De quelle forme sont les portes des maisons des Hobbits dans le Seigneur des Anneaux ?
+[0:31:02] Ronde.
+[0:31:03] Excellent, Marie. Tristan.
+[0:31:07] Quel pays fut envahi en 1066 par Guillaume le Conquérant ?
+[0:31:12] Angleterre.
+[0:31:13] Oui, Marie.
+[0:31:17] Sur un ordinateur, comment appelle-t-on un répertoire où l'on range des fichiers ?
+[0:31:22] Pass.
+[0:31:23] Un dossier.
+[0:31:24] En quel animal étaient déguisés des acteurs de la comédie musicale Cats ?
+[0:31:28] Chat.
+[0:31:29] Si.
+[0:31:30] Eh oui, si, si, si.
+[0:31:33] Si que c'est ça.
+[0:31:34] Bien sûr que c'est ça.
+[0:31:36] Tristan.
+[0:31:37] Top !
+[0:31:38] Quelle chanteuse.
+[0:31:39] Yéyé a sorti les tubes, les rois mages et vous les copains ?
+[0:31:43] Sheila.
+[0:31:44] Oui.
+[0:31:45] Marie.
+[0:31:46] Marie, quel groupe créole envoie de bons baisers de Fort-de-France ?
+[0:31:51] La Compagnie Créole
+[0:31:53] Evidemment. Tristan ?
+[0:31:55] En 1954, quel célèbre abbé lance un vibrant appel, commençant par mes amis au secours ?
+[0:32:02] L'abbé Pierre
+[0:32:04] Vous connaissez son nom ?
+[0:32:06] Henri Grosse
+[0:32:08] Il est fort !
 [0:32:10] Marie, il faut reconnaître quand même que ce garçon de 23 ans est très très fort.
-[0:32:16] Alors on va marquer une petite pause, n'oubliez pas quand même que nous allons aussi aujourd'hui vous offrir les 12 cadeaux phares des fêtes de fin d'année
-[0:32:27] pour quasiment 12 000 euros. Alors inscrivez-vous parce qu'il y a une télécade, il y a un smartphone, on va en reparler dans un instant.
-[0:32:35] Il va y avoir 12 cadeaux extraordinaires, donc 36,80 le mot midi au 7 13 13 pendant cette pause et on revient.
-[0:32:41] revient un plaisir chaque jour renouvelé à vos côtés aujourd'hui en compagnie de
-[0:33:01] la sympathique marie qui est venu de la région ronalp ou l'autre qui
-[0:33:08] représentait par tristan du côté de doulouge et alors quel cursus vous avez
-[0:33:16] suivi donc baccalauréat et QS oui ensuite j'ai baloté un petit peu
-[0:33:21] entre la communication et le journalisme j'ai fait d'abord deux ans en
-[0:33:24] communication en BTS, puis une licence en journalisme, puis je suis reparti là sur la communication.
-[0:33:29] Eh bien écoutez, jusque là ça va très très bien. Marie, c'était à vous.
-[0:33:32] Les chronomètres sont à égalité. 37 secondes chacun. Est-ce que vous êtes prête ?
+[0:32:16] Alors, on va marquer une petite pause, n'oubliez pas quand même que nous allons aussi aujourd'hui vous offrir les 12 cadeaux phares des fêtes de fin d'année
+[0:32:27] pour quasiment 12 000 euros. Alors, inscrivez-vous parce qu'il y a une télécade, il y a un smartphone, on va en reparler dans un instant.
+[0:32:35] Il va y avoir 12 cadeaux extraordinaires, donc 36,80 le mot, midi au 7, 13, 13, pendant cette pause, et on revient.
+[0:32:41] Un plaisir chaque jour renouvelé à vos côtés aujourd'hui en compagnie de la sympathique Marie, qui est venue de la région de Rhône-Alpes,
+[0:33:05] ou l'un, ou l'autre, qui est représenté par Tristan du côté de Toulouse.
+[0:33:14] Et alors, quel cursus vous avez suivi, donc baccalauréat ?
+[0:33:18] La QS, oui. Ensuite, j'ai baloté un petit peu entre la communication et le journalisme.
+[0:33:23] J'ai fait d'abord deux ans en communication en BTS, puis une licence en journalisme,
+[0:33:27] puis je suis reparti là sur la communication.
+[0:33:29] Eh bien écoutez, jusque là, ça va très très bien.
+[0:33:31] Marie, c'était à vous. Les chronomètres sont à égalité.
+[0:33:34] 37 secondes chacun. Est-ce que vous êtes prête ?
 [0:33:37] Prête.
-[0:33:38] Top ! Dans un triangle, quel point du côté opposé au sommet dont elle est issue, une médiane traverse-t-elle ?
+[0:33:38] Top ! Dans un triangle, quel point du côté opposé au sommet dont elle est issue ?
+[0:33:43] Une médiane traverse-t-elle ?
 [0:33:45] Euh... droite.
-[0:33:47] Le milieu ! Quel jeu est surnommé le backgammon français ?
-[0:33:51] Basse.
-[0:33:52] Le jaquet !
-[0:33:53] Quelle poudre blanche doit-on mélanger à du sel pour obtenir de la pâte à sel ?
-[0:33:58] La poudre blanche, la farine !
-[0:34:02] Tout simplement ! N'allez pas chercher midi à 14 heures !
-[0:34:06] J'suis putain !
-[0:34:07] Non, non, pas là !
-[0:34:08] Pardon !
-[0:34:09] Vous êtes, elle vient de détruire le matériel !
-[0:34:12] Vous êtes venue avec qui aujourd'hui, Marie ?
-[0:34:15] Pardon, avec ma fille !
-[0:34:16] Merci d'accompagner maman, Tristan.
-[0:34:20] Top !
+[0:33:47] Le milieu, quel jeu est surnommé le backgammon français ?
+[0:33:51] Le jaquet, quelle poudre blanche doit-on mélanger à du sel pour obtenir de la pâte à sel ?
+[0:33:58] La poudre blanche, la farine.
+[0:34:03] Tout simplement, n'allez pas chercher midi à 14 heures.
+[0:34:06] J'suis putain.
+[0:34:07] Non, non, pardon.
+[0:34:09] Vous êtes, elle vient de détruire le matériel.
+[0:34:12] Vous êtes venue avec qui aujourd'hui Marie ?
+[0:34:15] Avec ma fille.
+[0:34:17] Merci d'accompagner Maman, Tristan, top !
 [0:34:21] À quel pays, l'île de Tenerife appartient-elle ?
-[0:34:23] Appartient-elle à l'Espagne ? Oui.
+[0:34:24] À l'Espagne.
+[0:34:25] Oui.
 [0:34:26] Marie.
-[0:34:28] Familièrement, quel mot est associé au mot Melly pour désigner un mélange confus ?
-[0:34:33] Melly-Mello. Oui.
+[0:34:27] Top !
+[0:34:28] Familièrement, quel mot est associé au mot Melly
+[0:34:31] pour désigner un mélange confus ?
+[0:34:33] Melly-Mello.
+[0:34:34] Oui !
 [0:34:35] Melly-Mello au cinéma.
-[0:34:38] Christophe.
-[0:34:40] Qui fut pendant 37 ans le premier directeur du FBI ?
-[0:34:45] Hoover. Hoover est la bonne adresse.
-[0:34:53] Il est très fort, il est très fort.
-[0:34:57] Marie.
-[0:34:59] Bop !
-[0:35:00] Qui est l'auteur du scénario du film Les désaccès ?
-[0:35:02] Avec Marilyn Monroe.
-[0:35:04] Hitchcock.
-[0:35:06] Arthur Miller.
-[0:35:07] Qui est le père de Minerva dans la mythologie anglaise ?
-[0:35:10] C'était Jupiter.
-[0:35:12] Tristan reste maître de Minerva.
-[0:35:17] Félicitations.
-[0:35:19] Merci.
-[0:35:21] Merci beaucoup.
-[0:35:26] Marie, à vous les moulins, les pastis de la maison de maîtres.
-[0:35:29] Voici pour deux personnes un week-end raffiné à choisir parmi 350 destinations.
-[0:35:34] Merci pour ton thème astral, ça fait plaisir.
-[0:35:37] Je sais que je vais bien et que mes planètes sont bien animées à savoir.
-[0:35:42] C'est un plaisir de vous avoir accompagnés jusqu'à ces petites marches.
-[0:35:46] Et nous, là on va accompagner Tristan.
+[0:34:39] Tristan.
+[0:34:40] Top !
+[0:34:41] Qui fut pendant 37 ans le premier directeur du FBI ?
+[0:34:45] Hoover.
+[0:34:50] couvert la bonne aide. Il est fort, il est très fort.
+[0:34:57] Marie, qui est l'auteur du scénario du film Les Désaxés avec Marie-Lynne Monereau?
+[0:35:04] Hitchcock. Arthur Miller, qui est le père de Minerva
+[0:35:08] dans la mythologie urbaine? C'était Jupiter. Tristan reste maître de Minerva.
+[0:35:15] C'est un plaisir de vous avoir accompagnés jusqu'à ces petites marches et nous là on
+[0:35:47] On va accompagner l'existence

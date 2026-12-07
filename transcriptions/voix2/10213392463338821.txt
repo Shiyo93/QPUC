@@ -1,117 +1,141 @@
-# 10213392463338821 13/06/2018 fenêtre 0:31:37 -> 0:39:13 (Whisper medium)
-[0:31:37] Concentré. Top ! Sur quelle hémisphère se trouve le Chili ?
-[0:31:41] Euh... Sud. Oui. Redouane.
-[0:31:45] Top ! Comment appelle-t-on un chat de race indéterminé ?
-[0:31:49] Pass. Un chat de gouttière. Dans quel compte, entend-t-on, vous avez de grandes dents ?
-[0:31:53] Pass. Le petit chaperon rouge.
-[0:31:57] Selon l'expression, quel insecte prend-t-on quand on s'emporte brusquement ?
-[0:32:01] La mouche. Vous l'aviez, le petit chaperon ?
-[0:32:05] Véronique. Top ! Quel marin naviguait sur des bateaux appelés Penduic ?
+# 10213392463338821 13/06/2018 fenêtre 0:29:07 -> 0:39:13 (Whisper medium)
+[0:29:07] Tante Pierre.
+[0:29:09] Elle n'a pas de pierre.
+[0:29:11] Alors Sadie, c'est Sadie Carnot et Paul, Paul Deschanel.
+[0:29:15] Paul Doumer.
+[0:29:17] Et il n'y avait pas malheureusement de pierre.
+[0:29:19] Et alors là, malheureusement, c'est vous qui passez au rouge.
+[0:29:24] La première, Alexandre Aquidérou.
+[0:29:29] Rio de France, du côté de Mouveau, près de l'île,
+[0:29:33] doivent choisir entre un homme du sud ou alors Véronique qui vient de la banlieue
+[0:29:42] du Grenoble. Qui choisissez-vous ? Je vais être joueuse et je vais choisir Véronique.
+[0:29:50] Véronique attention attention tout à l'heure nous avions les gens marques
+[0:29:56] Héros ! Les gens et leurs marques s'en sont allés, les héros sont toujours restés.
+[0:30:05] Mais de quel type de héros s'agit-il ? C'est les héros des enfants.
+[0:30:09] Calimero, Super Mario, Scooby-Doo, Totoro.
+[0:30:17] Quel personnage est toujours accompagné de Sammy, Fred, Daphné et Vera ?
+[0:30:21] Scoubidou, Scoubidou, Scoubidou, Samy, c'est la bonne répente Véronique qui récupère la
+[0:30:40] camionne d'Alexandra, souriante, à qui l'on offre évidemment le cadeau photo de l'été 2018.
+[0:30:45] Alexandra, pour immortaliser vos plus beaux instants et emporter immédiatement,
+[0:30:49] voici un appareil photo instantané avec sa large palette d'options.
+[0:30:52] Encore plein de hooping et bien sûr de couchsurfing, embrassez l'heure que vous aimez, ouvenez-nous aussi vraiment sincèrement et Redouane va tout faire pour détronner Véronique.
+[0:31:07] BCB Bourges-Calais-Bayonne.
+[0:31:15] Samedi 23 juin, oye oye habitants de Bourges, de Calais, de Bayonne, les sélections sont chez vous et vous attendent de pied ferme pour vous inscrire et participer à notre émission 0149 34 50 20 ou bien le site maitf1.fr
+[0:31:29] Redouane, est-ce que vous êtes entraîné Redouane ?
+[0:31:33] Un petit peu
+[0:31:34] Véronique, prête pour se concentrer ?
+[0:31:38] Top ! Sur quelle hémisphère se trouve le Chili ?
+[0:31:41] Sud. Oui. Redouane. Top. Comment appelle-t-on un chat de race indéterminé?
+[0:31:48] Pass. Un chat de gouttière. Dans quel compte, entend-on, vous avez de grandes dents?
+[0:31:54] Pass. Le petit chaperon rouge. Selon l'expression, quel insecte prend-on quand on s'emporte brusquement?
+[0:32:00] La mouche. Vous l'aviez, le petit chaperon? Oui. Une évidence. Véronique. Top.
+[0:32:07] Top ! Quel marin naviguait sur des bateaux appelés Penduic ?
 [0:32:11] Tabarly.
 [0:32:15] Ça va ? Oui.
-[0:32:17] Vous êtes stressée aussi vous ?
-[0:32:20] Oui, je cherchais le prénom. C'est Eric mais bon...
-[0:32:24] Red One. Top ! Quel tueur psychopathe portant un masque blanc a été créé par John Carpenter ?
-[0:32:31] Pass. Michael Myers.
-[0:32:32] Michael Myers. Quelle lettre désigne la taille de vêtements extra small?
-[0:32:36] XS.
-[0:32:38] Oui. Bon écoutez, vous êtes tendus tous les deux, on va se détendre et l'on revient après ces petits messages.
-[0:32:44] Merci, merci de votre haute fidélité en compagnie de l'homme qui représente l'Occitanie Redouane, sympathique.
-[0:33:03] Vous avez envie de visiter l'Occitanie appelée SOS3615 Redouane. C'est important non?
-[0:33:11] Et de l'autre côté, si vous avez envie de savoir un petit peu ce qui se passe en France, en histoire, enfin, aller de culture tout-terrain, c'est Véronique !
-[0:33:21] Est-ce que vous êtes prête ? C'était à vous, Véronique, est-ce que vous êtes un peu détendue, Redouane ?
+[0:32:17] Vous êtes stressée aussi vous ? Oui, je cherchais le prénom.
+[0:32:22] D'accord. C'est Eric mais bon...
+[0:32:24] Red one.
+[0:32:26] Top ! Quel tueur psychopathe portant un masque blanc a été créé par John Carpenter ?
+[0:32:30] Pass. Michael Myers.
+[0:32:32] Quelle lettre désigne la taille de vêtements extra small ?
+[0:32:36] XS
+[0:32:37] Oui bon écoutez vous êtes tendu tous les deux on va se défendre et l'on revient après ces petits messages
+[0:32:44] Merci merci de votre haute fidélité en compagnie de l'homme qui représente l'Occitanie
+[0:33:01] Redouane
+[0:33:03] Vous avez envie de visiter l'Occitanie
+[0:33:06] appelé SOS 3615 Redouane
+[0:33:09] C'est important
+[0:33:11] Et de l'autre côté si vous avez envie de savoir un petit peu ce qui se passe en France en histoire
+[0:33:17] On va aller de culture tout-terrain. C'est Véronique !
+[0:33:24] Est-ce que vous êtes prête ? C'était à vous Véronique.
+[0:33:26] Est-ce que vous êtes un peu détendue Redouane ?
 [0:33:28] Totalement.
-[0:33:29] Totalement. Alors on va pouvoir y aller, vous piétinez à chaque fois, doucement. Véronique, top !
+[0:33:29] Totalement. Alors on va pouvoir aller vous piétiner à chaque fois.
+[0:33:33] Véronique, top !
 [0:33:35] Quel écrivain évoquait ainsi, talérant et fouché, le vice appuyé sur le bras du crime ?
 [0:33:41] Pass.
-[0:33:42] Château brillant.
-[0:33:43] À quel pays appartient l'île de Lesbos ?
+[0:33:42] Château brillant. À quel pays appartient l'île de Lesbos ?
 [0:33:46] La Grèce.
-[0:33:47] Oui.
-[0:33:50] Redoane.
-[0:33:51] Top.
-[0:33:52] Dans Game of Thrones, quel jeu inspiré des échecs permet aux jeunes nobles de s'initier à la stratégie ?
+[0:33:47] Oui !
+[0:33:48] Redoane.
+[0:33:51] Top !
+[0:33:52] Dans Game of Thrones, quel jeu inspiré des échecs
+[0:33:55] que permet aux jeunes nobles de s'initier à la stratégie ?
 [0:33:58] Pass.
 [0:33:59] Le Sibos.
-[0:34:00] Habituellement, quelle viande sert à préparer un ossobouco ?
+[0:34:00] Habituellement, quelle viande sert à préparer un os au boucou ?
 [0:34:04] Du veau.
-[0:34:06] Oui.
-[0:34:09] Disons que c'est venu profond, c'est venu de loin.
+[0:34:05] Oui !
+[0:34:07] Disons que c'est venu profond, c'est venu de loin là.
 [0:34:11] Il y a tout qu'à remonter.
-[0:34:15] Véonique.
-[0:34:16] Top.
-[0:34:17] Quel grand groupe d'animaux a un nom signifiant qui rampe ?
-[0:34:21] Les reptiles.
-[0:34:23] Oui.
-[0:34:24] Redouane.
-[0:34:26] Top.
-[0:34:27] Quel verbe spécifique signifie doubler un pion au jeu de dames ?
-[0:34:30] Passe.
-[0:34:31] Dame.
-[0:34:32] Quel animal est un naleuxant ?
+[0:34:14] Véonique.
+[0:34:15] Top !
+[0:34:16] Quel grand groupe d'animaux a un nom signifiant qui rampe ?
+[0:34:20] Les reptiles ?
+[0:34:22] Oui ! Redoane.
+[0:34:25] Top !
+[0:34:26] Quel verbe spécifique signifie doubler un pion au jeu de dames ?
+[0:34:29] Passe.
+[0:34:30] Dame.
+[0:34:31] Quel animal est un naleuxan ?
 [0:34:34] Passe.
-[0:34:35] Un cheval !
-[0:34:36] Quel roman d'Alexandre Dumafi, sa pour héroïne, Marguerite Gauthier ?
-[0:34:40] La Dame aux Camélias.
-[0:34:41] De quel pays d'Amérique latine sont originaires les mariachis ?
-[0:34:45] Euh...Mexique.
-[0:34:47] Véronique.
-[0:34:51] Quel président de la Vème République Française est né à Jarnac ?
+[0:34:35] Un cheval ?
+[0:34:36] Quel roman d'Alexandre Dumafi, sa pour héroïne Marguerite Gauthier ?
+[0:34:39] Passe.
+[0:34:40] La Dame Ocamélia.
+[0:34:41] De quel pays d'Amérique latine sont originaire les mariachis ?
+[0:34:44] Véronique, quel président de la 5e République française est né à Jarnac?
 [0:34:57] Mitterrand.
-[0:34:59] Oui !
-[0:35:01] Redouane.
-[0:35:03] Fort.
-[0:35:06] 69e participation.
-[0:35:10] Elle est forte.
-[0:35:12] Redouane.
-[0:35:14] Top ! Quelle partie de l'oeuf est un peu coulant dans notre monnaie ?
-[0:35:18] C'était le jaune, mais après le gong.
-[0:35:22] Véronique, écoutez bien, reviendra demain pour une 70ème participation.
-[0:35:38] Cadeau pour Redouane.
-[0:35:40] Redouane, pour satisfaire vos envies de plage, de soleil,
-[0:35:42] nous vous offrons un week-end sur mesure en bord de mer,
-[0:35:44] pour deux, pour trois ou pour quatre, personne !
-[0:35:47] C'était cool !
-[0:35:49] Je me suis régalé aussi.
-[0:35:51] On va prendre soin de nous avec plaisir, Véronique tente 20 000 euros aujourd'hui à partager avec vous.
-[0:36:04] Et puis surtout n'oubliez pas que le dimanche est la fête des papas, de tous les papas.
-[0:36:14] Alors célébrez le vôtre, célébrez vos enfants, célébrez vos maris, vos grands-parents, grand-papa.
-[0:36:21] tout ça une occasion extraordinaire de vous offrir un cadeau que vous allez
-[0:36:25] choisir soit on peut opter pour un coupé sport allemand gti 250 chevaux sur le
-[0:36:33] capot pour une valeur de près de 40 000 euros
-[0:36:38] ou alors pour ceux qui préfèrent la tranquillité on vous offre trois ans
-[0:36:42] de loyer ou crédit immobilier pour ceux qui veulent se faire plaisir pour
-[0:36:46] Et on peut vous offrir un chèque de 30 000 euros net d'impôt qui fera certainement le plaisir de vos vacances.
-[0:36:56] Le gagnant est tiré au sort dimanche!
-[0:36:59] Ne l'oubliez pas, 36,80, le mot midi au 7, 13, 13.
-[0:37:05] Première question pour cette course aux 20 000 euros.
-[0:37:09] Comment s'appelle le fait de partager un appartement et son loyer avec d'autres personnes?
-[0:37:15] Une collation. Une collection. L'autre. L'autre, une colocation. Derrière l'autre, il y a la colocation et c'est une première bonne réponse.
-[0:37:33] Deuxième question pour vous. Quelle forme le pambagnin possède-t-il ?
-[0:37:44] Il est de forme ronde, carré, ou l'autre.
+[0:34:59] Redouane.
+[0:35:03] Forte.
+[0:35:07] 69e participation.
+[0:35:09] Elle est forte.
+[0:35:11] Redouane.
+[0:35:13] Top!
+[0:35:15] Quelle partie de l'oeuf est un peu coulant dans notre monnaie?
+[0:35:17] Le jaune.
+[0:35:19] Après le gong, Véronique, écoutez bien, reviendra demain pour une soixante-dixième
+[0:35:27] participation.
+[0:36:13] Alors célébrez le vôtre, célébrez vos enfants, célébrez vos maris, vos grands-parents, grand-papa, tout ça.
+[0:36:21] Une occasion extraordinaire de vous offrir un cadeau que vous allez choisir.
+[0:36:25] Soit on peut opter pour un coupé sport allemand GTI.
+[0:36:30] 250 chevaux sur le capot pour une valeur de près de 40 000 euros.
+[0:36:36] Ou alors, pour ceux qui préfèrent la tranquillité, on vous offre 3 ans de loyer ou crédit immobilier
+[0:36:44] pour ceux qui veulent se faire plaisir pour cet été.
+[0:36:47] Et on peut vous offrir un chèque de 30 000 euros net d'infos qui fera certainement
+[0:36:54] le plaisir de vos vacances.
+[0:36:56] Le gagnant est tiré au sort dimanche.
+[0:36:59] Ne l'oubliez pas, 36,80 le mot midi au 7 13 13.
+[0:37:04] Première question pour cette course aux 20 000 euros.
+[0:37:09] Comment s'appelle le fait de partager un appartement et son loyer avec d'autres personnes ?
+[0:37:14] Une collation. Une collection. L'autre ?
+[0:37:22] L'autre, une colocation.
+[0:37:24] Derrière l'autre, il y a la colocation et c'est une première bonne réponse.
+[0:37:32] Deuxième question pour vous. Quelle forme le pambagnin possède-t-il ?
+[0:37:44] Il est de forme ronde, carré ou l'autre ?
 [0:37:52] Je dirais ronde.
-[0:37:54] Il n'avait pas l'air. Le fond bannier?
+[0:37:54] Il n'y a pas l'air. Le pambagnin ?
 [0:37:56] Je crois que c'est rond.
 [0:37:58] Oui, on voit que derrière l'autre, il est de forme tubulaire.
-[0:38:06] Et c'est une deuxième bonne réponse.
+[0:38:05] Et c'est une deuxième bonne réponse.
 [0:38:11] Vous n'êtes pas une adepte du pambagnin.
-[0:38:16] Alors, on y met quoi ? De la tomate, du thon, des oeufs ?
+[0:38:16] Alors, on y met quoi ? De la tomate, du thon, des œufs ?
 [0:38:20] On met tout dans un pambagnin, non ?
 [0:38:22] Oui, on peut mettre aussi des artichauts, du céleri, des olives.
 [0:38:26] Ça, c'est obligé.
 [0:38:27] On met de tout.
-[0:38:28] Question suivante.
-[0:38:30] Que symbolise la plaque octogonale en bronze située sur le parvis de Notre-Dame-de-Paris ?
-[0:38:36] Ça, vous savez ?
+[0:38:29] Question suivante.
+[0:38:30] Que symbolise la plaque octogonale en bronze située sur le parvis de Notre-Dame de Paris ?
+[0:38:36] Ça vous savez ?
 [0:38:38] Il me semble.
-[0:38:39] S, le kilomètre zéro.
-[0:38:42] La Sainte Trinité
-[0:38:47] L'autre
-[0:38:48] Le kilomètre zéro
-[0:38:51] Derrière l'autre
-[0:38:52] Les points cardinaux
+[0:38:40] S, le kilomètre zéro.
+[0:38:42] La Sainte Trinité.
+[0:38:45] L'autre ?
+[0:38:47] Le kilomètre zéro.
+[0:38:49] Derrière l'autre ?
+[0:38:53] Les points cardinaux.
 [0:38:57] Et marche...
-[0:39:02] Oui, oh bah voilà
-[0:39:04] Ça c'est le point zéro
-[0:39:07] C'est le point à partir duquel est calculé le kilométrage des routes françaises
-[0:39:11] Et ça marche très très bien
+[0:39:02] Oui, tiens, oh la voilà.
+[0:39:04] Ça c'est le point zéro.
+[0:39:06] C'est le point à partir duquel est calculé
+[0:39:08] duquel est calculé le kilométrage des routes françaises et ça marche très très bien.

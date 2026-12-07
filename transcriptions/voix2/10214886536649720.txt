@@ -1,85 +1,140 @@
-# 10214886536649720 19/01/2019 fenêtre 0:31:34 -> 0:36:38 (Whisper medium)
-[0:31:34] Vous avez 19 ans, vous êtes la fierté de l'aube.
-[0:31:41] C'est juste à côté de Sens, pas loin, Trois-Essence.
+# 10214886536649720 19/01/2019 fenêtre 0:29:04 -> 0:36:38 (Whisper medium)
+[0:29:04] Nous vous offrons d'abord un petit cadeau !
+[0:29:06] Julie, appareil photo 8 mégas, écran 14 cm, double carte style, voici pour vous le smartphone qui va faire fureur cette année.
+[0:29:13] Qu'est-ce qui vous fait plaisir ?
+[0:29:15] Je pense que je vais reprendre la même comme tout le monde la connaît.
+[0:29:17] Avec grand plaisir, allez-y !
+[0:29:20] Oh, quel bonheur !
+[0:29:22] Il n'y a aucun problème.
+[0:29:30] Regardez Benoît qui se trémousse !
+[0:29:44] S'il vous plaît, on l'applaudit très très fort. Merci, je vous embrasse. Vous êtes super.
+[0:29:52] Vous pouvez le laisser là, vous pouvez l'amener, vous pouvez faire ce que vous voulez.
+[0:29:56] Non, même s'il vous plaît.
+[0:29:59] Julie! Après, j'ai une femme fatale. Voici un coup fatal.
+[0:30:08] Venez, venez, venez!
+[0:30:14] Nice-Lyon-Bordeaux, samedi 26 janvier. C'est votre heure.
+[0:30:17] Si on vous attend de pied ferme, pour faire de vous leur prochain maître de midi.
+[0:30:22] 0149 34 50 20
+[0:30:24] www.maltf1.fr
+[0:30:29] Théo, est-ce que vous êtes prêt ?
+[0:30:30] Prêt.
+[0:30:31] Nous commençons avec le lancement. Benoît, est-ce que vous êtes prêt ?
+[0:30:33] Prêt.
+[0:30:34] Top ! Comment appelle-t-on un État dirigé par un roi ?
+[0:30:38] Une monarchie.
+[0:30:40] J'aurais pu accepter le royaume, mais la monarchie aussi.
+[0:30:45] Théo, top !
+[0:30:46] Top !
+[0:30:47] Selon l'expression, que n'y a-t-il pas sans feu ?
+[0:30:50] Flammes ?
+[0:30:51] De la fumée !
+[0:30:52] Comment surnomme-t-on les jeunes danseuses de l'Opéra de Paris ?
+[0:30:56] Les souris ?
+[0:30:57] Les...
+[0:30:58] Top !
+[0:30:59] C'est les rats !
+[0:31:00] C'était presque pareil !
+[0:31:01] C'est les rats !
+[0:31:02] Alors moi, je clique sur la souris et clique la pub !
+[0:31:11] Un week-end extraordinaire se profite à l'horizon en compagnie de saint
+[0:31:31] lié dans l'aube à côté d'eux, trois, monsieur Théo !
+[0:31:36] Extraordinaire, vous avez 19 ans, vous êtes la fierté de l'aube.
+[0:31:41] C'est juste à côté de Sans, pas loin, Troyes Sans ?
 [0:31:44] Pas très loin, ouais.
-[0:31:45] C'est ça, c'est ça. C'est un peu Libitrof tout ça.
+[0:31:45] Eh, c'est ça, c'est ça, c'est un peu Liby Troves tout ça, hein ?
 [0:31:47] C'est à l'Alsace, ils se sont dit, on a besoin de monde, ils sont venus chez nous parce qu'il y a du champagne.
-[0:31:50] Juste qu'ils sont jaloux, c'est tout. Ils ont que la famine de cuge, donc voilà.
+[0:31:50] Juste qu'ils sont jaloux, c'est tout, hein.
+[0:31:52] Ils ont que la famine cuge, donc voilà.
 [0:31:54] L'autre, il vient de bâcher toute une région globale.
-[0:31:57] Là, vous vous êtes fait des amis partout.
-[0:31:59] C'est ce qu'on veut, c'est ce qu'on veut.
+[0:31:56] Ah, voilà.
+[0:31:57] Ah, là, vous vous êtes mis des amis partout.
+[0:31:59] C'est ce qu'on veut, c'est ce qu'on veut !
 [0:32:01] Parce que maintenant, avec le regroupement des régions, vous avez bossé un peu tout ça, Benoît ?
-[0:32:04] Benoît ? Oui, j'étais obligé, oui.
-[0:32:06] C'est Benoît de Lens ! Le Lens 1 est à l'hôpital à Lens !
-[0:32:12] C'était à vous Théo, parce que vous avez raté les rats et vous avez eu des souris de l'opéra.
-[0:32:18] Théo, top !
-[0:32:20] Dans un avion quel cabine est réservé au pilote ?
-[0:32:23] Le pilotage, le cabine de pilotage.
-[0:32:25] Le Coqpict, qui a écrit Le curé de Cucuignan ?
-[0:32:28] Passe.
-[0:32:29] À le ponce de D. Aux échecs, quelle pièce a une tête de cheval ?
-[0:32:32] Le cavalier.
-[0:32:33] Qui surgit de l'ombre de la nuit ? Benoît Pop !
-[0:32:38] Quelle danseuse américaine, pionnière de la danse moderne, est morte étranglé par son écharpe en 1927 ?
-[0:32:45] Louise Brooks.
-[0:32:46] Isadora Duncan. Dans quel clip peut-on voir une horde de zombies danser avec Michael Jackson ?
+[0:32:04] Oui, j'ai été obligé, oui.
+[0:32:06] C'est Benoît de Lens, le Lens 1, et à l'hôpital de Lens !
+[0:32:12] C'était à vous, Théo, parce que vous avez raté les rats et vous avez eu des souris de l'opéra.
+[0:32:18] Théo, top ! Dans un avion, quel cabine est réservé aux pilotes ?
+[0:32:23] Le cabine de pilotage.
+[0:32:24] Le cockpit, qui a écrit le curé de Cucuignan ?
+[0:32:28] Pass.
+[0:32:29] Alphonse Dodé.
+[0:32:30] Aux échecs, quelle pièce a une tête de cheval ?
+[0:32:33] Le cavalier.
+[0:32:34] Qui surgit le long de la nuit ?
+[0:32:36] Benoît.
+[0:32:38] Top !
+[0:32:39] Quel danseuse américaine, pionnière de la danse moderne,
+[0:32:42] est morte étranglé par son écharpe en 1927 ?
+[0:32:45] Louis Brooks.
+[0:32:47] Isadora Duncan.
+[0:32:48] Dans quel clip peut-on voir une horde de zombies danser avec Michael Jackson ?
 [0:32:52] Thriller.
 [0:32:53] Vous l'aviez pas Isadora Duncan ?
 [0:32:55] Ça m'est pas revenu tout de suite.
-[0:32:56] Oh, je suis un peu déçu.
+[0:32:57] Oh, je suis un peu déçu.
 [0:32:59] Théo, vous l'aviez, vous ?
 [0:33:01] Bien sûr.
 [0:33:03] Voilà, c'est tout.
 [0:33:05] Théo, top !
-[0:33:07] Quelle auteure de théâtre, née en Roumanie, est entrée à l'Académie française en 1970 ?
-[0:33:13] Passe.
+[0:33:07] Quel auteur de théâtre né en Roumanie est entré à l'Académie Française en 1970 ?
+[0:33:13] Pass.
 [0:33:14] Eugène Lionesco.
-[0:33:15] Quelle actrice des Soudoués en vacances a réalisé les Aristot et Mince à l'or ?
-[0:33:20] Passe.
+[0:33:15] Quelle actrice des Soudoués en vacances a réalisé des Aristos et Mince à l'Or ?
+[0:33:20] Pass.
 [0:33:21] Charlotte de Turquheim.
-[0:33:22] Quel artiste américain chante sur le titre « Get Lucky » des Daft Punk ?
-[0:33:28] Passe.
-[0:33:29] Pharrell Williams.
+[0:33:22] Quel artiste américain chante sur le titre Get Lucky des Daft Punk ?
+[0:33:26] Pass. Pharrell Williams.
 [0:33:31] Quelle partie du corps peut être affectée par un panarie ?
-[0:33:36] Les fesses.
-[0:33:49] Excusez-moi en ce moment, mais...
-[0:33:51] Oh, j'ai un panarie.
-[0:33:56] Non, non, c'était les doigts.
-[0:33:58] Je savais pas.
-[0:33:59] Et les doigts de fesses, ça n'existe pas.
+[0:33:35] Les fesses.
+[0:33:44] Excusez-moi en ce moment, mais...
+[0:33:51] Oh, j'ai un panarie !
+[0:33:54] Non, non, c'était les doigts.
+[0:33:57] Je sais pas.
+[0:33:58] Et les doigts de fesses, ça n'existe pas.
+[0:34:00] C'est mieux.
 [0:34:01] C'est mieux.
-[0:34:02] Ah oui, bah oui, tiens.
-[0:34:03] Théo...
-[0:34:05] Top !
-[0:34:06] Selon les paroles d'une chanson d'Hervé Villard qui a pris ses...
-[0:34:09] C'est fini !
-[0:34:11] C'est pas fini mais...
-[0:34:16] J'ai eu très très peur
-[0:34:18] que vous disiez Caprice et Panari !
-[0:34:22] Benoît, top !
-[0:34:24] Dans quelle série télé le docteur Sam Beckett
-[0:34:26] était de Ziggy Voyageux-t-il
+[0:34:02] Ah oui, bah oui.
+[0:34:03] Théo.
+[0:34:04] Top !
+[0:34:05] Selon les paroles d'une chanson d'Hervé Villard, Capri c'est qui ?
+[0:34:09] Bah non, c'est pas fini mais...
+[0:34:12] J'ai eu très très peur que vous disiez Capri c'est Panari !
+[0:34:20] Benoît.
+[0:34:21] Top !
+[0:34:22] Dans quelle série télé le docteur Sam Beckett était de Ziggy ? Voyage-t-il
 [0:34:28] dans le temps ?
-[0:34:30] Quod Cantum
-[0:34:32] Théo, top !
-[0:34:34] Dans la mythologie de qu'un animal est constitué
-[0:34:36] la chevelure de la gorgonne Méduse
-[0:34:38] était de serpent
-[0:34:40] l'aviez, mais le lansoir reste maître de midi !
-[0:34:48] Jusqu'au bout hein ! Jusqu'au bout hein !
-[0:34:50] A choisir Michael Jackson et Théo gagne à bon cadeau !
-[0:35:01] Théo, voici un séjour princier pour deux châteaux !
-[0:35:04] Manoir, hôtel, quatre étoiles, trois jours d'évasion parmi plus de 1300 destinations !
-[0:35:10] Vous avez vu ce que je veux dire ? C'est super beau ou pas ?
-[0:35:18] Très beau, très beau.
+[0:34:29] Quod Cantum.
+[0:34:30] Quod Cantum.
+[0:34:31] Oui.
+[0:34:32] Théo.
+[0:34:33] Dans la mythologie de qu'un animal est constitué, la chevelure de la gorgonne Méduse était de serpents et vous l'aviez, mais le lançoir reste maître de minis.
+[0:34:45] Jusqu'au bout hein. Jusqu'au bout hein.
+[0:34:50] On aura choisi Michael Jackson et Théo gagne un bon cadeau.
+[0:35:01] Théo, voici un séjour princier pour deux châteaux.
+[0:35:04] Manoir, hôtel, quatre étoiles, trois jours d'évasion.
+[0:35:07] Parmi plus de 1300 destinations.
+[0:35:11] Je veux dire, c'est super beau ou pas ?
+[0:35:17] Très beau, très beau.
 [0:35:19] Théo, faites bien attention à vos parents, à vos grands-parents et à tout le monde.
-[0:35:23] Vous avez été super, vous avez 19 ans. Vous avez bien représenté l'aube.
-[0:35:27] Super, Théo !
-[0:35:34] Nous avons une amie qui se bat depuis 30 ans pour le pièce jaune, elle s'appelle Anne Barer.
-[0:35:44] Si vous faites un don en envoyant le mot DON, ne l'oubliez pas, au 92 111, eh bien vous pourrez offrir 5 euros minimum, vous pouvez aller même sur le site, c'est important pour tous les hôpitaux, je rappelle quand même que ça peut arriver à n'importe qui, donc ils ont besoin de nous, nous nous devons d'être là pour le pièce jaune !
-[0:36:06] Allez sur le site piècejaune.fr et qui plus est, chaque bonne réponse aujourd'hui encore permettra de gagner 5000 euros supplémentaires.
-[0:36:17] 100 000 euros sont déjà récoltés. J'ai bien dit 100 000 euros. Est-ce que vous êtes prêts ?
-[0:36:26] Je suis prudent.
-[0:36:27] Première question.
-[0:36:28] Quelle expression fruitière évoque un mélange de mécontentement et de satisfaction ?
-[0:36:34] On nous propose mi-dat-mi-qui-ou.
+[0:35:22] Vous avez été super, vous avez 19 ans.
+[0:35:24] Vous avez bien représenté l'aube.
+[0:35:26] Super Théo !
+[0:35:32] Nous avons une amie qui se bat depuis 30 ans pour le pièce jaune.
+[0:35:43] Elle s'appelle Anne Barer.
+[0:35:45] Si vous faites un don en envoyant le mot DON,
+[0:35:48] n'oubliez pas, au 92 111,
+[0:35:52] vous pourrez offrir 5 euros minimum.
+[0:35:54] Vous pouvez aller même sur le site.
+[0:35:56] C'est important pour tous les hôpitaux.
+[0:35:58] Je rappelle quand même que ça peut arriver à n'importe qui.
+[0:36:02] Donc ils ont besoin de nous. Nous, nous devons d'être là pour le Piazzione !
+[0:36:07] Allez sur le site www.piazzione.fr
+[0:36:10] Et qui plus est, chaque bonne réponse, aujourd'hui encore, permettra de gagner 5 000 euros supplémentaires.
+[0:36:17] 100 000 euros sont déjà récoltés !
+[0:36:22] J'ai bien dit 100 000 euros !
+[0:36:25] Est-ce que vous êtes prêts ?
+[0:36:27] Je suis prudent.
+[0:36:28] Première question.
+[0:36:29] Quelle expression fruitière évoque un mélange de mécontentement et de satisfaction ?
+[0:36:34] On nous propose...
+[0:36:36] Mi date, mi qui...

@@ -1,76 +1,139 @@
-# 10214291753340509 26/10/2018 fenêtre 0:31:35 -> 0:36:11 (Whisper medium)
-[0:31:36] Top !
-[0:31:37] Quel est l'infinitif du verbe conjugué dans nous dîmes ?
+# 10214291753340509 26/10/2018 fenêtre 0:29:05 -> 0:36:11 (Whisper medium)
+[0:29:05] Il fallait essayer. Antoine, merci d'être venu avec votre grand-mère. C'est ça, c'est à ce que je vous dis.
+[0:29:10] Faites bien attention à la famille. Il n'y a rien de plus précieux que la famille.
+[0:29:17] Antoine, est-ce que vous êtes accompagné dans la vie ?
+[0:29:19] Oui, je suis accompagné, ouais.
+[0:29:21] Eh ben écoutez, en plus, on vous offre une enceinte.
+[0:29:23] Ah bah super, merci beaucoup.
+[0:29:25] Antoine, c'est votre nouveau partenaire de danse, inadorable enceinte Bluetooth, qui se géante au rythme de votre élu.
+[0:29:31] Vous allez voir, elle est sympa et toute mignonne.
+[0:29:33] Mais elle a un maxi power.
+[0:29:36] Parfait, merci beaucoup. Très un plaisir en tout cas.
+[0:29:38] Ah ouais, mais ça a été vraiment partagé.
+[0:29:40] Magali n'a pas fait trop de bruit, mais attention, cette candidate est redoutable.
+[0:29:47] On va voir ça en coupes à tâches.
+[0:29:50] Chopé, Mélouse.
+[0:29:58] Samedi 3 novembre.
+[0:30:00] Place aux sélections, en grande pompe, qui conquiert les villes de...
+[0:30:04] Bordeaux.
+[0:30:06] Bordeaux.
+[0:30:07] Mélouse.
+[0:30:08] Les Acapers.
+[0:30:09] Oui.
+[0:30:10] Pour devenir un maître de midi épanoui, 0-1-49-34-50-20
+[0:30:16] Épanoui !
+[0:30:17] MyTF1.fr
+[0:30:19] Non mais !
+[0:30:20] Alors ?
+[0:30:21] Julien, est-ce que vous êtes prêt ?
+[0:30:25] Je me suis prêt.
+[0:30:26] Pop !
+[0:30:27] Quelle Patrice était le complice de Christophe de Chavannes dans Coco Ceno ?
+[0:30:31] Patrice Carmouze.
+[0:30:32] Bon anniversaire à Monsieur Carmouze qui est sur RTL qui plus est excellent Patrice Carmouze.
+[0:30:38] Magalie.
+[0:30:39] Pop !
+[0:30:40] Dans quel liquide magique est tombé Obélix ?
+[0:30:43] La potion magique.
+[0:30:44] Evidemment.
+[0:30:46] Julien.
+[0:30:47] Que signifie le F lorsqu'on parle d'un grand prix de F1 ?
+[0:30:51] Formule.
+[0:30:52] Excellent.
+[0:30:53] Magalie.
+[0:30:55] Dans quel art s'est illustré Pierre Auguste Renoir ?
+[0:30:59] La peinture.
+[0:31:01] Oui.
+[0:31:02] Julien.
+[0:31:03] Attention, elle est très forte.
+[0:31:05] Lequel de ces recueils, Charles Baudelaire, a-t-il dédié à Théophile Gauthier ?
+[0:31:11] Le fleur du mal.
+[0:31:13] Attention, il est très fort, Magalie.
+[0:31:16] Dans Pulp Fiction, quel sport le personnage incarné par Bruce Willis pratique-t-il ?
+[0:31:24] Boxe.
+[0:31:25] Bon appétit.
+[0:31:27] Julien.
+[0:31:28] Dans quelle océan se baigne-t-on à Lacanon ?
+[0:31:31] Atlantique.
+[0:31:33] Oui, Magalie.
+[0:31:35] Quel est l'infinitif du verbe conjugué dans nous dîmes ?
 [0:31:41] Dire.
-[0:31:43] C'est extraordinaire, il y a moins d'une seconde entre vous deux et je vous trouve hyper concentré.
+[0:31:43] C'est extraordinaire, il y a moins d'une seconde entre vous deux, et je vous trouve hyper concentré.
 [0:31:49] Je ne vous déconcentre pas, on revient après ceci.
-[0:32:08] La mission n'est pas facile aujourd'hui pour notre maître de midi car elle ne lâchera rien, elle ne lâchera rien.
-[0:32:13] Elle s'appelle Magalie !
-[0:32:16] Elle vient de Bondole, dans le Var.
-[0:32:20] On peut quand même encourager notre Julien Boulanger, qui est installé depuis 27 jours, en compagnie de son belle épouse, Miss Julie !
-[0:32:32] Toujours ses complices, mais là ne lâchez rien ! Julien, top !
-[0:32:38] Quel outil de jardinage a un long manche se finissant par quatre longues dents métalliques et droites ?
-[0:32:44] Une bêche.
-[0:32:45] Fourche !
-[0:32:46] Quel récipient contenant un message lance-t-on à la mer ?
-[0:32:49] Une bouteille.
-[0:32:50] Bien.
+[0:31:53] La mission n'est pas facile aujourd'hui pour notre maître Davidi,
+[0:32:10] car elle ne lâchera rien, elle ne lâchera rien, elle s'appelle Magalie !
+[0:32:15] Elle vient de Bondole, dans le Var.
+[0:32:19] On peut quand même encourager notre Julien Boulanger, qui est installé depuis 27 jours en compagnie de son belle épouse, Miss Julie !
+[0:32:31] Toujours ses complices, mais là ne lâchez rien ! Julien, top !
+[0:32:37] Quel outil de jardinage a un long manche se finissant par quatre longues dents métalliques et droites ?
+[0:32:43] Une bêche.
+[0:32:44] Forche ! Quel récipient contenant un message lance-t-on à la mer ?
+[0:32:48] On vous paye.
+[0:32:49] Bien.
 [0:32:51] Magalie.
-[0:32:52] Top ! En 1961, quel chanteur a popularisé la chanson Can't Help Falling in Love ?
-[0:33:00] Pass.
-[0:33:01] Elvis Presley.
-[0:33:02] Quelle partie du corps peut-être chauve ?
-[0:33:05] La tête.
-[0:33:06] Oui, c'est mieux que ce soit là, en fait.
+[0:32:52] Top !
+[0:32:53] En 1961, quel chanteur a popularisé la chanson
+[0:32:56] Can't Help Falling in Love ?
+[0:32:59] Pass.
+[0:33:00] Elvis Presley.
+[0:33:01] Quelle partie du corps peut-être chauve ?
+[0:33:04] La tête.
+[0:33:06] Oui c'est mieux que ce soit là en fait.
+[0:33:08] Oui.
 [0:33:09] Je sais pas où est-ce que vous êtes allée le chercher.
-[0:33:12] Oui, je sais pas non plus, en fait.
-[0:33:14] Ça m'est venu et puis je me suis dit...
-[0:33:17] Voilà, un blanc.
-[0:33:19] Julien.
-[0:33:21] Dans quel film Don Vito Corleone est-il le patriarche de son clan ?
-[0:33:25] Le Parrain.
+[0:33:11] Oui bah je sais pas non plus en fait.
+[0:33:13] Ça m'est venu et puis je me suis dit voilà.
+[0:33:16] Et voilà, un blanc.
+[0:33:18] Julien.
+[0:33:20] Dans quel film Don Vito Corleone est-il le patriarche de son clan ?
+[0:33:24] Le Parrain.
 [0:33:28] Magalie.
 [0:33:30] Comment appelle-t-on le long bâton servant à faire tomber les fruits des arbres ?
-[0:33:34] La gaule.
+[0:33:34] Pass.
+[0:33:35] La gaule.
 [0:33:36] Au football, de quoi le poteau de corner est-il surmonté ?
-[0:33:40] Un filet ?
-[0:33:42] Un drapeau !
-[0:33:44] Quel petit mot anglais désigne les travers de porc ?
+[0:33:40] Un filet.
+[0:33:41] Un drapeau.
+[0:33:42] Quel petit mot anglais désigne les travers de port ?
 [0:33:46] Pass.
-[0:33:47] Les Reeds.
+[0:33:47] Les ribs.
 [0:33:48] Quelle est la 24ème lettre de notre alphabet ?
-[0:33:52] X.
-[0:33:56] Attention Julien.
+[0:33:52] X
+[0:33:56] Attention Julien
 [0:33:59] Quel nom de créature légendaire désigne un varan de Komodo ?
-[0:34:02] Un dragon.
-[0:34:04] Il est rapide, il est difficile.
-[0:34:06] Magali.
+[0:34:02] Un dragon
+[0:34:04] Il est rapide hein, il est difficile hein
+[0:34:06] Magali
 [0:34:09] Quel sigle désigne un véhicule sanitaire léger ?
-[0:34:12] Pass.
-[0:34:15] VSL, tout simplement VSL.
-[0:34:18] C'est pas l'heure de la vaisselle, mais c'est l'heure demain de remettre le couvert !
-[0:34:29] Oh, quel plaisir, quel bonheur ! Il a 30 000 euros à son compteur !
-[0:34:35] C'est un bonitaire qu'il a choisi lui-même. Un bonitaire de vox et parque, Léo Miklosan.
-[0:34:41] Eh bien, Mayali, vous avez été le candidat superbe. Je me permets de vous embrasser.
-[0:34:45] embrasser parce que c'est important et on vous offre un cadeau. Vous êtes une femme
-[0:34:49] super, vous ne changez pas. Écoutez ce petit cadeau, vous allez partir en
-[0:34:55] week-end mais alors ? A vous Moulin Bastille de Maison de Maître, voici pour deux un
-[0:35:00] week-end raffiné à choisir parmi 350 destinations. Et bien de Maison de Maître
-[0:35:05] au face en Gou de Maître. Et les gains sont partagés certes mais vont être
-[0:35:17] re-versé dans une super cagnotte. Je vous rappelle, écoutez bien que le jour où
-[0:35:23] cette cagnotte va atteindre les 100 000 euros, l'un d'entre vous sera contacté
-[0:35:27] pour remporter 100 000 euros et peut-être plus. Rien que pour vous, c'est
-[0:35:31] d'aide d'impôts. Vous vous inscrivez au 3680, c'est juste pour préparer les
-[0:35:36] fêtes de fin d'année, vous envoyez le mot midi au 7 13 13. On est très
-[0:35:39] très très heureux. La cagnotte en état combien aujourd'hui?
-[0:35:43] Alors, on est à 11.050 euros, c'est bon.
+[0:34:15] VSL tout simplement VSL
+[0:34:18] Eh ben c'est pas l'heure de la vaisselle, banjolien, mais c'est l'heure demain de remettre le couvert !
+[0:34:29] Oh quel plaisir, quel bonheur ! Il a 30 000 euros à son compteur !
+[0:34:35] C'est un petit air qu'il a choisi lui-même, un petit air de Vox et Parthio, Mikko Lassan.
+[0:34:41] Eh bien Mayali vous a été le candidat superbe, je me permets de vous embrasser.
+[0:34:45] parce que c'est important, et on vous offre un cadeau.
+[0:34:48] Vous êtes une femme super, vous ne changez pas hein ?
+[0:34:51] D'accord, non, pas pareil.
+[0:34:53] Écoutez ce petit cadeau, vous allez partir en week-end, mais alors ?
+[0:34:56] À vous Moulin, Bastille des Maisons de Maître.
+[0:34:59] Voici pour deux un week-end raffiné à choisir parmi 350 destinations.
+[0:35:04] Et bien, de Maison de Maître en face, en Coup de Maître.
+[0:35:13] Et les gains sont partagés certes,
+[0:35:16] mais vont être re-versés dans une super cagnotte.
+[0:35:20] Je vous rappelle, écoutez bien, que le jour où cette cagnotte va atteindre les 100 000 euros,
+[0:35:25] l'un d'entre vous sera contacté pour remporter 100 000 euros et peut-être plus.
+[0:35:29] Rien que pour vous, c'est net d'impôt, vous vous inscrivez au 36,80.
+[0:35:34] C'est juste pour préparer les fêtes de fin d'année, vous envoyez le mot midi au 7 13 13.
+[0:35:38] On est très très très heureux.
+[0:35:40] La cagnotte en état combien aujourd'hui est-elle ?
+[0:35:43] On est à 11.050 euros, c'est ça.
 [0:35:45] Eh bien, on croise les doigts parce que là, il y a 30.000 en jeu.
-[0:35:51] Et donc, 15.000 euros peut-être pour vous.
-[0:35:54] Julien, prêt ?
-[0:35:55] Je suis prêt.
-[0:35:56] Voici la première question.
-[0:35:58] Que sont les Golden et les Renet ?
-[0:36:03] Et des poires ?
-[0:36:05] Des prunes ?
-[0:36:07] L'autre ?
-[0:36:08] L'autre, des pommes.
+[0:35:50] Et donc, 15.000 euros peut-être pour vous.
+[0:35:53] Julien Prêt.
+[0:35:54] Dessus Prêt.
+[0:35:55] Voici la première question.
+[0:35:57] Que sont les Golden et les Reynet ?
+[0:36:00] Et des poires ?
+[0:36:04] Des prunes ?
+[0:36:06] L'eau ?
+[0:36:07] L'autre, des pommes.
+[0:36:09] Pommes de Reynet.

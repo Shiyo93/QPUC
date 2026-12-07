@@ -1,164 +1,185 @@
-# 10216488926348461 27/08/2019 fenêtre 0:31:36 -> 0:40:43 (Whisper medium)
-[0:31:36] C'est la bonne réponse et c'est Mathieu qui est en finale.
-[0:31:40] Deuxième fois que Christophe passe au rouge.
-[0:31:43] Merci à Christophe Delain.
-[0:31:48] Je suis très très très content, bien évidemment, que vous soyez là.
-[0:31:52] Vous serez le bienvenu si vous pouvez samedi soir en prime time sur TF1.
-[0:31:56] La plupart des maîtres de midi seront là et merci encore à vous
-[0:32:00] d'avoir répondu présent parce que ça nous touche vraiment à toute l'équipe tout particulièrement.
-[0:32:04] J'aurais juste embrassé mes enfants, Geoffrey, Corentin, Kylian et leurs compagnes, Eva, Alexandra et Julie, ainsi qu'on épouse Hélène.
-[0:32:11] Merci à vous.
-[0:32:12] Merci, j'embrasse tout le monde évidemment. Merci, bravo. Voici le coup fatal !
-[0:32:18] Je vous rappelle que cette semaine, les plus grands maîtres de midi jouent uniquement pour vous 30 000 euros systématiquement en début de coup de maître.
-[0:32:31] Le standard est ouvert, 36,80. Le mot « midi », vous l'envoyez au 7 13 13 maintenant.
-[0:32:35] Voilà, alors attention, il y a une place, vous l'avez compris, pour samedi soir, Mathieu, est-ce que vous êtes vrai ?
-[0:32:43] Ravie de vous avoir ici.
-[0:32:44] Ah moi je suis ravi, puis je suis ravi de revoir Lucia parmi nous, donc bon retour parmi nous, dans notre grande famille.
-[0:32:51] On va expliquer pourquoi aussi on a décidé de mettre une réelle parenthèse avec la médiatisation, c'était à un moment donné.
-[0:32:58] Voilà, c'était trop, c'était...
-[0:33:00] C'était très gentil, mais c'était trop.
-[0:33:02] Oui, c'est ça.
-[0:33:03] moi je suis seule et les gens sont très nombreux et je suis allée une fois à la
-[0:33:06] foire de paris peu de temps après être passée dans l'émission et je suis
-[0:33:10] restée qu'une demi heure parce que tous les gens se sont venus vers moi voulaient
-[0:33:13] me saluer et me dire bonjour je suis resté une demi heure et je suis partie
-[0:33:16] parce que je supportais pas j'étais trop oppressé et du coup ça a été
-[0:33:20] très compliqué pour moi à gérer maintenant ça va mieux
-[0:33:22] je comprends et on en a parlé et reparler ensemble vous êtes venu me voir plusieurs fois au théâtre
-[0:33:26] je voulais pas lâcher ça et on voulait pas lâcher comme vous dites ce
-[0:33:30] ce lien qui nous unit.
-[0:33:32] Oui, même avec le maître de midi,
-[0:33:34] j'en rencontre quelques-uns aussi en dehors,
-[0:33:36] donc je trouve que c'est
-[0:33:38] vraiment une ambiance très sympathique,
-[0:33:40] on est vraiment dans une famille, on va dire,
-[0:33:42] et on a un lien, et moi je ne voulais pas
-[0:33:44] quitter complètement ça, mais je ne voulais pas être médiatisée.
-[0:33:46] Donc voilà, c'était juste encore pour vous remercier
-[0:33:48] et bien expliquer aux téléspectateurs
-[0:33:50] ce que nous vivons, là vous êtes avec votre famille,
-[0:33:52] vous êtes venue avec qui alors aujourd'hui ?
-[0:33:54] Je suis venue avec ma maman, et avec ma tante.
-[0:33:56] Merci à maman, et c'est la soeur de maman alors ?
-[0:33:58] Alors voilà, merci mesdames de faire partie de la famille des Douze Coupes de Midi.
-[0:34:03] Mais on m'avait souvent posé la question.
-[0:34:05] Vous voudrez revoir Lucien et c'est pour ça que je me suis permis,
-[0:34:08] voilà, pour cette belle fête de famille de fin d'été, de vous réinviter une fois.
-[0:34:13] Est-ce que vous êtes prête ?
-[0:34:14] Oui.
-[0:34:15] Attention, ça va très vite maintenant, on se met dans sa bulle.
-[0:34:18] Top ! Quel type d'établissement est l'Hermitage à Saint-Pétersbourg ?
-[0:34:22] C'est un musée.
-[0:34:24] Joli.
-[0:34:25] Mathieu.
-[0:34:26] Top !
-[0:34:27] Top ! Quelle marque italienne, le créateur Tom Ford, a-t-il contribué à relancer dans les années 90 ?
-[0:34:32] Gucci.
-[0:34:33] Oui.
-[0:34:37] Attention, Lucien.
-[0:34:38] Top ! De quelle jeune chanteuse les Ariana Tors sont-ils fans ?
-[0:34:43] Ariana ?
-[0:34:44] Z ! On accepte Ariana ?
-[0:34:47] Il nous fallait un Ariana Grande, parce que Ariana c'est juste un prénom.
-[0:34:51] Il nous fallait un Ariana Grande pour les Ariana Tors.
-[0:34:55] Désolé, on continue donc.
-[0:34:58] Lucien, prête ? Top !
-[0:35:01] Quel aliment rouge est à la base du ketchup ?
+# 10216488926348461 27/08/2019 fenêtre 0:29:06 -> 0:40:43 (Whisper medium)
+[0:29:06] Plus tard, Lucia est au vert, toujours intacte.
+[0:29:09] Question ! Quelle série médicale est bien associée à son hôpital ?
+[0:29:32] Et Mathieu nous dit ?
+[0:29:34] Je vais dire Grey's Anatomy, Grey's Sound.
+[0:29:38] L'hôpital, oui bonne réponse.
+[0:29:42] Lucille.
+[0:29:44] Moi je vais dire Urgence, Coupe Compti.
+[0:29:47] Ça va, jusque là, ça va bien, c'est une bonne réponse.
+[0:29:50] C'est un ville de Chicago.
+[0:29:52] Chicago.
+[0:29:53] Christophe.
+[0:29:54] Niptec, California Center.
+[0:29:56] Niptec, California Center est une mauvaise réponse.
+[0:30:02] Oui, oui.
+[0:30:05] Vous ne vouliez vraiment pas le pot aujourd'hui ?
+[0:30:07] Malheureusement, Christophe passe au rouge.
+[0:30:11] Et qu'elle est roulée !
+[0:30:15] Les autres étaient des bonnes réponses,
+[0:30:19] on a plongé, et maintenant on va plonger
+[0:30:21] soit vers Mathieu, soit vers Lucien
+[0:30:23] pour tenter d'aller en coup fatal.
+[0:30:27] Mathieu, je suis désolé.
+[0:30:29] Ne sois pas désolé, c'est les jeux qui font bien quelqu'un.
+[0:30:31] Toujours dans son élégance extraordinaire,
+[0:30:34] qui préserve Lúcia. Mathieu, tout à l'heure nous avions les thèmes.
+[0:30:40] Il y a un auteur d'Union Free.
+[0:30:43] Alors les auteurs ont réussi à Christophe qui est resté par Minion.
+[0:30:50] Maintenant l'Union Free. Alors on a quelques pays apparemment qui sont liés entre eux.
+[0:30:57] La France, le Luxembourg, les Pays-Bas, l'Allemagne.
+[0:31:02] Mathieu, à votre avis, où se situe la ville de Mastry ?
+[0:31:08] Je vais répondre au Pays-Bas, Jean-Luc.
+[0:31:12] Christophe ?
+[0:31:14] J'aurais répondu la même chose, Jean-Luc.
+[0:31:16] Lucille ?
+[0:31:17] Pareil.
+[0:31:18] Les maîtres de midi ?
+[0:31:24] La tête du chef d'ailes, Timothée ?
+[0:31:27] Et derrière, les maîtres de midi qui font...
+[0:31:29] C'est la bonne réponse et c'est Mathieu qui est en finale, deuxième fois que Christophe
+[0:31:41] passe au rouge.
+[0:31:42] Merci à Christophe de l'un.
+[0:31:45] Je suis très très très content, bien évidemment que vous soyez là, vous serez
+[0:31:52] le bienvenu si vous pouvez, samedi soir en prime time sur TF1, la plupart des maîtres
+[0:31:57] Et merci encore à vous d'avoir répondu présent parce que ça nous touche vraiment à toute l'équipe tout particulièrement.
+[0:32:03] J'aurais juste embrassé mes enfants, Geoffrey, Corentin et Kilian et leurs compagnes, Eva, Alexandra et Julie ainsi qu'on épouse Hélène. Merci à vous.
+[0:32:11] Mais moi aussi j'embrasse tout le monde évidemment. Merci, bravo. Voici le coup fatal !
+[0:32:17] Je vous rappelle que cette semaine les plus grands maîtres de midi jouent uniquement pour vous 30 000 euros systématiquement en début de coup de maître.
+[0:32:30] Le standard est ouvert, 36,80, le mot midi, vous l'envoyez au 7,13,13 maintenant.
+[0:32:35] Voilà, alors attention, il y a une place, vous l'avez compris, pour samedi soir, Mathieu, est-ce que vous êtes prêt ?
+[0:32:42] Ravie de vous avoir ici.
+[0:32:43] Moi je suis ravi, puis je suis ravi de revoir Lucia parmi nous, donc bon retour parmi nous.
+[0:32:49] On va expliquer pourquoi aussi on a décidé de mettre une réelle parenthèse avec la médiatisation.
+[0:32:56] médiatisation c'était à un moment donné voilà c'était trop c'était c'était très gentil mais c'était trop
+[0:33:02] oui c'est ça parce que moi je suis seule et les gens sont très nombreux et je suis allé une fois à la foire de
+[0:33:07] paris peu de temps après être passé dans l'émission et j'y suis resté qu'une demi-heure parce que tous les gens se sont
+[0:33:12] venus vers moi voulaient me saluer et me dire bonjour je suis resté une demi-heure et je suis partie parce que
+[0:33:17] supporté par j'étais trop oppressé et du coup ça a été très compliqué pour moi à gérer
+[0:33:21] maintenant ça va mieux je comprends et on en a parlé et reparlé ensemble vous êtes venu me voir plusieurs fois au théâtre
+[0:33:26] je voulais pas lâcher ça et on voulait pas lâcher comme vous dites ce lien qui nous unit oui même
+[0:33:32] avec le maître de midi j'en rencontre quelques uns aussi en dehors donc je trouve que c'est
+[0:33:36] c'est vraiment une ambiance très sympathique on est vraiment dans une dans une famille on va
+[0:33:41] dire et on a un lien et moi je voulais pas quitter complètement ça mais je voulais pas
+[0:33:45] être médiatisée donc voilà c'était juste encore pour vous remercier et bien expliquer
+[0:33:48] aux téléspectateurs que nous vivons là vous êtes avec votre famille vous êtes avec qui
+[0:33:52] Je suis venue avec ma maman et avec ma tante.
+[0:33:55] Merci à maman et c'est la soeur de maman alors.
+[0:33:58] Merci mesdames de faire partie de la famille des 12 coupes de midi.
+[0:34:02] On m'avait souvent posé la question.
+[0:34:04] On voudrait revoir Lucien et c'est pour ça que je me suis permis,
+[0:34:07] pour cette belle fête de famille de fin d'été, de vous réinviter une fois.
+[0:34:12] Est-ce que vous êtes prête ?
+[0:34:13] Oui.
+[0:34:14] Attention, ça va très vite maintenant, on se met dans sa bulle.
+[0:34:17] Top ! Quel type d'établissement est l'Hermitage à Saint-Pétersbourg ?
+[0:34:21] C'est un musée.
+[0:34:23] Jolie !
+[0:34:25] Mathieu, top !
+[0:34:27] Quelle marque italienne le créateur Tom Ford
+[0:34:29] a-t-il contribué à relancer dans les années 90 ?
+[0:34:31] Gucci. Oui.
+[0:34:33] Attention, Lucien.
+[0:34:38] Top ! De quelle jeune chanteuse
+[0:34:40] les Ariana Tors sont-ils fans ?
+[0:34:42] Ariana ?
+[0:34:44] Zed, on accepte Ariana ?
+[0:34:46] Il nous fallait un Ariana Grande
+[0:34:48] parce que Ariana c'est juste un prénom.
+[0:34:50] Il nous fallait un Ariana Grande
+[0:34:52] C'est un agrandé pour les arianatorres, désolé, on continue donc, Lucien, prête ?
+[0:34:59] Top ! Quel aliment rouge est à la base du ketchup ?
 [0:35:03] C'est la tomate.
-[0:35:04] Oui !
-[0:35:06] Mathieu ? Top !
-[0:35:08] Qui a-t-il dans la bulle de discussion du logo de WhatsApp ?
-[0:35:12] Je passe.
-[0:35:12] Un téléphone !
-[0:35:14] Que signifie la phrase anglaise ?
-[0:35:16] I don't know.
-[0:35:17] Je ne sais pas.
-[0:35:18] Mais bravo !
-[0:35:20] Moi je sais qu'à ce moment-là, il y a toujours la pub, ça je sais.
-[0:35:24] Dans cette folle semaine et bien sachez que tous les grands maîtres de midi sont aujourd'hui en lice pour intégrer l'équipe d'Amel Bent alors soit ce sera Lucia soit ce sera Mathieu c'est la question que l'on se pose aujourd'hui effectivement on applaudit vraiment tous les grands maîtres de midi aujourd'hui qui sont venus pour se battre pour cette grande finale de samedi soir c'est le rendez-vous de l'année à ne pas manquer en prime time samedi soir
-[0:36:05] Mathieu à TF1, avec peut-être Mathieu, avec peut-être Lucia.
-[0:36:10] Les compteurs sont à quasi-égalité à 3 secondes près.
-[0:36:16] Est-ce que vous êtes prêts Mathieu, Lucia ?
+[0:35:04] Oui ! Mathieu, top ! Qui a-t-il dans la bulle de discussion du logo de WhatsApp ?
+[0:35:11] Je passe.
+[0:35:12] Un téléphone ! Que signifie la phrase anglaise ? I don't know.
+[0:35:16] Je ne sais pas.
+[0:35:17] Mais bravo !
+[0:35:19] Moi, je sais qu'à ce moment-là, il y a toujours la pub, ça je sais.
+[0:35:25] Dans cette folle semaine, sachez que tous les grands maîtres de midi sont aujourd'hui en liste pour intégrer l'équipe d'Amel Bent.
+[0:35:44] Alors soit ce sera Lucia, soit ce sera Mathieu. C'est la question que l'on se pose aujourd'hui.
+[0:35:51] Effectivement, on applaudit vraiment tous les grands maîtres de midi.
+[0:35:55] Aujourd'hui, ils sont venus pour se battre pour cette grande finale de samedi soir.
+[0:36:01] C'est le rendez-vous de l'année à ne pas manquer en prime time samedi soir sur HGF1.
+[0:36:06] Avec peut-être Mathieu, avec peut-être Lucia.
+[0:36:10] Et les conteurs sont à quasi égalité à trois secondes près.
+[0:36:16] Est-ce que vous êtes prêts, Mathieu, Lucia ?
 [0:36:18] Oui.
-[0:36:19] Lucia, c'était à vous. Attention.
+[0:36:19] Lucia, c'était à vous. Intention.
 [0:36:21] Top !
 [0:36:22] De quelle reine de France, Axel de Fersen fut-il le favori ?
-[0:36:26] Pass.
-[0:36:27] Marie-Antoinette, dans quel sport Amélie Mauresmo excellait-elle ?
-[0:36:30] Ténis.
-[0:36:31] Oui.
-[0:36:32] Mathieu.
-[0:36:33] De quelle ville s'envolent les fusées qui ravitaillent la station spatiale internationale ?
-[0:36:39] Kourou
-[0:36:40] Baïkonour
-[0:36:42] Que signifie le sigle PLD quand on est bidasse ?
-[0:36:46] Pass
-[0:36:47] Permission longue durée
-[0:36:48] Quel prénom se cache sous le bill de Clinton ?
-[0:36:51] William
-[0:36:52] Excellent !
-[0:36:54] Lucille
-[0:36:55] Top !
+[0:36:25] Marie-Antoinette, dans quel sport Amélie Moresmo excelle est-elle ?
+[0:36:30] Ténis
+[0:36:31] Mathieu, de quelle ville s'emballent les fusées qui ravitaillent la station spatiale internationale ?
+[0:36:40] Kourou
+[0:36:41] Baïkonour, que signifie le sigle PLD quand on est bidasse ?
+[0:36:46] Passe
+[0:36:47] Permission longue durée, quel prénom se cache sous le bill de Clinton ?
+[0:36:52] William
+[0:36:53] Excellent !
+[0:36:54] Lúcia !
 [0:36:56] Quel célèbre film de Fritz Lang raconte l'histoire d'un tueur d'enfant jugé par la pègre ?
-[0:37:02] Pass
-[0:37:03] Sur un feu de signalisation tricolore, de quelle couleur est le feu du milieu ?
+[0:37:02] Pass.
+[0:37:02] M le maudit !
+[0:37:04] Sur un feu de signalisation tricolore, de quelle couleur est le feu du milieu ?
 [0:37:07] Orange.
-[0:37:08] Ça c'était supérieur.
+[0:37:08] Ça c'était super bien.
 [0:37:09] Oui, c'est clair.
 [0:37:10] Même moi j'ai hésité, je me suis dit...
-[0:37:14] Mathieu.
-[0:37:15] Top.
+[0:37:14] Mathieu !
 [0:37:16] De quelle série pour ados, Gracie Rendon est-elle l'héroïne ?
 [0:37:20] Pass.
-[0:37:21] Chica Vampiro.
-[0:37:22] Dans quel établissement entend-on ?
-[0:37:24] Faites vos jeux et rien ne va plus.
-[0:37:26] Un casino.
-[0:37:27] C'est vrai.
-[0:37:28] Lucia.
-[0:37:29] Attention.
-[0:37:30] Top.
-[0:37:31] Top ! Dans quelle série humoristique diffusée après le 20h sur TF1, pouvait-on voir Martin Lamotte ?
-[0:37:37] Nos chers voisins.
+[0:37:21] Chica Vampiro !
+[0:37:22] Dans quel établissement entend-t-on ?
+[0:37:24] Faites vos jeux et rien ne va plus !
+[0:37:26] Un casino !
+[0:37:27] C'est vrai !
+[0:37:28] Lucia, attention !
+[0:37:30] Top !
+[0:37:31] Dans quelle série humoristique,
+[0:37:33] diffusée après le 20h sur TF1,
+[0:37:35] pouvait-on voir Martin Lamotte ?
+[0:37:37] « Nos chers voisins »
 [0:37:39] Oui !
-[0:37:41] Mathieu.
-[0:37:42] Top ! Quel héros de jeu vidéo blond et musclé possède un marcel rouge et un langage fleuri ?
-[0:37:49] Pass.
-[0:37:50] Duke Nukem.
-[0:37:51] Quel ex de Tom Cruise est en couple depuis plus de 6 ans avec l'acteur Jamie Foxx ?
-[0:37:57] Pass.
-[0:37:58] Cathy Holmes, dans les années 90 où c'est l'une barbe et t'as devenu une star, c'était Tabata Cash.
-[0:38:05] Mesdames, Mesdemoiselles, Messieurs, depuis 2013, elle n'était pas venue sur notre plateau.
-[0:38:12] C'est la deuxième qualifiée après Timothée et elle intégrera l'équipe jaune d'Amel Bent, Lucia !
-[0:38:24] J'ai vu la confluration
-[0:38:49] C'est 6 ans qu'elle n'était pas venue.
-[0:38:52] Elle va être obligée de revenir samedi soir à 21h du DF1.
-[0:38:56] Luzia !
-[0:38:59] Merci à Mathieu Lejeunin et on tente un coup de main.
-[0:39:10] Je suis très ému, j'ai des larmes qui arrivent.
-[0:39:13] Est-ce que je peux dire un petit bonjour ?
-[0:39:15] Attention, attention, oui Mathieu.
-[0:39:17] Je voudrais embrasser mes enfants, Gabriel, Louise et Pierre,
-[0:39:21] pas pu venir aujourd'hui et je voudrais profiter de la présence de Paul parce que
-[0:39:24] quand j'étais sur le plateau vous aviez invité un petit garçon qui avait
-[0:39:28] le même syndrome que lui qui s'appelle Benjamin qui fait... donc je suis
-[0:39:32] resté en contact avec lui avec sa famille je voudrais lui faire un grand
-[0:39:34] coucou voilà et je pense qu'un jour si vous continuez encore les 12
-[0:39:37] coups de midi il viendra il viendra prendre la place de Paul parce qu'il
-[0:39:41] va venir détrôner Paul. Exactement ! Benjamin du nord voilà je lui fais
-[0:39:45] des gros bisous. Il était là dans le public et vous avez continué les liens.
-[0:39:48] Exactement, vous l'aviez fait venir, vous l'avez montré tous les coulisses et il venait de temps en temps avec moi sur le plateau.
-[0:39:53] Voilà, merci à vous encore de ce petit aparté.
-[0:39:57] C'est très heureux, bravo, merci à votre épouse également de vous avoir accompagné.
-[0:40:01] Et on tente un coup de mètre à 30 000 euros.
-[0:40:04] Le standard est ouvert 36,80 de mon midi au 7-11.
-[0:40:07] 30 000 euros appelés, rien que pour vous.
-[0:40:17] Bon, Timothée a mis la barre très haut.
-[0:40:21] D'accord ? Parce qu'il a commencé avec 30 000 pour les téléspectateurs d'hier.
+[0:37:40] Mathieu !
+[0:37:42] Top !
+[0:37:43] Quel héros de jeux vidéo,
+[0:37:45] blond et musclé,
+[0:37:46] possède un marcel rouge et un langage fleuri ?
+[0:37:49] Pass !
+[0:37:50] Duke Newcombe !
+[0:37:51] Quelle ex de Tom Cruise est en couple depuis plus de 6 ans avec l'acteur Jamie Foxx ?
+[0:37:58] Cathy Holmes !
+[0:37:59] Dans les années 90 où qu'elle montait une barbe et qu'elle devenait une star, c'était Tabatha Cash.
+[0:38:04] Mesdames, mesdemoiselles, messieurs, depuis 2013, elle n'était pas venue sur notre plateau.
+[0:38:12] C'est la deuxième qualifiée après Timothée
+[0:38:16] et elle intégrera l'équipe jaune d'Amel Benth, Lucia !
+[0:38:49] Ça faisait 6 ans qu'elle n'était pas venue.
+[0:38:52] Elle va être obligée de revenir samedi soir, 21h du RDF1.
+[0:38:57] Lucia !
+[0:38:59] Le géant d'un, et on tente un coup de mette.
+[0:39:10] Je suis très très ému, j'ai les larmes qui arrivent.
+[0:39:13] Est-ce que je peux dire un petit mot ?
+[0:39:14] Attention, attention, attention, où est Mathieu ?
+[0:39:17] Alors déjà je voudrais embrasser mes enfants, Gabriel, Louise et Pierre, qui n'ont pas pu venir aujourd'hui,
+[0:39:22] et je voudrais profiter de la présence de Paul, parce que quand j'étais sur le plateau,
+[0:39:26] vous aviez invité un petit garçon qui avait le même syndrome que lui, qui s'appelle Benjamin,
+[0:39:30] dont je suis resté en contact avec lui et avec sa famille, je voudrais lui faire un grand coucou, voilà,
+[0:39:36] et je pense qu'un jour, si vous continuez encore les 12 coups de midi, il viendra prendre la place de Paul, parce qu'il est...
+[0:39:41] Il va venir détrôner Paul !
+[0:39:43] Il était là dans le public et vous avez continué les liens.
+[0:39:49] Vous l'aviez fait venir, vous l'avez montré tous les coulisses,
+[0:39:51] et il venait de temps en temps avec moi sur le plateau.
+[0:39:54] Merci à vous encore de ce petit aparté.
+[0:39:57] C'est très heureux.
+[0:39:59] Bravo, merci à votre épouse également de vous avoir accompagné.
+[0:40:02] Et on tente un coup de mette à 30 000 euros.
+[0:40:04] Le standard est ouvert 36,80.
+[0:40:06] Le mot midi aux 7 restes.
+[0:40:08] 30 000 euros appelés, rien que pour vous.
+[0:40:17] Mon Timothée a mis la barre très haut, d'accord, parce qu'il a commencé avec 30 000 pour les téléspectateurs d'hier.
 [0:40:25] Ils sont forts dans l'agriculture française.
 [0:40:28] Première question, quel musée parisien abrite plus de 200 personnages de cire ?
-[0:40:34] Grévin.
-[0:40:36] Le Louvre.
-[0:40:38] L'autre.
+[0:40:34] Grévin, le Louvre, l'autre.
 [0:40:39] Pour moi c'est le musée Grévin.
 [0:40:40] Derrière l'autre.

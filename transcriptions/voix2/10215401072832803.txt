@@ -1,103 +1,136 @@
-# 10215401072832803 02/04/2019 fenêtre 0:31:39 -> 0:37:45 (Whisper medium)
-[0:31:39] Je suis très heureux parce que vendredi je fais l'inauguration de la foire du trône.
-[0:31:44] C'est pour une bonne cause et pour la recherche pour les maladies cardiaques.
-[0:31:50] Et samedi je serai à Alençon.
-[0:31:52] Donc je suis très très heureux que toutes les équipes, je voudrais qu'on applaudisse très fort toutes les équipes de Sarah,
-[0:31:57] avec Johan, avec toutes les filles qui sont là-bas, qui seront comme je le disais à Alençon samedi.
+# 10215401072832803 02/04/2019 fenêtre 0:29:09 -> 0:37:45 (Whisper medium)
+[0:29:09] Valentin, tout à l'heure nous avions l'entrée des artistes.
+[0:29:18] Alors les artistes vous ont raccaillardi puisque vous avez bien répondu grâce à Ludwig van Beethoven.
+[0:29:25] Maintenant, de quel type d'entrée s'agit-il ?
+[0:29:29] Des entrées culinaires, un œuf maillot, un poireau vinaigrette,
+[0:29:37] Un céleri remoulade, une salade piémontaise, Valentin quelle entrée a dans son nom celui d'une sorte de chaise à porteur ?
+[0:29:49] Je vais choisir la salade piémontaise.
+[0:29:57] La réponse, c'était le poireau vinaigrette.
+[0:30:07] Anne-Sophie de Guidèle dans le Morbihan continue notre émission, elle s'en excuse auprès de Valentin qui tombe sur un poireau.
+[0:30:17] Qu'est-ce qui se passe ?
+[0:30:19] Au début du XVIIe siècle, la vinaigrette est une ancienne voiture à deux roues
+[0:30:24] qui est analogue à la chaise à porteurs.
+[0:30:26] Elle tient son nom de sa ressemblance avec les petites voitures des vinaigriers.
+[0:30:30] Des vinaigriers ! Et au-dessus, celui qui est porté, c'est le poireau, quoi !
+[0:30:35] Et bien là, pour l'instant, le poireau, malheureusement, Valentin !
+[0:30:40] Et bien vous gagnez quand même une enceinte !
+[0:30:42] Voilà, Valentin, canard, cactus, licorne ou encore lapin !
+[0:30:46] Voici Valentin pour vous cette enceinte sans fil lumineuse qui deviendra le compagnon idéal des petits, c'était grand.
+[0:30:52] C'est une enceinte sans fil et lumineuse, alors là c'est quand même merveilleux, je trouve ça très très sympathique, vous avez énormément de culture
+[0:31:01] et je vous le dis sincèrement, vous revenez quand vous voulez parce que vous avez été un candidat très brillant.
+[0:31:06] Merci beaucoup.
+[0:31:07] Merci à vous, bravo et bonne chance à Guidel face à Lens.
+[0:31:11] Alençon, Sedan, Annecy.
+[0:31:21] Annecy, Sedan, Alençon.
+[0:31:24] Le sort vous sourit, la sélection s'installe chez vous samedi 6 avril.
+[0:31:28] Venez passer un moment de cours détente et devenez peut-être maître.
+[0:31:32] Appelez le 0149 34520 ou allez sur le site mytf1.fr pour vous inspirer.
+[0:31:38] Je suis très heureux parce que vendredi je fais l'inauguration de la foire du trône.
+[0:31:43] C'est pour une bonne cause et pour la recherche pour les maladies cardiaques.
+[0:31:49] Et samedi je serai à Alençon, donc je suis très très heureux que toutes les équipes,
+[0:31:54] je voudrais qu'on applaudisse très fort toutes les équipes de Sarah avec Johan,
+[0:31:58] avec toutes les filles qui sont là-bas, qui seront comme je le disais à Alençon samedi.
 [0:32:04] Bravo à toutes les équipes qui font des sélections.
-[0:32:07] En tous les cas, bonne chance à vous deux maintenant.
-[0:32:10] Benoît, prêt ?
-[0:32:11] Prêt.
-[0:32:12] Pop !
-[0:32:13] Quelle animatrice présente Télé Shopping sur TF1 depuis 2008 ?
-[0:32:17] Marion Genardy.
-[0:32:18] Mais oui ! C'est son anniversaire aujourd'hui !
-[0:32:22] Joyeux anniversaire Marion Genardy !
-[0:32:26] Joyeux anniversaire Marion Genardy !
-[0:32:30] Joyeux anniversaire Marion Genardy !
-[0:32:33] Marie-Ange-Nardy
-[0:32:35] Joyeux anniversaire
-[0:32:38] Ce que je trouve génial, c'est que l'anniversaire de Marie-Ange-Nardy tombe un mardi.
-[0:32:44] Joyeux anniversaire, Marie-Ange-Nardy
-[0:33:00] Accueillons Anne-Sophie !
-[0:33:04] Gidèle Le Morbihan
-[0:33:08] C'est juste à côté de l'aéroport de l'Ambiway ?
-[0:33:11] L'Ambiway, oui, c'est ça, à côté de l'Orient, du coup.
-[0:33:13] Si vous ne connaissez pas le bagade de Lambiouet, c'est juste à côté de chez vous.
-[0:33:16] C'est ça, il y a le Festival Interceltique tout en août, premier chemin d'août à chaque fois, donc ils sont toujours de la partie.
-[0:33:21] Et ben voilà, à la cordemuse Anne-Sophie aujourd'hui !
+[0:32:06] En tous les cas, bonne chance à vous deux maintenant.
+[0:32:09] Benoît, prêt ?
+[0:32:10] Prêt.
+[0:32:11] Qu'elle animatrice présente téléshopping sur TF1 depuis 2008 ?
+[0:32:16] Marie-Ange Nardi. Mais oui ! C'est son anniversaire aujourd'hui !
+[0:32:21] Joyeux anniversaire Marie-Ange Nardi !
+[0:32:25] Joyeux anniversaire Marie-Ange Nardi !
+[0:32:29] Joyeux anniversaire Marie-Ange Nardi !
+[0:32:37] Ce que je trouve génial, c'est que l'anniversaire de Marie-Ange Nardi tombe un mardi.
+[0:32:42] Vailleux anniversaire, rayons-e-marvie, accueillons Anne-Sophie, Gidèle, Le Morbihan.
+[0:33:08] C'est juste à côté de l'aéroport de l'Hambiouet.
+[0:33:11] L'Hambiouet, oui, c'est ça, oui, à côté de l'Orient, du coup.
+[0:33:13] Si vous ne connaissez pas le bagade de l'Hambiouet, c'est juste à côté de chez vous.
+[0:33:16] C'est ça, il y a le Festival Interceltique tout en août, première semaine d'août à chaque fois, donc ils sont toujours de la partie.
+[0:33:21] Et ben voilà, à l'accord de muse, Anne-Sophie aujourd'hui !
 [0:33:25] Et toujours au bignou, Benoît !
-[0:33:29] Ça va Benoît ?
-[0:33:31] Attention, attention, c'était à vous Anne-Sophie, êtes-vous prête ?
-[0:33:36] Prête.
-[0:33:37] Top ! Donc quel trou d'une aiguille fait-on passer le fil de couture ?
-[0:33:41] le je passe le chat qui est la maman de nicolas jacques charrier fils de jacques
-[0:33:47] jacques chirac la maman elle s'appelle pas jacques chirac la maman elle
-[0:33:55] s'appelle brigitte bardot j'étais parti avec jacques
-[0:33:58] ansofit quel type de siège désigne aussi un groupe de poissons le bocal
-[0:34:06] Un banc ! Qui est l'ex-femme de David Alidet et d'Arthur ?
-[0:34:11] Celle de Févur !
-[0:34:12] Eh ben ça va ! Eh ben on a eu chaud !
-[0:34:16] Benoît ! Top !
-[0:34:19] Dans quel film Edward Norton joue-t-il un néo-nazi repenti ?
-[0:34:24] American Historiction !
-[0:34:29] Anne-Sophie, à vous !
+[0:33:29] Ca va Benoît ?
+[0:33:31] Attention, attention !
+[0:33:33] C'était à vous Anne-Sophie, êtes-vous prête ?
+[0:33:35] Prête !
+[0:33:37] Dans quel trou d'une aiguille fait-on passer le fil de couture ?
+[0:33:41] Je passe !
+[0:33:43] Le chat !
+[0:33:45] Qui est la maman de Nicolas-Jacques Charrier, fils de Jacques ?
+[0:33:47] Jacques Chirac !
+[0:33:49] Top !
+[0:33:51] La maman, elle s'appelle pas Jacques Chirac !
+[0:33:53] La maman, elle s'appelle Brigitte Bardot.
+[0:33:56] Brigitte est partie avec Jacques.
+[0:33:58] Anne-Sophite.
+[0:34:01] Pop !
+[0:34:02] Quel type de siège désigne aussi un groupe de poissons ?
+[0:34:05] Le Boccal.
+[0:34:07] Un banc !
+[0:34:08] Qui est l'ex-femme de David Alidet et d'Arthur ?
+[0:34:11] La Estelle de Févure.
+[0:34:13] Eh ben ça va !
+[0:34:14] Eh ben on a eu chaud !
+[0:34:17] Benoît.
+[0:34:18] Pop !
+[0:34:19] Dans quel film ?
+[0:34:21] Edward Norton joue-t-il un néo-nazi repenti ?
+[0:34:25] American Historician
+[0:34:26] Anne Sophie, à vous !
 [0:34:33] Quel pays est majoritairement peuplé par les Khmer ?
-[0:34:38] La Thaïlande ?
-[0:34:39] Le Cambodge. Quelle est la capitale de la Norvège ?
-[0:34:43] Stockholm.
-[0:34:44] Oslo. Quelle boisson alcoolisée est le brouillis ?
-[0:34:49] De la vodka.
-[0:34:50] Du vin. Quelle était le prénom du photographe Douano ?
-[0:34:54] Robert.
-[0:34:57] Benoît.
-[0:35:00] Quelle reine d'Egypte ? Un nom signifiant la belle est venue ou la parfaite est arrivée.
-[0:35:05] La cléopâtre.
-[0:35:06] Nefertiti
-[0:35:08] Qui a chanté les Dalton en 1967 ?
-[0:35:10] Jeudessein
-[0:35:12] Oui
+[0:34:37] Euh...
+[0:34:39] La Thaïlande ?
+[0:34:40] Le Cambodge !
+[0:34:41] Quelle est la capitale de la Norvège ?
+[0:34:44] Stockholm !
+[0:34:44] Oslo !
+[0:34:46] Quelle boisson alcoolisée est le brouillis ?
+[0:34:49] Euh... De la vodka ?
+[0:34:50] Du vin !
+[0:34:52] Quel était le prénom du photographe Douano ?
+[0:34:55] Robert
+[0:34:58] Benoît
+[0:35:01] Quelle reine d'Égypte, un nom signifiant la belle est venue ou la parfaite est arrivée ?
+[0:35:06] La cléopâtre
+[0:35:08] Nefertiti
+[0:35:09] Qui a chanté les Dalton en 1967 ?
+[0:35:12] Jeudassin
 [0:35:14] Anne-Sophie
-[0:35:16] Selon l'expression que se met-on dans l'œil
-[0:35:18] lorsqu'on se trompe complètement
+[0:35:16] Selon l'expression que se mettons dans l'œil lorsqu'on se trompe complètement ?
 [0:35:20] Le doigt
-[0:35:22] Jusqu'aux coudes
-[0:35:24] Benoît
-[0:35:26] Dans quelle région française, célèbre pour son cidre,
-[0:35:28] peut-on rencontrer des bigoudennes ?
-[0:35:30] La Bretagne
-[0:35:32] Not!!!
-[0:35:34] La Bretonne
-[0:35:36] Anne-Sophie
-[0:35:38] Top!
-[0:35:40] Quel auteur de science-fiction a écrit la
-[0:35:42] saga d'une ?
-[0:35:44] Herbert
-[0:35:46] Comment les français appellent-ils leurs
-[0:35:48] astronautes ?
-[0:35:50] Les spactionnodes
-[0:35:52] evening
-[0:35:55] pour Anne-Sophie
-[0:36:02] CANIGALO
-[0:36:04] Anne-Sophie Roulotte
-[0:36:06] du demeure du XIXe siècle, voici pour vous un voyage de 3 jours en famille à choisir parmi 436 jours.
-[0:36:12] Vous avez été super. Merci à vous en tout cas.
-[0:36:15] Vous embrassez tous les Bretons. Oui, je ne me manquerai pas.
-[0:36:17] Tous les Ménirs. Et vous êtes bienvenue en Bretagne.
-[0:36:19] Les Dolmens. Ouais. Super. Merci.
+[0:35:21] Jusqu'au coude ?
+[0:35:23] Benoît
+[0:35:24] Dans quelle région française célèbre pour son cidre peut-on rencontrer des bigouden.
+[0:35:30] La Bretagne.
+[0:35:32] La Bretonne.
+[0:35:35] Anne-Sophie.
+[0:35:38] Quelle auteur de science fiction a écrit la saga d'une ?
+[0:35:43] Herbert.
+[0:35:45] Comment les français appellent-ils leurs astronautes ?
+[0:35:49] Les cosmonautes.
+[0:35:50] Les spacionnodes.
+[0:35:52] Et Benoît reste maître de minuit, pour Anne-Sophie Galligallo.
+[0:36:03] Anne-Sophie Roullotte, maison Normande, ou demeure du 19e siècle.
+[0:36:07] Voici pour vous un voyage de 3 jours en famille à choisir parmi 436 jours.
+[0:36:12] Vous avez été super.
+[0:36:13] Merci à vous en tout cas.
+[0:36:14] Vous embrassez tous les Bretons.
+[0:36:15] Oui, j'y manquerai pas.
+[0:36:16] Tous les Menhirs.
+[0:36:17] Et vous êtes bienvenue en Bretagne.
+[0:36:18] Les Dolmens.
+[0:36:19] Ouais.
+[0:36:20] Super, merci.
 [0:36:21] Merci à vous.
-[0:36:23] Et bonne chance à Benoît pour ce coup de maître.
-[0:36:33] Et n'oublions pas qu'à chaque bonne réponse en coup de maître,
-[0:36:36] et bien nous faisons un don pour le site action de 5000 euros et chez vous vous
-[0:36:42] n'hésitez pas à faire un don également c'est le 110 ou alors vous allez sur le
-[0:36:45] site si d'action point orgue ne l'oublions pas et comme vous pouvez le
-[0:36:50] voir cela fait 25 ans cette lutte et tf1 est de tout coeur avec tous ceux qui
-[0:36:57] sont là derrière leur écran première question parmi les artistes
-[0:37:03] français on trouve le chanteur charlély peinture sculpture ou l'autre ce sera
-[0:37:17] l'autre le très grand charlély couture et charlély couture est la bonne réponse
-[0:37:24] bienvenue en france il est parti aux états unis pendant très longtemps et là il est
-[0:37:35] bienvenue, il n'y a pas si longtemps que ça
-[0:37:37] extraordinaire
-[0:37:39] 10 000 euros
-[0:37:41] c'est très très bon pour vous
-[0:37:43] qui appelez au 3680
+[0:36:22] Et bonne chance à Benoît pour ce coup de maître.
+[0:36:27] Et n'oublions pas qu'à chaque bonne réponse en coup de maître,
+[0:36:36] eh bien nous faisons un don pour le site Action de 5000 euros.
+[0:36:41] Et chez vous, vous n'hésitez pas à faire un don également, c'est le 110.
+[0:36:44] Ou alors vous allez sur le site siteaction.org.
+[0:36:48] Ne l'oublions pas. Et comme vous pouvez le voir,
+[0:36:50] Cela fait 25 ans, cette lutte TF1 est de tout cœur avec tous ceux qui sont là, derrière leur écran.
+[0:37:00] Première question.
+[0:37:02] Parmi les artistes français, on trouve le chanteur Charles-Élie Pinture, Sculpture ou l'autre ?
+[0:37:16] Ce sera l'autre, le très grand Charles-Élie Couture.
+[0:37:19] Charlely Couture est la bonne réponse.
+[0:37:26] Il est revenu en France, il était parti aux États-Unis pendant très longtemps, et là il est revenu il n'y a pas si longtemps que ça.
+[0:37:37] Extraordinaire.
+[0:37:39] 10 000 euros, c'est très très bon pour un vieux qui appelait au 3680 pour...

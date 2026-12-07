@@ -1,132 +1,195 @@
-# 10213268519680307 25/05/2018 fenêtre 0:31:32 -> 0:41:28 (Whisper medium)
-[0:31:32] Kinésithérapeute, ne répondez pas à ça. Vous imaginez la moelle.
-[0:31:37] Non mais à un moment donné, je me suis dit, ça ne va pas sortir. J'étais en panique.
-[0:31:41] Si la moelle sortait, si la moelle sortait pas !
-[0:31:45] Merci d'accueillir Cédric aux 12 coups de midi.
-[0:32:02] Super sympathique Kinésithérapeute, devenu de la Moselle, proche de Tionville et proche de Grenoble-en-Isère.
-[0:32:09] Voici Véronique, 50ème participation aujourd'hui.
-[0:32:15] Un plaisir de vous avoir.
-[0:32:17] Véronique, c'était à vous.
-[0:32:20] Top ! Dans quelle ville le tableau Guernica est-il exposé ?
+# 10213268519680307 25/05/2018 fenêtre 0:29:02 -> 0:41:28 (Whisper medium)
+[0:29:02] Et Ingrid Bergman.
+[0:29:04] Je dirais Casablanca.
+[0:29:08] Casablanca.
+[0:29:13] Bien notre kiné aujourd'hui, sa compagne Sandra est ravie, elle veut l'être.
+[0:29:24] Désolé pour jolie Tiffany de Perret, proche La Rochelle, qui repart quand même avec un joli cadeau photo estivale.
+[0:29:33] Tiffany, pour immortaliser vos plus beaux instants et en profiter immédiatement, voici un appareil photo instantané,
+[0:29:38] avec sa large palette d'options.
+[0:29:40] Vraiment super super, merci à vous.
+[0:29:42] Et Cédric,
+[0:29:44] très très très bon candidat,
+[0:29:46] notre kinésithérapeute
+[0:29:48] va tenter de détrôner Véronique.
+[0:29:52] Aigé le Havre Toulouse
+[0:29:58] Aigé le Havre Toulouse
+[0:30:00] Aigé le Havre Toulouse
+[0:30:02] Tous à vos sélections
+[0:30:04] qui s'installent chez vous samedi 2 juin
+[0:30:06] pour devenir maître peut-être
+[0:30:08] à numéro 1, seul le 0149 3450
+[0:30:10] Ou bien le site magique mytf.fr
+[0:30:12] Bravo pour ce très joli parcours
+[0:30:14] Cédric, c'est la Moselle
+[0:30:16] Tout à fait, la Moselle
+[0:30:18] Véronique, c'est l'anniversaire de Z
+[0:30:20] Mais c'est quand même votre cinquantième
+[0:30:22] participation aujourd'hui
+[0:30:24] Êtes-vous prêtes ?
+[0:30:26] Concentrés
+[0:30:28] Combien de côtés a un pentagone ?
+[0:30:30] Cinq
+[0:30:32] Cédric
+[0:30:34] A quel parfum est la sauce dont
+[0:30:36] on nappe traditionnellement les profiteroles ?
+[0:30:38] Chocolat
+[0:30:40] Chocolat
+[0:30:42] Véronique
+[0:30:44] Top ! Lors de quelle course ?
+[0:30:46] Les cyclistes doivent-ils emprunter
+[0:30:48] la terrible trouée d'Harenberg ?
+[0:30:50] Le Paris Roubaix
+[0:30:52] Ça c'est fort
+[0:30:54] C'est très fort, c'est d'oïc
+[0:30:56] Top ! En menuiserie, quelle nom
+[0:30:58] porte le trou pratiqué dans une pièce de bois
+[0:31:00] pour recevoir le tenon ?
+[0:31:02] La mortaise
+[0:31:04] Quelle partie de l'œuf utilise-t-on
+[0:31:06] Est-ce qu'on utilise-t-on pour faire une mayonnaise ?
+[0:31:08] La jaune.
+[0:31:09] Et oui.
+[0:31:10] On s'accroche ?
+[0:31:12] Oui.
+[0:31:13] Top !
+[0:31:14] Quel petit creux voit-on sur les manteaux de Kirk Douglas, John Travolta ou Ben Affleck ?
+[0:31:19] Une faucette.
+[0:31:20] Oui, c'est une faucette.
+[0:31:23] Cédric.
+[0:31:24] Top !
+[0:31:25] Quelle matière molle est contenue dans la plupart des os du corps ?
+[0:31:29] La moelle.
+[0:31:30] Si vous, un kinésithérapeute, ne répondez pas à ça.
+[0:31:35] J'imaginais la moelle.
+[0:31:37] A un moment donné, je me suis dit que ça ne va pas sortir.
+[0:31:40] J'étais en panique.
+[0:31:41] Si la moelle sortait, si la moelle sortait pas...
+[0:31:45] ...et d'accueillir Cédric au 12 coups de minuit.
+[0:32:02] Super sympathique kinésithérapeute
+[0:32:05] venu de la Moselle, proche de Chionville
+[0:32:08] et proche de Grenoble-en-Isère.
+[0:32:10] Voici Véronique, 50e participation aujourd'hui.
+[0:32:14] Applaudissements
+[0:32:16] Un plaisir de vous avoir.
+[0:32:18] Véronique, c'était à vous, top !
+[0:32:21] Dans quelle ville le tableau Guernica est-il exposé ?
 [0:32:24] Madrid.
-[0:32:25] Cédric.
-[0:32:28] Top ! Dans le Sid de Corneille, qu'est-ce qui n'attend point le nombre des années ?
-[0:32:33] La valeur !
-[0:32:36] À combien d'années un quart de siècle équivaut-il ?
-[0:32:38] 25.
-[0:32:39] C'est vrai.
-[0:32:40] Véronique ?
-[0:32:41] Top ! Quel ex-Charlot chantait le générique de la série Marque et Sophie ?
-[0:32:47] Rinaldi ! Gérard !
-[0:32:51] Marque et Sophie !
-[0:32:54] À toi Cédric !
-[0:32:55] Top ! Quel océan se trouve le plus au sud de la planète ?
-[0:33:00] Le Pacifique !
-[0:33:02] Austral ! Vu de dessus qu'elle est la forme géométrique d'une classique boîte à chaussures ?
-[0:33:07] Rétangulaire !
-[0:33:09] Jusque là oui ! Véronique !
-[0:33:13] De quel pays Xi Jinping est-il le président depuis 2013 ?
-[0:33:17] Chine.
+[0:32:28] Cédric, top !
+[0:32:30] Dans le Cid de Corneille, qu'est-ce qui n'attend point le nombre des années ?
+[0:32:35] La Valeur !
+[0:32:37] À combien d'années un quart de siècle équivaut-il ?
+[0:32:39] 25.
+[0:32:40] C'est vrai.
+[0:32:41] Véronique, top !
+[0:32:43] Quel ex-Charlot chantait le générique de la série Marque et Sophie ?
+[0:32:47] Rinaldi.
+[0:32:49] Gérard.
+[0:32:51] Marc et Sophie, à toi Cédric.
+[0:32:55] Quelle océan se trouve le plus au sud de la planète ?
+[0:33:00] Le Pacifique.
+[0:33:02] Austral, vu de dessus qu'elle est la forme géométrique d'une classique boîte à chaussures ?
+[0:33:07] Rétangulaire.
+[0:33:08] Jusque-là, oui.
+[0:33:10] Véronique.
+[0:33:14] De quel pays Xi Jinping est-il le président depuis 2013 ?
+[0:33:18] Chine.
 [0:33:20] Cédric.
-[0:33:21] Comment appelle-t-on l'assemblage de plusieurs atomes ?
-[0:33:25] Face.
-[0:33:28] Molécule.
-[0:33:29] Sur quel aéroport s'est posé Charles Lindbergh à l'issue de sa fameuse traversée ?
-[0:33:33] New York.
-[0:33:34] Le Bourget.
-[0:33:35] Qu'est-ce que la tête de moine suisse ?
-[0:33:38] Fromage.
-[0:33:39] Et oui.
-[0:33:40] Véronique.
-[0:33:41] Top.
-[0:33:42] Dans la religion catholique, quel péché capital consiste à rechercher des plaisirs charnels ?
-[0:33:47] la luxure
-[0:33:49] oh ouaiiiiis
-[0:33:51] pardon c'est moi
-[0:33:53] bon anniversaire
-[0:33:55] cédric
-[0:33:57] à quel membre de sa famille yannick noa s'adresse-t-il dans sa chanson
-[0:33:59] jimon papatara
-[0:34:01] à son papa
-[0:34:03] et ben non c'était son grand-père
-[0:34:05] Vérolik reviendra
-[0:34:07] à 21ème
-[0:34:12] participation
-[0:34:14] c'est drôle, à l'heure de la Véro
-[0:34:16] on fera sa 52ème
+[0:33:21] Top ! Comment appelle-t-on l'assemblage de plusieurs atomes ?
+[0:33:27] Molécule ! Sur quel aéroport s'est posé Charles Lindbergh à l'issue de sa fameuse traversée ?
+[0:33:33] Le Bourget ! Qu'est-ce que la tête de moine suisse ?
+[0:33:38] Véronique ! Top ! Dans la religion catholique, quel péché capital consiste à rechercher les plaisirs charnels ?
+[0:33:47] La luxure !
+[0:33:48] Ah ouaiiiiis, pardon c'est moi, bon anniversaire, Cédric, top !
+[0:33:56] A quel membre de sa famille Yannick Noah s'adresse-t-il dans sa chanson « J'ai mon papa Tara » ?
+[0:34:00] A son papa.
+[0:34:01] Comment ?
+[0:34:02] A son papa.
+[0:34:03] Et ben non, c'était son grand-père.
+[0:34:05] Vero League reviendra demain !
+[0:34:08] Huitième participation d'Ed, c'est drôle, à l'heure de la Vero, on fera sa cinquante-huitième.
 [0:34:18] ...
-[0:34:51] Fête des mers, attention, urgence.
-[0:34:53] Fête des mers, dimanche.
-[0:34:55] Trois cadeaux incroyables, jamais vus.
-[0:34:58] Premièrement, un rêve.
-[0:35:00] Le voyage de vos rêves.
-[0:35:03] C'est chez New York, Mexique, la Havane, le Japon, à Tionville.
-[0:35:09] C'est vous qui choisissez votre destination avec la personne de votre choix.
-[0:35:14] Également pour la fête des mers, on vous offre peut-être une voiture.
-[0:35:17] Vous imaginez, oh là là, la citadine de votre choix.
-[0:35:20] vous nous donnez la marque la couleur le modèle on s'occupe de tout ça c'est
-[0:35:24] jamais fait mais bon nous on ose et enfin pour vous gâter et gâter ceux que
-[0:35:28] vous aimez et bien on ajoute ce chèque de 10.000 euros
-[0:35:34] il est beau il est là
-[0:35:38] pour son anniversaire c'est z qui paye comme vous pouvez le voir
-[0:35:41] chèque signé z tirage au sort dimanche 36 80 c'est facile 3 6 8 0
-[0:35:48] et le mot midi M-I-D-I que vous envoyez au 7 13 13, vous allez être tiré au sort pour la fête des mères.
-[0:35:56] Question première.
-[0:36:04] 20 ans après son apparition, quel petit animal virtuel a fait son grand retour dans les magasins en octobre dernier ?
+[0:34:51] Fête des mers! Attention, urgence!
+[0:34:54] Fête des mères dimanche, trois cadeaux incroyables, jamais vus, premièrement un rêve, le voyage de vos rêves, c'est chez New York, Mexique, la Havane, le Japon, à Tionville.
+[0:35:10] C'est vous qui choisissez votre destination avec la personne de votre choix.
+[0:35:14] choix également pour la fête des mers on vous offre peut-être une voiture vous
+[0:35:17] imaginez oh là là la citadine de votre choix vous nous donnez la marque la
+[0:35:22] couleur le modèle on s'occupe de tout ça c'est jamais fait mais bon nous on
+[0:35:25] ose et enfin pour vous gâter et gâter ceux que vous aimez et bien on
+[0:35:29] ajoute ce chèque de 10 000 euros
+[0:35:34] il est beau il est là pour son anniversaire c'est z qui paye comme
+[0:35:40] Vous pouvez le voir, chèque signé Z, tirage au sort dimanche 3680, c'est facile, 3680 et le mot midi, M-I-D-I, que vous auriez au 7-13-13, vous allez être tiré au sort pour la fête des maires.
+[0:35:56] Question première. 20 ans après son apparition, quel petit animal virtuel a fait son grand retour dans les magasins en octobre dernier ?
 [0:36:11] Ça vous parle ?
 [0:36:12] Peut-être le Tamagotchi.
-[0:36:14] Soit le Pokémon.
-[0:36:16] Soit le Tamagotchi ou l'autre.
+[0:36:14] Soit le Pokémon, soit le Tamagotchi ou l'autre.
 [0:36:21] Tamagotchi.
-[0:36:22] Derrière l'autre, il y a le Furby, j'adore le Furby aussi, c'est le Tamagotchi, alors ça c'était l'enfer ça !
-[0:36:34] Deuxième question, en handball, comment appelle-t-on la surface devant les buts occupés uniquement par le gardien ?
-[0:36:45] La zone
-[0:36:48] Le territoire
+[0:36:23] Derrière l'autre, il y a le Furby.
+[0:36:27] J'adore le Furby aussi, c'est le Tamagotchi.
+[0:36:31] Alors ça, c'était l'enfer ça.
+[0:36:35] Deuxième question en handball.
+[0:36:39] Comment appelle-t-on la surface devant les buts?
+[0:36:42] occupé uniquement par le gardien.
+[0:36:46] La zone.
+[0:36:48] Le territoire.
 [0:36:51] L'autre.
-[0:36:52] Je dirais la zone, je ne connais pas trop la zone.
+[0:36:54] Je dirais la zone, je ne connais pas trop, la zone.
 [0:36:57] Derrière l'autre.
 [0:36:59] Oh, il y a l'enclos.
-[0:37:01] Et c'est la zone.
-[0:37:07] Un seul gardien de but, Thierry Omeyer.
+[0:37:03] Et c'est...
+[0:37:05] la zone.
+[0:37:10] Un seul gardien de but, Thierry Omeyer.
 [0:37:13] Que ce soit clair.
-[0:37:15] Question suivante littéralement.
-[0:37:17] Comment on traduit en français le mot japonais?
-[0:37:19] Yakitori.
-[0:37:20] Petite brochette.
-[0:37:25] Oiseau grillé.
-[0:37:29] Oiseau grillé.
-[0:37:30] Derrière l'autre, champignons parfumés ?
-[0:37:35] Non.
-[0:37:38] Ne riez pas maintenant.
-[0:37:40] C'est une bonne réponse, oiseau grillé.
-[0:37:43] C'est des petites brochettes plutôt grilles, mais littéralement ça signifie oiseau grillé.
-[0:37:47] C'est bien.
-[0:37:48] Yakitori.
-[0:37:49] Pour l'instant tout va très bien.
-[0:37:52] Avant dernière question.
-[0:37:56] Quel nom porte le massif préalpin ?
-[0:38:00] S'étendant sur le nord-est de l'Italie et l'ouest de la Slovénie,
-[0:38:07] les Alpes-Cottiennes, les Alpes-Juliennes, les Alpes-Masquées.
-[0:38:19] Je dis Julienne.
-[0:38:21] Les Alpes-Juliennes. Je connais pas ça.
-[0:38:26] Derrière l'autre, il y a les Alpes-Pénines.
+[0:37:14] Question suivante, littéralement, comment on traduit-on en français le mot japonais ?
+[0:37:19] Yakitori, petite brochette, oiseau grillé, l'autre ?
+[0:37:29] Derrière l'autre ? Champignon parfumé ?
+[0:37:36] Non !
+[0:37:38] Ne riez pas maintenant !
+[0:37:40] C'est une bonne réponse, oiseau grillé !
+[0:37:43] C'est une petite brochette, littéralement, ça signifie oiseau grillé.
+[0:37:48] Yakitori pour l'instant tout va très bien avant dernière question
+[0:37:56] quel nom porte le massif pré alpins s'étendant sur le nord-est de l'italie
+[0:38:04] et l'ouest de la slovenie les alpes quotidiennes les alpes juliennes les
+[0:38:18] les Alpes masquées.
+[0:38:20] Je vais dire Julienne.
+[0:38:22] L'alpe Julienne.
+[0:38:25] Je ne connais pas ça.
+[0:38:27] Derrière l'autre,
+[0:38:31] il y a les Alpes pénines.
 [0:38:33] La réponse est...
-[0:38:40] Et la chance vous sourit, les Alpes, Julienne ?
-[0:38:44] Oui, qui s'étend sur le Frioul-Vénécy-Julienne, c'est l'Italie, et sur l'Istrie et la Carniole, c'est la Slovénie.
-[0:38:51] Leur nom vient de la Gents-Giulia, c'était une grande famille romaine dont Jules César faisait partie.
-[0:38:56] Fou lolo ! Alors là, un petit coup de chance et vous allez avoir la chance d'être tiré au sort.
-[0:39:02] Il y aura un tirage au sort dimanche évidemment pour la fête des Maman,
+[0:38:40] Et la chance vous sourit,
+[0:38:42] les Alpes juliennes.
+[0:38:44] Oui, qui s'étendent sur le Frioul-Vénéci-Julienne,
+[0:38:46] c'est l'Italie,
+[0:38:48] et sur l'Istrie et la Carniol, c'est la Slovénie.
+[0:38:50] Et leur nom vient de la Gens Julia, c'était une grande famille romaine dont Jules César faisait partie.
+[0:38:56] Alors là, un petit coup de chance et vous allez avoir la chance d'être tiré au sort.
+[0:39:01] Il y aura un tirage au sort dimanche évidemment pour la fête des mamans,
 [0:39:06] mais il va y avoir un tirage au sort dans quelques instants à l'issue de notre émission.
-[0:39:11] Alors, faites-vous plaisir en cette belle journée anniversaire de Z3680
-[0:39:17] où le mot midi au 7 13 13 c'est la dernière question.
-[0:39:22] Quel mammifère, voisin du blaireau, est réputé pour être l'un des plus féroces de la savane africaine ?
-[0:39:32] Le ratel.
-[0:39:34] Le cerveau, l'autre c'est le râtel. Qu'est ce qu'est le râtel?
-[0:39:43] Le râtel c'est de la famille du bléro. Il est le pelage plutôt noir au niveau des pâtes mais la tête et tout le dos est argenté.
-[0:39:55] Derrière l'autre on nous propose le babirusa.
-[0:40:01] ça et le cerveau le cerveau alors je crois que c'est plutôt un fait là la
-[0:40:10] réponses.
+[0:39:10] Alors faites-vous plaisir en cette belle journée anniversaire de Z3680
+[0:39:16] C'est la dernière question.
+[0:39:21] Quel mammifère, voisin du bléro, est réputé pour être l'un des plus féroces de la savane africaine ?
+[0:39:30] Le ratel, le serval, l'autre ?
+[0:39:38] C'est le ratel.
+[0:39:39] Qu'est-ce qu'un ratel ?
+[0:39:43] Ratel, donc c'est de la famille des blaireaux, il est, bon, le pelage plutôt noir au niveau des pattes, mais la tête et tout le dos est argenté.
+[0:39:56] Voilà.
+[0:39:57] Derrière l'autre on nous propose le baby roussa.
+[0:40:02] Ah non, le baby roussa est une sorte de cochon.
+[0:40:05] Et le serval ?
+[0:40:06] Le serval, alors je crois que c'est plutôt un feline.
+[0:40:09] La réponse ?
+[0:40:11] Présente sur le plateau, partagé avec Véronique, c'est une 10 000 euros et c'est un jeu d'enfants pour vous.
+[0:40:39] En défaite, maintenant, maintenant, 36,80, le mot midi au 7, 13, 13, Véronique et Angélique sont là.
+[0:40:48] C'est bon Angélique ? Oui. Moi je trouve ça merveilleux.
+[0:40:54] Une cagnotte à 261 886 euros.
+[0:41:00] C'est beaucoup plus que vous espériez.
+[0:41:02] Ça va vous changer la vie, cette émission.
+[0:41:04] On en est vraiment ravis.
 [0:41:06] Et l'émission n'est peut-être pas terminée.
-[0:41:09] Elle n'est peut-être pas terminée en surprise parce qu'alors là, surprise, surprise, on est dans l'actu.
-[0:41:18] Pour la fête des voisins, rien de mieux que se retrouver autour de ce magnifique barbecue pour mener une bonne petite bavette.
-[0:41:24] Il est en céramique, il possède un couvercle à charnière.
+[0:41:09] C'est peut-être pas terminé en surprise,
+[0:41:16] parce que alors là, surprise, surprise,
+[0:41:18] on est dans l'actu.
+[0:41:19] Pour la fête des voisins, rien de mieux
+[0:41:21] que se retrouver autour de ce magnifique barbecue
+[0:41:23] pour payer une bonne petite bavette.
+[0:41:25] Il est en céramique, il possède un couvercle à charnière.
