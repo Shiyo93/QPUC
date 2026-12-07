@@ -7,13 +7,8 @@
 10/05/2018|Sur un pipeau, combien de trous|RÉPONSE : voix2 entend « Sept » et l'ancien Whisper « 6 », le candidat est validé sans que le chiffre soit certain, non vérifié sur le web
 13/05/2018|Comment appelle-t-on l'ensemble des ustensiles utilisés|LIBELLÉ : entendu « sustentiles utilisés pour manger et représenter les aliments », reconstitué « ustensiles... présenter » sans OCR
 06/05/2018|D'après le titre d'une de|OMISSION : entendu « D'après le titre d'une de ses chansons, quel chanteur est fan de Paul Knaif / Paul Knife ? » réponse du candidat « Pascal Obispo » validée mais nom propre (Paul ...) impossible à reconstituer
-16/05/2018|Vers 1160, quel auteur français a|LIBELLÉ : « Vers 1160 » est entendu juste avant la question (voix2 et ancien Whisper) mais absent de l'OCR, rattachement à la question non certain
 20/05/2018|Quelle langue ancienne est étudiée par|LIBELLÉ : début du coup fatal hors fenêtre voix2, reconstitué depuis l'ancien Whisper (« qui est le langue ancien étudié par un latiniste »)
-24/05/2018|Selon John Lennon, qui était plus|LIBELLÉ : voix2 ne couvre pas le coup fatal de cette émission (fenêtre décalée), libellé reconstitué depuis l'ancien Whisper seul (« selon John Lennon qui était plus populaire que Jésus »)
-24/05/2018|Quel médecin animateur a lancé le|LIBELLÉ : ancien Whisper seul (« magazine Santé Dr. Goode en librairie »), titre Dr Good ! vérifié mais formulation exacte incertaine
-24/05/2018|Quelle série télé des années 1980|LIBELLÉ : ancien Whisper très déformé (« séries télés des années 1980 à portiers trop originales / Murder she wrote / Arabesque »), reconstitué
 24/05/2018|Quel mot désigne à la fois un|LIBELLÉ : ancien Whisper seul (« quel mot désigne un copain et un membre du parti communiste »), « à la fois » supposé
-24/05/2018|Quel film de Steven Spielberg a|LIBELLÉ : ancien Whisper seul (« a causé beaucoup de temps au grand requin blanc »), « tort » supposé
 24/05/2018|Quel cardinal Richard Lueu|OMISSION : entendu « Quel cardinal... » puis « Richard Lueu » (probablement Richelieu), question incomplète dans l'ancien Whisper seul
 24/05/2018|il est Beatles, qui cherche un|OMISSION : entendu « il est Beatles, qui cherche un or pailleur. De l'or, » (question sur celui qui cherche de l'or ? réponse orpailleur ?), illisible dans l'ancien Whisper seul
 24/05/2018|Le poteur est-il une province|OMISSION : entendu « Le poteur est-il une province ? L'Irlande. » (question sur une province irlandaise ?), illisible dans l'ancien Whisper seul
@@ -23,19 +18,12 @@
 17/06/2018|Quel pays voisin de la France|LIBELLÉ : voix2 entend « Quel pays voisin d'une autre est indissociable du couteau et du coucou », OCR illisible (« ISIN ... indissociable ») ; complément « de la France » reconstitué
 23/06/2018|En argot, qu'est-ce qu'une Gova|OMISSION : voix2 et ancienne voix entendent « En argot, qu'est-ce qu'une Gova ? » réponse « Une voiture » ; mot argotique illisible, absent de l'OCR
 23/06/2018|Selon l'expression, moins on en sait|OMISSION : voix2 entend « Selon l'expression, moins on en sait, moins on en dit, mieux on se porte » coupé par la pub, question non reconstituable, absente de l'OCR
-27/06/2018|Quel chevalier d'opérette est accompagné de|LIBELLÉ : « d'opérette » entendu tel quel dans les deux Whisper, sans OCR pour confirmer
-27/06/2018|Quelle actrice Florence Foresti imite-t-elle en|LIBELLÉ : verbe mal entendu (« a-t-elle le saint G »), « imite-t-elle » reconstitué, pas d'OCR
-30/06/2018|Quelle commune du Var est surnommée|LIBELLÉ : le surnom est entendu « Saint-Rap » dans les deux Whisper (Saint-Tropez reconstitué), réponse non entendue, pas d'OCR
 01/07/2018|Sous quel sigle connaît-on mieux la|LIBELLÉ : ordre des mots incertain (« Sous quel signe le connaît-on mieux, la Société protectrice des animaux »), pas d'OCR
 04/07/2018|Quel phénomène naturel, avec l'abrasion, désigne|LIBELLÉ : début de phrase inintelligible dans les deux Whisper (« Qu'elle morimente avec abrasion »), pas d'OCR
 08/07/2018|Quelle actrice est l'héroïne de «|LIBELLÉ : verbe inintelligible (« est-elle esthère de lettre »), « l'héroïne de » reconstitué, pas d'OCR
 08/07/2018|De quel instrument jouait régulièrement Ian|LIBELLÉ : « De quels instruments, avant joué régulièrement » entendu, singulier et verbe reconstitués, pas d'OCR
-12/07/2018|Dans la chanson « Parle à|LIBELLÉ : fin de la question entendue « quel sens Yel donne-t-elle aux lettres FBI » (sujet inconnu, sans doute Fatal Bazooka), pas d'OCR
-12/07/2018|Qu'est-ce qu'on peut avoir au bol|LIBELLÉ : formulation entendue identique dans les deux Whisper mais étrange, réponse « Une coupe » non entendue ni vérifiée
-12/07/2018|De quel mammifère marin Flipper et|LIBELLÉ : « Oum et Flipper » entendu (second nom incertain, Willy supposé), réponse Dauphin entendue
 15/07/2018|Quelle ville d'Europe possède un aéroport|LIBELLÉ : verbe manquant (« Quelle ville d'Europe, un aéroport autrefois connu sous le nom de Cointrin »), pas d'OCR
 13/07/2018|Quel écrivain est l'auteur du célèbre|OMISSION : émission 10213598941340642 (prime time Combat des maîtres) : la fenêtre voix2 ne contient que le coup de maître (50 000 euros) et l'OCR n'a rien d'autre. Le coup fatal Christian contre Xavier (vers 2:03 à 2:11, début avant 2:03:30) n'est lisible que dans l'ancien VOIX (entendu par exemple « quel écrivain est l'auteur du célèbre roman Belle du Seigneur », « capitale officielle de la Tanzanie »), donc aucune ligne produite
-19/07/2018|Quelle partie de leur corps les|LIBELLÉ : voix2 et ancienne voix « selle-fesse / self-fesse », pas d'OCR ; reconstitué en « belfie »
 21/07/2018|Quelle cabane pour les chiens peut|LIBELLÉ : voix2 et ancienne voix « quelle cabane pour les chiens peut-être fiscale(s) pour le contribuable », formulation exacte incertaine (réponse « niche » entendue)
 22/07/2018|Selon l'expression, la terre ferme, c'est|LIBELLÉ : fin de la question et réponse non audibles (voix2 : « selon l'expression la terre ferme c'est le plancher » puis trou) ; complété par l'expression « le plancher des vaches »
 25/07/2018|Si le yin représente le féminin,|LIBELLÉ : voix2 et ancienne voix « si le yin représente le féminin, le yang représente le masculin » sans interrogation audible ; question reconstituée en « que représente le yang ? », pas d'OCR
@@ -64,17 +52,14 @@
 18/08/2018|Quand elles ne sont pas carrées,|LIBELLÉ : entendu « tomates provençales » par les deux Whisper, « tomettes » déduit (aucun OCR)
 20/08/2018|Dans « Quai des brumes »,|LIBELLÉ : entendu « à quelle actrice Gabin dit-il t'as de beaux yeux » (aucun OCR), citation « tu sais » reconstituée
 22/08/2018|Dans les années 80, quel chanteur|LIBELLÉ : entendu « ne portait jamais sans son bandana rouge » (aucun OCR), « sortait » déduit
-23/08/2018|Quel humoriste donnait la réplique à|LIBELLÉ : nom de la fausse pub entendu « Toni Glandil » et lu par l'OCR « Tonyglandyl », orthographe incertaine
 23/08/2018|Comment appelle-t-on la partie rasée|LIBELLÉ : entendu deux fois « le bout de crâne rasé des moines » (aucun OCR), formulation reconstituée
 23/08/2018|Quelle commune provençale célèbre pour son|OMISSION : question coupée entendue « quelle commune provençale célèbre pour son pont à l'automne », fin de la question et réponse jamais audibles (candidate effondrée)
 25/08/2018|Avant que cela soit l'automobiliste lui-même|OMISSION : question coupée entendue « avant que cela soit l'automobiliste lui-même qui distribue le carburant à la station-service », fin de la question illisible, réponse « le pompiste »
 25/08/2018|Quel top model était parodié par|LIBELLÉ : entendu « sous les traits de Claudia Chiffon » (aucun OCR), nom du personnage parodique incertain, réponse déduite Claudia Schiffer
 25/08/2018|De quel mot « kéblo » est-il|LIBELLÉ : entendu « qu'éblot » (aucun OCR), orthographe « kéblo » déduite
 25/08/2018|De quel mot « kéblo » est-il|RÉPONSE : le présentateur donne « Blanquet » (transcription incertaine), « black » déduit, non vérifié sur le web
-28/08/2018|Quel était le montant d'un billet|LIBELLÉ : début de la question mal entendu (« Quel aidé d'enfant le montant d'un billet Pascal ») ; réponse 500 francs donnée par le présentateur
 30/08/2018|Quel est le prénom du chauffeur|LIBELLÉ : entendu « chanteur de l'Huitfuenace dans Rabbi Jacob » ; reconstitué en « chauffeur dans Les Aventures de Rabbi Jacob » (Salomon, chauffeur de Victor Pivert, confirmé sur le web et par la voix)
 30/08/2018|Dans quel film Brigitte Bardot|OMISSION : entendu « Dans quel film Brigitte Bardot s'écrie-t-elle ... monter dans votre Alfa Roméo » (début de la citation inaudible) ; réponse Le Mépris donnée par le présentateur
-31/08/2018|Que veut dire le P de|LIBELLÉ : entendu « Tu veux dire le P de la région Paca ? » (voix ancienne seule, absente de la voix2 et de l'OCR) ; réponse Provence
 07/09/2018|Par définition, une cure thermale utilise|LIBELLÉ : fin de la question non nette (« ...utilise les bienfaits de l'eau » en une seule phrase) ; réponse L'eau
 09/09/2018|Qu'appelle-t-on familièrement|OMISSION : entendu « Qu'appelle-t-on familièrement ... ? Apéro ! Apéritif » (mot manquant dans la question, absente de l'OCR)
 14/09/2018|Comment s'appelle l'hymne national britannique ?|LIBELLÉ : voix2 « L'hymne national britannique s'appelle » (phrase coupée), réponse God Save the Queen entendue et validée, OCR absent
@@ -105,8 +90,6 @@
 19/11/2018|Quel prénom ont en commun le|LIBELLÉ : la voix entend « Quels prénoms ont en commun le chanteur Frérot et le footballeur Ménès » ; singulier retenu (absent de l'OCR)
 19/11/2018|La région de Poméranie se partage|LIBELLÉ : question lue à trou « entre l'Allemagne et la... » sans mot final clair, absente de l'OCR
 20/11/2018|De quel film Michael Haneke a-t-il|LIBELLÉ : les deux Whisper entendent « Duquel de ces films, Michael Haneke a-t-il fait le remake plan par plan » ; absente de l'OCR
-21/11/2018|Autrefois, quelle plante les druides considéraient-ils|LIBELLÉ : reconstitué depuis l'ancien Whisper seul (« quels plantes… sacrés » puis « Le guide au jeu du chifoumi » = Le gui) ; la voix2 ne couvre pas cette partie
-21/11/2018|Comment s'appelle le prince dont l'auteur|LIBELLÉ : reconstitué depuis l'ancien Whisper seul (« Pfeff nous raconte la belle lisse poire »), absent de l'OCR
 21/11/2018|En quel matériau fait-on une construction|OMISSION : mots entendus « en quel matériau… et faites une construction en tech ? » réponse « Du bois » (vers 0:30:07) ; ancien Whisper seul, formulation irrécupérable
 21/11/2018|Quelle escalope de jambon et de|OMISSION : mots entendus « qu'elle escalope de jambon et de fromages fondus et panées ? » candidat « Pass », réponse probable cordon bleu (vers 0:32:09) ; ancien Whisper seul
 23/11/2018|De quelle couleur est la moustache|RÉPONSE : Obélix n'a pas de moustache dans les albums ; la voix donne « Bleu » (rejeté en plaisantant par le présentateur) puis « c'est un rouge » (cheveux rouges), aucune validation claire ni source web
@@ -114,17 +97,9 @@
 26/11/2018|Un misogyne est un homme qui|LIBELLÉ : la voix entend « Un misogyne est un homme qui méprise les femmes » suivi de « Yes » ; la partie interrogative exacte n'est pas audible, absente de l'OCR
 27/11/2018|Dans l'aventure c'est l'aventure quel acteur|OMISSION : mots entendus « Dans l'aventure, c'est l'aventure, quel acteur apprend à ses amis la démarche Aldo La Classe ? » candidat « Je passe », réponse Aldo Maccione ; formulation incohérente dans les deux Whisper, absente de l'OCR
 01/12/2018|D'après le conte musical de Louis|LIBELLÉ : les deux Whisper entendent « D'après le conte musical de Louis Chedid, qui est rose ? Le soldat rose » ; absente de l'OCR
-02/12/2018|Quel journaliste a présenté le 20h|LIBELLÉ : fin de la question (« officie maintenant sur LCI ? ») non entendue, ancien Whisper seulement
 02/12/2018|De quel métal ... la médaille|OMISSION : question sur le métal de la médaille (« De quel métal ... et faites la médaille » ; réponse « En or. Oui. ») illisible dans l'ancien Whisper
 03/12/2018|Quel participe utilise-t-on dans la construction|LIBELLÉ : verbe exact (« utilise-t-on » / « emploie-t-on ») mal capté (« Quels participent et disent-on »)
 04/12/2018|De quelles couleurs sont les feuilles d'Annette|OMISSION : question « De quelles couleurs sont les feuilles d'Annette ? » (candidat « Rouge », présentateur « Verte ») sujet mal entendu, absent de l'OCR
-05/12/2018|Quel saint aimé des petits Alsaciens|LIBELLÉ : fin de la question (« héros de BD ») entendue « de 100p », absente de l'OCR
-06/12/2018|Quelles fleurs peuvent être « mignardises|LIBELLÉ : formulation entendue « Quelles fleurs peuvent-elles être mignardises ? », absente de l'OCR
-06/12/2018|De quoi la fleur appelée «|LIBELLÉ : entendu « appelée bleue », mot exact (bleuet) non confirmé par l'OCR
-06/12/2018|Qui était surnommé « Nabulio »|LIBELLÉ : surnom entendu « Naboulio », orthographe non confirmée par l'OCR
-06/12/2018|Quel ornement pileux Astérix porte-t-il sur|LIBELLÉ : entendu « Quel ornement pileux astérique se porte-t-il sur la figure », formulation incertaine
-07/12/2018|Quel bâtiment où l'on moud le|LIBELLÉ : fin de la question entendue « était autrefois, avant ou à haut » (ancien Whisper), absente de l'OCR
-07/12/2018|Quel Éric, auteur de « L'Exposition|LIBELLÉ : ordre des propositions (auteur de L'Exposition coloniale / membre de l'Académie française depuis 1998) entendu « Quel Éric, auteur de l'Exposition coloniale et membre de l'Académie française »
 08/12/2018|À quel poil les poux de tête|OMISSION : question « À quel poil les poux de tête fixent-ils leurs œufs ? » (entendu « Pop ! À quel poil, les poux de tête fixent-ils leurs œufs ? », réponse « Je ne sais pas », absente de l'OCR)
 08/12/2018|En 2004, qui incarnait le commissaire|LIBELLÉ : nom du commissaire (Antoine Keller ?) et titre (Zodiaque) entendus « Antoine Keller, dont le feuilleton Zodiac », absents de l'OCR
 08/12/2018|Quel mot composé désigne un employé|LIBELLÉ : entendu « Quels mots composés désignent un employé des pompes funèbres », réponse du candidat non audible
@@ -136,7 +111,6 @@
 13/12/2018|Devant quels bureaux sont installés les|LIBELLÉ : formulation entendue une seule fois, absente de l'OCR
 13/12/2018|Quel petit lutin de bande dessinée|LIBELLÉ : question entendue « Quel petit lutin de bande dessinée vive-t-au-pays maudit ? », absente de l'OCR, réponse « Les Schtroumpfs » donnée par le présentateur
 14/12/2018|Quel chanteur pour enfants a pour|OMISSION : question « Quel chanteur pour enfant a pour vrai nom Henri D'Estrase ? » (entendu ainsi dans l'ancien Whisper, réponse « Oui » sans nom audible), nom illisible
-14/12/2018|À quel écrivain d'horreur doit-on le|LIBELLÉ : titre du roman entendu « Couron » (Cujo ? Carrie ?), absent de l'OCR
 14/12/2018|Comment appelle-t-on l'ossature d'un|OMISSION : question « Comment appelle-t-on l'ossature d'un pot ... ? » entendue en fin de coup fatal, tronquée, sans réponse audible
 15/12/2018|Quel cheval de bande dessinée créé|LIBELLÉ : début de la question entendu « Cael Cheval, de bande dessinée créée par Maurice », absent de l'OCR
 15/12/2018|D'après le titre d'une œuvre de|LIBELLÉ : entendu « D'après le titre J.K. Rowling, comment les animaux sont-ils ? », nature de l'œuvre incertaine
@@ -144,17 +118,8 @@
 15/12/2018|Quelle langue oppose-t-on à la langue|LIBELLÉ : « d'oïl » entendu « d'or », déduit des propos du présentateur
 16/12/2018|Pour quelle fête reçoit-on le traditionnel|LIBELLÉ : entendu « Pour quelle fête à Noël reçoit-on le traditionnel catalogue de jouets », absente de l'OCR
 16/12/2018|En 1990, quelle chanteuse interprète la|LIBELLÉ : entendu « quel chanteur » alors que la réponse (Liane Foly) est une femme, absent de l'OCR
-17/12/2018|Selon l'expression, quand on s'active en|LIBELLÉ : question entendue sous forme d'affirmation (« on fait des pieds et des mains »), formulation exacte incertaine
 17/12/2018|En 1978, Alain Souchon s'exclame « On|OMISSION : question « En 1978, Alain Souchon s'exclame... » (suite « On est foutu, c'est fini, on mange trop »), réponse non audible
 17/12/2018|Qu'est-ce qui est dit de faux|OMISSION : dernière question « Qu'est-ce qui est dit de faux quand c'est un maillot de corps ? » (réponse « tricot de peau » donnée par le présentateur), formulation illisible
-18/12/2018|Quand deux personnes se comprennent, on|LIBELLÉ : question entendue en affirmation (« on dit qu'elles sont sur la même longueur... »), formulation exacte incertaine, absente de l'OCR
-18/12/2018|À quelle famille de petits animaux|LIBELLÉ : sujet entendu « la veille » (l'abeille ?), absent de l'OCR
-19/12/2018|Quelle épreuve de course dans la|LIBELLÉ : entendu « Quelle époque de course dans la boue clôt le pentathlon moderne », absent de l'OCR
-19/12/2018|Les véhicules tels que les scooters,|LIBELLÉ : question entendue sous forme de phrase à compléter, réponse du candidat non audible
-19/12/2018|Selon l'expression, un travail mal réalisé|LIBELLÉ : question entendue sous forme d'affirmation (« ni fait ni à faire »), absente de l'OCR
-19/12/2018|Qu'est-ce qui est caché quand elle|LIBELLÉ : formulation entendue telle quelle (« Qu'est-ce qui est caché quand elle est placée... »), sens incertain, absente de l'OCR
-19/12/2018|Quel est l'inverse du préfixe «|LIBELLÉ : entendu « Quel est l'inverse du préfixe secret hyper ct hippo », formulation exacte incertaine
-20/12/2018|À quel réseau social la «|LIBELLÉ : entendu « À quel réseau social la Snaposphère fait-elle référence », terme exact incertain, absent de l'OCR
 20/12/2018|Quel mot se terminant par le|OMISSION : dernière question « Quel mot se terminant par le son... fait l'exact opposé de ... » (entendu « Décatier », candidat « C'était positif », réponse non audible)
 20/12/2018|Quelle charcuterie espagnole est appelée «|LIBELLÉ : entendu « Quel charcutier espagnol est appelé Pata Nègre », formulation exacte incertaine, absent de l'OCR
 20/12/2018|Quelle partie du corps est aussi|LIBELLÉ : entendu « globoculaire », formulation exacte incertaine, absent de l'OCR
@@ -163,13 +128,10 @@
 22/12/2018|En 2004, quelle chanson à succès|OMISSION : question entendue « En 2004, quelle chanson à succès... qu'est-ce qu'elle est fascinante... chanté en duo ? » (réponse donnée : « Face à la mer »), énoncé incomplet
 23/12/2018|Quel film avec des acteurs atteints|LIBELLÉ : année entendue « 1938 » dans l'ancienne voix (corrigée en 1932, date de Freaks), pas de voix2 ni OCR
 23/12/2018|Quel est le prénom du psychiatre|LIBELLÉ : entendu « Quel psychiatre suit sa créanteste qui consiste à interpréter des tâches d'encre » avec réponses « Rorschach, comme prénom ? ... Hermann » ; formulation reconstituée, ancienne voix seule
-24/12/2018|Qui est Lou Doillon pour Jane|LIBELLÉ : voix2 « Qui est loup d'oignon pour Jeter King ? » et ancienne voix « l'eau-goyon pour Jet Air King », reconstitué sans OCR
 02/01/2019|Où va une personne qui va|LIBELLÉ : « couper les douilles » entendu deux fois (voix2 et ancienne voix), terme inhabituel, réponse « coiffeur » donnée par le présentateur
 02/01/2019|Quel genre de fruits vend un|LIBELLÉ : entendu « marailleur » (reconstitué en mareyeur d'après la réponse « fruits de mer »)
 03/01/2019|Quelle voiture de luxe porte le|LIBELLÉ : voix2 ne donne que « ...porte le nom d'une race de vaches françaises », ancienne voix « Quelle voiture de luxe américaine porte le nom... »
 03/01/2019|Quel ami de Mickey porte le|LIBELLÉ : les deux voix entendent « Tango » (validé « Oui ») ; réponse corrigée en Dingo d'après le sens de la question
-04/01/2019|Selon l'expression footballistique, qui sont ceux|LIBELLÉ : entendu « sirent le banc » (deux voix), corrigé en « cirent le banc »
-11/01/2019|De quelle province française les chiens|LIBELLÉ : entendu « les chiens bosseront » (deux voix), reconstitué en beaucerons d'après la réponse « de la Beauce »
 14/01/2019|Dans la tradition chrétienne, comment sont|LIBELLÉ : question interrompue par la réponse du candidat (« laissez bien la fin de l'intitulé »), fin « considérés comme des vices » (OCR et voix), réponse Capitaux non entendue mais vérifiée sur le web
 02/01/2019|Quel est le prénom de la|LIBELLÉ : voix2 « Quel est le prénom de la duchesse du Sussex et du prince Harry ? », reconstitué, question interrompue par la fin du duel
 14/01/2019|Quel cours d'eau est le plus long|RÉPONSE : Le Pô entendu approximativement (« le pot »), non validé par le présentateur ; vérification web non aboutie
@@ -197,14 +159,10 @@
 16/02/2019|Dans quelle ville du Danemark se|LIBELLÉ : question absente de l'OCR, entendue « dans quelle ville du Danemark se trouvait cette petite sirène »
 19/02/2019|D'après le proverbe, qui vole un|LIBELLÉ : question absente de l'OCR, fin de phrase entendue (« D'après le proverbe, qui vole un œuf ») puis réponse « un bœuf » ; formulation reconstituée
 20/02/2019|Quelle couleur édite Malabar|OMISSION : question hors fenêtre voix2, entendue seulement dans l'ancienne voix « Quelle couleur édite Malabar ? » (réponse donnée : rose), libellé non reconstituable
-28/02/2019|Par combien divise-t-on un prix pour|LIBELLÉ : mot après « pour » entendu « le B.C. de 50 % » (voix2 et ancienne voix), non visible à l'OCR ; « rabais » supposé
-28/02/2019|À quelle partie du visage se|LIBELLÉ : terme entendu « le Bro Heart » (voix2 et ancienne voix), non visible à l'OCR ; « brow bar » supposé (réponse Les sourcils confirmée par le présentateur)
 02/03/2019|En 1981, qui chantait « Bambou|LIBELLÉ : début de coup fatal absent de la voix2 et de l'OCR, ancienne voix « En 1981, qui chantait Bamboo... Pas ça. Alain Chamfort » ; titre de la chanson incertain (réponse Alain Chamfort donnée par le présentateur)
 02/03/2019|Qui chantait avec Patrick Topaloff|OMISSION : entendu (ancienne voix, 0:30:12) « Qui chantait avec Patrick Topalov ou Emma Schmiss Grise / Carrel / Film » ; question et réponse irreconstituables, absente de la voix2 et de l'OCR
 08/03/2019|Quelle qualité définit la femme incarnée|LIBELLÉ : début de coup fatal absent de la voix2 et de l'OCR ; ancienne voix « Avec lequel, le qualité, définissez la femme incarnée par Corinne Touset dans la série de TF1 ? » (réponse « Une femme d'honneur » donnée par le présentateur)
 08/03/2019|À quelle fille du roi Œdipe|LIBELLÉ : début de coup fatal absent de la voix2 et de l'OCR ; ancienne voix « Avec quelle fille, du roi, Eudie, pelot de dramaturge, Sophocle a-t-il consacré une pièce ? » (Œdipe supposé ; réponse Antigone donnée par le présentateur)
-09/03/2019|De quelle partie du corps le|LIBELLÉ : fin de question entendue « prend des poings / prend des points » (voix2 et ancienne voix), absente de l'OCR ; « prend-il soin » supposé (réponse Les pieds donnée par le présentateur)
-09/03/2019|Qui est anglais dans le titre|LIBELLÉ : début de coup fatal absent de la voix2 et de l'OCR (ancienne voix « Qui est anglais dans le titre d'un film avec Juliette Binoche ? ») ; formulation exacte non confirmée
 09/03/2019|Quelle énergie est produite au pays|OMISSION : entendu (ancienne voix, 0:31:30) « Qu'est-ce que l'énergie est produite au pays de l'or noir que visite Tintin dans un de ses albums ? » réponse « Pétrole » validée ; formulation irreconstituable, absente de la voix2 et de l'OCR
 11/03/2019|Quelle célèbre avenue les Niçois appellent-ils|LIBELLÉ : coup fatal absent de la voix2 (fenêtre après l'émission) et de l'OCR, couvert par l'ancienne voix seule ; entendu « Quel célèbre avenue, Lémy Sois, appelle-t-il la prom ? » ; formulation « les Niçois appellent-ils la Prom' » supposée (réponse La promenade des Anglais validée)
 11/03/2019|Quel os de la jambe, situé|LIBELLÉ : ancienne voix seule ; entendu « situé en avant du péronnet, Santon sous la peau » ; formulation « sent-on sous la peau » supposée (réponse Le tibia validée)
@@ -249,9 +207,6 @@
 29/05/2019|Qu'est-ce qui est d'immeuble, amine|OMISSION : entendu « Qu'est-ce qui est d'immeuble, amine ou chocolaté ? » réponse « Une barre » (Benjamin passe, présentateur répond)
 05/06/2019|Un médicament doit obtenir une AMM|OMISSION : entendu « Un médicament doit obtenir une AMM, c'est-à-dire une autorisation de... mise sur le marché » (question tronquée, absente de l'OCR, formulation exacte introuvable) ; ligne laissée de côté.
 06/06/2019|En hommage à quel célèbre homme|OMISSION : entendu (ancien Whisper, hors fenêtre voix2) « En hommage à quel célèbre homme politique et ... est-elle prénommée un de ses fils ? » puis Pass et réponse Nelson Mandela ; énoncé incomplet, ligne laissée de côté.
-30/11/2018|Combien de minutes y a-t-il dans|LIBELLÉ : question reconstituée depuis l'ancienne voix seule (fenêtre voix2 commence à 0:33:15, après le début du coup fatal à 0:29:53) : entendu « Il y a-t-il dans un quart d'heure ? »
-30/11/2018|Quel écrivain fantastique a écrit le|LIBELLÉ : titre du roman entendu « à... » (probablement « Ça ») dans l'ancienne voix seule
-30/11/2018|Quel arôme avec le chocolat est|LIBELLÉ : entendu « Quelle aide avec le chocolat, l'autre parfum de l'opéra ? » (ancienne voix seule)
 30/11/2018|Dans les aventures d'Astérix, qui|OMISSION : entendu « Dans les aventures d'Astérix, qui est le fils de Praline ? » réponse Obélix, libellé incompréhensible (ancienne voix seule)
 13/12/2018|Qui est le père de Minerve dans|LIBELLÉ : voix2 entend « mythologie anglaise », corrigé en « romaine » (Minerve) sans confirmation
 13/12/2018|En quel animal étaient déguisés des|OMISSION : entendu « En quel animal étaient déguisés des acteurs de la comédie musicale... » réponse Cats/Chats, libellé incomplet (début du coup fatal avant la fenêtre voix2, ancienne voix seule)
@@ -301,7 +256,6 @@
 23/08/2019|Au père de quel héros grec « Laïos »|LIBELLÉ : voix2 « Au père de quel héros grec, un Laïus fait-il référence ? » ; ancienne voix « un lagus » ; tournure exacte incertaine, le candidat passe et la réponse n'est pas donnée à l'antenne (Œdipe, vérifiée sur le web)
 25/08/2019|De quel pays est originaire l'humoriste|LIBELLÉ : nom entendu « Kyron », reconstitué en Kyan Khojandi (réponse Iran confirmée par le présentateur)
 28/08/2019|Quel groupe chantait le tube de|LIBELLÉ : le titre du tube n'est pas lisible ; on entend « Yakalelo » juste après la question, interprété comme faisant partie de la question (réponse « Nomads » confirmée par le présentateur et le web)
-30/08/2019|Quelle liaison Madame de Merteuil et|LIBELLÉ : formulation entendue « Quelle liaison… entretiennent-ils ? » avec la réponse acceptée « Les liaisons dangereuses » ; libellé exact incertain (absent de l'OCR)
 31/08/2019|Par définition, que possède un homme|LIBELLÉ : début de la transcription ancienne (1:58:53) ; le début de la question est peut-être coupé et l'ordre des mots incertain (réponse « Moustache » entendue)
 31/08/2019|Quelle pierre précieuse, un diamant|OMISSION : question entendue « Quel pire précieuse, un diamant Terre Tahitile ? » (2:00:57, ancien Whisper), réponse « Un diamant » acceptée ; libellé impossible à reconstituer
 31/08/2019|Comment s'appelle la fille de Haïsti|OMISSION : question entendue « Comment s'appelle la fille de Haïsti et Coco ? » (2:03:57, ancien Whisper), réponse « Chanel » ; libellé impossible à reconstituer
@@ -324,3 +278,54 @@
 08/05/2019|Selon l'expression, qui s'y frotte s'y|LIBELLÉ : entendu « Selon l'expression, qui s'y frotte, c'est/s'y ... ? », fin de question coupée dans les deux Whisper (réponse « Pique » validée par le présentateur), pas d'OCR
 18/05/2019|Quelle actrice tient le rôle principal|LIBELLÉ : entendu « Quelle actrice tient le rôle de Lapa en 1995 ? » (probablement « L'Appât », réponse Marie Gillain), formulation exacte non confirmée, pas d'OCR
 19/08/2019|Avec l'essuie-tout, quel autre type de|LIBELLÉ : entendu « Avec les suitous / les suits, tout, quel autre type de papier est vendu en 2, 3 ou 4 plis ? », début reconstitué (essuie-tout), pas d'OCR
+15/05/2018|Quel oiseau dont on utilise les|LIBELLÉ : formulation de la question sur l'eider incertaine (voix2 : « quel oiseau dont on utilise les plumes dans les édredons est l'héder » ; absente de l'OCR) ; réponse « canard » donnée par le présentateur
+15/05/2018|Quel mot lié à l'esthétique désigne|LIBELLÉ : début de la question mal compris (voix2 et ancienne voix : « quel morinement avec esthétique désigne les produits de beauté ») ; réponse « cosmétique » donnée par le présentateur
+16/05/2018|Dans une course, quelle est la|LIBELLÉ : fin de la question mal comprise (voix2 : « celui qui arrive en proms », ancienne voix : « en prince ») ; réponse « premier » validée par le présentateur
+27/06/2018|Quel chevalier d'opérette est accompagné de|LIBELLÉ : « d'opérette » entendu deux fois mais douteux pour qualifier Don Quichotte (aucun OCR) ; réponse « Don Quichotte » donnée par le présentateur
+27/06/2018|Quel est le nom de l'hôpital|RÉPONSE : « Marseille Est » dite par un candidat sans validation explicite du présentateur ; non retrouvée sur le web
+19/07/2018|Sur quelle partie du visage une|RÉPONSE : candidats « sur les cils » puis « les yeux » ; le présentateur dit que l'eye-liner se met plutôt sur la paupière, validation finale pas claire
+19/07/2018|Quelle partie de leur corps les|LIBELLÉ : « belfie » reconstitué (voix2 et ancienne voix : « selfest » / « self-fesse », absent de l'OCR) ; réponse « les fesses » dite par une candidate, validation pas claire
+19/07/2018|Dans les cours de récréation, qui|RÉPONSE : « les souris » dite sans validation explicite du présentateur ; non vérifiée sur le web
+29/07/2018|Quelle femme politique avait pour nom|RÉPONSE : « Simone Veil » dite par le candidat sans validation explicite et non retrouvée sur le web (surnom scout « Lièvre agité ») ; émission présente sous deux identifiants (10213706414307399)
+29/07/2018|Quelle femme politique avait pour nom|RÉPONSE : « Simone Veil » dite par le candidat sans validation explicite et non retrouvée sur le web (surnom scout « Lièvre agité ») ; émission présente sous deux identifiants (10213706589591781)
+30/06/2018|Quelle commune du bar est|OMISSION : entendu « Quelle commune du Var est surnommée Saint-Rap… / Saint-Raphaïs-Amitue ? » ; mot-surnom incompris (Saint-Raph ou Saint-Trop ?) et réponse non donnée
+12/07/2018|De quel mammifère marin oum|OMISSION : entendu « De quel mammifère marin oum (nom propre inconnu) et Flipper sont-ils de célèbres représentants ? » ; réponse « dauphin » validée mais nom propre incompris
+21/08/2018|Quelle série espagnole porte un|OMISSION : entendu « Quelle série espagnole porte un titre qui évoque une chanson de Ricky Martin ? » ; réponse inaudible (« une de presse ? ») et non retrouvée sur le web
+23/08/2018|Quelle commune provençale célèbre pour|OMISSION : entendu « Quelle commune provençale, célèbre pour son pont… à l'automne ? » ; question tronquée et réponse non donnée
+24/08/2018|Quel grand décollage a été|OMISSION : entendu « Quel grand décollage (ou gond de colas) a été créé en 1871 par Émile Boudmé ? » ; question incompréhensible, réponse inaudible (« c'est en faux… »)
+12/09/2018|Quelle artiste rousse a chanté en|LIBELLÉ : titre de la chanson mal entendu (voix2 « Un si sois jeux en 1988 », ancien Whisper « un six-ois-jeu »), absent de l OCR ; « Pourvu qu elles soient douces » (Mylène Farmer, 1988) déduit de la réponse donnée par le candidat et de l anniversaire de la chanteuse (12 septembre)
+21/11/2018|En quel matériau est faite une|LIBELLÉ : fin de la question entendue de façon confuse (voix2 « En quelle matériau est faite une construction en tec », ancien Whisper « Et faites une construction en tech »), absente de l OCR ; « teck » déduit, réponse Le bois donnée par la candidate et validée (« Oui »)
+21/11/2018|Dans quel film Gérard Jugnot apprend-il|LIBELLÉ : fin de la question entendue de façon confuse (voix2 « apprendre à chanter à Jean-Baptiste Boucher », ancien Whisper « Jean-Baptiste... » coupé), absente de l OCR ; nom Maunier déduit du film Les Choristes (réponse de Quentin « L Échoriste », limite de temps)
+30/11/2018|Combien de minutes y a-t-il dans|LIBELLÉ : début de la question non entendu (ancien Whisper « ...y a-t-il dans un quart d heure ? »), absente de l OCR et de la voix2 (fenêtre débutant après) ; « Combien de minutes » déduit de la réponse (15)
+30/11/2018|Selon l'expression, de quoi est-on loin|LIBELLÉ : formulation entendue de façon confuse (ancien Whisper « Selon l expression de Calorgane, est-on loin quand on est loin des yeux ? »), absente de l OCR et de la voix2 ; reconstituée d après l expression « loin des yeux, loin du cœur » (réponse : du coeur)
+30/11/2018|Dans les aventures d'Astérix, qui est|OMISSION : question laissée de côté, entendue seulement dans l ancien Whisper (« Dans les aventures d Astérix, qui est le fils de Praline ? » puis réponse « Obélix »), absente de l OCR et de la voix2 ; formulation incompréhensible
+02/12/2018|Quel journaliste a présenté le 20|LIBELLÉ : fin de la question entendue de façon confuse (ancien Whisper « Quelle journaliste a présenté le 20h de France. Et officie maintenant. »), absente de l OCR et de la voix2 (fenêtre débutant après) ; « France 2 » et « sur LCI » déduits de la réponse David Pujadas
+02/12/2018|Dans l'assiette du roi de quel|LIBELLÉ : fin de la question entendue de façon confuse (ancien Whisper « Dans la cette du roi de quel pays le baba au romp est-il mé ? », voix2 inexploitable), absente de l OCR ; verbe final « né » déduit, réponse Pologne donnée par la candidate et validée
+05/12/2018|Quel saint aimé des petits Alsaciens|LIBELLÉ : question entendue de façon confuse (voix2 « Quel le Saint-Aimé des petits Alsaciens partage son prénom avec un petit héros de sans paix ? »), absente de l OCR, ancien Whisper vide ; « saint aimé » et « Sempé » déduits de la réponse Nicolas (fête de la Saint-Nicolas, Le Petit Nicolas)
+05/12/2018|Dans quelle langue sont chantés les|LIBELLÉ : formulation reconstituée (voix2 « Dans quelle langue chante-t-il cet ube Despacito et Echamela Culpa ? »), absente de l OCR ; sens clair, réponse espagnol validée
+06/12/2018|Quelles fleurs peuvent être mignardises|LIBELLÉ : mot entendu de façon confuse (voix2 et ancien Whisper « miniardises »), absent de l OCR ; « mignardises » déduit (variété d œillet), réponse Les œillets donnée par la candidate et non corrigée
+06/12/2018|De quoi la fleur appelée bleuet|LIBELLÉ : entendu « appelée bleue » (voix2 et ancien Whisper), absent de l OCR ; « bleuet » déduit de la réponse (sa couleur)
+06/12/2018|Qui était surnommé Nabulio par sa|LIBELLÉ : surnom entendu « Naboulio » (voix2) et « Nabouliot » (ancien Whisper), absent de l OCR ; orthographe Nabulio incertaine (Nabulion ou Nabulione possibles), réponse Napoléon Ier donnée par le présentateur
+14/12/2018|À quel écrivain d'horreur doit-on le|OMISSION : question laissée de côté, titre du roman inaudible (voix2 « le roman courant », ancien Whisper « le roman Couron », réponse Stephen King validée), absente de l OCR
+14/12/2018|Comment appelle-t-on l'ossature d'un pont|OMISSION : question laissée de côté, entendue seulement dans l ancien Whisper (« Comment appelle-t-on l ossature d un pont ? »), réponse inaudible (« Les oiseaux de mauvaises augures ? Oui, j entendais le... »), absente de l OCR et de la voix2
+17/12/2018|Selon l'expression, quand on s'active en|LIBELLÉ : question entendue sans point d interrogation clair (voix2 et ancien Whisper « Selon l expression, quand on s active en tous sens, on fait des pieds et des mains. Oui. »), absente de l OCR ; la candidate semble donner « mains » en fin de phrase, formulation exacte incertaine
+17/12/2018|En 1978, Alain Souchon s'exclame, on|OMISSION : question laissée de côté, entendue seulement de façon incomplète (« En 1978, Alain Souchon s exclame, on est foutu, c est fini, on mange trop... », réponse non audible), absente de l OCR
+17/12/2018|Quelle fille est-il de trop quand|OMISSION : question laissée de côté (voix2 « qu est-ce qui est dit de pro quand c est un maillot de corps », ancien Whisper « Quelle fille est-il de trop quand c est un maillot de corps ? », réponse du présentateur « le tricot de peau »), formulation exacte non comprise, absente de l OCR
+19/12/2018|Qu'est-ce qui est caché quand elle|LIBELLÉ : formulation entendue identique par les deux Whisper (« Qu'est-ce qui est caché quand elle est placée de manière à pouvoir filmer les individus à leur insu ») mais grammaticalement bancale, absente de l'OCR ; la réponse « La caméra » est validée (« Bien joué »)
+20/12/2018|À quel réseau social la «|LIBELLÉ : mot « Snaposphère » entendu tel quel par les deux Whisper, orthographe exacte absente de l'OCR
+20/12/2018|Quel mot se terminant par le|OMISSION : dernière question entendue « Quel mot se terminant par le son i fait l'exact opposé de décati (voix2 Décatier / ancien Whisper Descens) ? » puis « C'était positif » ; réponse jamais donnée, mot cible incertain
+22/12/2018|En 2004, quelle chanson à succès|LIBELLÉ : seul « Passi » est entendu (« pas si ont-ils chanté en duo ») ; « Calogero et » reconstitué d'après la réponse « Face à la mer » (duo Calogero et Passi, 2004, vérifié)
+24/12/2018|Qui est loup d'oignons pour Jeter|OMISSION : dernière question entendue « Qui est loup d'oignons pour Jeter King » (voix2) / « Qui est l'eau-goyon pour Jet Air King » (ancien Whisper), réponse « C'était sa fille » ; noms propres impossibles à reconstituer
+29/12/2018|De quelle couleur sont les cheveux|RÉPONSE : les deux Whisper entendent « Bleu » sans réaction du présentateur (réponse factuelle attendue : roux, Ariel est rousse, vérifié sur le web) ; réponse réellement donnée à l'antenne incertaine
+04/01/2019|Sur un navire, quel pylône est|LIBELLÉ : « pylône » lu par l'OCR (« pilône » dans les deux Whisper) à la place de « mât » ; conservé tel quel
+04/01/2019|Quel reporter est le héros de|LIBELLÉ : titre entendu « Objectif Nude » (voix2) ; reconstitué en « Objectif Lune » d'après la réponse (Tintin, vérifiée) ; question absente de l'OCR et réponse non prononcée à l'écran
+08/01/2019|Dans quel pays actuel se situe|LIBELLÉ : « l'héroïne de Babylone » entendu par les deux Whisper, reconstitué en « l'ancienne Babylone » (absent de l'OCR)
+11/01/2019|De quelle province française les chiens|LIBELLÉ : « les chiens bosseront » entendu par les deux Whisper (réponse « De la bosse »), reconstitué en « beaucerons » / La Beauce ; absent de l'OCR
+28/02/2019|À quelle partie du visage se|LIBELLÉ : mot entendu « bro heart » par les deux Whisper (absent de l'OCR), reconstitué en « brow art » d'après la réponse « Les sourcils »
+28/02/2019|Quelle est la couleur de la|LIBELLÉ : mot entendu « carotide » (voix2) / « carbo-pine » (ancien Whisper), reconstitué en « carrosserie » ; réponse « noir » donnée par le présentateur ; absent de l'OCR
+28/02/2019|Quelles boules de nacre noire provenant|LIBELLÉ : singulier/pluriel hésitant entre les deux Whisper (« Quelle boule de nacre noire ... sont ») ; réponse « Les perles » donnée par le présentateur
+09/03/2019|Quelle énergie est produite au pays|LIBELLÉ : début de la question entendu « Qu'est-ce que l'énergie est produite » (ancien Whisper, hors fenêtre voix2), reconstitué en « Quelle énergie est produite » ; absent de l'OCR
+09/03/2019|Quelle actrice britannique est la mère|LIBELLÉ : « magicien David Jarre » entendu par les deux Whisper, reconstitué en « musicien » (Charlotte Rampling est la mère du musicien David Jarre)
+09/03/2019|De quelle partie du corps le|LIBELLÉ : « prend des poings / points » entendu, reconstitué en « prend-il soin » ; absent de l'OCR (réponse déduite de « c'est le pied pour lui »)
+30/08/2019|Quelle liaison Madame de Merteuil et|LIBELLÉ : formulation « Quelle liaison ... entretiennent-ils ? » entendue par les deux Whisper (absente de l'OCR), réponse « Les liaisons dangereuses » acceptée sans correction ; énoncé exact peut-être « Quel type de liaisons »
+30/08/2019|De quel groupe de rock Jeff|LIBELLÉ : nom entendu « Gif Line » (voix2) / « jiff-line » (ancien Whisper), reconstitué en Jeff Lynne d'après la réponse « Electric Light » ; absent de l'OCR
