@@ -1993,6 +1993,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var c = S.missCount.get(q) || 0;
       S.missCount.set(q, c + 1);
       if (!c) S.missOrder.push(q);
+      revAuto(q);
       if (off !== -1) {
         var R = S.queue.length - (S.i + 1);
         if (off === undefined) off = randomOffset(R, minOff);
@@ -2929,7 +2930,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (S.msg.d && S.msg.d.length) h += '<details class="diag"><summary>Début du texte lu</summary><pre>' + esc(S.msg.d.join("\n")) + "</pre></details>";
       h += "</div>";
     }
-    if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + retryToggleHtml() + originToggleHtml() + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
+    if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + retryToggleHtml() + originToggleHtml() + revToggleHtml() + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
     h += "<h2>Séries disponibles</h2>";
     var cwd = S.cwd || ""; if (cwd && folderNames().indexOf(cwd) < 0) cwd = S.cwd = "";
     h += '<div class="crumbs"><button class="crumb" data-act="cd" data-f="" data-fdrop="">📁 Séries</button>';
@@ -3280,7 +3281,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var th = q.s === "quatre" && q.t && (k === 0 || dc.list[k - 1].t !== q.t) ? '<div class="lead" style="margin:10px 0 2px"><b>' + esc(q.t) + "</b></div>" : "";
       if (dc.ed && dc.ed.k === k) return th + '<div class="qrow dc"><label class="fld"><span>Question</span><textarea id="dce-q" rows="3">' + esc(dc.ed.q) + '</textarea></label><label class="fld"><span>Réponse</span><textarea id="dce-a" rows="2">' + esc(dc.ed.a) + '</textarea></label>' + (dc.ed.err ? '<p class="lead">' + esc(dc.ed.err) + "</p>" : "") + '<div class="qm"><button class="small primary" data-act="dc-edit-ok">Enregistrer</button><button class="small quiet" data-act="dc-edit-no">Annuler</button></div></div>';
       var ownD = dcDeck(q);
-      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button>' + (ownD ? '<button class="small quiet" data-act="dc-edit" data-k="' + k + '">Modifier</button>' : "") + '<button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
+      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button>' + (ownD ? '<button class="small quiet" data-act="dc-edit" data-k="' + k + '">Modifier</button>' : "") + '' + revBtn(q, "dc-revision", k) + '<button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
     }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
@@ -3380,7 +3381,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         h += '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" +
           '<div class="row"><button class="small bad' + (mk === 0 ? " sel" : "") + '" data-act="m-miss" data-k="' + k + '">Raté</button><button class="small good' + (mk === 1 ? " sel" : "") + '" data-act="m-hit" data-k="' + k + '">Trouvé</button></div>' + rateHtml(q, k);
       } else h += '<button class="small primary" data-act="m-show" data-k="' + k + '">Voir la réponse</button>';
-      h += '<div class="row mtools"><button class="small quiet" data-act="carte" data-k="' + k + '">＋ Carte</button><button class="small quiet" data-act="copy" data-s="p" data-w="q" data-k="' + k + '">Copier la question</button>' + (shown ? '<button class="small quiet" data-act="copy" data-s="p" data-w="a" data-k="' + k + '">Copier la réponse</button>' : "") + "</div>";
+      h += '<div class="row mtools"><button class="small quiet" data-act="carte" data-k="' + k + '">＋ Carte</button>' + revBtn(q, "m-rev", k) + '<button class="small quiet" data-act="copy" data-s="p" data-w="q" data-k="' + k + '">Copier la question</button>' + (shown ? '<button class="small quiet" data-act="copy" data-s="p" data-w="a" data-k="' + k + '">Copier la réponse</button>' : "") + "</div>";
       if (canEdit) h += '<button class="small quiet mfix" data-act="play-edit" data-k="' + k + '">Corriger</button>';
       h += "</div>";
     }
@@ -3426,8 +3427,50 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return o;
   }
 
+
+  /* ---------- Deck « Révision » : questions ratées (automatique) ou choisies à la main ---------- */
+  var REVNAME = "Révision";
+  function revDeck() { for (var i = 0; i < S.decks.length; i++) if (!S.decks[i].builtin && S.decks[i].name === REVNAME) return S.decks[i]; return null; }
+  function revAutoOn() { return lsGet("qpuc_rev_auto", true) !== false; }
+  function revToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="rev-auto"' + (revAutoOn() ? " checked" : "") + '> Ajouter automatiquement mes questions ratées au deck « Révision »</label>'; }
+  function revKey(q) { return norm(q.q) + "|" + norm(q.a) + "|" + (q.qi || "") + "|" + (q.ai || ""); }
+  function inRevision(q) {
+    var r = revDeck(); if (!r) return false;
+    if (r.questions.indexOf(q) >= 0) return true;
+    var k = revKey(q); return r.questions.some(function (x) { return revKey(x) === k; });
+  }
+  function revToast(t) {
+    var e = document.getElementById("revtoast");
+    if (!e) { e = document.createElement("div"); e.id = "revtoast"; e.setAttribute("role", "status"); e.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:999px;font-size:15px;z-index:99;max-width:90%;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.35)"; document.body.appendChild(e); }
+    e.textContent = t; e.style.display = "block"; clearTimeout(e._t); e._t = setTimeout(function () { e.style.display = "none"; }, 2200);
+  }
+  // copie la question dans le deck Révision (le crée au besoin). Renvoie "ajoutée", "deja" ou "".
+  function addToRevision(q, quiet) {
+    if (!q || !(q.q || q.qi)) return "";
+    var r = revDeck(), own = ownerDeck(q);
+    if (r && own === r) return "deja";
+    if (inRevision(q)) return "deja";
+    var o = String(q.o || "");
+    if (own && own.name !== REVNAME && o.indexOf("Série d’origine") < 0) o = (o ? o + " · " : "") + "Série d’origine : " + own.name;
+    var c = { s: q.s || "libre", p: q.p || 0, t: q.t || "", q: q.q || "", a: q.a || "", o: o };
+    if (q.qi) c.qi = q.qi;
+    if (q.ai) c.ai = q.ai;
+    if (!r) { r = addDeck(REVNAME, [c]).deck; }
+    else r.questions.push(c);
+    commitQuestions(r, true);
+    if (!quiet) revToast("Ajoutée au deck Révision");
+    return "ajoutée";
+  }
+  function revAuto(q) { if (revAutoOn()) { var res = addToRevision(q, true); if (res === "ajoutée") revToast("Ratée : ajoutée au deck Révision"); } }
+  function revBtn(q, act, k) {
+    if (!q || !(q.q || q.qi)) return "";
+    var r = revDeck(); if (r && ownerDeck(q) === r) return "";
+    if (inRevision(q)) return '<button class="quiet small" disabled>✓ Dans Révision</button>';
+    return '<button class="quiet small" data-act="' + act + '"' + (k != null ? ' data-k="' + k + '"' : "") + '>＋ Révision</button>';
+  }
+
   /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
-  function oneAll() { var o = []; S.decks.forEach(function (d) { d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
+  function oneAll() { var o = []; S.decks.forEach(function (d) { if (!d.builtin && d.name === REVNAME) return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
     var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll();
     if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
@@ -3454,8 +3497,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += "</div>";
     if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
-    h += retryToggleHtml() + originToggleHtml();
-    h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
+    h += retryToggleHtml() + originToggleHtml() + revToggleHtml();
+    h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + revBtn(q, "one-rev") + '' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
     return h;
   }
   function viewPlay() {
@@ -3480,7 +3523,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (S.shown) h += rateHtml(q, 0);
     if (!S.shown) h += '<button class="primary" data-act="reveal">Voir la réponse</button>';
     else h += '<div class="row"><button class="bad" data-act="miss">Raté</button><button class="good" data-act="hit">Trouvé</button></div>';
-    h += '<div class="tools"><button class="quiet small" data-act="dc-play">Copier pour Discord</button><button class="quiet small" data-act="carte" data-k="0">＋ Carte</button><button class="quiet small" data-act="copy" data-s="p" data-w="q" data-k="0">Copier la question</button>' + (S.shown ? '<button class="quiet small" data-act="copy" data-s="p" data-w="a" data-k="0">Copier la réponse</button>' : "") + (S.hist.length ? '<button class="quiet small" data-act="back">← Question précédente</button>' : "") +
+    h += '<div class="tools"><button class="quiet small" data-act="dc-play">Copier pour Discord</button><button class="quiet small" data-act="carte" data-k="0">＋ Carte</button>' + revBtn(q, "play-rev") + '<button class="quiet small" data-act="copy" data-s="p" data-w="q" data-k="0">Copier la question</button>' + (S.shown ? '<button class="quiet small" data-act="copy" data-s="p" data-w="a" data-k="0">Copier la réponse</button>' : "") + (S.hist.length ? '<button class="quiet small" data-act="back">← Question précédente</button>' : "") +
       (findDeck(S.sess ? S.sess.deck : S.deck.id).builtin ? "" : '<button class="quiet small" data-act="play-edit">Corriger cette question</button>') + "</div>";
     h += '<p class="saved">Ta progression est enregistrée à chaque réponse.</p>';
     return h;
@@ -3661,7 +3704,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "dc-swap") { dcSwap(+b.getAttribute("data-k")); }
     else if (act === "dc-rev") { S.dc.rev = S.dc.rev || {}; S.dc.rev[+b.getAttribute("data-k")] = true; render(); }
     else if (act === "dc-revall") { S.dc.revAll = true; render(); }
-    else if (act === "dc-res") { var rk = +b.getAttribute("data-k"), rv = +b.getAttribute("data-v"); S.dc.res = S.dc.res || {}; if (S.dc.res[rk] === rv) delete S.dc.res[rk]; else S.dc.res[rk] = rv; S.dc.all = false; render(); }
+    else if (act === "dc-res") { var rk = +b.getAttribute("data-k"), rv = +b.getAttribute("data-v"); S.dc.res = S.dc.res || {}; if (S.dc.res[rk] === rv) delete S.dc.res[rk]; else { S.dc.res[rk] = rv; if (rv === 0) revAuto(S.dc.list[rk]); } S.dc.all = false; render(); }
     else if (act === "dc-edit") { var ek = +b.getAttribute("data-k"), eq = S.dc.list[ek]; if (eq) { S.dc.ed = { k: ek, q: eq.q || "", a: eq.a || "" }; render(); } }
     else if (act === "dc-edit-ok") { dcEditSave(); }
     else if (act === "dc-edit-no") { S.dc.ed = null; render(); }
@@ -3699,9 +3742,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
       if (ok3) { S.one.ok++; delete R3[key3]; }
-      else { if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
+      else { revAuto(oq3); if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
       lsSet("qpuc_retry", R3); countPlayed(1);
       S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-rev") { if (S.one && addToRevision(S.one.q)) render(); }
+    else if (act === "play-rev") { if (addToRevision(S.queue[S.i])) render(); }
+    else if (act === "m-rev") { if (addToRevision(S.queue[S.i + (+b.getAttribute("data-k") || 0)])) render(); }
+    else if (act === "dc-revision") { if (S.dc && addToRevision(S.dc.list[+b.getAttribute("data-k")])) render(); }
     else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
     else if (act === "one-edit") { var oq2 = S.one && S.one.q, od = oq2 && dcDeck(oq2); if (od) openQEdit(od, od.questions.indexOf(oq2), "one"); }
     else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
@@ -3733,6 +3780,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var t = e.target;
     if (t.id === "file") { handleFiles(t.files); t.value = ""; }
     else if (t.id === "file-add") { addFromFiles(t.files); t.value = ""; }
+    else if (t.getAttribute && t.getAttribute("data-act") === "rev-auto") { lsSet("qpuc_rev_auto", !!t.checked); }
     else if (t.getAttribute && t.getAttribute("data-act") === "one-keep") { lsSet("qpuc_retry_on", !!t.checked); }
     else if (t.getAttribute && t.getAttribute("data-act") === "one-origin") { lsSet("qpuc_show_origin", !!t.checked); if (S.view === "one") render(); }
     else if (t.getAttribute && t.getAttribute("data-qimg") && S.qe) {
