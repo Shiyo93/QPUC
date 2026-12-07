@@ -135,11 +135,9 @@
 13/12/2018|Quelle célèbre marionnette a pour ami|LIBELLÉ : noms propres entendus « Niafran » et « Madeleine » (Gnafron, Madelon ?), absents de l'OCR
 13/12/2018|Devant quels bureaux sont installés les|LIBELLÉ : formulation entendue une seule fois, absente de l'OCR
 13/12/2018|Quel petit lutin de bande dessinée|LIBELLÉ : question entendue « Quel petit lutin de bande dessinée vive-t-au-pays maudit ? », absente de l'OCR, réponse « Les Schtroumpfs » donnée par le présentateur
-13/12/2018|De quelle langue le mot «|RÉPONSE : réponse du candidat non audible (seulement « Excellent »), non vérifiée sur le web
 14/12/2018|Quel chanteur pour enfants a pour|OMISSION : question « Quel chanteur pour enfant a pour vrai nom Henri D'Estrase ? » (entendu ainsi dans l'ancien Whisper, réponse « Oui » sans nom audible), nom illisible
 14/12/2018|À quel écrivain d'horreur doit-on le|LIBELLÉ : titre du roman entendu « Couron » (Cujo ? Carrie ?), absent de l'OCR
 14/12/2018|Comment appelle-t-on l'ossature d'un|OMISSION : question « Comment appelle-t-on l'ossature d'un pot ... ? » entendue en fin de coup fatal, tronquée, sans réponse audible
-14/12/2018|Quelle maladie entre dans l'étymologie du|RÉPONSE : réponse du candidat non audible (seulement « Oui »), non vérifiée sur le web
 15/12/2018|Quel cheval de bande dessinée créé|LIBELLÉ : début de la question entendu « Cael Cheval, de bande dessinée créée par Maurice », absent de l'OCR
 15/12/2018|D'après le titre d'une œuvre de|LIBELLÉ : entendu « D'après le titre J.K. Rowling, comment les animaux sont-ils ? », nature de l'œuvre incertaine
 15/12/2018|Selon l'expression, lorsqu'on n'a rien à|LIBELLÉ : question entendue sous forme d'affirmation (« on n'a rien à se mettre sous la dent »), formulation exacte incertaine
@@ -156,7 +154,6 @@
 19/12/2018|Selon l'expression, un travail mal réalisé|LIBELLÉ : question entendue sous forme d'affirmation (« ni fait ni à faire »), absente de l'OCR
 19/12/2018|Qu'est-ce qui est caché quand elle|LIBELLÉ : formulation entendue telle quelle (« Qu'est-ce qui est caché quand elle est placée... »), sens incertain, absente de l'OCR
 19/12/2018|Quel est l'inverse du préfixe «|LIBELLÉ : entendu « Quel est l'inverse du préfixe secret hyper ct hippo », formulation exacte incertaine
-19/12/2018|Quel est l'inverse du préfixe «|RÉPONSE : réponse du candidat non audible (« Ça je le savais »), non vérifiée sur le web
 20/12/2018|À quel réseau social la «|LIBELLÉ : entendu « À quel réseau social la Snaposphère fait-elle référence », terme exact incertain, absent de l'OCR
 20/12/2018|Quel mot se terminant par le|OMISSION : dernière question « Quel mot se terminant par le son... fait l'exact opposé de ... » (entendu « Décatier », candidat « C'était positif », réponse non audible)
 20/12/2018|Quelle charcuterie espagnole est appelée «|LIBELLÉ : entendu « Quel charcutier espagnol est appelé Pata Nègre », formulation exacte incertaine, absent de l'OCR
@@ -167,7 +164,6 @@
 23/12/2018|Quel film avec des acteurs atteints|LIBELLÉ : année entendue « 1938 » dans l'ancienne voix (corrigée en 1932, date de Freaks), pas de voix2 ni OCR
 23/12/2018|Quel est le prénom du psychiatre|LIBELLÉ : entendu « Quel psychiatre suit sa créanteste qui consiste à interpréter des tâches d'encre » avec réponses « Rorschach, comme prénom ? ... Hermann » ; formulation reconstituée, ancienne voix seule
 24/12/2018|Qui est Lou Doillon pour Jane|LIBELLÉ : voix2 « Qui est loup d'oignon pour Jeter King ? » et ancienne voix « l'eau-goyon pour Jet Air King », reconstitué sans OCR
-25/12/2018|De qui parle-t-on en évoquant sa|RÉPONSE : le candidat répond « Bécassine ? » puis « Stop ! », la voix2 ne donne pas la bonne réponse ; « sa sœur » (sens de frangine) non confirmé par la voix
 02/01/2019|Où va une personne qui va|LIBELLÉ : « couper les douilles » entendu deux fois (voix2 et ancienne voix), terme inhabituel, réponse « coiffeur » donnée par le présentateur
 02/01/2019|Quel genre de fruits vend un|LIBELLÉ : entendu « marailleur » (reconstitué en mareyeur d'après la réponse « fruits de mer »)
 03/01/2019|Quelle voiture de luxe porte le|LIBELLÉ : voix2 ne donne que « ...porte le nom d'une race de vaches françaises », ancienne voix « Quelle voiture de luxe américaine porte le nom... »
@@ -177,11 +173,9 @@
 14/01/2019|Dans la tradition chrétienne, comment sont|LIBELLÉ : question interrompue par la réponse du candidat (« laissez bien la fin de l'intitulé »), fin « considérés comme des vices » (OCR et voix), réponse Capitaux non entendue mais vérifiée sur le web
 02/01/2019|Quel est le prénom de la|LIBELLÉ : voix2 « Quel est le prénom de la duchesse du Sussex et du prince Harry ? », reconstitué, question interrompue par la fin du duel
 14/01/2019|Quel cours d'eau est le plus long|RÉPONSE : Le Pô entendu approximativement (« le pot »), non validé par le présentateur ; vérification web non aboutie
-14/01/2019|Selon le proverbe, que récolte-t-on lorsqu'on|RÉPONSE : réponse du candidat inaudible ; « la tempête » vérifié uniquement par titres de recherche (proverbe qui sème le vent récolte la tempête)
 15/01/2019|Comment s'appellent les trois neveux de|LIBELLÉ : seule la fin « Les trois neveux de Donald Duck s'appellent… Riri, Fifi » est audible, la question exacte n'est pas à l'écran
 19/01/2019|Comment appelle-t-on un État dirigé|RÉPONSE : le présentateur dit ne pas pouvoir accepter « royaume » à côté de « monarchie » (ancienne voix floue) ; réponse exacte non certaine
 19/01/2019|Selon l'expression, que n'y a-t-il|LIBELLÉ : question entendue très déformée (« que ni a-t-il passe en feu ») ; reconstituée d'après l'expression « pas de fumée sans feu » ; fenêtre voix2 non couvrante
-20/01/2019|Quel entraîneur a commenté les matchs|RÉPONSE : « Du Prah » (Dupraz) entendu, puis « Rudi Garcia » ; non validé clairement par le présentateur ; web non concluant
 20/01/2019|(question non reconstituée)|OMISSION : première question du coup fatal juste après « Prêts », entendue seulement « Un touchable » (0:29:08) ; absente de l'OCR et de la fenêtre voix2
 21/01/2019|Quelle encre d'imprimante évoque par son|LIBELLÉ : question absente de l'OCR, entendue « Quel encre d'imprimante évoque par son nom un orage » ; réponse donnée par le présentateur (toner) mais formulation incertaine
 21/01/2019|Avec lequel de ses maris Tina|LIBELLÉ : début de la question mal entendu (« Avec lequel de ses maritimes à Turner ») et absent de l'OCR
@@ -286,12 +280,7 @@
 10/07/2019|Quel nom de famille est commun à|LIBELLÉ : entendu « Quel nom de famille est commun [à] un président américain, un américain prénommé George et un acteur prénommé Denzel ? » (ancien Whisper illisible, pas d'OCR) ; énumération exacte incertaine
 15/07/2019|Quel est le prénom de la romancière|LIBELLÉ : entendu « Quel est le prénom de romancière de l'écrivain Vargas ? » (voix2 et ancien Whisper), pas d'OCR ; formulation exacte incertaine (réponse « Fred Vargas » donnée par le présentateur)
 19/07/2019|Dans quel pays vivent les Cardiffois|LIBELLÉ : mot entendu "quart-dix fois" / "quarties fois" (Cardiffois ?), non lu à l'écran ; réponse donnée par le présentateur : pays de Galles
-21/07/2019|Que signifie Kaaba, qui est au|RÉPONSE : "Cube" donnée par le candidat, non confirmée par la voix ni vérifiée sur le web
-21/07/2019|Avec qui Yves Montand a-t-il vécu|RÉPONSE : "Marilyn Monroe" donnée par le candidat, non confirmée par la voix ni vérifiée sur le web
-21/07/2019|Quel auteur a écrit « Couvrez|RÉPONSE : "Molière" donnée par le candidat, non confirmée par la voix ni vérifiée sur le web
-22/07/2019|Comment l'artiste peintre Kahlo se prénommait-elle|RÉPONSE : "Frida" donnée par le candidat, non confirmée par la voix ni vérifiée sur le web
 22/07/2019|Selon l'expression, quand on est ivre,|LIBELLÉ : fin de la question inaudible (entendu "rond comme une queue" puis passe), complétée par la réponse du présentateur "de pelle"
-22/07/2019|Comment s'appelle le petit de l'ours|RÉPONSE : "L'ourson" donnée par le candidat dans une confusion ("j'ai inversé"), non confirmée par la voix ni vérifiée sur le web
 22/07/2019|Quel est l'ingrédient de base nécessaire|LIBELLÉ : début de question mal entendu ("ingrédient de base responsable à la confection d'un caramel"), non lu à l'écran
 06/08/2019|Le banon est un fromage au|LIBELLÉ : la fin de la question est coupée (« au lait de… ») ; « quel animal » reconstitué, réponse chèvre entendue et vérifiée sur le web
 07/08/2019|Quel arbre, dont l'écorce blanche s'exfolie,|LIBELLÉ : la voix2 donne « dont les corps se blanchent, sexe folie » (non lisible à l'OCR) ; « écorce blanche s'exfolie » déduit ; réponse bouleau entendue
