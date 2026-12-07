@@ -1,76 +1,128 @@
-# 10215178076418032 28/02/2019 fenêtre 0:31:57 -> 0:36:25 (Whisper medium)
+# 10215178076418032 28/02/2019 fenêtre 0:29:27 -> 0:36:25 (Whisper medium)
+[0:29:27] Et on passe le cadeau à Lorraine !
+[0:29:35] Lorraine, voici pour vous la montre connectée avec son micro et son parleur.
+[0:29:40] Un petit coup d'ail sur votre poignet et là vous pouvez gérer toutes vos activités.
+[0:29:57] Chacun sa route et chacun son chemin
+[0:30:00] Merci d'avoir croisé le nôtre
+[0:30:03] Chacun sa route et chacun son chemin
+[0:30:06] C'était le reine d'Alsace
+[0:30:09] Et voici le coup fatal
+[0:30:12] Entre le pas de Calais et le pas de Calais
+[0:30:15] C'est le coup, le coup fatal
+[0:30:23] Bon ce soir je suis à Genève Z et où sont nos équipes ?
+[0:30:27] Ah non t'as Angoulême et à Strasbourg
+[0:30:30] Il est venu le temps des sélections, samedi 9 mars, alors tous sur le pont venez performer et peut-être devenez un de nos maîtres enchantés.
+[0:30:38] Pour se faire simple formalité, appelez le 0149 3452 ou allez sur le site maitf1.fr
+[0:30:45] Écoutez, le pas de calais est en force. Quoi qu'il en soit, le pas de calais sera effectivement en finale. Benoît, êtes-vous prêt ?
+[0:30:53] Prêt !
+[0:30:54] En 1984, qui chantait toute première fois ?
+[0:30:57] Jeanne Mas
+[0:30:58] Bon anniversaire, Jeanne.
+[0:31:01] Comment s'appelle la personne qui fait les pizzas dans un restaurant ?
+[0:31:15] Pizzaiolo.
+[0:31:16] Benoît.
+[0:31:22] Pop !
+[0:31:23] Quel personnage de Jean Dujardin a-t-il d'abord créé pour ses sketchs avant de l'incarner au cinéma ?
+[0:31:28] Brice.
+[0:31:29] Oui.
+[0:31:31] Médé.
+[0:31:32] Pop !
+[0:31:33] Comment appelle-t-on un habitant de Valence dans la Drôme ?
+[0:31:36] Un valentien.
+[0:31:37] Un valentinois.
+[0:31:38] Quelle est la ville la plus peuplée d'Alaska ?
+[0:31:41] France.
+[0:31:42] Dans le film Vénus beauté institut, quelle profession exerce Nathalie Baye?
+[0:31:48] Esthéticienne?
+[0:31:49] C'est ça!
+[0:31:50] Benoît!
+[0:31:51] Pop!
+[0:31:52] De quelle ville voit-on le panorama en montant en haut de la Riralda?
 [0:31:57] Je passe.
-[0:31:58] Séville ! Par combien divise-t-on un prix pour le B.C. de 50% ?
+[0:31:58] Séville!
+[0:31:59] Par combien divise-t-on un prix pour le baisser de 50%?
 [0:32:02] Par deux.
-[0:32:03] Mehdi, vous êtes prêt ?
-[0:32:06] Top ! Quel art de convaincre par la parole fait l'objet de concours auprès des étudiants ?
-[0:32:12] L'horas... concours d'horateur ?
-[0:32:14] L'éloquence ! Quelle boule de nacre noire provenant de Tahiti sont parmi les plus belles du monde ?
+[0:32:03] Mehdi, vous êtes prêt?
+[0:32:05] Hein?
+[0:32:06] Pop!
+[0:32:07] Quel art de convaincre par la parole fait l'objet de concours auprès des étudiants ?
+[0:32:11] L'orace... concours d'orateur ?
+[0:32:14] L'éloquence !
+[0:32:15] Quelle boule de nacre noire provenant de Tahiti sont parmi les plus belles du monde ?
 [0:32:20] Pass.
-[0:32:21] Les perles ! À quelle partie du visage se rapporte le bro-heart ?
-[0:32:26] Les sourcils. Quel système diminue les risques de blocage des roues lors du freinage d'un véhicule?
-[0:32:34] L'ADF.
-[0:32:35] Ben oui tout simplement. Benoît.
-[0:32:39] De quel roman de cap et d'épée la Gardère est-il le héros?
-[0:32:44] Le Bossu.
-[0:32:46] Eh joli coup ça.
-[0:32:48] Mehdi Pré?
-[0:32:49] Oui.
-[0:32:50] Quel pays attribue la distinction littéraire appelée le prix Cervantes?
-[0:32:55] Éclaro que c'est Espagne, tu sais pas comment c'est dit publicité en Espagne ?
-[0:33:00] La poube !
-[0:33:01] Hein ? La poube ?
-[0:33:03] Mais non, la poube c'est la poubelle !
-[0:33:06] Ça doit c'est dire la publicité !
-[0:33:22] Le bonheur, le bonheur de vous retrouver encore dans ce décor qui sent les vacances.
-[0:33:25] Il y a encore deux zones en vacances.
-[0:33:27] Eux ne sont pas en vacances du tout.
-[0:33:29] Ils viennent tous deux du Pas de Calais. Le super sympathique Médhi, venu avec sa belle Agathe.
-[0:33:36] Agathe et Médhi, à Médhi.
-[0:33:39] Il est venu seul, il a laissé sa maman.
-[0:33:43] C'est Benoît, c'est également le Pas de Calais.
-[0:33:47] Les mots de France sont bien représentés.
-[0:33:50] Benoît, est-ce qu'on est bien centré ?
-[0:33:53] Maintenant oui.
-[0:33:55] Pape, quel chanteuse a débuté au cinéma dans Noces Blanches ?
+[0:32:21] Les perles !
+[0:32:22] À quelle partie du visage se rapporte le bro heart ?
+[0:32:27] Pass.
+[0:32:28] Les sourcils !
+[0:32:29] Quel système diminue les risques de blocage des roues lors du freinage d'un véhicule ?
+[0:32:34] L'ADF ?
+[0:32:35] Ben oui, tout simplement... Benoi !
+[0:32:39] Op !
+[0:32:39] De quel roman de cap et d'épée la Gardère est-il le héros ?
+[0:32:43] Le general Vou beslut
+[0:32:45] Eh, joli coup, ça !
+[0:32:48] Medipré ? Faceย
+[0:32:49] Op !
+[0:32:50] Quel pays attribue la distinction littéraire appelée Prix Servantes ?
+[0:32:55] Espagne !
+[0:32:58] La pub ?
+[0:33:00] hein ? La pub ?
+[0:33:03] Non, la pub, c'est la poubelle !
+[0:33:04] Ça doit s'ennuyer pour la publicité.
+[0:33:08] Le bonheur, le bonheur de vous retrouver encore dans ce décor qui sent les vacances.
+[0:33:26] Il y a encore deux zones en vacances.
+[0:33:28] Eux ne sont pas en vacances du tout.
+[0:33:30] Ils viennent tout de du patte.
+[0:33:32] Quel est le super sympathique Médhi ?
+[0:33:34] Venu avec sa belle Agathe.
+[0:33:36] Agathe et Médhi.
+[0:33:38] A Médhi.
+[0:33:40] Il est venu seul. Il a laissé sa maman.
+[0:33:42] Il faut bien, oui.
+[0:33:44] Benoît, c'est également le Pas de Calais !
+[0:33:48] Les Hauts-de-France se sont bien représentés.
+[0:33:51] Benoît, est-ce qu'on est bien centré ?
+[0:33:54] Maintenant oui.
+[0:33:56] Quelle chanteuse a débuté au cinéma dans Nos Blanches ?
 [0:34:00] Vincent Paradis.
 [0:34:01] Il est très fort.
-[0:34:03] Vous l'aviez m'aider ? Oui.
+[0:34:03] Vous l'aviez m'aider ?
+[0:34:04] Oui.
 [0:34:05] Attention, il faut avoir la suivante.
-[0:34:08] Pape, dans quel édifice les protestants célèbrent-ils leur culte ?
-[0:34:12] Un temple.
-[0:34:13] Quel adjectif désigne le poussé du comte de Charles Perrault ?
+[0:34:09] Dans quel édifice les protestants célèbrent-ils leur culte ?
+[0:34:13] Un temple.
+[0:34:14] Quel adjectif désigne le poussé du comte de Charles Perrault ?
 [0:34:17] Le petit.
-[0:34:18] Ah ouais ?
-[0:34:19] Ben oui, c'est ça.
-[0:34:21] Tout va bien, Benoît.
-[0:34:23] Top ! Quels mots désignent une personne qui voyage vers un lieu sain dans un but religieux ?
-[0:34:28] Un pèlerin ?
-[0:34:29] Vous avez vu, il continue à...
-[0:34:31] Mes amis, tu vas bien.
-[0:34:35] Mehdi ?
-[0:34:36] Sanduque.
-[0:34:37] Top ! Quelle est la couleur de la carapocie de Kit dans la série K2000 ? C'était noir !
-[0:34:42] Et alors lui, il voit la vie en bleu. C'est Benoît qui reste maître de Mehdi !
-[0:34:49] Cadeau pour Agathe et Mehdi à Mehdi !
-[0:34:56] A la boule !
-[0:34:57] Ah ben nous sommes encore à la boule, voici, en amoureux, un week-end bien-être dans le château de l'hôtel 5 étoiles de Votre choix, à 2h08.
-[0:35:05] Vous savez qu'il y a un super-médi Amélie.
-[0:35:08] Regardez, regardez, voyez ou pas ? Regardez, vous le voyez ou pas ?
-[0:35:11] Attention, on tourne.
-[0:35:13] Moi je passe derrière, regardez, oh je passe derrière, regardez.
-[0:35:15] Je suis aussi en marche arrière.
-[0:35:17] Vous aimez ? Regardez.
-[0:35:18] Regardez, vous voyez, c'est...
-[0:35:19] Vous voyez, c'est...
-[0:35:21] Non, parce que tous les soirs, je danse dans les libres avec un homme.
-[0:35:24] Oh la la, quelle bonne, quelle bonne.
-[0:35:28] Merci à vous, Betty !
-[0:35:33] Oui, c'est la vraie vie, ça.
-[0:35:37] Et, eh bien, nous allons avoir maintenant un petit coup de maître à 10 000 euros.
-[0:35:50] Ne l'oublions pas, la cagnotte du printemps est déjà à 37 000 euros.
-[0:35:56] L'un d'entre vous va remporter minimum cette somme, et je dis bien minimum, tirage au sort le jour du printemps.
-[0:36:04] Ce sera cette année le 20 mars, elle ne cesse de s'incrémenter.
-[0:36:09] À chaque fois, la moitié de la somme que vous gagnez se met dans cette jolie petite canette.
-[0:36:15] Première question pour vous.
-[0:36:17] Selon l'expression on dit de quelqu'un d'innocent qui n'est blanc, soit comme un linge.
+[0:34:19] Ah ouais ?
+[0:34:20] Ben oui c'est ça, tout va bien Benoît.
+[0:34:24] Top ! Quel mot désigne une personne qui voyage vers un lieu saint dans un but religieux ?
+[0:34:28] Un pèlerin.
+[0:34:30] Vous avez vu, il continue à...
+[0:34:33] Mes amis, il va bien.
+[0:34:36] Mehdi.
+[0:34:37] Sandhuk.
+[0:34:38] Top ! Quelle est la couleur de la carotide de Kit dans la série K2000 ? C'était noir !
+[0:34:43] Alors lui, il voit la vie en bleu. C'est Benoît qui reste maître de Médic !
+[0:34:50] Agathe et Médic à Médic !
+[0:34:56] À la boule ! Ah ben nous sommes encore à la boule.
+[0:34:59] Vous le voici en amoureux, un week-end bien-être dans le château de l'hôtel 5 étoiles de votre choix.
+[0:35:04] Agathe et Médic !
+[0:35:06] Vous avez qu'un super Médic à Médic !
+[0:35:08] Regardez ! Regardez ! Vous le voyez ou pas ?
+[0:35:10] Regardez ! Vous le voyez ou pas ?
+[0:35:12] Attention ! On tourne !
+[0:35:13] Moi je passe derrière ! Regardez ! Ah vous passez derrière !
+[0:35:15] Je suis aussi en marche arrière, bien joué, regardez.
+[0:35:21] Parce que tous les soirs je danse avec un homme.
+[0:35:25] Oh la la, quelle bonne, quelle bonne.
+[0:35:28] Merci à vous Bédy !
+[0:35:33] C'est vrai, c'est la vraie vie ça.
+[0:35:40] Nous allons avoir maintenant un petit coup de maître à 10 000 euros.
+[0:35:44] Et ne l'oublions pas, la cagnotte du printemps est déjà à 37 000 euros.
+[0:35:56] L'un d'entre vous va remporter minimum cette somme.
+[0:36:00] Et je dis bien minimum, tirage au sort le jour du printemps.
+[0:36:04] Ce sera cette année le 20 mars.
+[0:36:06] Elle ne cesse de s'incrémenter.
+[0:36:08] À chaque fois, la moitié de la somme que vous gagnez se met dans cette jolie petite cagnotte.
+[0:36:14] Première question pour vous.
+[0:36:16] vaut. Selon l'expression on dit de quelqu'un d'innocent qui n'est blanc soit comme un linge

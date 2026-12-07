@@ -1,96 +1,141 @@
-# 10214418337505034 13/11/2018 fenêtre 0:32:00 -> 0:38:15 (Whisper medium)
-[0:32:00] Elodie, deuxième danne. Alors là, moi je crie bravo à vous. Vous repartez quand même, vous qui êtes dingues de taïkondo, avec, vous allez pouvoir maintenant vous entraîner en musique, cette superbe enceinte.
-[0:32:14] Elodie, je vous présente votre nouveau partenaire de danse, une adorable enceinte, elle est Bluetooth et elle se déhanche au rythme de vos playlists.
-[0:32:20] Vous allez voir, elle est super rigolote. Moi ma fille, elle en voulait une parce qu'elle se déganche au rythme de la musique, elle se déclenche et elle se déhanche aussi.
-[0:32:29] Merci à vous pour cette superbe démonstration, tout à l'heure, vous étiez super super belles, merci à vous, bravo Elodie, et là, la magistrale, sous le macramé, le coup fatal.
-[0:32:49] Tout comme Emmanuel Patrick, venez vous inscrire.
-[0:32:52] Samedi prochain, 17 novembre, tous à vos sélections. Si vous habitez Paris, Angoulême, ou Bourges, elle n'attend plus que vous.
-[0:33:00] Afin de peut-être devenir maître 01 49 34 50 20 ou bien le site mytf1.fr
-[0:33:06] Attention, là on ne dévore de plus et on se met dans sa bulle. Là, on se concentre sur une seule chose.
-[0:33:12] Julien, top ! Quelle actrice est l'héroïne du film Sister Act en 1992 ?
-[0:33:17] Yes ! Emmanuel.
-[0:33:22] Pop ! Quel dispositif médical optique, dit de contact, porte le nom d'une légumineuse de petite taille ?
-[0:33:28] Lentille. Lentille ! Et je lis. Pop !
-[0:33:32] Sachant qu'en voiture, on accélère avec le pied droit, avec quel pied freine-t-on ?
-[0:33:37] Avec le pied droit.
-[0:33:39] On se rappelle, évidemment, d'un coup de maître qui nous a valu un 0.
-[0:33:44] Ça fait mal ça. Dans la boulangerie, on accélère ou à droite, on freine ou au milieu.
-[0:33:50] Il s'est emmêlé les pinceaux si vous saviez.
-[0:33:53] Il a merdouflé.
+# 10214418337505034 13/11/2018 fenêtre 0:29:30 -> 0:38:15 (Whisper medium)
+[0:29:30] J.F.B.I. Charles Carson, majordome, M. Sheffield, producteur.
+[0:29:36] Patrick Jain, mentaliste.
+[0:29:38] Oui, bonne réponse.
+[0:29:39] Oui, il s'en va par Simon Baker.
+[0:29:42] Et l'Odysse, alors que l'on voit Simon Baker.
+[0:29:47] Munch, avocate.
+[0:29:48] Munch, excellente. Isabelle Nanti, c'est sur TF1.
+[0:29:54] Et quand on voit des séries françaises comme ça, ça nous fait du bien.
+[0:29:58] Emmanuel Patrick, d'Anna Sculley, agent du FBI, ça marche avec X-Files, agent Mugger,
+[0:30:08] Julien, monsieur Sheffield, producteur de théâtre, la nounou d'enfer, c'est ça,
+[0:30:15] oui, papa, Elodie, c'est à vous, je dirais Ross Geller, anthropologue, Ross Geller,
+[0:30:27] L'anthropologue et...
+[0:30:31] Non, il n'est pas l'éontologue, c'est dans la série Friends.
+[0:30:35] Ah oui, c'est celui qui aime les dinosaures.
+[0:30:39] Alors que Dexter.
+[0:30:41] Dexter, l'expert médico-légal, c'est l'acteur Michael Seahal.
+[0:30:44] Oui, le majordome Charles Carson.
+[0:30:47] Oui, c'est Jim Carter dans la série Downtown Abbey.
+[0:30:50] Jim Carter et l'audit passeau rouge, malheureusement.
+[0:30:54] Et tu es des rouges, tu es...
+[0:30:57] Quelle ?
+[0:30:58] Alors, qui choisissez-vous ?
+[0:31:01] Le pianiste ou le boulanger ?
+[0:31:04] Emmanuel ! On m'en veut ?
+[0:31:06] Tu en prends un coup dans le jumeau !
+[0:31:10] Et ça fait mal !
+[0:31:12] Tout à l'heure, nous avions défilé de boeufs.
+[0:31:15] Le défilé vous a bien réussi avec Mai 68,
+[0:31:18] il y avait un petit goût de pavé,
+[0:31:20] enfin, bon bah, sous les pavés de la plage.
+[0:31:23] Et maintenant de bœufs, mais quel type de bœufs ?
+[0:31:26] Oh bah on va se taper le bœuf !
+[0:31:28] Avec Richard Gottener, Alain Souchon, Michel Jonas, Manu Kassé
+[0:31:36] qui a fait partie du jury de Nouvelles Stars pendant 4 saisons.
+[0:31:43] Manu Kassé.
+[0:31:45] Ça, ça vous parle ?
+[0:31:46] Bah, c'est un batteur.
+[0:31:48] C'est un batteur.
+[0:31:49] C'est un batteur, je le bats ici.
+[0:31:51] Et ?
+[0:31:54] Emmanuelle est en finale et elle a la bonne réponse, désolé pour Super Elodie, 2ème danne.
+[0:32:02] Alors là moi je prie bravo à vous, vous repartez quand même, vous qui êtes dingues de Taekwondo,
+[0:32:09] avec, vous allez pouvoir maintenant vous entraîner en musique, cette superbe enceinte.
+[0:32:14] Et Elodie je vous présente votre nouveau partenaire de danse, une adorable enceinte, elle est Bluetooth,
+[0:32:18] et elle se dérange au rythme de vos playlists.
+[0:32:20] Vous allez voir elle est super rigolote.
+[0:32:22] Moi, ma fille, elle en voulait une parce qu'elle se déclenche au rythme de la musique.
+[0:32:27] Elle se déclenche, elle se déhanche aussi.
+[0:32:29] Merci à vous pour cette superbe démonstration.
+[0:32:32] Tout à l'heure, vous étiez super super belles.
+[0:32:34] Merci à vous.
+[0:32:35] Bravo Elodie.
+[0:32:36] Et là, la magistrale, sous le macramé, le coup fatal.
+[0:32:43] Tout comme Emmanuel Patrick, venez vous inscrire.
+[0:32:53] Samedi prochain, 17 novembre, tous à vos sélections.
+[0:32:56] Si vous habitez Paris, Angoulême ou Bourges, elles n'attendent plus que vous.
+[0:33:00] Afin de peut-être devenir maître 01 49 34 50 20 ou bien le site maitf1.fr
+[0:33:07] Attention, là on ne dévore de plus et on se met dans sa bulle.
+[0:33:10] Là on se concentre sur une seule chose.
+[0:33:12] Julien, pop !
+[0:33:14] Quelle actrice est l'héroïne du film Sister Act en 1992 ?
+[0:33:18] Oupi Goldberg.
+[0:33:20] Yes ! Emmanuel, pop !
+[0:33:23] Hop ! Quel dispositif médical optique, dit de contact, porte le nom d'une légumineuse de petite taille ?
+[0:33:29] Ah oui, lentilles.
+[0:33:30] Lentilles !
+[0:33:33] Hop ! Sachant qu'en voiture on accélère avec le pied droit, avec quel pied freine-t-on ?
+[0:33:38] Avec le pied droit.
+[0:33:41] On se rappelle évidemment d'un coup de maître qui nous a valu un zéro, ça a fait mal ça.
+[0:33:46] Dans la boulangerie, on accélère ou à droite, on freine ou au milieu.
+[0:33:51] Il sait emmêler les pinceaux si vous saviez.
 [0:33:54] Il a merdouflé.
-[0:33:55] Merdouflé.
-[0:33:56] Ah pardon, excusez-moi.
-[0:33:57] C'est moi qui viens de merdoufler là.
-[0:34:03] Des matinées comme ça, on en veut tous les matins, tous les midis en compagnie de la délicieuse Emmanuelle surnommée Patrick.
+[0:33:55] Il a merdouflé.
+[0:33:56] Merdouflé.
+[0:33:57] Ah pardon, excusez-moi.
+[0:33:58] C'est moi qui viens de merdoufler là.
+[0:34:00] Oh la la la la.
+[0:34:15] Des matinées comme ça, on en veut tous les matins, tous les midis en compagnie de la délicieuse Emmanuelle surnommée Patrick.
 [0:34:22] De l'autre côté nous avons Julien qui est toujours bel et bien là.
-[0:34:27] Alors on se remet dans sa bulle, Emmanuel, top !
-[0:34:34] Quelle série télévisée raconte la vie de trois soeurs sorcières habitant San Francisco ?
-[0:34:38] Charmed ! De quelle ville, le quartier Pigalle, est-il un des emblèmes ?
+[0:34:27] Alors on se remet dans sa bulle Emmanuelle.
+[0:34:33] Pop ! Quelle série télévisée raconte la vie de trois soeurs sorcières habitant San Francisco ?
+[0:34:39] Charmed ! De quelle ville, le quartier Pigalle, est-il un des emblèmes ?
 [0:34:44] Paris. Oui, Julien.
-[0:34:47] Top ! Dans la version de Robin des Bois par Disney, quel animal est le prince Jean ?
-[0:34:53] Un ours. Un lion !
-[0:34:55] Un lion !
+[0:34:48] Pop ! Dans la version de Robin des Bois par Disney, quel animal est le prince Jean ?
+[0:34:54] Un os. Un lion. Un lion.
 [0:34:56] Quel adjectif désigne un magazine qui paraît une fois par semaine ?
-[0:35:00] Un hebdomadaire.
-[0:35:01] Oui !
-[0:35:03] Emmanuel.
-[0:35:05] Top !
-[0:35:06] De quel chef d'État Ri Sol Ju est-elle l'épouse ?
-[0:35:10] Kim Jong Un.
-[0:35:12] Quel personnage dessiné vêtu d'un suit rouge et blanc, les enfants s'amusent-ils à trouver dans les livres ?
-[0:35:18] Charlie !
-[0:35:19] De quelle couleur le fond du panneau de signalisation stop est-il ?
-[0:35:25] rouge et oui
-[0:35:27] julien
-[0:35:28] pop dans quelle série sur tf1 le docteur murphy est il atteint du syndrome d'asperger
-[0:35:34] docteur
-[0:35:36] excellente
-[0:35:37] fiction sur
-[0:35:39] tf1
-[0:35:40] émanuel top combien il y a-t-il de minutes dans trois heures dix
-[0:35:46] 190 dans quelle chanson de piaf le refrain débute t il part quand il me prend dans ses bras
-[0:35:52] Viens, Rose.
-[0:35:54] Oui, Julia.
-[0:35:56] Dans quelle ville de Suisse se trouve le siège de l'organisation WWF ?
+[0:35:00] Un hebdomadaire. Oui !
+[0:35:03] Emmanuel. Top. De quel chef d'état Ri Sol Ju est-elle l'épouse ? Kim Jong Un.
+[0:35:11] Quel personnage dessiné vêtu d'un suit rouge et blanc, les enfants s'amusent-ils à trouver dans les livres ?
+[0:35:17] Charlie. De quelle couleur le fond du panneau de signalisation stop est-il ?
+[0:35:24] Rouge. Eh oui, Julien.
+[0:35:28] Dans quelle série, sur TF1, le Dr Murphy est-il atteint du syndrome d'Asperger ?
+[0:35:34] Good Doctor.
+[0:35:36] Excellente fiction sur TF1, Emmanuel.
+[0:35:41] Combien il y a-t-il de minutes dans 3h10 ?
+[0:35:45] 190.
+[0:35:47] Dans quelle chanson de Piaf le refrain débute-t-il par « Quand il me prend dans ses bras » ?
+[0:35:53] La vie en rose.
+[0:35:54] Oui, Julien.
+[0:35:57] Top ! Dans quelle ville de Suisse se trouve le siège de l'organisation WWF ?
 [0:36:02] Berne.
+[0:36:03] Du Nord !
 [0:36:04] Quel personnage créé par Tim Burton passe un étrange Noël en 1994 ?
 [0:36:08] Monsieur Jack.
-[0:36:10] Bien, Emmanuel.
-[0:36:12] Au cinéma en août 2018, qui incarne Mary Shelley dans le biopic consacré à la créatrice de Frankenstein ?
-[0:36:19] Alice Farming.
+[0:36:11] Emmanuel.
+[0:36:12] Top !
+[0:36:13] Au cinéma en août 2018, qui incarne Marie Shelley dans le biopic consacré à la créatrice de Frankenstein ?
+[0:36:19] Pass.
+[0:36:20] Alice Farming.
 [0:36:21] Dans quel art s'illustrait Nicolas Poussin ?
+[0:36:24] Pass.
 [0:36:26] Nicolas Poussin, c'était la peinture ?
-[0:36:28] Oh non, non, je suis...
+[0:36:28] Oh non, non, fuis.
 [0:36:29] Poussin ?
 [0:36:30] Poussin.
 [0:36:31] Poussin.
 [0:36:32] Eh ben écoutez, le boulanger reste maître de midi !
-[0:36:38] Super Julien Dedran, si on en fera un super cadeau à Emmanuel et Jean-Pierre !
+[0:36:36] Super Julien Dedrancy, on offre un super cadeau à Emmanuel et Jean-Pierre !
 [0:36:45] À vous Moulin, Bastille et Maison de Maître Emmanuel !
-[0:36:48] Pour vous, pour Jean-Pierre !
-[0:36:49] Voici un week-end raffiné à choisir par 1350 destinations.
-[0:36:53] Je vais vous dire quelque chose que je dis comme ça de temps en temps.
-[0:36:57] Mais voilà, je vous aime.
-[0:36:59] Je vous aime avec Jean-Pierre.
-[0:37:02] Vous êtes un couple extraordinaire.
+[0:36:48] Pour vous, pour Jean-Pierre, voici un week-end raffiné à choisir par 1350 destinations !
+[0:36:53] Je vais vous dire quelque chose que je dis comme ça de temps en temps, mais voilà, je vous aime.
+[0:36:59] Je vous aime avec Jean-Pierre. Vous êtes un couple extraordinaire.
 [0:37:04] En un seul mot, en deux mots, avec un trait d'union.
-[0:37:07] Et je voulais juste vous remercier et vous dire que, voilà, on vous aime.
+[0:37:07] Et je voulais juste vous remercier et vous dire que voilà, on vous aime.
 [0:37:11] Merci beaucoup.
 [0:37:12] Merci à vous. C'est un bonheur.
-[0:37:14] Continuez, surtout.
-[0:37:15] Allez rejoindre Jean, Pierre et Julien va tenter un nouveau coup de mètre.
-[0:37:22] Et cette cagnotte pour les téléspectateurs qui ne cesse de grimper et de grimper
+[0:37:14] Et continuez surtout.
+[0:37:15] Allez rejoindre Jean-Pierre et Julien va tenter un nouveau coup de maître.
+[0:37:23] Et cette cagnotte pour les téléspectateurs qui ne cesse de grimper et de grimper
 [0:37:33] le jour où elle va atteindre les 100 000 euros, c'est bel et bien sans partage
 [0:37:37] et net d'impôts que vous la gagnerez.
 [0:37:40] Inscrivez-vous maintenant tous les jours.
-[0:37:42] Un petit coup de fil au 36,80 tous les jours, un petit SMS.
-[0:37:45] C'est le mot MIDI, M-I-D-I-O-7-13-13, car cette somme aujourd'hui s'élève à ?
-[0:37:50] 77 300 euros, Jean.
-[0:37:52] Alors là, ça grimpe, ça grimpe, ça grimpe.
-[0:37:54] Hier, on était un peu énervés,
-[0:37:56] parce que je suis sûr que vous auriez pu faire un petit quelque chose et faire un petit coup de main.
+[0:37:42] Un petit coup de fil au 36,80 tous les jours, un petit sms, le mot Mili, M-I-D-I-O-7-13-13
+[0:37:47] car cette somme aujourd'hui s'élève à ?
+[0:37:50] 77 300 euros Jean.
+[0:37:52] Alors là ça grimpe, ça grimpe, ça grimpe. Hier on était un peu énervés
+[0:37:56] Parce que je suis sûr que vous auriez pu faire un petit quelque chose et faire un petit coup de maître.
 [0:38:00] Première question à l'école.
 [0:38:03] Dans quel domaine l'exercice de la dictée permet-il de tester les connaissances des élèves ?
-[0:38:09] L'orthographe.
-[0:38:11] Les mathématiques.
-[0:38:13] L'eau !
+[0:38:08] L'orthographe, les mathématiques, l'autre.

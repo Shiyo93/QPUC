@@ -1,94 +1,139 @@
-# 10213877321179964 23/08/2018 fenêtre 0:32:07 -> 0:36:41 (Whisper medium)
-[0:32:07] C'est un plaisir de vous avoir bien évidemment à nos côtés chaque midi et surtout merci de votre fidélité et puis on a une bonne nouvelle, nous serons là au mois de septembre !
-[0:32:16] Deuxième bonne nouvelle, nous serons là au mois d'octobre ! Troisième bonne nouvelle, début septembre il va y avoir alors un prime time extraordinaire, on sonnera les 12 coups de la rentrée !
-[0:32:32] On va rentrer, mais ça va être trop pire.
-[0:32:35] Et si vous saviez comme ça va être pour vous.
-[0:32:38] On va avoir des amis qui s'en reviennent.
-[0:32:40] On va avoir Stéphane Plaza, Issa Doubia, Iris Wittler.
-[0:32:47] Et on aura le professeur.
-[0:32:49] Le professeur qui nous donnera des cours avec un tableau comme ça.
-[0:32:52] Il s'appelle le professeur Christian Kessada.
-[0:32:54] Et c'est Christian qui sera le professeur.
-[0:32:57] On va se régaler.
-[0:32:59] Pour l'instant, on se régalera avec Grégory,
-[0:33:01] Mais on a perdu un petit peu le fil.
+# 10213877321179964 23/08/2018 fenêtre 0:29:37 -> 0:36:41 (Whisper medium)
+[0:29:37] Vous êtes à l'honneur, nos sélections vous ont choisi.
+[0:29:39] Vous êtes à l'honneur.
+[0:29:40] C'est vrai, pour devenir peut-être l'un de nos maîtres de midi chers, inscrivez-vous au 0149 3452 ou allez sur le site maitf1.fr
+[0:29:49] Grégory, vous allez peut-être devenir maître de midi.
+[0:29:53] Je l'espère.
+[0:29:54] A la dernière minute.
+[0:29:56] Alors là, c'est quand même fantastique ce qui se passe.
+[0:29:59] On vous a appelé quand ce matin ? Ce matin, oui.
+[0:30:01] On l'a appelé ce matin, il est là, je voudrais qu'on l'applaudisse parce qu'il s'est dit, tiens, je vais tenter ma chance.
+[0:30:06] Il y a eu un désistement et voilà on explique aux téléspectateurs qu'à un moment donné on est sur le qui-vive et vous êtes venus du fin fond de l'abri
+[0:30:14] et on en est... non mais c'est... voilà on va raconter l'histoire en disant voilà il faut l'excuser Grégory s'il est perdu et en fait vous vous
+[0:30:21] retrouvez en finale et vous allez peut-être devenir maître de médis et puis vraiment félicitations à Mélanie qui est venue des Alpes-Maritimes
+[0:30:29] avec joli papa, maman et jolie petite fille que vous avez.
+[0:30:33] En voiture !
+[0:30:35] Elle est venue en voiture !
+[0:30:41] Bravo à vous, vraiment je suis touché
+[0:30:43] on traverse la France, c'est merveilleux
+[0:30:45] C'est vous qui commencez Grégory, si vous êtes prêts
+[0:30:47] Je le suis
+[0:30:49] Qui a-t-il au centre du petit pain rond
+[0:30:51] appelé Bagel ?
+[0:30:53] Je passe un trou
+[0:30:55] Sur quelle partie d'une maison
+[0:30:57] installe-t-on un Védeux ?
+[0:30:59] Sur les fenêtres, le toit
+[0:31:01] Quelle plante aromatique est couramment appelée Fosanis ou fenouil bâtard ?
+[0:31:05] Je passe.
+[0:31:06] La nette.
+[0:31:07] De quelle union le Royaume-Uni s'est-il retiré à la suite du Brexit ?
+[0:31:11] Au Royaume-Uni.
+[0:31:12] L'Union Européenne.
+[0:31:14] En 1967, quel groupe pop anglais a inventé le personnage du Sergent Pepper ?
+[0:31:19] Je passe.
+[0:31:21] Les Beatles.
+[0:31:22] Quel parc de l'Oise d'Ira a été inauguré près de Poitiers il y a tout juste 30 ans ?
+[0:31:26] Cet horoscope.
+[0:31:27] Ça va beau ?
+[0:31:29] D'après le chant populaire, que vient nous servir Madelon ?
+[0:31:39] Passe.
+[0:31:40] A boire !
+[0:31:41] Quelle est la gourmandise préférée de Winnie l'ourson ?
+[0:31:44] Le miel.
+[0:31:45] La Madelon vient nous servir à boire !
+[0:31:49] Alain Delon vient nous servir un câlon !
+[0:31:52] Merci, merci, merci de nous rejoindre.
+[0:32:06] C'est un plaisir de vous avoir bien évidemment à nos côtés chaque midi
+[0:32:10] et surtout merci de votre fidélité et puis on a une bonne nouvelle
+[0:32:13] Nous serons là au mois de septembre !
+[0:32:17] Deuxième bonne nouvelle !
+[0:32:19] Nous serons là au mois d'octobre !
+[0:32:21] Troisième bonne nouvelle !
+[0:32:25] Début septembre il va y avoir alors un prime time extraordinaire
+[0:32:30] On sonnera les 12 coups de la rentrée !
+[0:32:33] Mais ça va être fait !
+[0:32:35] Et si vous saviez comme ça va être vous !
+[0:32:37] Oh la la ! On va avoir des invités extraordinaires
+[0:32:39] On va avoir Stéphane Plaza !
+[0:32:41] Il s'adobia ! Iris Winkler !
+[0:32:47] Et on aura le professeur. Le professeur qui nous donnera des cours avec un tableau comme ça.
+[0:32:52] Il s'appelle le professeur Christian Kessada. Et c'est Christian qui sera le professeur !
+[0:32:57] On va se régaler !
+[0:32:59] Pour l'instant, on se regarde bien avec Grégory, mais on a perdu un petit peu le fil.
 [0:33:04] Grégory, prêt ?
 [0:33:06] Prêt.
 [0:33:07] Top ! Qu'est-ce qui, dans un trimestre, est au nombre de trois ?
-[0:33:10] Les mois.
-[0:33:11] Les mois aussi.
-[0:33:12] Les mois.
-[0:33:13] Les mois.
-[0:33:14] Mélanie.
-[0:33:15] Top !
-[0:33:16] Quel golf est aussi connu sous le nom de maire de Cortes ?
-[0:33:20] Cortes.
-[0:33:21] Le golf de Californie.
-[0:33:22] Selon le proverbe, une fois n'est pas ?
-[0:33:24] Coutume.
-[0:33:25] Bien joué.
-[0:33:27] Grégory.
-[0:33:29] Top !
-[0:33:30] À l'école, quelle matière est également enseignée par le prof d'histoire ?
-[0:33:34] Géo !
-[0:33:37] C'est marrant, on dirait que vous êtes réveillé d'un seul coup.
+[0:33:10] Trois. Les Moins. Et moi aussi. Et moi, et moi, et moi. Mélanie. Top !
+[0:33:16] Quel golf est aussi connu sous le nom de maire de Cortez ?
+[0:33:20] Pass. Le golf de Californie. Selon le proverbe, une fois n'est pas... Coutume.
+[0:33:26] Bien joué. Grrrrégau. Top !
+[0:33:30] A l'école, quelle matière est également enseignée par le prof d'histoire ?
+[0:33:33] Géo. C'est marrant, on dirait que vous êtes réveillés d'un seul coup.
 [0:33:39] C'était ma cour préférée.
-[0:33:41] Ah oui, c'était Géo ?
+[0:33:41] Ah oui c'était géant ?
 [0:33:42] Oui.
-[0:33:43] Ah oui, comment se fait-il ?
+[0:33:43] Ah oui comment se fait-il ?
 [0:33:44] J'aimais bien découvrir les pays, savoir où est-ce que j'allais pouvoir éventuellement
 [0:33:47] voyager plus tard.
-[0:33:48] Et là, le dernier pays que vous avez visité, c'était ?
-[0:33:50] Le dernier pays, je veux pas être créatif, mais c'est la Guadeloupe.
-[0:33:54] Ah oui, la Guadeloupe ?
-[0:33:55] Moi, c'est un pays.
-[0:33:56] Ah bon, d'accord.
+[0:33:48] Et là le dernier pays que vous avez visité c'était ?
+[0:33:51] Le dernier pays, je vais pas être créatif mais c'est la Guadeloupe.
+[0:33:54] Ah oui la Guadeloupe ?
+[0:33:55] Moi c'est un pays.
+[0:33:56] Ah bon d'accord.
 [0:33:57] C'est magnifique.
 [0:33:58] Ah oui, je me doute.
 [0:33:59] Ah oui.
 [0:34:00] Mélanie.
-[0:34:01] Pop ! Quel humoriste donnait la réplique à Alain Chabat dans la fausse pub ? Tony Glandil
-[0:34:07] Pass
-[0:34:08] Jean-Marie Migard
-[0:34:09] Comment appelle-t-on le bout de crâne rasé des moines ?
-[0:34:13] La calvitie
-[0:34:17] La tonsure
-[0:34:18] Quel mot composé désigne celui qui devient propriétaire de son logement pour la première fois ?
-[0:34:25] Propriétaire ?
-[0:34:26] Le primo accédant
-[0:34:28] De quelles couleurs sont les pommes Granny Smith ?
-[0:34:31] Rouge
-[0:34:32] Rouge.
-[0:34:33] Verte.
-[0:34:34] Quelle touche du clavier d'ordinateur permet de rafraîchir une page Internet en cours?
+[0:34:01] Top ! Quel humoriste donnait la réplique à Alain Chabat dans la fausse pub.
+[0:34:06] Tony Glandil.
+[0:34:07] Jean-Marie Bigard. Comment appelle-t-on le bout de crâne rasé des moines ?
+[0:34:13] La calvitie.
+[0:34:17] La tonsure. Quel mot composé désigne celui qui devient propriétaire de son logement pour la première fois ?
+[0:34:23] Propriétaire ?
+[0:34:27] Le primo accident. De quelles couleurs sont les pommes Granny Smith ?
+[0:34:31] Rouge.
+[0:34:33] Verte !
+[0:34:34] Quelle touche du clavier d'ordinateur permet de rafraîchir une page internet en cours ?
 [0:34:40] Pass.
-[0:34:41] La F5.
-[0:34:42] Quelle commune provençale célèbre pour son pont?
-[0:34:46] C'est pas vrai! C'est pas vrai!
-[0:34:48] Effondrement de Mélanie.
-[0:34:50] Revirement de situation.
-[0:34:52] Grégory devient maître de vivus.
-[0:34:59] Alors ça c'est l'appelé.
-[0:35:01] Ce matin, il ne savait pas qu'il allait venir, il y a eu un désistement, on l'appelait, il s'est déplacé, il devient maître de minis !
-[0:35:12] C'est vraiment triste pour Mélanie qui a fait un très très beau parcours, mais à qui l'on offre un très très beau cadeau !
-[0:35:17] Mélanie, maison d'hôte, château, encore quatre étoiles, voici un séjour enchanteur de trois jours pour deux personnes, dans la région qui vous plaira !
-[0:35:25] la gravispice
+[0:34:41] La F5 ! Quelle commune provençale célèbre pour son pont ?
+[0:34:46] C'est pas vrai ! C'est pas vrai !
+[0:34:48] Effondrement de Mélanie !
+[0:34:50] Retirement de situation !
+[0:34:52] Grégory devient maître d'honneur !
+[0:34:56] Ça c'est l'après-midi !
+[0:35:01] Ce matin il ne savait pas qu'il allait venir.
+[0:35:04] il y a eu un désistement
+[0:35:06] on l'a appelé, il s'est déplacé
+[0:35:08] vive le bien maître de Midi
+[0:35:12] c'est vraiment triste pour Mélanie qui a fait un très très beau parcours
+[0:35:15] mais à qui l'on offre un très très beau cadeau
+[0:35:17] Mélanie Maison d'Aude
+[0:35:19] Château, encore 4 étoiles
+[0:35:21] voici un séjour en chanteur de 3 jours pour 2 personnes
+[0:35:23] dans la région, qui vous plaira ?
+[0:35:25] la grannispisse
 [0:35:27] oh je suis désolé
-[0:35:29] allez rejoindre votre fille, votre maman également
+[0:35:29] allez rejoindre votre fille, votre papa également
 [0:35:31] vous pouvez passer
-[0:35:33] tout là bas
-[0:35:35] vous voulez jouer aux animaux ?
-[0:35:37] oh la la la
-[0:35:39] merci merci merci
-[0:35:41] la mère
-[0:35:43] la fille et la grand-mère
-[0:35:45] sont réunies
-[0:35:47] on tente un coup de mètre avec Légo et
-[0:35:49] moi
-[0:35:55] je trouve que la vie est bien faite
-[0:35:57] On sait rien et là un petit coup de fil à l'eau c'est la production des douze coups de midi
-[0:36:02] et clique là qu'on se retrouve maître de midi. Une heure et demi plus tard. Vous êtes une très très belle personne monsieur.
-[0:36:07] Je tenais à vous le dire. Merci. Super souriant et bravo la Guadeloupe me regarde
-[0:36:13] et on embrasse toute votre famille qui est là-bas. Bonjour la Guadeloupe !
-[0:36:19] Cher, très cher Grégory, première question. Quel fromage donne son nom aux graphiques circulaires
-[0:36:26] circulaire, utilisé en statistique. Est-ce le livaro ? Est-ce le bris ? Est-ce l'autre ?
+[0:35:33] Tu es là-bas ? Vous les deux, là-bas ?
+[0:35:35] Regardez comme c'est fait, regardez.
+[0:35:39] Merci, merci, merci.
+[0:35:41] La mère, la fille
+[0:35:43] et la grand-mère sont réunis.
+[0:35:45] On tente un coup de mette
+[0:35:47] avec Grégory.
+[0:35:55] Moi, je trouve que la vie est bien faite.
+[0:35:57] Le matin, on sait rien.
+[0:35:59] Et là, un petit coup de fil.
+[0:36:01] Allô, c'est la production des 12 coups de midi.
+[0:36:03] Et clic-clac, on se retrouve maître de midi.
+[0:36:05] Vous êtes une très très belle personne, monsieur. Je tenais à vous le dire.
+[0:36:09] Super souriant. Et bravo, la Guadeloupe me regarde.
+[0:36:13] Et on embrasse toute votre famille qui est là-bas.
+[0:36:16] Bonjour la Guadeloupe !
+[0:36:21] Cher, très cher Grégory, première question.
+[0:36:24] Quel fromage donne son nom au graphique circulaire utilisé en statistique ?
+[0:36:29] Est-ce le livaro ?
+[0:36:32] Est-ce le brie ?
+[0:36:35] le bruit est l'autre

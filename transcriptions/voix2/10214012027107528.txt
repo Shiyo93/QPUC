@@ -1,78 +1,124 @@
-# 10214012027107528 12/09/2018 fenêtre 0:33:09 -> 0:37:43 (Whisper medium)
-[0:33:09] À Santiago de Las Vegas.
-[0:33:11] À Santiago de Las Vegas et puis après il est parti en Italie.
-[0:33:14] On a quand même des grands coups de chauds avec Eloin, il s'en sort très bien.
-[0:33:18] Coups de chaud de chez coups de chaud. Je dis malheureusement, on perd Romain.
-[0:33:21] C'est pas mérité mais bon c'est vrai que la Libye c'était quand même assez gonflé.
-[0:33:25] Vous allez passer une rentrée des plus favorables avec ce cadeau.
-[0:33:30] Romain, c'est le kit indispensable pour réussir sa rentrée.
-[0:33:33] Voici pour vous un sac à dos anti-vol, un conférencier aux couleurs de l'émission
-[0:33:37] émission et le meuf tant pourvoité et déduce que le midi.
-[0:33:41] Voilà, c'est vrai que je l'ai entré. Super agréable. Envoyez le bonjour au RC Toulon.
-[0:33:45] Merci à Toulon et ce sera maintenant un coup fatal entre Justine de la Haute-Garonne
-[0:33:52] et notre étudiant à Lyon et Loa. Amis étudiants, venez tous !
-[0:34:03] Reims, bribe la Gaillarde, Nantes, samedi 22 septembre, c'est à vos portes
-[0:34:08] que frappent nos sélections. Alors ouvrez la porte aux sélections. Devenez peut-être
-[0:34:14] maître en appelant le 01 49 34 50 20 ou bien Jean-Luc en allant sur mytf1.fr
-[0:34:19] C'est important ! Et Loa, est-ce que vous êtes prêt ? Faites attention parce que
-[0:34:25] hier vous êtes passé près de la correctionnelle, aujourd'hui vous êtes près de la correctionnelle.
-[0:34:29] Vous êtes prêt ? Je suis prêt. Top ! Quel artiste rousse a chanté un 6-bois-jeu
-[0:34:35] en 1988.
-[0:34:37] Alors c'est son anniversaire aujourd'hui,
-[0:34:40] à Pébeuch des Mélènes.
-[0:34:42] Elle a 7 ans.
-[0:34:44] Pardon ?
-[0:34:45] Elle a 7 ans.
-[0:34:49] Justine, pop !
-[0:34:51] Comment appelle-t-on un service hospitalier
-[0:34:53] réservé aux femmes sur le point d'accoucher ?
-[0:34:55] Modernité.
+# 10214012027107528 12/09/2018 fenêtre 0:30:39 -> 0:37:43 (Whisper medium)
+[0:30:39] Cuba.
+[0:30:41] La Libye.
+[0:30:43] Le Japon.
+[0:30:45] Où est né l'écrivain Italo Calvin ?
+[0:30:51] La Libye.
+[0:30:53] La Libye ?
+[0:30:55] Ah, mon avis c'est pas ça.
+[0:30:57] Qu'est-ce qu'il y a Romain ?
+[0:30:59] Vu sa réaction, je pense que c'est pas ça.
+[0:31:03] Et Loin apparemment vous piafait ?
+[0:31:07] J'ai lu certains de ses livres.
+[0:31:09] Le baron pour Fendu et le baron Parcher.
+[0:31:13] Le comte pour Fendu et le baron Parcher.
+[0:31:15] Et il me semble qu'il est italien.
+[0:31:17] C'est vrai que Italo-Calvino...
+[0:31:19] Ça semblait trop facile.
+[0:31:21] Ça vous semblait trop facile.
+[0:31:23] Mesdames et messieurs, est-ce que nous allons perdre à tout jamais Éloi?
+[0:31:27] La réponse est après la pub.
+[0:31:42] Merci d'être toujours dotés fidèles.
+[0:31:44] Merci au public venu nombreux aujourd'hui au NOSCO de Midé.
+[0:31:46] Merci à Toulon représenté par Romain.
+[0:31:48] C'est monté par Romain, merci à Justine de la Haute-Garonne, casseur, et loi est mise à mal, mais on a parlé d'Italo-Calvine, où est né l'écrivain, alors vous vous auriez plutôt opté pour ?
+[0:32:00] Bah en tout cas pour un... ouais...
+[0:32:02] Pas pour la Libye quoi ?
+[0:32:04] Pas pour la Libye en tout cas, non j'aurais pas mis la Libye.
+[0:32:06] Vous auriez dit l'Italie ?
+[0:32:08] Ouais, pour moi il est italien, après italien de nationalité, je suis pas sûr exactement du pays dans lequel il est né, mais en tout cas...
+[0:32:17] Arrêtez l'Italie ou quoi ?
+[0:32:19] Cuba, l'Italie.
+[0:32:21] Et je dois vous avouer que Italo Calvino n'est pas né au Japon.
+[0:32:27] Il n'est pas né en Italie.
+[0:32:32] Et malheureusement, Italo Calvino est né à Cuba.
+[0:32:40] Malheureusement pour Romain, mais Eloi s'en sort très très bien.
+[0:32:45] Il est né à Cuba, il a la belle étoile. Peut-être qu'il va aller jusqu'au bout avec l'étoile mystérieuse.
+[0:32:52] ZX !
+[0:32:55] Alors Italo Ocaldino est né en effet à Cuba où son père travaillait comme agronome et sa mère était biologiste.
+[0:33:00] Et en 1925, alors que le petit Italo n'avait que deux ans, la famille est rentrée en Italie, alors Mussoliniène.
+[0:33:06] Mais sa naissance, c'était bien Cuba, à Santiago de Las Vegas.
+[0:33:10] À Santiago de Las Vegas et puis après il est parti en Italie.
+[0:33:13] On a quand même des grands coups de chauds avec Eloin, ils s'en sortent très bien, coups de chaud de chez coups de chaud, je dis malheureusement on perd Romain, c'est pas mérité, mais bon c'est vrai que la Libye c'était quand même assez gonflé, vous allez passer une rentrée des plus favorables avec ce cadeau !
+[0:33:29] Romain, c'est le kit indispensable pour réussir sa rentrée, voici pour vous, un sac à dos antivol, un conférencier aux couleurs de l'émission et le meuf tant convoité, et dégusté le midi !
+[0:33:40] Voilà, ça va être une jolie entrée, super agréable.
+[0:33:43] Envoyez le bonjour au RC Toulon, merci à Toulon et ce sera maintenant un coup fatal entre Justine de la Haute-Garonne et notre étudiant à Lyon.
+[0:33:53] Éloi, amis étudiants, venez tous !
+[0:34:03] Reims, Brive-la-Gaillard, Nantes, samedi 22 septembre, c'est à vos portes que frappent nos sélections.
+[0:34:10] Alors ouvrez la porte aux sélections !
+[0:34:13] venez peut-être mettre en appelant le 01 49 34 50 20 ou bien Jean-Luc en allant sur mytf1.fr
+[0:34:19] C'est important !
+[0:34:22] Et Loa, est-ce que vous êtes prêt ? Faites attention parce que hier vous êtes passé près de la correctionnelle.
+[0:34:26] Aujourd'hui vous êtes passé près de la correctionnelle. Vous êtes prêt ?
+[0:34:30] Je suis prêt.
+[0:34:31] Top !
+[0:34:32] Quel artiste russe a chanté Un Si Sois Jeux en 1988 ?
+[0:34:36] William Farmer.
+[0:34:37] Alors c'est son anniversaire aujourd'hui.
+[0:34:40] A Pébeuch des Mélènes.
+[0:34:42] Elle a un tse-tan.
+[0:34:44] Elle a un tse-tan.
+[0:34:46] On ne dit pas Pébeuch.
+[0:34:48] Justine, pop !
+[0:34:50] Comment appelle-t-on un service hospitalier
+[0:34:52] réservé aux femmes sur le point d'accoucher ?
+[0:34:54] L'internité.
 [0:34:56] Tout simplement.
-[0:34:57] Éloi, pop !
-[0:34:59] Quel mammifère marin est le titre de l'héritier
-[0:35:01] de la Couronne de France ?
-[0:35:03] Dauphin.
-[0:35:04] Dans quel quartier d'affaires peut-on admirer la statue appelée la Défense de Paris ?
-[0:35:11] À la Défense.
-[0:35:13] Dans le langage familier qu'a-t-on en éventail quand on se prélasse ?
-[0:35:17] Les doigts de pieds.
-[0:35:19] Oui, les doigts de pieds. C'est exactement cela.
-[0:35:22] Et loi ?
-[0:35:24] Quelle profession juridique faut-il exercer pour devenir bâtonnier ?
-[0:35:28] Avocat.
-[0:35:30] Quelle morimante avec le fluide désigne l'argent quand on paye en espèces ?
-[0:35:35] Pass.
-[0:35:36] En liquide !
-[0:35:37] Quel est l'équivalent français du prénom Guillermont ?
-[0:35:40] Guillaume.
-[0:35:42] Alors là il faut se concentrer.
-[0:35:45] Justine.
+[0:34:58] Éloi, pop !
+[0:35:00] Quel mammifère marin est le titre de l'héritier de la Couronne de France ?
+[0:35:02] Dauphin.
+[0:35:04] Justine, pop !
+[0:35:06] Dans quel quartier d'affaires peut-on admirer
+[0:35:08] la statue appelée la défense de paris à la défense dans le langage familier
+[0:35:14] qu'a-t-on en éventail quand on se prélasse les doigts de pieds c'est
+[0:35:21] exactement cela et loi pop quelle profession juridique faut-il exercer
+[0:35:26] pour devenir bâtonnier avocat quelle morimente avec fluide désigne l'argent
+[0:35:32] quand on paye en espèces ?
+[0:35:34] Pass.
+[0:35:35] En liquide !
+[0:35:36] Quel est l'équivalent français du prénom Guillermont ?
+[0:35:39] Guillaume.
+[0:35:41] L'argent en liquide.
+[0:35:42] Alors là, il faut se concentrer !
+[0:35:44] Justine.
 [0:35:46] Top !
 [0:35:47] Au Pôle Nord, quelle région porte un nom d'origine grecque signifiant ours ?
-[0:35:52] Pass.
-[0:35:53] L'Arctique.
-[0:35:54] Quelles sont les deux lettres qui composent le nom du virus de la grippe aviaire ?
+[0:35:51] Pass.
+[0:35:52] L'Arctique.
+[0:35:53] Quelles sont les deux lettres qui composent le nom du virus de la grippe aviaire ?
 [0:35:58] Pass.
-[0:35:59] H et N. De quelle couleur est généralement la vareuse de Donald Duck?
+[0:35:59] H et N.
+[0:36:00] De quelle couleur est généralement la vareuse de Donald Duck ?
 [0:36:04] Euh... jaune.
-[0:36:06] Bleu. Quel objet ferme ton brouillamment avant de tourner une scène au cinéma?
-[0:36:10] Je ne sais pas.
-[0:36:11] Le clap. Quelle machine note l'heure d'arrivée et de départ d'un salarié?
-[0:36:16] Euh... la... passe.
-[0:36:19] La pointeuse. Quel aéronef permet de réaliser un hélitreillage?
+[0:36:06] Bleu ! Quel objet ferme-t-on bruyamment avant de tourner une scène au cinéma ?
+[0:36:10] Euh... je ne sais pas.
+[0:36:11] Le clap ! Quelle machine note l'heure d'arrivée et de départ d'un salarié ?
+[0:36:16] Euh... la... passeuse.
+[0:36:19] La pointeuse ! Quel aéronef permet de réaliser un hélitreuillage ?
 [0:36:24] Un avion.
-[0:36:25] Un hélicoptère, quel nom spécifique est donné à une flèche d'arbalète ?
+[0:36:25] Un hélicoptère ! Quel nom spécifique est donné à une flèche d'arbalète ?
 [0:36:30] Je ne sais pas.
-[0:36:31] Un carreau, et bien on reste sur le carreau.
-[0:36:34] Éloi reste maître de midi, il a eu le coup de chaud encore aujourd'hui.
-[0:36:41] Ses deux frères sont debout.
-[0:36:45] Et on donne évidemment un cadeau à la belle Justine.
-[0:36:48] Justine, pour vous ressourcer, profitez de l'air du large.
-[0:36:51] Voici un week-end en Bretagne pour 2, 3 ou 4 personnes à choisir parmi 160 destinations.
-[0:37:18] Votre parcours pourrait s'appeler, je ne sais pas, soeur froide par exemple.
-[0:37:22] Ah oui c'est ça oui.
-[0:37:23] C'est ça hein ?
-[0:37:24] Donc vous faites peur quand même, de temps en temps, et vous nous faites peur, vous vous faites peur.
-[0:37:28] Une première question, attention la somme est énorme pour vous et pour nos téléspectateurs, elle est de 20 000 euros.
-[0:37:35] Ne l'oublions pas.
-[0:37:37] Première question, donc quelle soupe est dégustée par Louis de Funès dans un film de 1981 ?
+[0:36:31] Un carreau !
+[0:36:32] Et bien on reste sur le carreau.
+[0:36:34] Et Loi reste maître de midi.
+[0:36:36] Il a eu coup de chaud encore aujourd'hui.
+[0:36:40] Ses deux frères sont debout.
+[0:36:44] Et on offre évidemment un cadeau à la velle.
+[0:36:47] Justine pour vous ressourcer.
+[0:36:49] Profitez de l'air du lage.
+[0:36:51] Voici un week-end en Bretagne
+[0:36:52] pour 2, 3 ou 4 personnes
+[0:36:54] à choisir parmi 160 destinations.
+[0:36:57] C'était super agréable.
+[0:36:58] Nous aussi, c'est un plaisir.
+[0:37:00] Merci à Toulouse-Toulouse-Cazers sur Garonne.
+[0:37:04] Et Loa, disons que ça perd, là.
+[0:37:07] On voit des petites gouttes de transpiration, mais ça va bien se passer pour un coup de main.
+[0:37:13] Votre parcours pourrait s'appeler, je sais pas, soir froide, par exemple.
+[0:37:22] C'est ça, hein?
+[0:37:23] Totalement.
+[0:37:24] Vous faites peur, quand même, de temps en temps.
+[0:37:26] Vous nous faites peur, vous vous faites peur.
+[0:37:28] Une première question.
+[0:37:29] Attention, la somme est énorme pour vous et pour nos téléspectateurs, elle est de 20 000 euros, ne l'oublions pas.
+[0:37:36] Première question donc, quelle soupe est dégustée par Louis de Funès dans un film de 1981 ?

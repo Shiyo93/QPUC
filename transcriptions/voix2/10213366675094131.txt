@@ -1,95 +1,156 @@
-# 10213366675094131 09/06/2018 fenêtre 0:32:08 -> 0:37:41 (Whisper medium)
-[0:32:08] Mais c'est la bonne réponse ! Mais c'est la lunisage d'Amtron qui lui permet de passer sa cagnotte à 30 000 euros !
-[0:32:16] Cadeau photo pour ce soir ! Photographe qui est là !
-[0:32:20] Belle, belle, belle équipe de France pour Steven !
-[0:32:25] Steven, pour immortaliser vos plus beaux instants et en profiter immédiatement, voici l'appareil photo instantané.
-[0:32:30] Avec sa large palette d'options.
-[0:32:32] C'était super agréable.
-[0:32:33] Merci à vous.
-[0:32:34] Vous embrassez l'écho de d'Armor ?
-[0:32:36] J'embrasse tout l'écho d'Armor, tout respect sous l'embrasse.
-[0:32:38] Oh la la la, au revoir en Breton.
-[0:32:40] Euh, qu'est-ce qu'il y a à vous ?
-[0:32:42] Eh ben au revoir, qu'est-ce qu'il y a à vous aussi. Merci beaucoup !
-[0:32:44] Et bonne chante à Johan parce que là ça va être, je pense, un très très très beau coup fatal.
+# 10213366675094131 09/06/2018 fenêtre 0:29:38 -> 0:37:41 (Whisper medium)
+[0:29:38] Je sais, je sais, on est déçus, mais bon.
+[0:29:40] Attention, question ! Quel adjectif peut qualifier un visage ou un pâle ?
+[0:29:47] Ave, exsangue, élavée, levide, rogue, sireux et burnéen.
+[0:29:53] Johan, vous avez quel âge sans indiscrétion ?
+[0:29:55] 28 ans.
+[0:29:56] 28 ans ! Vous êtes fort, très fort, c'est à vous.
+[0:29:59] Levide.
+[0:30:00] Levide, bonne réponse, il est blanc comme un linge.
+[0:30:04] Steven.
+[0:30:05] Euh... rogues ?
+[0:30:08] Il est rogues.
+[0:30:09] Il est bleu.
+[0:30:10] Il a quel âge ?
+[0:30:11] Vingt ans.
+[0:30:12] Vingt ans.
+[0:30:13] Il est... ah il n'est pas rogues !
+[0:30:15] Quelqu'un de rogues, c'est quelqu'un de hautain, de dédaigneux.
+[0:30:18] Oh... ave !
+[0:30:20] Oui, c'est vraiment blême.
+[0:30:22] Exangue !
+[0:30:23] Elle a tellement pâle que le sang est comme partie du visage en fait.
+[0:30:26] Et lavée.
+[0:30:27] Oui, délavée.
+[0:30:28] Délavée.
+[0:30:29] Maudre.
+[0:30:31] Cireux !
+[0:30:32] Oui, de la couleur blanc jaune de la cire.
+[0:30:34] ÉBURNÉE
+[0:30:36] C'est l'aspect de l'ivoire
+[0:30:38] Et là c'est l'ivoire est raté
+[0:30:40] Je suis désolé, Steve va nous passer aux rouges
+[0:30:44] Et là malheureusement c'est les rivières pour
+[0:30:46] Prenons pas du coeur mais des douze coups
+[0:30:48] Car qui dit rouge dit
+[0:30:50] On choisit la France ou la Belgique
+[0:30:54] Comme adversaire, ce soir ce sont les Etats-Unis
+[0:30:56] La France est présentée par Véro
+[0:30:58] La Belgique est présentée par
+[0:31:00] Yohan
+[0:31:02] Déjà c'est la période de coupe du monde
+[0:31:04] J'aimerais pas tomber contre les Belges tout de suite, donc je vais rester sur Véronique.
+[0:31:08] Vous restez sur Véronique !
+[0:31:10] Pas trop lourd hein !
+[0:31:12] Il reste sur Bouddhie !
+[0:31:14] Ça va vous êtes pas trop gros, je peux supporter.
+[0:31:17] Véro, tout à l'heure il y avait...
+[0:31:20] Gravity sur les murs !
+[0:31:23] Je viens d'oreille au graffiti évidemment !
+[0:31:26] Les murs vous ont réussi.
+[0:31:28] Maintenant, est-ce des lois de la pesanteur ou de la gravité ?
+[0:31:33] Oui, attendez de la première mission Mercury, du vol spatial de Gagarin, de l'alunissage d'Armstrong, du lancé de Spoutnik 1.
+[0:31:44] Véronique, le 21 juillet 1969 est le jour ? Oui, mais lequel ?
+[0:31:52] De l'alunissage d'Armstrong, sur la Lune. Enfin, l'unissage évidemment, sur la Lune, l'alunissage.
+[0:32:00] Vous faites des pléonas ?
+[0:32:02] Ben, je suis fatiguée, je yo-yo-yote de la...
+[0:32:05] Touf !
+[0:32:07] Elitakine, mais c'est la bonne réponse !
+[0:32:09] Une sage d'âme tranquille lui permet de passer sa cagnotte à 30 000 euros !
+[0:32:16] Cadeau photo pour ce soir !
+[0:32:18] Photographe qui est la belle, belle, belle équipe de France pour Steven !
+[0:32:25] Steven, pour immortaliser vos plus pauvres instants et en profiter immédiatement,
+[0:32:28] voici un appareil photo instantané,
+[0:32:30] avec sa large palette d'options !
+[0:32:32] C'était super agréable !
+[0:32:33] Merci à vous !
+[0:32:34] Et vous embrassez les Côtes d'Armor ?
+[0:32:36] J'embrasse tous les Côtes d'Armor, tout Rospest vous embrasse.
+[0:32:38] Oh la la la, au revoir en Breton ?
+[0:32:40] Euh, qu'elle est à vous.
+[0:32:42] Eh ben au revoir, qu'elle est à vous aussi. Merci beaucoup !
+[0:32:44] Et bonne chance à Johan parce que là ça va être, je pense, un très très très beau coup fatal.
 [0:32:49] Il est très fort le Johan, attention !
-[0:32:58] Allez, mettez-vous un peu la pression, venez au 12 coups !
-[0:33:01] Chaumont, Genève, Cherbourg, il est venu le temps de sélection qui s'installe chez vous samedi 16 juin prochain.
-[0:33:08] Venez faire briller le maître de midi qui veille en vous en appelant le 0-1-49-34-5-9 ou en allant sur le site faitef1.fr
-[0:33:16] Attention, attention, Johan est hyper concentré, zéro, vous êtes prête ?
-[0:33:22] Prête
-[0:33:23] Top ! Dans quel pays visite-t-on la ville portuaire d'Ismere ?
-[0:33:27] Turquie
-[0:33:28] Oui, Johan
-[0:33:31] Top ! Quelle était la profession de Lionel Poilhan ?
-[0:33:35] Jopas
-[0:33:36] Boulanger. Quelle région française associe son nom à un mélange d'herbes aromatiques ?
-[0:33:41] Je passe.
-[0:33:42] Herbe de Provence. Quelle est la plante de prédilection du Koala ?
-[0:33:46] Le bambou.
-[0:33:47] Le calyptus. En France, de quel côté doit s'effectuer un dépassement en voiture ?
+[0:32:57] Allez, mettez-vous un peu la pression, venez au Nusco !
+[0:33:00] Chaumont, Genève, Cherbourg, il est venu le temps de sélection !
+[0:33:05] qui s'installe chez vous samedi 16 juin prochain !
+[0:33:08] Venez faire briller le maître de midi qui veille en vous
+[0:33:10] en appelant le 0149 3459
+[0:33:13] ou en allant sur le site faitef1.fr
+[0:33:16] Attention attention, Yohan est hyper concentré
+[0:33:19] Véro, vous êtes prête ?
+[0:33:22] Top !
+[0:33:23] Dans quel pays visite-t-on la ville portuaire d'Ismere ?
+[0:33:27] Turquie !
+[0:33:29] Oui, Yohan !
+[0:33:32] Quelle était la profession de Lionel Poilan ?
+[0:33:35] Boulanger. Quelle région française associe son nom à un mélange d'herbes aromatiques ?
+[0:33:41] Herbes de Provence. Quelle est la plante de prédilection du Koala ?
+[0:33:46] Le calyptus. En France, de quel côté doit s'effectuer un dépassement en voiture ?
 [0:33:53] Côté gauche ?
 [0:33:55] Oui !
-[0:33:57] Véronique, top !
+[0:33:56] Véronique, top !
 [0:33:58] Quel animateur télé spécialiste de l'immobilier est aussi comédien de théâtre ?
-[0:34:02] Stéphane Tadza.
-[0:34:03] C'est son anniversaire aujourd'hui.
-[0:34:05] Joyeux anniversaire Stéphane, joyeux anniversaire Stéphane !
-[0:34:12] Un super belge est venu en France pour défier.
-[0:34:28] Johan, l'équipe de France joue ce soir.
-[0:34:33] C'est pour ça que les drapeaux volent haut.
-[0:34:35] Il y a toujours Tata Véro le midi.
-[0:34:38] Grande joie, c'était à vous Johan.
-[0:34:41] Johan, top !
-[0:34:43] Le matériau donne sa couleur au terrain de tennis de Roland Garros.
-[0:34:46] C'est Mathieu.
-[0:34:47] La brique !
-[0:34:48] Quel acteur français révélé sur Canal Plus porte le même nom que le sergent souffre-douleur de Zorro ?
-[0:34:53] Garcia.
-[0:34:55] José Garcia. Garcia, c'est la bonne réponse. Véro.
+[0:34:02] Stéphane Tadza. C'est son anniversaire aujourd'hui, joyeux anniversaire Stéphane, joyeux anniversaire Stéphane.
+[0:34:12] Un super belge est venu en France pour défier. Véronique, il s'appelle Johan. L'équipe de France joue ce soir.
+[0:34:32] C'est pour ça que les drapeaux volent haut. Il y a toujours Tata Véro, le midi. Grande joie, c'était à vous Johan.
+[0:34:40] Yoann, top !
+[0:34:42] Quel matériau donne sa couleur au terrain de tennis de Roland Garros ?
+[0:34:46] La brique !
+[0:34:48] Quel acteur français révélé sur Canal Plus porte le même nom que le Serge en souffre-douleur de Zorro ?
+[0:34:53] Garcia
+[0:34:54] José Garcia
+[0:34:56] Garcia, c'est la bonne réponse. Véro.
 [0:34:59] Top !
 [0:35:00] Quel nom porte le fonctionnaire religieux musulman qui appelle à la prière du haut des minarets ?
-[0:35:05] Muezzin.
-[0:35:06] Le Muezzin, le Muezzin, c'est une bonne réponse.
-[0:35:09] Yohann.
-[0:35:10] Top !
-[0:35:11] Quelle maire baigne la capitale du Liban ?
+[0:35:04] Muezzin
+[0:35:06] Le Muezzin, c'est une bonne réponse.
+[0:35:08] Bonne réponse, Johan. Top !
+[0:35:10] Quelle maire baigne la capitale du Liban ?
+[0:35:14] Je ne sais pas ça.
 [0:35:15] La Méditerranée !
-[0:35:17] Avec quel groupe Maître Gims a-t-il cartonné avec le titre Désolé en 2010 ?
+[0:35:16] Avec quel groupe Maître Gims a-t-il cartonné avec le titre Désolé en 2010 ?
+[0:35:21] Je ne sais pas, je ne sais pas.
 [0:35:22] Section d'assaut !
-[0:35:24] Selon la Trinité Chrétienne, il y a le Père, le Fils et...
-[0:35:27] Le Sat-Esprit !
+[0:35:23] Selon la Trinité chrétienne, il y a le Père, le Fils et...
+[0:35:27] Le Saint-Esprit.
 [0:35:28] Mais oui !
-[0:35:30] Mais évidemment, vous qui faites de la pop chrétienne, alors là !
-[0:35:34] Si je ne savais pas ça !
-[0:35:36] Véronique, top !
-[0:35:37] Quel acteur tient le rôle du Docteur Folamour dans le film du même nom ?
+[0:35:29] Mais évidemment, vous qui faites de la pop chrétienne, alors là !
+[0:35:33] Si je ne savais pas ça.
+[0:35:35] Véronique, top !
+[0:35:37] Quel acteur tient le rôle du docteur fol amour dans le film du même nom?
 [0:35:41] Peter Sellers
-[0:35:43] Lalalala
-[0:35:51] Au singulier, quelle est la dernière lettre de Ha R laat
+[0:35:48] Au singulier, quelle est la dernière lettre de A Rosewa?
+[0:35:54] R
+[0:35:56] Ca c'était dur dit hein
+[0:35:58] C'est compliqué quand même
+[0:36:00] Véronique
+[0:36:03] Quel docteur est cité par Jacques Dutron dans sa chanson Mini Mini Mini?
+[0:36:07] Pass
 [0:36:08] Selon l'usage courant, quel repas se situe entre le petit-déjeuner et le dîner ?
-[0:36:12] Le déjeuner.
+[0:36:13] Le déjeuner.
 [0:36:14] C'est vrai.
-[0:36:15] Johan.
-[0:36:16] Dans quel club de foot d'Amsterdam, Johan Cruyff a-t-il joué ?
-[0:36:21] La JAX.
-[0:36:22] Ah bah ça tu réponds pas là, on sait, t'es mal.
-[0:36:25] Véronique.
-[0:36:27] Top !
+[0:36:15] Johan, dans quel club de foot d'Amsterdam, Johan Cruyff a-t-il joué ?
+[0:36:22] La Jax.
+[0:36:23] Ah bah ça tu réponds pas là, on sait, t'es mal.
+[0:36:26] Véronique, top !
 [0:36:28] Quel scénariste a signé les dialogues des tonton-flingueurs et des barbouzes ?
-[0:36:32] Oui, Oudia.
+[0:36:33] Oui, Oudia.
 [0:36:34] Oui.
-[0:36:35] Johan.
-[0:36:36] Top !
-[0:36:37] l'année d'association les petits hommes verts et bien en plein mois de juin c'était à mars
-[0:36:43] évidemment on est martiens véronique reste meurtres de mille
-[0:36:49] alors pour la belgique
-[0:36:55] Johan pour cette histoire jolie de plage et votre soleil nous vous offrons un week-end sur mesures en bord de mer pour de courtes droits ou courtes
-[0:37:00] 5 personnes
-[0:37:02] merci c'était super agréable faites une baisse bien sûr à la belgique
-[0:37:06] Somme maximale en coups de mètre, 30 000 euros à partager avec vous !
-[0:37:16] Alors là, 30 000 euros, c'est fort, fort intéressant.
-[0:37:25] Première question.
-[0:37:27] En 2016, quel rôle Johnny Depp a-t-il repris dans Alice de l'autre côté du miroir ?
-[0:37:35] Alice, le lièvre de Mars.
-[0:37:40] Mars.
+[0:36:35] Johan, top !
+[0:36:37] À quelle planète associent-t-on les petits hommes verts ?
+[0:36:40] Eh bien, en plein mois de juin, c'était à Mars.
+[0:36:43] Évidemment, on est martiens.
+[0:36:45] Véronique reste maître de mini !
+[0:36:49] Alors, pour la Belgique...
+[0:36:54] Johan, pourquoi tu sors de l'orille de plage et de soleil ?
+[0:36:57] Nous vous offrons un week-end sur l'usure en bord de mer.
+[0:36:59] Cours de cours 3 ou cours 4, personne !
+[0:37:02] Merci, c'était super agréable.
+[0:37:04] Faites une bise, bien sûr, à la Belgique.
+[0:37:06] Somme maximale en coups de maître, 30 000 euros à partager avec vous !
+[0:37:22] Alors là, 30 000 euros, c'est fort, fort intéressant.
+[0:37:26] Première question.
+[0:37:28] En 2016, quel rôle Johnny Depp a-t-il repris dans Alice de l'autre côté du miroir ?
+[0:37:37] Alice.
+[0:37:39] Le Lièvre de Mars

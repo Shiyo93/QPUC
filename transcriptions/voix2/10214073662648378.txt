@@ -1,103 +1,161 @@
-# 10214073662648378 22/09/2018 fenêtre 0:32:46 -> 0:38:55 (Whisper medium)
-[0:32:46] Claudia, c'est le kit indispensable pour s'organiser, être bien équipé toute l'année.
-[0:32:50] Voici un sac à dos qui est anti-vol, un conférencier aux couleurs de l'émission avec une calculette intégrée.
-[0:32:57] Et le mug, temps pour vos 12 coups de midi.
-[0:33:00] Je me permets de vous embrasser.
-[0:33:02] C'était un plaisir de vous avoir. Vous embrassez toute la Suisse et tous les rayons bricolages que vous rencontrez, d'accord ?
-[0:33:10] Embrassez les chignols, les perceuses, les tronçonneurs, oui bien sûr, c'est un plaisir, je vous embrasse à nouveau.
-[0:33:18] Merci beaucoup, beaucoup, beaucoup, bravo, beaucoup de bonheur sur le plateau.
-[0:33:23] Et ce n'est pas terminé, c'est maintenant le coup fatal.
-[0:33:32] Genève, Orléans.
-[0:33:33] Samedi prochain, nous sommes le 29 septembre et c'est jour de sélection pour les chanceuses villes de Pau, de Genève et d'Orléans.
-[0:33:41] Pour participer et devenir maître, peut-être, vite vite, inscription 0149.34.50
-[0:33:47] Ou bien sur le site mytf1.fr
-[0:33:49] Est-ce que vous êtes prêts Maxime ?
+# 10214073662648378 22/09/2018 fenêtre 0:30:16 -> 0:38:55 (Whisper medium)
+[0:30:16] Et c'est une mauvaise réponse, ça fait moi rigoler.
+[0:30:21] C'est Charlotte Gainsbourg qui cherche à adopter dans ce film.
+[0:30:24] Mais oui, l'excellente Charlotte Gainsbourg.
+[0:30:28] Kill Bill.
+[0:30:30] Kill Bill, la mariée qui est jouée par Roma Thurman, est enceinte.
+[0:30:33] Twilight 4.
+[0:30:34] Noël Bella, jouée par Kristen Stewart, est enceinte.
+[0:30:37] Juneau.
+[0:30:38] Juneau, avec Ellen Page, qui est vraiment une toute jeune fille enceinte.
+[0:30:42] Et sur un air de Kill Bill,
+[0:30:44] Claudia, vous passez aux rouges.
+[0:30:47] Et qui est des rouges ?
+[0:30:56] Alors, je ne ferai point de Maxime, mais Maxime peut être votre proie.
+[0:31:08] Faites attention, il est de monde de Marçan, et à monde de Marçan, tout le monde descend.
+[0:31:13] Voilà, nous avons Cécile.
+[0:31:16] Cécile qui a détrôné le petit prince.
+[0:31:19] Regardez la tête du petit prince.
+[0:31:22] Il est tout triste.
+[0:31:24] Qui choisissez-vous Claudia ?
+[0:31:27] Cécile.
+[0:31:28] Cécile ?
+[0:31:30] Aïe aïe caramba !
+[0:31:32] Cécile ?
+[0:31:34] Tout à l'heure nous avions...
+[0:31:37] C'est où Consonne ?
+[0:31:39] C'est où Consonne ?
+[0:31:41] Les Consonnes vous ont bien réussi maintenant, c'est où ?
+[0:31:44] C'est...
+[0:31:46] Eh bien c'est en Croatie que nous allons peut-être.
+[0:31:50] C'est peut-être également en Hongrie.
+[0:31:53] C'est peut-être au Honduras.
+[0:31:55] C'est peut-être au Mozambique.
+[0:31:59] Cécile, pour rester maître de midi,
+[0:32:01] quel pays parmi ces quatre
+[0:32:03] a Budapest pour capitale ?
+[0:32:07] La Hongrie.
+[0:32:09] Ça va pour vous ?
+[0:32:11] Ça va.
+[0:32:13] Claudia ?
+[0:32:15] Ça va bien pour moi aussi.
+[0:32:17] C'est à dire ?
+[0:32:19] C'est juste.
+[0:32:21] Je suis déjà là, c'est trop fort.
+[0:32:25] C'est la bonne réponse. Je souligne le positivisme de Claudia, qui très élégamment offre sa cagnotte.
+[0:32:33] Et donc, Cécile Passatron !
+[0:32:36] Et pour Rebelle, Claudia, vous allez bien sûr pouvoir vous remémorer les 12 coupes grâce à ce superbe cadeau.
+[0:32:46] Claudia, c'est le kit indispensable pour s'organiser et être bien équipée toute année.
+[0:32:50] Voici un sac à dos qui est anti-vol, trop génial, un conférencier aux couleurs de l'émission, avec une calculette intégrée, et le mug, tant pour vous être aidé de ce coup de midi.
+[0:32:59] Super mug. Je me permets de vous embrasser.
+[0:33:01] Oh maman, ouf.
+[0:33:02] Oui. C'était un plaisir de vous avoir.
+[0:33:05] Vous embrassez toute la Suisse et tous les rayons bricolage que vous rencontrez, d'accord ?
+[0:33:10] Oh oui, je vais être...
+[0:33:11] Embrassez les chignols, les perceuses, vous voyez les tronçonneurs, oui oui oui, bien sûr.
+[0:33:15] Oui, tout, tout.
+[0:33:16] C'est un plaisir. Je vous embrasse à nouveau.
+[0:33:18] Merci beaucoup, beaucoup, beaucoup.
+[0:33:20] beaucoup de bonheur sur le plateau. Et ce n'est pas terminé, c'est maintenant le coup fatale !
+[0:33:26] Genève, Orléans !
+[0:33:33] Samedi prochain, nous sommes le 29 septembre et c'est jour de sélection
+[0:33:37] pour les chanceuses villes de Pau, de Genève et d'Orléans.
+[0:33:41] Pour participer et devenir maître peut-être, vite vite, inscription 0149 34 50 20
+[0:33:46] ou bien sur le site maitfm.fr
+[0:33:48] Est-ce que vous êtes prêts Maxime ?
 [0:33:50] Je suis prêt.
 [0:33:51] Nous commençons avec Cécile, vous êtes prête ?
-[0:33:53] Oui Jean-Luc.
+[0:33:52] Oui Jean-Luc.
 [0:33:53] Attention, c'est parti pour la pub !
 [0:34:15] Merci à tous, merci à tous !
-[0:34:17] Bienvenue à tous les enfants du public !
-[0:34:19] On profite du week-end, regardez Adosino, regardez !
-[0:34:22] Allez, suivez Adosino, allez-y !
-[0:34:26] C'est un bonheur, alors hier, Cécile, qui est ici, a détrôné le petit prince, qui est reparti avec 64 885 euros et lois, qui est là avec sa belle Clara et Roc.
-[0:34:42] Avec les enfants ce week-end, alors c'est un peu la joie.
-[0:34:47] Cécile est opposée à Maxime de Montmarsan.
-[0:34:51] Et on applaudit Agustino et tous les enfants, merci les enfants !
-[0:34:56] Le premier qui arrive à son fauteuil, il a gagné !
-[0:34:59] 1, 2, 3, c'est parti ! On applaudit les enfants !
-[0:35:06] Bravo, vous êtes tous à égalité !
-[0:35:09] On passe un week-end de folie, c'est un plaisir.
-[0:35:11] Cécile, c'était à vous de commencer.
-[0:35:13] Vous avez 30 000 euros à votre compteur, êtes-vous prête ?
-[0:35:16] Je suis prête Jean-Luc.
-[0:35:18] Quelle chanteuse française a interprété Vivo Perlei avec Andrea Bocelli ?
-[0:35:23] Hélène Sigarin.
-[0:35:24] Elle est très forte.
-[0:35:26] Maxime.
-[0:35:27] Top ! Dans notre hémisphère, au cours de quel mois se termine l'été ?
-[0:35:32] Septembre.
-[0:35:34] Oui ! Cécile.
-[0:35:36] Top ! De quel animal le poulain est-il le petit ?
-[0:35:40] Le cheval.
-[0:35:41] C'est vrai, Maxime.
-[0:35:43] Quelle équipe nationale de football a pour surnom la Naty ?
-[0:35:48] Nathie
-[0:35:50] La Belgique
-[0:35:51] L'équipe de Suisse
-[0:35:52] Quel phénomène naturel est l'Alizée ?
-[0:35:55] Je passe
-[0:35:56] Un vent
-[0:35:57] Quelle qualité morale associe-t-on à la troisième Meulère ?
-[0:36:01] Je passe
-[0:36:02] La sagesse
-[0:36:03] Sur un circuit, comment appelle-t-on un virage en S, destiné à ralentir les véhicules ?
-[0:36:08] Michigan
+[0:34:17] Bienvenue à tous les enfants de Publique !
+[0:34:19] On profite du week-end, regardez à d'autres signes, regardez !
+[0:34:22] Allez, suivez à d'autres signes, allez-y !
+[0:34:27] Si deux fois vous venez de nous rejoindre, c'est un bonheur !
+[0:34:29] Alors hier, Cécile, qui est ici, a détrôné le petit prince
+[0:34:34] Ce qui est reparti avec 64 885 euros et lois qui est là avec Sabel, Clara et Rock.
+[0:34:43] Avec les enfants ce week-end alors, c'est un peu là je vois.
+[0:34:47] Cécile est opposé à Maxime de Montmarsan.
+[0:34:52] Et on applaudit Agustino et tous les enfants.
+[0:34:55] Merci les enfants.
+[0:34:56] Le premier qui arrive à son fauteuil, il a gagné.
+[0:34:58] Un, deux, trois, c'est parti.
+[0:35:00] On applaudit les enfants.
+[0:35:05] bravo vous êtes tous à égalité on passe un week-end de folie c'est un
+[0:35:11] plaisir ceci il s'était à vous de commencer vous avez 30 mille euros à
+[0:35:15] votre compteur êtes-vous prête je suis prête jean-luc top quelle chanteuse
+[0:35:19] française à interpréter et vivant perley avec andréa bocelli
+[0:35:23] hélène cigara elle est très forte maxime top dans notre hémisphère au
+[0:35:30] Au cours de quel mois se termine l'été ?
+[0:35:32] Euh... septembre.
+[0:35:34] Oui ! C'est ici, là.
+[0:35:37] Pop !
+[0:35:38] De quel animal le poulain est-il le petit ?
+[0:35:41] Le cheval.
+[0:35:42] C'est vrai, Maxime.
+[0:35:45] Quelle équipe nationale de football a pour surnom la Naty ?
+[0:35:49] La Belgique.
+[0:35:51] L'équipe de Suisse.
+[0:35:53] Quel phénomène naturel est l'Alizée ?
+[0:35:56] Je passe.
+[0:35:57] Un vent.
+[0:35:58] Moralité morale, associe-t-on à la 3e meulère.
+[0:36:01] La sagesse.
+[0:36:03] Sur un circuit, comment appelle-t-on un virage en S,
+[0:36:06] destiné à ralentir les véhicules ?
+[0:36:08] Michigan.
 [0:36:09] Oui !
-[0:36:10] Cécile
-[0:36:12] Top !
+[0:36:10] Cécile.
+[0:36:12] Pop !
 [0:36:13] Quelle ville est le siège du Parlement écossais ?
-[0:36:17] Et d'un bourre. De quel mot baronne est-il le féminin?
-[0:36:22] Baron. Oui, Maxime.
-[0:36:25] Pop! Quel peuple du Grand Nord porte le nom d'un bâtonnet glacé?
-[0:36:30] Les Visigots. Les Esquimaux.
-[0:36:33] Quel spectacle des feuillages est un grand classique des enterrements de vie de garçons?
-[0:36:37] Je sais pas. Un striptease.
-[0:36:40] Quel détroit sépare l'Asie de l'Amérique?
-[0:36:43] Trois de Beringue. Oui, c'est celui-là.
-[0:36:46] Cécile, hop ! Dans quel immense désert s'élèvent les dunes du Ténéré ?
+[0:36:17] Dublin.
+[0:36:18] Edinburgh.
+[0:36:19] De quel mot baronne est-il le féminin ?
+[0:36:22] Baron.
+[0:36:23] Oui, Maxime.
+[0:36:25] Pop !
+[0:36:26] Quel peuple du Grand Nord porte le nom d'un bâtonnet glacé ?
+[0:36:31] Les Visigots.
+[0:36:32] Les Eskimos.
+[0:36:33] Quel spectacle des feuillages est un grand classique des enterrements de vie de garçons ?
+[0:36:38] Je sais pas.
+[0:36:39] Un striptease.
+[0:36:40] Quel détroit sépare l'Asie de l'Amérique ?
+[0:36:43] Trois de Bering.
+[0:36:44] Oui, Cécile.
+[0:36:48] Pop ! Dans quel immense désert s'élèvent les dunes du Ténéré ?
 [0:36:52] Sahara.
-[0:36:53] Elle est très forte Cécile, très concentrée en plus Maxime.
-[0:36:57] Hop ! La série qui suit les enquêtes de John Steed s'appelle Chapeau-Melon et...
-[0:37:02] Bande de cuir.
-[0:37:03] Bravo.
-[0:37:04] Cécile, hop ! Qui a composé l'opéra Carmen ?
-[0:37:09] Passe.
-[0:37:12] Georges Bizet.
-[0:37:13] Dans une fable de La Fontaine, quel oiseau est sur un arbre perché ?
-[0:37:17] Maitre Corbeau.
-[0:37:19] Georges Bizet. Carmen de Bizet.
+[0:36:53] Elle est très forte, Cécile. Et très concentrée en plus, Maxime.
+[0:36:58] La série qui suit les enquêtes de John Steed s'appelle Chapeau-Melon et...
+[0:37:02] Botte de cuir.
+[0:37:03] Bravo, Cécile.
+[0:37:06] Qui a composé l'opéra Carmen ?
+[0:37:09] Pass.
+[0:37:10] Georges Bizet. Dans une fable de la Fontaine, quel oiseau est sur un arbre perché ?
+[0:37:17] Maître Corbeau.
+[0:37:18] Georges Bizet. Carmen de Bizet.
 [0:37:21] Maxime.
 [0:37:23] Top !
 [0:37:24] Quel pays le Royaume-Uni a-t-il affronté dans la guerre des Malouines ?
-[0:37:27] L'Irlande.
-[0:37:28] L'Argentine.
-[0:37:29] Dans la religion catholique qui est très souvent représentée clouée sur une...
-[0:37:32] Roi !
-[0:37:33] Jésus.
-[0:37:34] Et c'est Jésus.
-[0:37:36] Et Cécile.
-[0:37:38] Reste maître de midi.
-[0:37:41] Et elle a 30 000 euros à son compteur.
-[0:37:45] On applaudit Maxime, il est venu de Montmarsan, on lui offre un calomne.
-[0:37:56] Maxime, pour vos ressources, profitez de l'air du lage.
-[0:37:58] Voici un week-end en Bretagne pour 2, 3 ou 4 personnes, à choisir parmi 160 destinationnes.
-[0:38:04] Vous avez été super. Je souhaite plein de belles choses pour votre vie professionnelle.
-[0:38:09] Vous allez devenir militaire. Pour votre vie amoureuse, je vous rends vous de l'amour.
-[0:38:13] Merci à vous d'aller rejoindre votre famille qui est là-bas.
-[0:38:17] Cécile, écoutez bien, à votre compteur, il y a 30 000 euros, c'est la somme maximale en coups de mètre.
-[0:38:31] Somme maximale mise en jeu aujourd'hui.
-[0:38:40] Première question, de quel état le Québec est-il une province ?
-[0:38:46] l'Australie, le Brésil, l'autre.
-[0:38:52] L'autre Jean-Luc.
-[0:38:53] Derrière l'autre.
+[0:37:27] L'Irlande ?
+[0:37:28] L'Argentine !
+[0:37:29] Dans la religion catholique qui est très souvent représentée clouée sur une croix ?
+[0:37:33] Jésus !
+[0:37:34] Et c'est Jésus ! Et Cécile !
+[0:37:38] Reste maître de midi et elle a 30 000 euros à son compteur !
+[0:37:45] On dit Maxime, il est venu de Montorceau, on lui offre un calomne.
+[0:37:57] Maxime, pour vos ressources, c'est profiter de l'air du lâche.
+[0:37:59] Voici un week-end en bataille pour 2, 3 ou 4 personnes,
+[0:38:02] à choisir parmi 160 destinataires.
+[0:38:05] Vous avez été super.
+[0:38:07] Je souhaite plein de belles choses pour votre vie professionnelle.
+[0:38:10] Vous allez devenir militaire.
+[0:38:12] Pour votre vie amoureuse, vous vous ouvrez l'amour.
+[0:38:15] Merci à vous d'aller rejoindre votre famille qui est là-bas.
+[0:38:18] Et Cécile, écoutez bien.
+[0:38:21] À votre compteur, il y a 30 000 euros. C'est la somme maximale en coups de main.
+[0:38:36] Somme maximale mise en jeu aujourd'hui.
+[0:38:41] Première question. De quel état le Québec est-il une province ?
+[0:38:48] L'Australie ? Le Brésil ? L'autre ?
+[0:38:53] L'autre Jean-Luc.
+[0:38:54] Derrière l'autre.

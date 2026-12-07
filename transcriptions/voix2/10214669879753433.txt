@@ -1,106 +1,134 @@
-# 10214669879753433 20/12/2018 fenêtre 0:34:40 -> 0:40:43 (Whisper medium)
-[0:34:40] Merci Jean-Luc.
-[0:34:41] Qui est venu du Morbihan de Plumeur.
-[0:34:44] Merci Jean-Luc.
-[0:34:45] Je suis très très très très heureux pour vous. Vous avez très très bien représenté la profession de marin-pêcheur.
-[0:34:51] Merci beaucoup Jean-Luc.
-[0:34:52] Frédéric, beaucoup de respect pour vous. Cadeau !
-[0:34:54] Frédéric, c'est votre nouveau partenaire de danse, une adorable enceinte. Elle est Bluetooth et elle se déanche au rythme de vos prélices.
-[0:35:01] Et sur votre bâton, vous écouterez la musique. C'était un plaisir. Mais sincèrement, je vous embrasse.
-[0:35:06] De votre 2m02, vous avez deux filles magnifiques, faites attention à elles et puis passez de belles belles fêtes le fin d'année.
-[0:35:13] Vous êtes formidables également et continuez comme ça.
-[0:35:15] C'est un grand plaisir, un grand grand plaisir, c'est le cas de le dire, un plaisir de 2m02, magnifique.
-[0:35:21] Voici le coup fatal.
-[0:35:23] N'oubliez pas que nous vous avons réservé plus de 90 000 euros de cadeaux pour Noël.
-[0:35:36] Une télé 8K, le voyage de rêve s'échelle pour deux en hôtel de luxe, le chèque de 20 000 euros et la Ford Mustang fastback pour vous et pour les spectateurs.
-[0:35:47] Inscrivez-vous tout de suite au 36.80, c'est maintenant, c'est tout de suite, tous ces cadeaux sont pour vous, tirage au sort le 24 décembre.
-[0:35:55] Le mot midi au 7 13 13, c'est par Decto, par SMS, on interagit avec vous, merci, merci encore de votre fidélité.
-[0:36:05] et on rajoute un nouveau cadeau là au pied de la cheminée, le cadeau n°20
-[0:36:10] que je vais disposer dans le traîneau du Père Noël
-[0:36:15] que nous ouvrirons évidemment samedi soir avec vous sur TF1
-[0:36:20] à l'occasion d'une très belle soirée en votre compagnie
-[0:36:24] où on va rire, parce qu'on a besoin de rire
+# 10214669879753433 20/12/2018 fenêtre 0:32:10 -> 0:40:43 (Whisper medium)
+[0:32:10] Partition, Laissez d'adresse.
+[0:32:13] Partition, Laissez d'adresse.
+[0:32:15] Alors, les partitions ont réussi à Moustapha.
+[0:32:19] Maintenant, nous allons découvrir quelques adresses.
+[0:32:23] Lille the White.
+[0:32:25] Bethel.
+[0:32:27] Woodstock.
+[0:32:28] Providence.
+[0:32:30] Pour rester avec nous Frédéric,
+[0:32:32] où s'est déroulé le festival mythique
+[0:32:34] qui a accueilli plus de 500 000 spectateurs en 1969.
+[0:32:39] Je dirais Woodstock, Jean-Luc.
+[0:32:43] Aïe aïe aïe.
+[0:32:46] Après 11 participations et 54 322 euros.
+[0:32:51] Tristan?
+[0:32:53] Oui?
+[0:32:54] La réponse est après ces quelques messages.
+[0:32:58] Merci à toutes, merci à toutes.
+[0:33:15] Je dois vous avouer que l'ambiance est assez tendue pendant cette pause
+[0:33:19] pendant cette pause car on a effectivement un maître de mythique qui est passé au rouge,
+[0:33:25] il a 23 ans, c'est assez délicat, à l'issue d'une question où s'est déroulé le festival
+[0:33:30] mythique qui a accueilli plus de 500 000 personnes en 1969. Alors vous avez proposé
+[0:33:40] spontanément Frédéric, bout de stock, parce que c'est ce qui vous parlez le plus et la
+[0:33:48] réponse est Bethel. Oulala et Tristan va rester maître de midi. Je dois vous avouer
+[0:34:04] que beaucoup de personnes s'y seraient trompées dont moi le premier, Bethel.
+[0:34:11] Contrairement à ce que beaucoup pensent, le festival de Woodstock n'a jamais eu lieu dans la petite ville de l'Etat de New York qui lui a donné son nom.
+[0:34:18] Mais à une centaine de kilomètres de là, à Bethel, l'idée cependant, l'événement, est bien née à Woodstock, où Michael Lang et Artie Kornfeld, deux de ses créateurs, vivaient.
+[0:34:28] Il y a eu aussi un festival à l'île de White, 69, mais il n'a accueilli que 200 000 spectateurs.
+[0:34:33] Je voudrais qu'on applaudisse un homme invrais avec deux filles magnifiques, mais sincèrement qui est venu du morbillon de pleumeur.
+[0:34:44] Je suis très très très très heureux pour vous. Vous avez très très bien représenté la profession de marin-pêcheur.
+[0:34:50] Merci beaucoup.
+[0:34:51] Frédéric, beaucoup de respect pour vous, cadeau !
+[0:34:53] Frédéric, c'est votre nouveau partenaire de danse, une adorable enceinte avec Bluetooth. Elle se déhanche au rythme de vos prélices.
+[0:35:00] Et sur votre bâton, vous écouterez la musique, c'était un plaisir, mais sincèrement, je vous embrasse,
+[0:35:05] du haut de vos 2 mètres 0,2, vous avez deux filles magnifiques, faites attention à elles, et puis passez de belles belles fêtes le fin d'année.
+[0:35:13] Vous êtes formidables également, et continuez comme ça.
+[0:35:15] C'est un grand plaisir, un grand grand plaisir, c'est le cas de le dire, un plaisir de 2 mètres 0,2, magnifique, voici le coup fatal !
+[0:35:22] N'oubliez pas que nous vous avons réservé plus de 90 000 euros de cadeaux pour Noël !
+[0:35:35] Une télé 8K, le voyage de rêve s'échelle pour deux en hôtel de luxe,
+[0:35:41] le chèque de 20 000 euros et la Ford Mustang Fastback pour vous et pour un des spectateurs.
+[0:35:46] Inscrivez-vous tout de suite au 36.80, c'est maintenant, c'est tout de suite !
+[0:35:50] Tous ces cadeaux sont pour vous, tirage au sort le 24 décembre.
+[0:35:55] Le mot midi au 7 13 13, c'est par Tecto, par SMS, on interagit avec vous, merci, merci encore de votre fidélité et on rajoute un nouveau cadeau là au pied de la cheminée, le cadeau numéro 20 que je vais disposer dans le traîneau du Père Noël, que nous ouvrirons évidemment samedi soir avec vous sur TF1, à l'occasion d'une très belle soirée en votre compagnie, où on va rire !
+[0:36:25] Parce qu'on a besoin de rues
 [0:36:27] où on va partager tous ensemble
-[0:36:30] Il y aura Bigflo et Oli, Jeff Panaclop, Chantal Latsu et Eloïse Martin.
-[0:36:41] On va bien s'amuser ensemble.
-[0:36:45] Attention Tristan, après ce petit coup de chaud, vous avez blémi d'un coup.
-[0:36:49] Oui, oui, voilà, je suis tout blanc.
-[0:36:52] Tout tout blanc.
-[0:36:53] Donc faites attention à vous Tristan.
-[0:36:56] Top ! Quels noms ont en commun un personnage de Star Wars et l'accolite d'Ivan Le Boloch ?
-[0:37:02] Solo.
-[0:37:03] Han Solo.
-[0:37:04] Oui.
-[0:37:05] Un anniversaire à Ivan Le Boloch et à Mustapha.
+[0:36:29] Il y aura
+[0:36:31] Bigflo et Oli
+[0:36:33] Jeff Panacla
+[0:36:37] Chantal Lantzou
+[0:36:39] et Eloïse Martin
+[0:36:41] On va bien s'amuser ensemble
+[0:36:45] Attention Tristan après ce petit coup de chaud
+[0:36:47] Vous avez blémi d'un coup
+[0:36:49] Oui, oui, voilà, je suis tout blanc
+[0:36:51] Tout tout blanc
+[0:36:53] Donc faites attention à vous, Tristan.
+[0:36:57] Top ! Quel nom ont en commun un personnage de Star Wars et l'acolithe d'Ivan Le Boloch ?
+[0:37:02] Solo. Anne Solo.
+[0:37:05] Le anniversaire à Ivan Le Boloch et à Mustapha.
 [0:37:08] Top ! Qui jouait le rôle au titre de la série Hélène et les Garçons ?
 [0:37:12] Hélène.
-[0:37:13] Hélène Roles.
+[0:37:13] C'est Hélène Roles.
 [0:37:15] Dans quel film se trouve le fameux trottoir appelé Rock of Fame ?
 [0:37:18] Hollywood.
 [0:37:19] Los Angeles.
 [0:37:21] Qui a écrit pour le groupe The Police la chanson intitulée Roxanne ?
-[0:37:25] C'est Roxanne.
-[0:37:26] Pass.
-[0:37:27] BING !
-[0:37:28] Quel bois sert à la fabrication des cajots et des allumettes ?
+[0:37:26] Passe.
+[0:37:27] Bing !
+[0:37:28] Quel bois sert à la fabrication des cajous et des allumettes ?
 [0:37:32] La cajou.
 [0:37:33] Le bois de Pauplier.
 [0:37:35] Quel état des Etats-Unis est situé en Océanie ?
-[0:37:38] Pass.
+[0:37:38] Passe.
 [0:37:39] Hawaï.
 [0:37:40] Quelle est la langue officielle de la Suède ?
-[0:37:43] Le suédois.
-[0:37:44] C'était super dur.
+[0:37:42] Le suédois.
+[0:37:43] C'était super dur, ça, non ?
 [0:37:45] Enfin.
-[0:37:46] La cajou.
-[0:37:47] Si vous avez des cagettes en acajou ?
-[0:37:49] Oui.
-[0:37:50] J'ai répondu un peu vite, j'avoue.
+[0:37:46] La cajou, si vous avez des cagettes en acajou.
+[0:37:49] Ouais, j'ai répondu un peu vite, j'avoue.
 [0:37:52] Tristan.
 [0:37:53] Oui.
-[0:37:54] Quelle agent artistique a permis à Béatrice Dalle de tourner avec Jean-Jacques Bennex dans 37.2 le matin ?
-[0:38:00] Dominique Besnéard.
-[0:38:02] A quel réseau social ?
+[0:37:54] Top ! Quel agent artistique a permis à Béatrice Dall
+[0:37:57] de tourner avec Jean-Jacques Bennex dans 37.2 le matin ?
+[0:38:00] Passe.
+[0:38:01] Dominique Besnéard. À quel réseau social ?
 [0:38:04] La Snaposphère fait-elle référence ?
-[0:38:06] Snapchat.
+[0:38:07] Snapchat.
 [0:38:08] Oui.
 [0:38:10] Moustaphin.
-[0:38:12] Quel animal fournissant de la laine possède 5 pattes quand il désigne une chose rare ?
+[0:38:11] Top ! Quel animal fournissant de la laine
+[0:38:13] possède cinq pattes quand il désigne une chose rare ?
 [0:38:16] Mouton.
-[0:38:18] Tristan.
-[0:38:20] En français, comment s'appelle le petit signe au-dessus de la lettre N utilisée en espagnol ?
+[0:38:17] Mouton.
+[0:38:18] En français, comment s'appelle le petit signe au-dessus de la lettre N utilisée en espagnol ?
 [0:38:26] Le tilde.
-[0:38:30] Mustapha.
-[0:38:31] Quel genre grammatical du nom Eclipse ?
-[0:38:36] Pass.
-[0:38:37] Férine.
-[0:38:38] De quel pays parle Joséphine Baker quand elle chante J'ai deux amours, mon pays et Paris ?
+[0:38:27] Mustapha.
+[0:38:32] Quel genre grammatical du nom Eclipse ?
+[0:38:36] Férine.
+[0:38:38] De quel pays parle Joséphine Baker quand elle chante « J'ai deux amours, mon pays est Paris » ?
 [0:38:43] La France.
-[0:38:44] Les Etats-Unis.
-[0:38:45] Par définition, à quel moment de la journée peut-on s'autoriser une grasse-matte ?
+[0:38:45] Les Etats-Unis.
+[0:38:46] Par définition, à quel moment de la journée peut-on s'autoriser une grasse mat ?
 [0:38:50] Le matin.
-[0:38:51] Eh ben voilà, ça c'est pas les Etats-Unis, j'ai deux amours, mon pays et les Etats-Unis.
-[0:38:57] Paris.
+[0:38:51] Eh ben voilà, ça c'est pas les Etats-Unis.
+[0:38:54] J'ai deux amours, mon pays et les Etats-Unis.
 [0:38:59] Tristan.
-[0:39:01] Qui a écrit la pièce Cyrano de Bergerac?
-[0:39:04] Rostand.
+[0:39:01] Qui a écrit la pièce Cyrano de Bergerac ?
+[0:39:04] Rostan.
 [0:39:06] Oui.
 [0:39:07] Moustapha.
-[0:39:10] Quel mot se terminant par le son? Il fait l'exact opposé de Décatier.
+[0:39:10] Quel mot se terminant par le son Y fait l'exact opposé de Décatier ?
 [0:39:13] C'était positif.
-[0:39:14] Ohlalalalala, je suis désolé.
-[0:39:16] Non.
-[0:39:17] L'histoire a eu très très chaud aujourd'hui et reste à mettre à Davidi !
-[0:39:31] Mustapha, vous avez été un candidat extraordinaire !
-[0:39:34] Super Mustapha de Haute-Savoie !
-[0:39:36] Cadi, cadeau pour vous et Émilie, votre chérie !
-[0:39:39] Mustapha, Moulin, Bastille, Maison de Maître, voici pour vous et pour Émilie !
-[0:39:43] Et bien un week-end infini à choisir parmi 350 destinations !
-[0:39:47] Supermousse, bonne fête de fin d'année, un plaisir.
-[0:39:53] Supermoustapha !
-[0:39:57] Et Tristan va tenter un nouveau coup de main !
-[0:40:08] 20 000 euros, mais je vous rappelle que l'on va vous offrir plus de 90 000 euros de cadeaux le 24 décembre !
-[0:40:16] Il y a une Telewika, un voyage pour deux au Seychelles, un chèque de 20 000 euros et la Ford Mustang Fastback.
-[0:40:24] J'avoue remercier. 36.80 le moment vidéo 7.13 très attention première question la voici.
-[0:40:30] Avant la révolution numérique, quel traitement permettait de faire apparaître les photos ?
-[0:40:36] L'enveloppement, le débordement.
+[0:39:14] Tristan a eu très très chaud aujourd'hui et reste mec à Davidi !
+[0:39:31] Mustapha vous avez été un candidat extraordinaire ! Super Mustapha de haute savoir !
+[0:39:36] Cadi cadeau pour vous et Émilie votre chérie !
+[0:39:39] Mustapha, Moulin, Bastille, Maison de maître, voici pour vous et pour Émilie
+[0:39:43] et bien un week-end raffiné à choisir parmi 350 destinations.
+[0:39:48] Supermousse.
+[0:39:50] Bonne fête de fin d'année.
+[0:39:52] Un plaisir.
+[0:39:54] Supermoustapha !
+[0:39:58] Et Tristan va tenter un nouveau coup de main.
+[0:40:08] 20 000 euros, mais je vous rappelle que l'on va vous offrir
+[0:40:12] Plus de 90 000 euros de cadeaux le 24 décembre !
+[0:40:16] Il y a une télé 8K, un voyage pour deux au Seychelles,
+[0:40:20] un chèque de 20 000 euros et la Ford Mustang fastback.
+[0:40:24] J'ai à vous remercier !
+[0:40:25] Oh oui !
+[0:40:26] 36,89 millions de vidéos, 7, 13, 13, attention première question, la voici !
+[0:40:30] Avant la révolution numérique, quels traitements permettaient de faire apparaître les photos ?
+[0:40:36] L'enveloppement.
+[0:40:40] Le débordement.

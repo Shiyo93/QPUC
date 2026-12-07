@@ -1,63 +1,104 @@
-# 10214527245467665 30/11/2018 fenêtre 0:33:15 -> 0:37:15 (Whisper medium)
-[0:33:15] Alicia, est-ce que vous êtes prête ?
-[0:33:18] Oui.
-[0:33:19] Top ! Dans une maison, qu'est-ce qui est généralement en colimaçon ?
-[0:33:23] De toi ?
-[0:33:24] L'escalier ! En italien, quel fruit est appelé pomodoro ?
-[0:33:28] Citron.
-[0:33:30] La tomate !
-[0:33:32] Les pipos !
-[0:33:34] Là, là, là, j'avais pas le temps.
-[0:33:36] Mesdames, mesdemoiselles et messieurs, la Belgique est aujourd'hui nommée maître de bibi !
-[0:33:46] C'est un bonheur sous les yeux d'Edith, s'accompagne Lionel de Bruxelles.
-[0:33:56] Et là vous pourrez bien sûr admirer le cadeau que nous faisons à Alicia.
-[0:34:02] Alicia, à vous, Moulin, Bastille et Maisons de maîtres.
-[0:34:05] Voici pour deux personnes un week-end raffiné à choisir parmi 350 destinations.
-[0:34:10] Et ce n'est pas tout, car n'oubliez pas qu'hier vous ayez 150 euros.
-[0:34:16] J'ai la joie de vous offrir le calendrier de l'avent des 12 août ou demi-nuit.
-[0:34:21] Ce sera le 24 décembre des 12 août ou demi-nuit.
+# 10214527245467665 30/11/2018 fenêtre 0:30:45 -> 0:37:15 (Whisper medium)
+[0:30:45] Plusieurs notes. Les ornithologues. Oui, c'était dit rapidement sans réfléchir, et voilà.
+[0:30:55] Alicia, top ! Quelle écrivain fantastique a écrit le roman ça ?
+[0:31:00] Pass. Stephen King. Quel terme précède le prénom Raven dans le titre de la série ?
+[0:31:05] Pass. Phénomène. De quel ministère un policier dépend-il ?
+[0:31:10] La défense. L'intérieur. Au Moyen-Âge, comment appelaient-on les paysans
+[0:31:14] paysans privés de liberté et attachés à une terre. Les cerfs. Sur TF1 quelle émission
+[0:31:20] est sous-titrée ? Le parcours des héros. Ninja Warrior. Faites-vous confiance, vous
+[0:31:29] en avez plein les cerfs ou ça vous les aviez, mais attention. Lionel. Quelle est
+[0:31:35] avec le chocolat l'autre parfum de l'opéra ? Le café. Dans la série télé. Contre
+[0:31:41] Pour quelle créature beufy se battent-elles ?
+[0:31:44] Les vampires.
+[0:31:45] L'opéra, chocolat et café.
+[0:31:48] Je pensais qu'on parlait de l'opéra, l'opéra où on fait de la musique, etc.
+[0:31:52] Donc j'étais un peu perdu.
+[0:31:53] J'ai pas pensé nourriture, pourtant j'ai faim.
+[0:31:56] J'ai pas pensé nourriture.
+[0:31:58] Rappelez-vous pause chocolat, pause café avec Véronique Janot et tous les midis
+[0:32:03] pause pub.
+[0:32:04] Mesdames et messieurs, la Belgique est venue d'essayer la France. Lionel et Belge de Bruxelles.
+[0:32:27] Alicia est française de Bouches-du-Rhône.
+[0:32:31] C'est les Bouches-du-Rhône ou... ?
+[0:32:33] Provence, Amco d'Azur, Zabala, Paca.
+[0:32:35] Vous êtes dans quel département ?
+[0:32:36] Le Var.
+[0:32:37] Le Var, excusez-moi, j'ai des Bouches-du-Rhône.
+[0:32:39] Très grave.
+[0:32:40] Et puis n'oubliez pas quand même que c'est aujourd'hui même que 100 d'entre vous,
+[0:32:44] J'ai dit bien 100 d'entre vous, vont avoir un chèque de 1000 euros pour que vous ayez 100 fois plus de chances de gagner et que vous ayez de beaux cadeaux sous le sapin.
+[0:32:55] Inscrivez-vous parce que c'est aujourd'hui même le tirage au sort, ne l'oubliez pas.
+[0:32:59] 100 chèques de 1000 euros 36,80 ou le mot MIDIO 7 13 13, les SMS et textos, vous allez être tirés au sort, 100 gagnants tirés au sort juste là à la fin de notre émission, ne l'oubliez pas.
+[0:33:12] Là, pour l'instant, c'est un peu tendu. Alicia, est-ce que vous êtes prête ?
+[0:33:17] Oui.
+[0:33:18] Top ! Dans une maison, qu'est-ce qui est généralement en colimaçon ?
+[0:33:22] Le toit ?
+[0:33:23] L'escalier ! En italien, quel fruit est appelé pomodoro ?
+[0:33:29] Citron.
+[0:33:30] La tomate ! L'esquipeu !
+[0:33:33] Là, là, là, j'avais pas le temps.
+[0:33:35] Mesdames, mesdemoiselles et messieurs, la Belgique est aujourd'hui nommée maître de bibi !
+[0:33:43] C'est un bonheur sous les yeux d'Edith, s'accompagne Lionel de Bruxelles et là
+[0:33:57] vous pouvez bien sûr admirer le cadeau que nous faisons à Alicia. Alicia, à vous
+[0:34:03] Moulin, Bastille, des Maisons de maîtres, voici pour deux personnes un
+[0:34:06] week-end raffiné à choisir parmi 350 destinations. Et ce n'est
+[0:34:10] partout car n'oubliez pas qu'hier vous ayez 150 euros.
+[0:34:15] J'ai la joie de vous offrir le calendrier de l'avent des 12 août ou demi-nuit.
+[0:34:21] Ce sera le 24 décembre, les 12 août ou demi-nuit.
 [0:34:25] Vous avez bien chanté.
-[0:34:26] Vous avez fait super.
-[0:34:28] Et vous avez super bien chanté.
-[0:34:30] Vous faites beaucoup d'amour d'abord.
-[0:34:32] Vous faites beaucoup d'attente sur votre maman.
-[0:34:34] Et à vous embrasser.
-[0:34:36] Vite, ça s'en fait.
+[0:34:26] Merci.
+[0:34:27] Vous avez été super.
+[0:34:28] Vous avez super bien chanté.
+[0:34:30] Merci.
+[0:34:31] Vous faites beaucoup d'amour, d'accord ?
+[0:34:32] C'est gentil, merci.
+[0:34:33] Vous faites beaucoup d'attente sur votre maman.
+[0:34:34] Oui.
+[0:34:35] Et à vous embrasser, Rose.
+[0:34:36] Oui, ça ça fait.
+[0:34:37] Vous avez été super.
 [0:34:38] Merci.
 [0:34:39] Un bonheur.
-[0:34:41] La Belgique va tenter un coup de mette.
-[0:34:49] Comme je le disais, 100 chèques de 1000 euros et puis vous, peut-être 10 000 euros à partager avec un téléspectateur.
-[0:34:57] Donc n'hésitez pas, il faut appeler jusqu'à la fin de l'émission puisque le tirage en sort est juste après l'émission.
+[0:34:40] La Belgique va tenter un coup de mette.
+[0:34:44] Comme je le disais, 100 chèques de 1000 euros, et puis vous, peut-être 10 000 euros à partager avec un téléspectateur.
+[0:34:57] Donc n'hésitez pas, il faut appeler jusqu'à la fin de l'émission, puisque le tirage en sort est juste après l'émission.
 [0:35:04] Est-ce que vous êtes prêts ?
 [0:35:06] Oui.
 [0:35:07] Première question.
 [0:35:08] Qu'est-ce qu'un guéridon ?
 [0:35:11] Soit une danse traditionnelle, ou un soldat napoléonien, ou le guéridon c'est l'autre.
-[0:35:24] Mais moi le guéridon d'intuition je dirais c'est l'autre, moi ça me fait penser soit un lit soit un rideau.
-[0:35:29] Je pense que c'est un des deux mais je dirais l'autre du coup.
-[0:35:32] Derrière l'autre il est un. Une petite table.
+[0:35:24] Mais moi le guéridon d'intuition je dirais c'est l'autre, moi ça me fait penser soit un lit soit un rideau, je pense que c'est un des deux, mais je dirais l'autre du coup.
+[0:35:32] Bien, à l'autre il y a une petite table.
 [0:35:36] Mais je pense que c'est ça.
-[0:35:38] oui c'est ce que vous disiez un lit ou un rideau et en même temps c'est dans la chambre
-[0:35:43] c'est dans la chambre voilà bien sûr il n'y a aucun problème c'était un bon
-[0:35:48] avance et ça c'est bien un profil question suivante selon le dicton que
-[0:35:59] n'atteint pas la bave du crabeau soit la douci rondelle soit la blanche
-[0:36:10] blanche colombe, soit l'autre.
+[0:35:38] Oui, c'est ce que vous disiez, un lit ou un rideau et...
+[0:35:42] En même temps, c'est dans la chambre.
+[0:35:43] C'est dans la chambre.
+[0:35:44] Voilà.
+[0:35:45] Bien sûr, il n'y a aucun problème.
+[0:35:47] C'était une bonne réponse, c'est ça.
+[0:35:52] Vous faites un trépied, comme ça, trois pieds.
+[0:35:55] Question suivante, selon le dicton,
+[0:35:58] que n'atteint pas la bave du crapaud,
+[0:36:02] soit la douci rondelle,
+[0:36:07] soit la blanche colombe, soit l'autre.
 [0:36:14] C'est un profère chinois que je ferai sans l'accent, mais c'est la blanche colombe.
-[0:36:18] Est-ce que vous faites aussi l'accent chinois ?
-[0:36:21] Parce qu'en général dans les vieux films, moi j'adore les vieux films américains,
-[0:36:24] et dans les vieux films américains ils font des accents qu'on n'ose plus faire aujourd'hui.
-[0:36:27] C'est-à-dire ?
-[0:36:28] C'était la bave des crapons, n'attachez pas la blanche colombe.
-[0:36:31] Donc c'était, on le fait plus aujourd'hui.
-[0:36:34] Derrière l'autre ?
-[0:36:35] C'est la blanche colombe.
-[0:36:37] Il y a la frêle, mes anges, et c'est une bonne adouche.
-[0:36:50] Z, la bave du crapaud n'atteint pas la blanche que l'ombre, ça veut dire ?
-[0:36:54] Oui, voilà, ça c'est à cause toujours que tu m'intéresses.
+[0:36:18] Parce que vous faites aussi l'accent chinois ?
+[0:36:20] Parce qu'en général dans les vieux films, moi j'adore les vieux films américains,
+[0:36:23] et dans les vieux films américains ils font des accents qu'on n'ose plus faire aujourd'hui.
+[0:36:25] C'est-à-dire ?
+[0:36:26] C'était la bave des crapons, c'est pas la blanche colombe.
+[0:36:30] Donc c'était, on le fait plus aujourd'hui.
+[0:36:33] Derrière l'autre ?
+[0:36:34] C'est la blanche colombe.
+[0:36:36] Il y a la frêle-mésange et c'est une bonne.
+[0:36:50] Z, la bave du crapaud n'atteint pas la blanche que l'ombre.
+[0:36:53] Ça veut dire ?
+[0:36:55] Oui, voilà, c'est à cause toujours que tu m'intéresses.
 [0:36:58] Exactement.
-[0:37:00] Question suivante dans le si de la cinquième scène de l'acte, indébut par...
+[0:37:00] Question suivante dans le si de la cinquième scène de l'acte,
+[0:37:04] indébut par...
 [0:37:05] ...Henry !
 [0:37:08] Mais après ?
 [0:37:10] As-tu du cœur ?
 [0:37:12] Ou...
-[0:37:14] Oh
+[0:37:13] Au revoir.

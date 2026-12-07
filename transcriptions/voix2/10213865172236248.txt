@@ -1,119 +1,156 @@
-# 10213865172236248 21/08/2018 fenêtre 0:32:16 -> 0:38:38 (Whisper medium)
-[0:32:16] Et une balette barbecue.
-[0:32:20] Pour un été gourmand et festif, voici l'ami fidèle de tous vos pique-niques.
-[0:32:24] Une sensationnelle, une balette barbecue.
-[0:32:27] Je suis triste parce que ça semblait tellement d'évident.
-[0:32:30] Et sur une question, c'est pour ça que je vous dis à chaque fois, faites attention.
-[0:32:35] Parce que quand vous dites New York comme ça, alala, on est parti.
-[0:32:39] Mais quand même, vous avez des cadeaux vraiment et des souvenirs plein à la tête.
-[0:32:43] Merci encore, voilà, pour ce que vous êtes, et pour ce que vous faites tous les deux, c'était un bonheur.
-[0:32:48] Merci à vous, l'univers carthéral, on l'a découvert un peu plus grâce à vous.
-[0:32:52] À très bientôt à aller rejoindre votre époux.
-[0:32:56] Et maintenant, eh bien, il va y avoir soit une dix jeunesses du côté des clodes d'or qui va être remettre le midi,
-[0:33:05] soit un breton, c'est le coup aux patates.
-[0:33:09] Cherbourg, Le Mans, Paris.
-[0:33:17] Samedi prochain, 25 août, venez à notre grand route.
-[0:33:21] Vous qui habitez les villes de Cherbourg, du Mans et de Paris
-[0:33:24] pour devenir maître, peut-être 0149 34 50 20
+# 10213865172236248 21/08/2018 fenêtre 0:29:46 -> 0:38:38 (Whisper medium)
+[0:29:46] Le paradoxe a été présenté par Alexandre de Ban.
+[0:29:51] Cerafé !
+[0:29:52] Il s'appelle pas Pierre, il s'appelle Alexandre.
+[0:29:54] Il s'appelle pas Pierre Alexandre ?
+[0:29:56] Non, il s'appelle qu'Alexandre.
+[0:29:58] Zut alors !
+[0:29:59] Le magazine de l'homme chef.
+[0:30:01] Pierre Belmar.
+[0:30:02] Téléfoot.
+[0:30:03] Oui, c'était Pierre Kangioni.
+[0:30:05] L'homme du 20e siècle.
+[0:30:07] Oui, c'était Pierre Sabague.
+[0:30:09] Jeu des années 60.
+[0:30:10] Ohlala, Aurélie Passoro.
+[0:30:13] Je ne vous jette pas la pierre, pierre, mais qui est des rouges et...
+[0:30:15] 12 !
+[0:30:17] Aïe, aïe, aïe, caramba !
+[0:30:19] Aurélie, deux bretons sont face à vous.
+[0:30:23] Lequel choisir ?
+[0:30:25] Soit le célibataire, soit la femme qui a rencontré l'amour en prison.
+[0:30:31] C'est l'amour en prison !
+[0:30:33] Ah oui, tcha tcha tcha !
+[0:30:35] Aurélie.
+[0:30:37] Eh bien, je suis venue pour jouer un challenge, et je vais défier Laetitia.
+[0:30:41] Laetitia, tout à l'heure nous avions 300 millions d'américains, des mois, des mois,
+[0:30:50] des mois.
+[0:30:51] Les mois vous ont réussi avec l'épiphanie.
+[0:30:54] Destination l'Amérique, Los Angeles, New York, San Francisco, Washington.
+[0:31:06] A votre avis, chère Laetitia, pour rester avec nous, dans quelle ville américaine
+[0:31:10] Parmi ces quatre se trouve le célèbre pont du Golden Gate.
+[0:31:14] Et bien, et bien, moi je le vois à New York.
+[0:31:19] Vous dites ?
+[0:31:20] Ouais, je vais dire New York.
+[0:31:25] Aurélie, vous auriez dit ?
+[0:31:27] Moi j'aurais dit San Francisco.
+[0:31:29] Dans les séries américaines, il me semble que le Golden Gate se trouve à San Francisco.
+[0:31:36] Mais après je suis pas, je suis pas sûre.
+[0:31:38] La réponse...
+[0:31:40] R.
+[0:31:41] Et c'était... San Francisco !
+[0:31:48] Morelli fait tomber Laetitia !
+[0:31:52] Notre Christmasté !
+[0:31:57] Ça semblait tellement évident !
+[0:31:59] San Francisco !
+[0:32:02] Oh la la !
+[0:32:03] Morelli a réussi son coup !
+[0:32:05] Notre étudiante de Dijon a fait tomber Laetitia
+[0:32:09] qui repart avec 88 519 euros de cadeaux de guerre
+[0:32:15] et une palette barbecue.
+[0:32:19] Pour un été gourmand et festif, voici la micudelle de tous vos pique-niques,
+[0:32:23] une sensationnelle, une palette barbecue.
+[0:32:26] Je suis triste parce que ça s'emmenait tellement d'évidents,
+[0:32:29] et sur une question, c'est pour ça que je vous dis à chaque fois,
+[0:32:32] faites attention, parce que quand vous dites New York comme ça,
+[0:32:36] ah là là, on est parti, mais quand même vous avez des cadeaux,
+[0:32:39] vraiment des souvenirs plein à la tête.
+[0:32:42] Merci encore, voilà, pour ce que vous êtes et pour ce que vous faites tous les deux.
+[0:32:46] C'était un bonheur. Merci à vous, l'univers carcérale.
+[0:32:49] On a découvert un peu plus grâce à vous.
+[0:32:52] À très bientôt, allez rejoindre votre époux.
+[0:32:55] Et maintenant, eh bien, il va y avoir soit une dix jeunesses du côté des clots d'or,
+[0:33:03] qui va être remettre le midi, soit un breton, c'est le coup fatal.
+[0:33:08] Cherbourg, Le Mans, Paris.
+[0:33:17] Samedi prochain, 25 août, venez à notre grand Raout.
+[0:33:21] Vous qui habitez les villes de Cherbourg, du moins et de Paris
+[0:33:24] pour devenir maître peut-être 0149 34 5020
 [0:33:28] ou bien le site MaïTF en préfère.
 [0:33:30] Je vous installe tranquillement.
-[0:33:32] Regardez, je fais tout ici, vous savez, je fais aussi la vaisselle,
-[0:33:35] je demandais un z, je fais à manger et tout ça.
+[0:33:32] Regardez, je fais tout ici. Vous savez, je fais aussi la vaisselle.
+[0:33:36] J'ai demandé un Z, je fais à manger et tout ça.
 [0:33:39] Est-ce que vous êtes bien là ?
 [0:33:40] Oui, je suis très bien.
-[0:33:41] Voilà, ça va le dos, tout ça c'est super important suite à l'opération, moi je veux que vous vous sentiez bien d'accord ?
-[0:33:46] Oui, ça va.
-[0:33:46] Oh la la, il y a Dijon qui est là, Valentin, prêt ?
-[0:33:51] Prêt.
-[0:33:52] Très bien.
-[0:33:53] Aurélie, top !
-[0:33:54] Quand un joueur enfile un casque VR, dans quelle réalité plonge-t-il ?
-[0:34:00] Euh... Pass.
-[0:34:01] Versuelle.
-[0:34:03] Qui, avec Marie Talon, fut le premier animateur de Fort Boyard ?
-[0:34:07] Euh... Pass.
-[0:34:10] Patrice Lapson.
+[0:33:41] ça va le dos tout ça c'est super important suite à l'opération moi je
+[0:33:44] veux que vous vous sentiez bien d'accord ça va il ya Dijon qui est là
+[0:33:48] Valentin prêt ? Très. Très bien. Aurélie, top ! Quand un joueur enfile un casque VR
+[0:33:57] dans quelle réalité plonge-t-il ? Pass. Versuel. Qui avec Marie Talon fut le
+[0:34:05] le premier animateur de Fort Boyard.
+[0:34:09] Pass.
+[0:34:10] Patrice Laphont.
 [0:34:11] Outre la garniture, quel est le composant essentiel de la pizza ?
-[0:34:14] La sauce tomate.
+[0:34:15] La sauce tomate.
 [0:34:16] La pâte !
-[0:34:17] Quelle favorite du roi Henri II a embelli le château de Chenonceau ?
-[0:34:21] Passe.
+[0:34:17] Quel favorit du roi Henri II a embelli le château de Chenonceau ?
+[0:34:21] Pass.
 [0:34:22] Diane de Poitiers.
-[0:34:23] Selon l'expression de quelle pièce métallique utilisée en menuiserie sort-on quand on s'énerve ?
-[0:34:28] C'est gond.
-[0:34:30] Eh oui ! C'est gond la réponse !
-[0:34:36] C'est complètement gond la réponse.
-[0:34:41] Mesdames et messieurs, bonjour et merci d'être parmi nous.
-[0:34:55] Aujourd'hui, notre maître de métier, Laetitia, est repartie.
-[0:34:59] Mais tout de même, elle a eu plus de 88 000 euros de cadeaux !
-[0:35:05] Elle avait découvert Jean Carmet dans l'Étoile Mystérieuse.
-[0:35:08] Et alors là, place maintenant à de nouvelles aventures avec une femme charmante.
-[0:35:12] Elle vient de Dijon, elle a 25 ans.
-[0:35:14] Et Orélie !
-[0:35:18] Patrick Le Breton, Valentin célibataire, notre prof des mathématiques.
-[0:35:24] Vous êtes prêts pour la rentrée des graines, vous ?
-[0:35:26] Tout à fait.
-[0:35:27] Disons quel âge les élèves ?
-[0:35:29] Entre 16 et 18 ans.
-[0:35:30] Entre 16 et 18. Valentin, prêt ?
-[0:35:32] Prêt.
-[0:35:33] Top ! Comment s'appelle le mari d'Elton John ?
-[0:35:37] Pass.
-[0:35:38] David Furnish.
-[0:35:39] Dans un immeuble, quels forment généralement les portes des appartements ?
-[0:35:43] Rectangle.
-[0:35:44] Normalement, c'est ça, pour un prof de maths, tu le sors pas.
+[0:34:23] Selon l'expression de quelle pièce métallique utilisée en menuiserie, sort-on quand on s'énerve ?
+[0:34:28] C'est gon.
+[0:34:30] Eh oui ! C'est gon la réponse !
+[0:34:35] C'est complètement bon !
+[0:34:52] Mesdames et messieurs, bonjour et merci d'être parmi nous.
+[0:34:55] Aujourd'hui, notre maître de midi, Laetitia, est reparti.
+[0:34:58] Mais tout de même, avec plus de 88 000 euros de cadeaux !
+[0:35:04] Elle avait découvert Jean Carmet dans l'Étoile Mystérieuse.
+[0:35:08] Alors là, place maintenant à de nouvelles aventures avec une femme charmante.
+[0:35:11] Elle vient de Dijon, elle a 25 ans.
+[0:35:13] C'est Ohélie !
+[0:35:17] Faites à elle le breton, Valentin Sénivataire, notre prof des mathématiques.
+[0:35:23] Vous êtes prêts pour la rentrée des graines, vous ?
+[0:35:25] Tout à fait.
+[0:35:26] Disons, quel âge les élèves ?
+[0:35:28] Entre 16 et 18 ans.
+[0:35:29] Entre 16 et 18.
+[0:35:30] Valentin, prêt ?
+[0:35:31] Prêt.
+[0:35:32] Top !
+[0:35:33] Comment s'appelle le mari d'Elton John ?
+[0:35:36] Pass.
+[0:35:37] David Furnish.
+[0:35:38] Dans un immeuble, quels forment généralement les portes des appartements ?
+[0:35:42] Rectangle.
+[0:35:43] Normalement, c'est ça. Pour un prof de maths, tu ne le sors pas.
 [0:35:47] Tu fais une très mauvaise rentrée des classes.
-[0:35:50] Là, je me cache sous le bureau, là.
-[0:35:52] Aurélie !
-[0:35:54] Top !
-[0:35:54] Quel personnage historique possédait une épée baptisée Durandal ?
-[0:35:59] Merlin.
-[0:36:00] Roland de Ronsevaux.
-[0:36:02] Pour Nicolas Hulot, qui était Monsieur Hulot,
-[0:36:04] qui a inspiré à Jacques Tati son personnage.
-[0:36:07] Pass.
+[0:35:49] Là, je me cache sous le bureau.
+[0:35:51] Aurélie. Top !
+[0:35:53] Quel personnage historique possédait une épée baptisée Durandal ?
+[0:35:58] Merlin.
+[0:35:59] Roland de Ronsevaux.
+[0:36:01] Pour Nicolas Hulot, qui était Monsieur Hulot qui a inspiré à Jacques Tati son personnage.
+[0:36:06] Pass.
 [0:36:07] C'était son grand-père.
-[0:36:09] Quelle série espagnole porte un titre
-[0:36:11] qui évoque une chanson de Ricky Martin ?
-[0:36:13] Une de presse.
-[0:36:17] Valentine.
-[0:36:19] À quel phénomène météorologique associe-t-on l'irrisation ?
-[0:36:24] Enfant.
-[0:36:25] L'arc-en-ciel.
-[0:36:26] En quelle langue ?
-[0:36:27] Eros Ramazzotti chante-t-il depuis 20 ans ?
+[0:36:08] Quelle série espagnole porte un titre qui évoque une chanson de Ricky Martin ?
+[0:36:12] Une de presse ?
+[0:36:16] Valentin.
+[0:36:18] A quel phénomène météorologique associte-t-on l'irrisation ?
+[0:36:23] Enfant ?
+[0:36:24] L'arc-en-ciel. En quelle langue Eros Ramazzotti chante-t-il depuis 20 ans ?
 [0:36:29] Italien.
-[0:36:30] Oui.
-[0:36:31] Aurélie.
-[0:36:33] À proximité de quel pôle peut-on admirer une aurore montréale ?
-[0:36:38] Pôle sud.
-[0:36:39] Pôle nord.
-[0:36:40] Mesdames, mesdemoiselles, messieurs.
-[0:36:42] Une Bretonne laisse place à un Breton qui devient maître de minis !
-[0:36:49] La destreire dans le fort Millan est maître de minis !
-[0:36:53] Et maintenant, je vous offre tout de suite un magnifique cadeau à notre Aurélie !
-[0:36:59] Aurélie Maisonto, le château ou encore quatre étoiles,
-[0:37:02] voici pour vous un séjour enchanteur de trois jours
-[0:37:04] pour deux personnes dans la région de votre choix !
-[0:37:07] C'était super !
-[0:37:08] Oui !
-[0:37:09] Vous avez passé un très beau moment !
-[0:37:11] Et là vous allez passer un week-end en vous offre, ce week-end magnifique, et ça peut-être aussi à Dijon.
-[0:37:17] Oui.
-[0:37:17] Oui, ça fait quand même bien quand même.
-[0:37:19] Écoutez, on vous laisse tranquillement, ça va aller pour monter ?
-[0:37:23] Oui ça va aller.
-[0:37:24] D'accord, tranquillement repartir dans le public.
-[0:37:28] Elle était super mimie et valentine, elle va tentez un coup de main à 10 000 euros.
-[0:37:36] Attention, attention, première question.
-[0:37:46] Que modifie l'hélium qu'on inspire après l'avoir emprisonné dans un banc long ?
-[0:37:52] Notre voix, notre poids, l'autre.
+[0:36:30] Oui ! Aurélie.
+[0:36:32] À proximité de quel pôle peut-on admirer une auror montréale ?
+[0:36:38] Pôle sud ?
+[0:36:39] Pôle Nord ! Mesdames, Mesdemoiselles, Messieurs, une Bretonne laisse place à un Breton qui devient maître de milliers !
+[0:36:49] L'adestheur dans le fort Vian est maître de milliers ! Et maintenant, je vous prie tout de suite un magnifique cadeau à notre Aurélie !
+[0:37:00] Aurélie Maisanto, Château ou encore 4 étoiles, voici pour vous un séjour enchanteur de 3 jours pour 2 personnes dans la région de votre choix !
+[0:37:07] C'était super ! Vous avez passé un très beau moment !
+[0:37:12] Et là vous avez passé un week-end, on vous offre ce week-end magnifique !
+[0:37:15] Et ça peut être aussi à Dijon !
+[0:37:17] Oui !
+[0:37:18] Ça fait quand même bien quand même !
+[0:37:20] Écoutez, on vous laisse tranquillement, ça va aller pour monter ?
+[0:37:24] Oui ça va aller !
+[0:37:25] D'accord !
+[0:37:26] Tranquillement rembarker dans le public !
+[0:37:29] Elle était super mignée !
+[0:37:32] Et Valentin, elle va tenter un coup de nez à 10 000 euros !
+[0:37:37] Attention, attention, première question, que modifie l'hélium qu'on inspire après l'avoir emprisonné dans un ballon ?
+[0:37:51] Notre voix, notre poids, l'autre.
 [0:37:57] Notre voix ?
-[0:37:58] Derrière l'autre, il y a notre odeur. Et c'est la voix.
-[0:38:06] Effectivement, 2ème question. Quelle expression désigne-t-elle une personne hargneuse ?
-[0:38:15] Entend-t-on dans la chanson « Vieille canaille » de Serge Gainsbourg ?
-[0:38:19] Beau de vache et vieille bique.
-[0:38:25] J'aurais dit vieille bique.
-[0:38:29] Derrière l'autre il y a un vieux chameau.
-[0:38:33] Et...
+[0:37:58] Derrière l'autre, il y a notre odeur, et c'est la voix.
+[0:38:06] Effectivement, deuxième question. Quelle expression désigne-t-on d'une personne hargneuse, entend-t-on dans la chanson
+[0:38:17] « Vieil canaille » de Serge Gainsbourg.
+[0:38:20] Pot de vache.
+[0:38:24] Et vieil bic.
+[0:38:28] J'aurais dit gilic.
+[0:38:30] Bien, et à l'autre, il est un...
+[0:38:32] vieux chameau.

@@ -1,110 +1,140 @@
-# 10214727640037404 28/12/2018 fenêtre 0:33:05 -> 0:38:53 (Whisper medium)
-[0:33:05] C'est la bonne réponse Tristan. Reste maître de midi sous les yeux de son papa.
-[0:33:13] On est très très très heureux pour vous. Un petit peu moins pour Magalie mais qui a pris un risque et c'est tout à votre honneur.
-[0:33:20] Et bien du côté de Lyon, je crois que vous allez être heureuses parce que Lyon rime avec un très très beau smartphone que nous vous offrons pour cette fête de bonne année.
-[0:33:30] Régalie, appareil photo, 8 mégas, écran 14 cm, double carte sim, voici pour vous en effet le smartphone qui va faire pleureur en 2000.
-[0:33:38] Vous allez voir, vous allez vous régaler, sachez-le. Merci à vous et bonne fête encore pour cette fête de fin d'année.
-[0:33:45] Et on va tenter maintenant le coup fatal et je pense justement que Gaëtan n'a pas dit son dernier mot.
-[0:33:57] Venez, venez, venez, venez, venez aux sélections, ça y est 2019, on est à parter.
-[0:34:03] Oui monsieur, dames ! Samedi 5 janvier prochain, les villes de Genève, la Rochelle, l'île, voici venue le També Uni de Ceux, installés chez vous.
-[0:34:11] Elles vous attendent impatiemment pour dénicher leur prochain maître de midi.
-[0:34:15] Téléphone 0 à 49 34 50 20 ou bien vous pouvez aller sur le site mytf1.fr pour vous inscrire.
-[0:34:22] Tristan, l'enjeu est très important pour passer en 19e participation et surtout il y a 30 000 euros pour ce fête de fin d'année à votre compteur.
-[0:34:32] Gaëtan, prêt ? Prêt. On commence avec Tristan.
-[0:34:35] Top ! Quelle est la couleur des balles de tennis utilisées lors du tournoi de Roland Garros ?
-[0:34:40] Chaune. Oui.
-[0:34:41] Gaëtan. Top !
-[0:34:43] Dans le film Sauver Willy, quel animal est Willy ?
-[0:34:46] Une orque. Tout simplement, Tristan.
-[0:34:49] Top ! Que peut-on faire à chaud de larmes ou comme une Madeleine ?
-[0:34:53] Rire. Pleurer ! Suivant.
-[0:34:55] Quelle Didier a écrit et composé « On va s'aimer » pour Gilbert Montagnier ?
-[0:35:00] Barbolivien, c'est pas grave.
-[0:35:03] Gaëtan, top !
+# 10214727640037404 28/12/2018 fenêtre 0:30:35 -> 0:38:53 (Whisper medium)
+[0:30:35] C'est une mauvaise réponse !
+[0:30:37] Savio Lovos, c'est une des neuf gares de Moscou.
+[0:30:39] C'est Moscou et ce n'est pas Varsovie.
+[0:30:41] Et Ramsès, le quer.
+[0:30:43] Qui se trouve sur la place Ramsès, d'où son nom.
+[0:30:45] Et malheureusement, Lyonne, le 89, face au rouge.
+[0:30:51] Et qui des rouges ?
+[0:30:53] Des...
+[0:30:55] Deux garçons dans le vent,
+[0:30:57] un de 21 ans, l'autre de 23 ans.
+[0:30:59] Ils n'ont pas complètement la même coupe de cheveux.
+[0:31:03] Mais ils sont célibataires, tous les deux. Magalie, lequel choisissez-vous ?
+[0:31:10] Comme on vit dangereusement, je vais prendre Tristan.
+[0:31:13] Ah, non mais c'est un risque à prendre !
+[0:31:18] Tristan, tout d'ailleurs, nous avions Agile Talon.
+[0:31:24] Agile Talon pour le clin d'oreille à Achille Talon.
+[0:31:28] Les Agiles ont réussi à Magali, qui tente le tout pour le tout, qui a du talent, ah
+[0:31:36] bah oui, Daniel Balavoine et Sylvie Vartan, Pascal Obispo, Isabelle Boulet, à votre
+[0:31:46] avis Tristan, qui chante dans sa chanson Lucy, c'est pas marqué dans les livres,
+[0:31:52] le plus important à vivre.
+[0:31:55] Je réfléchis parce que Daniel Balavoine et Pascal Obispo ont chanté tous les deux une chanson qui s'appelle Lucy.
+[0:32:01] Donc j'essaie de me rappeler par rapport aux paroles.
+[0:32:04] C'est pas marqué dans le livre.
+[0:32:06] Cette parole, il me semble, c'est dans la chanson de Pascal Obispo. Donc je vais dire Pascal Obispo.
+[0:32:11] Et la réponse pour continuer notre émission est après la pub.
+[0:32:17] qui chante dans sa chanson lucy c'est pas marqué dans les livres le plus important à vivre c'est
+[0:32:40] la question que nous nous posions avant cette petite virgule publicitaire est ce qu'on a
+[0:32:47] réfléchi pendant cette virgule publicitaire tristan est ce qu'on est sûr de sa réponse
+[0:32:51] j'essaie de me faire la suite du refrain là de lucy et ça me parle bien dans le sens
+[0:32:55] de des paroles. La bonne réponse pour continuer notre émission est... C'est la bonne réponse
+[0:33:07] Tristan reste maître de midi sous les yeux de son papa. On est très très très heureux pour vous,
+[0:33:16] un petit peu moins pour Magali mais bien pris, mais c'est tout à votre honneur. Et bien du
+[0:33:20] côté de Lyon, je crois que vous allez être heureuse parce que Lyon rime avec un très très
+[0:33:26] très beau smartphone que nous vous offrons pour ces fêtes de fin d'année.
+[0:33:30] Magali appareil photo 8 mégas, écran 14 cm, double carte Steam, voici pour vous en effet
+[0:33:36] le smartphone qui va faire plus d'heures en demi.
+[0:33:38] Vous allez voir, vous allez vous régaler, sachez-le.
+[0:33:40] Merci à vous et bonne fête encore pour ces fêtes de fin d'année et on va tenter
+[0:33:46] maintenant le coup fatal et je pense justement que Gaëtan n'a pas dit son dernier
+[0:33:50] mot.
+[0:33:51] Venez, venez, venez, venez, venez aux Sélections, ça y est, 2019, on est à parter !
+[0:34:02] Oui monsieur, dames, samedi 5 janvier prochain, les villes de Genève, La Rochelle, Lille, voici venue le Tambéini de Sélections !
+[0:34:09] Installez chez vous, elles vous attendent impatiemment pour dénicher leur prochain maître de midi.
+[0:34:14] Téléphone 0149 3450, ou bien vous pouvez aller sur le site mytf1.fr pour vous inscrire.
+[0:34:21] Tristan, l'enjeu est très important pour passer en 19e participation et surtout il y a 30 000 euros pour cette fête de fin d'année à votre compteur.
+[0:34:31] Gaëtan, prêt ? Prêt. On commence avec Tristan. Top !
+[0:34:35] Quelle est la couleur des balles de tennis utilisées lors du tournoi de Roland Garros ?
+[0:34:39] Chaune. Oui, Gaëtan. Top !
+[0:34:42] Dans le film Sauver Willy, quel animal est Willy ?
+[0:34:45] Une orque. Tout simplement, Tristan. Top !
+[0:34:49] Que peut-on faire à chaud de larmes ou comme une madeleine ?
+[0:34:53] Rire.
+[0:34:54] Pleurer !
+[0:34:55] Suivant.
+[0:34:56] Quelle didier a écrit et composé ? On va s'aimer pour Gilbert Montagné.
+[0:34:59] Barbe Léviens.
+[0:35:01] C'est pas grave.
+[0:35:03] Gaëtan.
 [0:35:05] Quelle actrice belge donne la réplique à Jean Dujardin dans le film Mobius ?
-[0:35:09] Passe.
+[0:35:09] Fass.
 [0:35:10] Cécile de France.
 [0:35:11] Combien d'épimaximum un gite peut-il recevoir pour la qualité de son service ?
 [0:35:15] Trois.
-[0:35:16] Cinq, tiens !
-[0:35:17] Quel aliment est le port salut ?
+[0:35:16] Cinq.
+[0:35:17] Quel aliment est le porc salut?
 [0:35:19] Fromage.
 [0:35:20] Ben oui, c'est écrit dessus.
-[0:35:22] Tristan, top !
-[0:35:24] Quelle machine est l'héroïne de la série caméra-café ?
+[0:35:22] Tristan.
+[0:35:23] Top!
+[0:35:24] Quelle machine est l'héroïne de la série caméra-café?
 [0:35:27] Une machine à café.
-[0:35:29] Oui, Gaëtan. Top. Dans quel film peut-on voir Gene Kelly grimper sur un réverbère
-[0:35:37] son parapluie à la main? Les parapluies de Cherbourg. Singing in the rain. En yoga,
-[0:35:42] quelle partie du corps positionne-t-on dans la pratique des Moudras? Aucune idée.
+[0:35:29] Oui.
+[0:35:30] Gaëtan.
+[0:35:31] Top!
+[0:35:32] Dans quel film peut-on voir Gene Kelly grimper sur un réverbère, son parapluie à la main?
+[0:35:37] Les parapluies de Cherbourg.
+[0:35:39] Singing in the rain.
+[0:35:40] En yoga, quelle partie du corps positionne le ton dans la pratique des Moudras?
+[0:35:44] Aucune idée.
+[0:35:45] Les doigts.
 [0:35:46] Les doigts de quelqu'un qui a un bon appétit ont dit qu'il a un sacré coup de fourchette.
-[0:35:51] Tout simplement, Tristan. Top. Quel fleuve passe sous le pont d'Avignon? Loronne.
-[0:35:58] Ron.
-[0:36:00] Bravo.
-[0:36:01] Gaëtan.
-[0:36:02] Top.
-[0:36:03] A quelle famille de petits animaux la fourmi appartient-elle ?
-[0:36:06] Les insectes.
-[0:36:07] Bravo.
-[0:36:08] Tristan.
-[0:36:09] Top.
-[0:36:10] Quel prénom se cache derrière le H de l'auteur BHL ?
-[0:36:14] Henri.
-[0:36:15] Bernard, Henri, David, bravo.
-[0:36:17] Gaëtan.
-[0:36:18] Top.
-[0:36:19] Quel animal est l'anagramme de tourte ?
-[0:36:22] Passe.
-[0:36:23] La tortue.
-[0:36:24] Qui a écrit Les enfants du capitaine Grant ?
-[0:36:27] Pass.
-[0:36:28] Jules Verne.
-[0:36:29] Quel modèle de voiture américaine porte le nom d'un cheval sauvage?
-[0:36:33] Mustang.
-[0:36:34] Oui.
-[0:36:35] Tristan.
-[0:36:36] Top.
-[0:36:37] Comment appelons-nous neuf enfants nés d'une même grossesse?
-[0:36:40] Pass.
-[0:36:41] Des nonuplés.
-[0:36:42] Sur quelle continent se trouve le Texas?
+[0:35:51] Tout simplement.
+[0:35:52] Tristan.
+[0:35:53] Top !
+[0:35:54] Quel fleuve passe sous le pont d'Avignon ?
+[0:35:57] Loronne.
+[0:35:58] Bravo.
+[0:35:59] Gaëtan.
+[0:36:00] Top !
+[0:36:01] A quelle famille de petits animaux la fourmi appartient-elle ?
+[0:36:05] Les insectes.
+[0:36:06] Bravo.
+[0:36:07] Tristan.
+[0:36:08] Top !
+[0:36:09] Quel prénom se cache derrière le H de l'auteur BHL ?
+[0:36:13] Henri.
+[0:36:14] Verna, Henri, David, bravo. Gaëtan, hop, quel animal est l'anagramme de tourte ?
+[0:36:22] Pass. La tortue. Qui a écrit Les enfants du capitaine Grant ?
+[0:36:26] Pass. Jules Verne. Quel modèle de voiture américaine porte le nom d'un cheval sauvage ?
+[0:36:32] Mustang. Oui, Tristan.
+[0:36:35] Hop. Comment appelons-nous neuf enfants nés d'une même grossesse ?
+[0:36:40] Pass. Des nonuplés.
+[0:36:42] Sur quelle continent se trouve le Texas ?
 [0:36:45] L'Amérique du Nord.
-[0:36:47] Tout simplement.
+[0:36:46] Tout simplement.
 [0:36:48] Gaëtan.
-[0:36:49] Top.
-[0:36:50] Que signifie le mot fastoche?
+[0:36:50] Top !
+[0:36:50] Que signifie le mot fastoche ?
+[0:36:52] Facile.
 [0:36:53] Facile.
-[0:36:54] Facile.
 [0:36:55] Tristan.
-[0:36:56] Quels rois a eu le marquis de Louvois pour ministre ?
-[0:37:01] Louis XIII
-[0:37:02] Louis XIV
+[0:36:57] Top !
+[0:36:57] Quel roi a eu le marquis de louvois pour ministre ?
+[0:37:01] Louis XIII.
+[0:37:02] Louis XIV !
 [0:37:03] Dans quel sport Richard Gasquet excelle-t-il ?
-[0:37:06] Le tennis
-[0:37:07] Oui
-[0:37:08] Gaëtan
-[0:37:10] Top !
-[0:37:11] Quelle est la seule des Tortues Ninja qui soit associée au Quattrocento ?
-[0:37:16] Leonardo
-[0:37:17] Le Quattrocento c'était Donatello
-[0:37:22] Et Tristan, avec 30 000 euros à son compteur, reste maître de midi !
-[0:37:32] Et se faire débouter par Gaëtan qui repart avec un week-end de trois jours merveilleux !
-[0:37:43] Gaëtan, voici un séjour absolument princier pour deux personnes !
-[0:37:46] Château, manoir, hôtel, quatre étoiles !
-[0:37:49] Voici trois jours d'évasion à choisir parmi plus de 1300 destinations !
-[0:37:53] J'ai envie de dire merci à Lord Gaetan.
-[0:37:56] Oui vous êtes là, vous avez acheté 10 mètres derrière les gosses.
+[0:37:06] Le tennis.
+[0:37:07] Oui !
+[0:37:10] Gaëtan.
+[0:37:11] Top !
+[0:37:12] Quelle est la seule des Tortues Ninja qui soit associée au Quattrocento ?
+[0:37:16] Le Quattrocento, c'était Donatello et Tristan avec 30 000 euros à son compteur.
+[0:37:29] Reste maître de midi !
+[0:37:32] Il a failli se faire dégoûter par Gaëtan qui repart avec un weekend de 3 jours merveilleux.
+[0:37:43] Gaëtan, voici un séjour absolument princier pour deux personnes, château, manoir, hôtel, 4 étoiles.
+[0:37:49] Voici 3 jours d'évasion à choisir parmi plus de 1300 destinations.
+[0:37:53] J'ai envie de dire merci à Lord Gaëtan.
+[0:37:56] Oui, vous êtes l'homme maintenant, vous avez acheté 10 mètres derrière les gosses.
 [0:38:00] C'était super agréable.
-[0:38:01] J'ai envie de vous avoir en français.
-[0:38:03] C'était super cool.
-[0:38:04] Et merci pour l'écharpe de Scott Etienne.
-[0:38:06] Les Stéphanois sont fiers de vous.
-[0:38:08] Papa aussi que je vois là-haut, Jean-Philippe.
-[0:38:10] Merci Jean-Philippe.
-[0:38:11] C'était super sympa.
-[0:38:13] On va peut-être changer la vie de Tristan avec un coup de maître.
-[0:38:18] À 30 000 euros à partager avec nous.
+[0:38:01] Je suis ravi de vous avoir renforcé.
+[0:38:03] C'était super cool. Et merci pour l'écharpe de Saint-Exilienne.
+[0:38:06] N'est-ce que vous êtes fiers de vous?
+[0:38:08] Papa aussi, que je vois là-haut Jean-Philippe. Merci Jean-Philippe, c'était super sympa.
+[0:38:13] On va peut-être changer l'avis de Tristan avec un coup de mètre à 30 000 euros à partager avec nous.
 [0:38:22] 30 000 euros, c'est la plus grosse des sommes en cette configuration de jeu.
-[0:38:32] Ça ferait plaisir à tous nos téléspectateurs pour ces fêtes de fin d'année comme on y est dans le Sud-Ouest.
-[0:38:37] Première question.
-[0:38:39] À l'échographie, on voit parfois le bébé, soit boire son biberon, se secouer le hauchet.
+[0:38:31] Ça ferait plaisir à tous nos téléspectateurs pour ces fêtes de fin d'emmener comme on y est dans le Sud-Ouest.
+[0:38:36] Première question.
+[0:38:38] À l'échographie, on voit parfois le bébé, soit boire son biberon, se secouer le hauchet.
 [0:38:51] L'autre.

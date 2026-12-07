@@ -1,96 +1,144 @@
-# 10213884134510293 24/08/2018 fenêtre 0:31:55 -> 0:37:29 (Whisper medium)
-[0:31:55] C'est un point fait pour vous d'inscrire.
-[0:31:57] Merci Mazette, Claire, qu'est-ce qui vous a piqué pour venir rejouer avec nous ?
-[0:32:01] Mon mari.
-[0:32:03] Qui a dit tu réponds bien, facile ?
-[0:32:05] C'est ça. Il m'a mis au défi et il ne faut jamais me mettre au défi en fait.
-[0:32:09] C'est clair. Bernard, est-ce que vous êtes prêts ?
-[0:32:12] Oui ! Nous aussi, on est prêts pour la pub ! C'est merveilleux !
-[0:32:17] Bonjour à tous, bonjour à tous, belle rentrée entre Bernard et Claire et Claire et Bernard.
-[0:32:31] Voici Claire, voici Bernard, Bernard et Claire, on en est Claire, c'est Bernard.
-[0:32:36] Claire, venu avec toute sa petite famille, présentez-nous votre famille.
-[0:32:41] Alors il y a mon mari chéri qui est là Mathieu.
+# 10213884134510293 24/08/2018 fenêtre 0:29:25 -> 0:37:29 (Whisper medium)
+[0:29:25] C'est une bêtise qui vous fait passer aux rouges.
+[0:29:30] Et comme on dirait dans le Nord, qui dit rouges ?
+[0:29:35] Claire, qui choisissez-vous pour continuer ?
+[0:29:42] Je vais choisir Grégoire.
+[0:29:44] Ah oui !
+[0:29:45] Ou le maître de midi ?
+[0:29:46] Ah oui !
+[0:29:48] Greg, tout à l'heure nous avions les thèmes.
+[0:29:52] Fox guerriers ! Les Fox ont réussi à Bernin. Maintenant, qui furent des guerriers ? Les
+[0:30:05] Francs, les Ostrogoths, les Vandals ? À votre avis Grégory, de quel peuple faisaient
+[0:30:19] C'est parti, les Rois Mérovingiens.
+[0:30:22] Je vais le faire au hasard et je vais dire les uns.
+[0:30:27] Qui va continuer notre émission ? La réponse ?
+[0:30:33] C'était les Francs !
+[0:30:39] Éclair connant avec 500 euros !
+[0:30:48] Mais également avec un bon cadeau !
+[0:30:52] Grégory, pour un été gourmand et spécifique,
+[0:30:54] voici à mi-finale de tous vos pique-niques
+[0:30:56] une sensationnelle marlette barbecue !
+[0:30:58] Oui, parlez-nous des Mérovingiens et des Francs !
+[0:31:01] Parce que c'est bien pour les enfants qui connaissaient évidemment la réponse.
+[0:31:04] Alors je vais être franche avec vous, les Mérovingiens c'était des Francs.
+[0:31:06] Lovis et ses descendants étaient des Francs saliens.
+[0:31:09] Ils venaient de la vallée du Rhin pour investir la Gaule.
+[0:31:12] Oui, voilà, bah voilà, écoutez, clair.
+[0:31:15] Bravo, sincèrement, désolé pour Grégory.
+[0:31:18] C'était un plaisir, on l'applaudit, Greg. Merci.
+[0:31:21] Bon retour, on l'abrit.
+[0:31:24] Et il va y avoir effectivement un nouveau coude-mètre à l'issue de ce coup.
+[0:31:32] Fataan !
+[0:31:34] Venez, venez vous amuser avec nous.
+[0:31:42] Biarritz, Amiens, Bruxelles, vous avez rendez-vous samedi 1er septembre avec nos sélections.
+[0:31:47] Si le poste de maître de midi m'habille, je vous fais de l'oeil.
+[0:31:51] 01 49 34 50 20 ou bien mytf1.f1 pour vous inscrire.
+[0:31:55] Merci Mazette, Claire, qu'est-ce qui vous a piqué pour venir rejouer avec nous ?
+[0:32:00] Mon mari.
+[0:32:01] Qui a dit, tu réponds bien, facile ?
+[0:32:04] C'est ça, il m'a mis au défi et il ne faut jamais me mettre au défi en fait.
+[0:32:08] C'est clair. Bernard, est-ce que vous êtes prêts ?
+[0:32:10] Oui !
+[0:32:11] Nous aussi, on est prêts pour la pub ! C'est merveilleux !
+[0:32:16] Bonjour à tous, bonjour à tous, belle rentrée entre Bernard et Claire et Claire et Bernard.
+[0:32:30] Voici Claire, voici Bernard, Bernard et Claire, on en est clair, c'est Bernard !
+[0:32:35] Bienvenue avec toute sa petite famille.
+[0:32:38] Présentez-nous votre famille.
+[0:32:40] Alors il y a mon mari chéri qui est là Mathieu.
 [0:32:43] Mon mari chéri, ça fait combien de temps que vous êtes marié ?
 [0:32:46] Ça va faire 10 ans et du coup on va se remarier en mois d'octobre.
-[0:32:51] Mais moi je vous félicite, c'est beau le remariage. Et vos enfants s'appellent ?
+[0:32:51] Mais moi je vous félicite, c'est pour le remariage.
+[0:32:53] Et vos enfants s'appellent ?
 [0:32:55] Enzo et Zoé.
 [0:32:57] Bernard, vous êtes venu avec votre neveu ?
-[0:33:00] Mon neveu, Julien, il est là-bas, et c'est lui qui m'a lancé d'ailleurs un défi pour participer à cette émission.
-[0:33:08] Eh ben tu as bien fait Julien, vous avez bien fait, bravo à vous. Bernard, on commence avec vous.
-[0:33:12] Dans quel pays le TGV est-il né ?
-[0:33:16] La France.
-[0:33:18] Et oui Bernard, clair.
-[0:33:22] Que s'apprête-t-on à boire quand on fait péter le champ ?
-[0:33:26] Du champagne ?
-[0:33:27] Oui. Bernard. Top. Donc Catherine et Liliane, quel personnage est joué par Alex Lutz?
-[0:33:35] Liliane.
+[0:33:00] Mon neveu Julien.
+[0:33:01] Il est là-bas.
+[0:33:03] Et c'est lui qui m'a lancé d'ailleurs un défi pour participer à cette émission.
+[0:33:08] Eh ben tu as bien fait, je veux dire, vous avez bien fait. Bravo à vous.
+[0:33:11] Bernard, on commence avec vous.
+[0:33:13] Top !
+[0:33:13] Dans quel pays le TGV est-il né ?
+[0:33:16] Euh... La France.
+[0:33:19] Eh oui, Bernard.
+[0:33:22] Claire.
+[0:33:23] Top !
+[0:33:23] Que s'apprête-t-on à boire quand on fait péter le champ ?
+[0:33:27] Bah du champagne ?
+[0:33:28] Oui.
+[0:33:29] Bernard.
+[0:33:31] Top !
+[0:33:31] Dans Catherine et Lillianne, quel personnage est joué par Alex Lutz ?
+[0:33:35] Lillianne.
 [0:33:36] Catherine.
-[0:33:37] Quelle grande école a été créée en 1871 par Émile Boudmé?
-[0:33:42] Passe.
+[0:33:37] Quel grand décollage a été créé en 1871 par Émile Boudmé ?
+[0:33:42] Pass.
 [0:33:43] C'est en faux.
-[0:33:44] Que pose-t-on si l'on souhaite obtenir une réponse?
+[0:33:44] Que pose-t-on si l'on souhaite obtenir une réponse ?
 [0:33:47] Une question.
-[0:33:48] Ça va être dur, c'est clair.
-[0:33:52] Top. Dans quel organe se développe l'embryon puis le fœtus?
-[0:33:57] C'est une bonne réponse. Bernard.
-[0:34:01] Top ! Comment appelle-t-on une fabrique de whisky ?
-[0:34:04] Pass.
-[0:34:06] Une distillerie. Qu'est-ce que les Québécois appellent un égo portrait ?
+[0:33:48] Ça, ça t'est dur, c'est...
+[0:33:51] Claire.
+[0:33:52] Top.
+[0:33:53] Dans quel organe se développe l'embryon puis le fœtus ?
+[0:33:56] Lutérus.
+[0:33:57] C'est une bonne réponse.
+[0:34:00] Bernard. Top ! Comment appelle-t-on une fabrique de whisky ?
+[0:34:05] Pass.
+[0:34:06] Une distillerie. Qu'est-ce que les Québécois appellent un égo-portrait ?
 [0:34:11] Je sais pas. Pass.
 [0:34:12] Un selfie. Auquel de ces personnages Walt Disney en personne a-t-il prêté sa voix ?
 [0:34:18] Mickey.
-[0:34:20] Mickey, oui. Claire.
-[0:34:23] Top ! Dans l'opéra de Bizet, qui est le meurtrier de Carmen ?
-[0:34:26] Carmen je passe dans le français quelle était la forme du ballon officiel de la coupe du monde de foot 2018
-[0:34:34] ça c'était hyper dur n'empêche
-[0:34:36] parce qu'un ballon de foot carré c'est compliqué
-[0:34:40] ça roule moins bien
-[0:34:42] c'est ça Bernard
-[0:34:45] Quel terme peut-on lire sur un document qui sert de prototype mais ne peut être utilisé
-[0:34:50] passe spécimen comment s'appellent les habitants de la bourgogne
-[0:34:54] Les bourguignons. Vous habitez où ? Saint-Georges-sur-Bolch, à côté d'Auxerre.
-[0:34:59] En Bourgogne ? En Bourgogne. C'était dur, bro. C'était dur.
-[0:35:02] Claire ? Oui.
-[0:35:04] En 1999, quel pétrolier a provoqué une marée noire sur les côtes françaises ?
-[0:35:10] Je passe. L'Erica. Comment s'appelle la femelle du dindon ?
-[0:35:14] La dinde ? Mais oui, la dinde. Et non, la dindonne. Bernard.
-[0:35:22] Pop !
+[0:34:20] Mickey oui.
+[0:34:22] Claire. Top ! Dans l'opéra de Bizet, qui est le meurtrier de Carmen ?
+[0:34:26] Je passe.
+[0:34:27] Dans le français, quelle était la forme du ballon officiel de la coupe du monde de foot 2018 ?
+[0:34:33] Ça c'était hyper dur n'empêche parce qu'un ballon de foot carré c'est compliqué.
+[0:34:40] Ça roule moins bien.
+[0:34:42] C'est ça.
+[0:34:43] Bernard, top !
+[0:34:45] Quel terme peut-on lire sur un document qui sert de prototype mais ne peut être utilisé ?
+[0:34:50] Pass.
+[0:34:51] Un spécimen.
+[0:34:52] Comment s'appellent les habitants de la Bourgogne ?
+[0:34:55] Les bourguignons.
+[0:34:56] Vous habitez où ?
+[0:34:57] Saint-Georges-sur-Bolch, à côté d'Auxerre.
+[0:34:59] En Bourgogne ?
+[0:35:00] En Bourgogne.
+[0:35:01] C'était dur, bro ?
+[0:35:02] C'était dur.
+[0:35:03] Claire !
+[0:35:04] Oui.
+[0:35:05] Bop !
+[0:35:06] En 1999, quel pétrolier a provoqué une marée noire sur les côtes françaises ?
+[0:35:10] Je passe.
+[0:35:11] L'Erica !
+[0:35:12] Comment s'appelle la femelle du dindon ?
+[0:35:14] La dinde ?
+[0:35:15] Mais oui, la dinde.
+[0:35:18] Et non la dindonne.
+[0:35:21] Bernard.
+[0:35:22] Bop !
 [0:35:23] Quelle est la capitale de la République de Djibouti ?
-[0:35:26] Pass.
-[0:35:27] Djibouti !
-[0:35:28] Dans une publicité pour un saut d'orange,
-[0:35:30] qu'est-ce qui reste en bas si on ne se coupe pas ?
-[0:35:33] L'orange.
-[0:35:34] La pulpe.
-[0:35:35] Oui, c'était la pulpe, malheureusement.
-[0:35:38] Éclair !
-[0:35:39] On en éclaire et devient maître de midi !
-[0:35:45] Cette mère de famille de deux enfants,
-[0:35:52] c'était un défi !
-[0:35:54] qu'elle s'était lancée avec son mari, Claire !
+[0:35:25] Djibouti, passe, Djibouti, dans une publicité pour un soudeur orange, qu'est-ce qui reste en bas si on ne se coupe pas?
+[0:35:33] L'orange, la pulpe, oui c'était la pulpe, malheureusement, et Claire, on en est Claire, devient maître de midi
+[0:35:50] C'était un défi qu'elle s'était lancée avec son mari, Claire.
 [0:35:58] Magnifique Claire, désolé pour Bernard, à qui l'on offre quand même le cadeau week-end.
-[0:36:04] Bernard, maison d'hôte, château, encore 4 étoiles,
-[0:36:07] voici un séjour enchanteur de 3 jours pour 2, dans la région Rion-Ferrat.
-[0:36:10] Merci, merci à vous.
-[0:36:12] La bourgogne était bien représentée par l'ami Bernard
-[0:36:15] et Claire de Bougival va tenter un coup de maître
-[0:36:19] à 20 000 euros sous les yeux de son mari et de ses enfants.
-[0:36:24] Oh, quelle merveille de voir vos enfants aussi heureux.
-[0:36:33] C'est un cadeau d'être là.
-[0:36:35] Coup de maître ou pas coup de maître, c'était hier soir.
-[0:36:39] Je me suis endormie comme un bébé, ils étaient excités comme des puces.
-[0:36:42] Juste d'être là, vous voir comment ça fonctionne, etc.
-[0:36:46] Eh bien écoutez, ça fonctionne bien grâce à vous.
-[0:36:48] Aujourd'hui vous êtes pétillantes.
-[0:36:50] Première question.
-[0:36:51] Attention, 20 000 euros, très très très belle somme.
-[0:36:53] Quel type de relief peut entrer en éruption ?
-[0:36:56] soit une colline, soit un volcan, soit l'autre.
+[0:36:04] Bernard maison d'eau, château, encore quatre étoiles.
+[0:36:07] Voici un séjour enchanteur de trois jours pour deux, dans la région qui vous fera.
+[0:36:11] Merci à vous. La bourgogne est bien représentée par l'ami Bernard.
+[0:36:16] Et Claire de Bougival va tenter un coup de maître à 20 000 euros sous les yeux de son mari et de ses enfants.
+[0:36:26] Oh, quelle merveille de voir vos enfants aussi heureux.
+[0:36:34] C'est un cadeau d'être là.
+[0:36:36] Coup de maître ou pas coup de maître, c'était hier soir, je me suis endormie comme un bébé, ils étaient excités comme des plus.
+[0:36:42] Plus d'être là, vous voir comment ça fonctionne, etc.
+[0:36:46] Écoutez, ça fonctionne bien grâce à vous, aujourd'hui vous êtes pétillante.
+[0:36:50] Première question, attention 20 000 euros, très très très belle somme.
+[0:36:54] Quel type de relief peut entrer en éruption ?
+[0:36:57] Soit une colline, soit un volcan, soit l'autre.
 [0:37:05] Un volcan Jean-Luc.
-[0:37:06] Derrière l'autre, une dune. Vous voyez Z?
-[0:37:10] Elle vient de me dire un volcan Jean-Luc.
-[0:37:13] Ah ben oui.
-[0:37:15] Bonne réponse. Ça marche très bien.
+[0:37:07] Derrière l'autre, une dune. Vous voyez cette ? Elle vient de me dire un volcan Jean-Luc.
+[0:37:14] Ah bah oui.
+[0:37:16] Bonne réponse.
+[0:37:21] Ça marche très bien.
 [0:37:23] Les enfants sont heureux.
-[0:37:24] Deuxième question.
-[0:37:25] Comment appelle-t-on couramment le dépôt de garanties réclamées?
+[0:37:25] Deuxième question. Comment appelle-t-on couramment le dépôt de garantie réclamée ?

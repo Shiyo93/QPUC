@@ -1,159 +1,166 @@
-# 10214675259487923 21/12/2018 fenêtre 0:34:30 -> 0:44:06 (Whisper medium)
-[0:34:30] Avec des surprises magnifiques.
-[0:34:32] On aura de Toulousains aussi.
-[0:34:34] Tout comme Tristan qui est notre maître de midi.
-[0:34:38] Nous aurons Big Flo et Oli.
-[0:34:41] Nous sommes en compagnie d'une charmante personne qui se prénomme Celia.
-[0:34:50] Ca va Celia ?
-[0:34:53] Oui.
-[0:34:54] Alors Celia maintenant, alors vous qui aimez bien la compétition, c'est une vraie compétition.
-[0:35:00] D'accord, vous qui rêvez d'aller pourquoi pas à Colentin, là il y a compétition, mais attention il est assez affûté.
-[0:35:09] Tristan, est-ce que vous êtes prêt ?
-[0:35:12] Oui.
-[0:35:13] Top ! De quelle couleur sont les yeux d'Emmanuel Macron ?
-[0:35:16] Bleu.
-[0:35:17] Célia ?
-[0:35:19] Oui.
-[0:35:20] Top ! Quel chanteur a joué le rôle principal de la comédie musicale Le soldat rose ?
-[0:35:25] Passe.
-[0:35:26] Mathieu Chedid, de quelle couleur est le pelage de Tom dans Tom & Jerry?
-[0:35:30] Gris.
-[0:35:31] Oui.
-[0:35:32] Tristan?
-[0:35:33] Pop!
-[0:35:34] Quelle langue est majoritairement parlée en Bolivie?
-[0:35:37] Espagnol.
-[0:35:38] Pêché.
-[0:35:39] Celia.
-[0:35:40] Pop!
-[0:35:41] Par opposition à la menace du bâton, quel aliment symbolise la promesse d'une récompense?
-[0:35:46] Passe.
-[0:35:47] La carotte!
-[0:35:48] Quel acteur tient le rôle de Raid dans Blacklist, la série diffusée sur TF1?
-[0:35:53] Passe.
-[0:35:54] James Spader.
-[0:35:55] Sur quel parti du corps un feutre se porte-t-il ?
-[0:36:01] Sur le torse.
-[0:36:02] La tête !
+# 10214675259487923 21/12/2018 fenêtre 0:32:00 -> 0:44:06 (Whisper medium)
+[0:32:00] Jean-Hel passera demain soir sur notre plateau. Il ouvrira tous ses cadeaux, y compris celui du 21 décembre, aujourd'hui, demain soir, à l'occasion d'une grande soirée festive souriante, avec plein de bêtisiers de sourire et d'amour, où il y aura Big Flo et Oli, Jeff Panacla, Chantal Latsou et Eloise Martin.
+[0:32:27] on va bien s'appuyer ensemble
+[0:32:29] mais aujourd'hui
+[0:32:31] n'oublions pas qu'on vous offre plus de 90 000 euros de cadeaux
+[0:32:36] ce ne sera pas aujourd'hui le tirage au sort
+[0:32:38] mais
+[0:32:39] télé, voyage aux Seychelles, voiture, chèque de 20 000 euros
+[0:32:44] 36,80 ou le mot midi au 7, 13, 13
+[0:32:49] et le standard est ouvert
+[0:32:51] profitez-en
+[0:32:54] Tristan est-ce que vous êtes prêt ?
+[0:32:56] C'est bien.
+[0:32:58] Je peux aller chercher mon porte-bonheur que j'ai oublié là-bas.
+[0:33:00] Alors là, attendez, j'y vais. Regardez, regardez, regardez, regardez.
+[0:33:02] Vous avez un très beau pull.
+[0:33:06] Regardez le pull, excusez-moi, parce que
+[0:33:08] on le voit peut-être pas complètement.
+[0:33:10] Regardez le pull. C'est pas Noël, ça ?
+[0:33:12] Eh ben, regardez le pull.
+[0:33:14] C'est Noël. C'est très très joli.
+[0:33:16] Mais vraiment,
+[0:33:18] je vais chercher votre porte-bonheur.
+[0:33:20] Merci.
+[0:33:27] Et maintenant
+[0:33:39] que nous sommes prêts,
+[0:33:41] Nous pouvons accueillir la pub.
+[0:33:58] Bonjour à toutes et bonjour à tous. Merci, merci à tout le public d'avoir mis ces plus beaux pulls.
+[0:34:04] Regardez ces pulls.
+[0:34:06] Je voudrais vraiment vous remercier parce que tout le monde a joué le jeu.
+[0:34:09] Tous ceux qui ont un pull, levez-vous parce que je vous trouve magnifique.
+[0:34:13] Je voudrais qu'on applaudisse très très fort tous ceux qui ont mis un très beau pull de Noël parce que c'est la journée du pull.
+[0:34:21] Et joyeux Noël à tous, on sera demain soir comme je vous le disais demain soir samedi avec des invités extraordinaires, avec des surprises magnifiques.
+[0:34:32] On aura de Toulousains aussi, tout comme Tristan qui est notre maître de midi. Nous aurons Bigflo et Oli.
+[0:34:43] Nous sommes en compagnie d'une charmante personne qui se prénomme Célia.
+[0:34:49] Ça va Célia ? Alors Célia maintenant alors vous qui aimez bien la
+[0:34:57] compétition c'est une vraie compétition d'accord ? Vous qui rêvez d'aller pourquoi
+[0:35:04] pas à Colentin, là il y a compétition mais attention il est assez
+[0:35:08] affûté. Tristan est-ce que vous êtes prêt ?
+[0:35:13] Top ! De quelles couleurs sont les yeux d'Emmanuel Macron ?
+[0:35:17] Célia, top, quel chanteur a joué le rôle principal de la comédie musicale, le soldat rose ?
+[0:35:26] Mathieu Chedid, de quelle couleur est le pelage de Tom dans Tom & Jerry ?
+[0:35:31] Gris
+[0:35:32] Oui
+[0:35:33] Tristan, top, quelle langue est majoritairement parlée en Bolivie ?
+[0:35:38] Espagnol
+[0:35:39] C'est Léa.
+[0:35:41] Par opposition à la menace du bâton, quel aliment symbolise la promesse d'une récompense ?
+[0:35:47] La carotte.
+[0:35:49] Quel acteur tient le rôle de Raid dans Blacklist, la série diffusée sur TF1 ?
+[0:35:54] James Spaylor.
+[0:35:56] Sur quelle partie du corps un feutre se porte-t-il ?
+[0:35:59] Sur le torse.
+[0:36:02] La tête.
 [0:36:03] Quel volcan italien en activité est le plus haut d'Europe ?
-[0:36:07] L'Etna.
-[0:36:08] À vos souhaits.
-[0:36:10] Tristan.
-[0:36:11] Quel parti politique est associé au terme banlieue rouge ?
-[0:36:16] Le Parti Communiste.
-[0:36:18] Excellent, 23 ans, excellent, bravo, Célia.
-[0:36:21] Top !
-[0:36:22] Quel terme juridique utilise-t-on pour parler d'héritage ?
-[0:36:26] Passe.
-[0:36:27] La succession !
-[0:36:29] Dans quel océan se trouve la mer des Sargasses ?
-[0:36:33] Noir ?
-[0:36:34] Atlantique !
-[0:36:35] Sur une roue de voiture, quelle enveloppe de caoutchouc fixée à la jante contient de l'air ?
-[0:36:40] La chambre à air ?
-[0:36:42] Le pneu !
-[0:36:43] Dans la série Amicalement Vôtre, comment se nomme l'aristocrate anglais ?
-[0:36:47] L'Empereur de Sainte-Claire !
-[0:36:50] Ah non, c'était le pneu.
-[0:36:52] Tristan reste maître de midi !
-[0:37:01] Bravo ! Merci, merci, merci.
-[0:37:06] Bravo à Tristan et Célia.
-[0:37:13] On a été un peu décontentés tout de même.
-[0:37:16] On vous offre pour vous et Rodolphe,
-[0:37:19] un très très très beau week-end. Vous l'avez bien mérité.
-[0:37:23] Des facis, des moulins, des maisons de maîtres, voici pour deux personnes, donc en effet, pour vous, pour Rodolphe.
-[0:37:29] Un week-end rapiné à choisir parmi 350 destinations.
+[0:36:07] A vos souhaits.
+[0:36:09] Tristan.
+[0:36:11] Quel parti politique est associé au terme
+[0:36:15] banlieue rouge ?
+[0:36:17] Le Parti Communiste.
+[0:36:19] Excellent. 23 ans, excellent.
+[0:36:21] Célia.
+[0:36:23] Quel terme juridique utilise-t-on
+[0:36:25] pour parler d'héritage ?
+[0:36:27] La succession.
+[0:36:29] Dans quel océan se trouve
+[0:36:31] la mer des Sargasses ?
+[0:36:33] Noir.
+[0:36:35] Atlantique. Sur une roue de voiture
+[0:36:37] Quelle enveloppe de caoutchouc fixée à la jante contient de l'air ?
+[0:36:41] La chambre à air ?
+[0:36:43] Le pneu !
+[0:36:44] Dans la série amicalement vôtre, comment se nomme l'aristocrate anglais ?
+[0:36:48] L'envret de Sainte-Claire !
+[0:36:51] Ah non, c'était le pneu !
+[0:36:53] Tristan reste maître de midi !
+[0:36:58] Bravo à toi !
+[0:37:03] Merci, merci, merci !
+[0:37:08] Bravo à Tristan et Célia, on a été un peu décontenancés tout de même.
+[0:37:16] On vous offre pour vous et Rodolphe un très très très beau week-end, vous l'avez bien mérité.
+[0:37:23] Des factiers, des moulins, des maisons de maîtres, voici pour deux personnes, donc en effet, pour vous, pour Rodolphe.
+[0:37:29] Un week-end raffiné à choisir parmi 350 destinations.
 [0:37:32] Bonne fête de Noël !
 [0:37:34] Merci à vous.
-[0:37:42] Ils changeaient la vie.
-[0:37:44] Vous avez choisi Jean-Jacques Goldman.
-[0:37:48] On change la vie des plus valeureux candidats
-[0:37:53] et on leur propose, du moins aux grands maîtres de midi,
-[0:37:58] Des coups de mètre !
-[0:38:06] Et voilà, je voulais juste dédier cette émission, sincèrement,
-[0:38:09] à un grand maître qui a tenu la baguette de cette émission pendant 4 ans.
-[0:38:12] Il s'agit de Thibaut Pupas, c'est notre producteur,
-[0:38:15] qui a décidé de partir vers d'autres horizons.
+[0:37:36] Ils changeaient la vie.
+[0:37:43] Vous avez, je l'ai dit, Jean-Jacques Goldman.
+[0:37:47] Ben...
+[0:37:49] On change la vie des
+[0:37:51] plus valeureux candidats.
+[0:37:53] Et on leur propose
+[0:37:55] du moins
+[0:37:57] au grand maître de midi,
+[0:37:59] des coups de mètre !
+[0:38:06] Et voilà, je voulais juste dédier cette émission
+[0:38:08] sincèrement à un grand maître
+[0:38:10] qui a tenu la baguette de cette émission
+[0:38:12] pendant 4 ans. Il s'agit de Thibault Pupin.
+[0:38:14] c'est notre producteur, qui a décidé de partir vers d'autres horizons.
 [0:38:17] Thibaut, sache que cette émission, je suis un peu ému,
 [0:38:20] parce que pendant 4 ans, on a vécu des choses extraordinaires.
-[0:38:23] Thibaut Pupas, un grand producteur, je voudrais qu'on se lève.
+[0:38:23] Thibaut Pupat, un grand producteur, je voudrais qu'on se lève.
 [0:38:25] Il va quitter maintenant l'émission pour partir vers d'autres horizons.
-[0:38:29] C'est son choix !
+[0:38:29] C'est son choix.
 [0:38:30] Thibaut, on t'aime !
-[0:38:35] C'était très très agréable, parce qu'il y a des moments qui sont difficiles, plus délicats, et puis Thibault a été papa et repapa et belote et rebelote.
-[0:38:44] Pendant quatre ans, il était à la tête de cette émission. Bravo Thibault, et bonne route à très très vite.
-[0:38:50] Ceci étant dit, après ce moment d'émotion, il faut que je reboive un petit coup, tiens je vais boire un petit coup d'eau, vous inquiétez pas, c'est de l'eau.
-[0:39:00] Une petite annonce de z' parce que c'est vrai que les cadeaux que nous allons offrir sont d'une valeur de 90 000 euros comblés je bois.
-[0:39:10] 90 000 euros en effet le cadeau avec des cadeaux magnifiques, une télé 8K géante, un voyage pour deux au Seychelles, un chèque de 20 000 euros et la Ford Mustang fastback.
-[0:39:23] Inscrivez-vous au 36.80 ou par SMS le mot midi au 7.13.13, le tirage de sort sera le 24 décembre.
+[0:38:36] C'était très très agréable, parce qu'il y a des moments qui sont difficiles, plus délicats.
+[0:38:40] Et puis Thibaut a été papa et repapa et belote et rebelote.
+[0:38:45] Pendant quatre ans il était à la tête de cette émission. Bravo Thibaut et bonne route à très très vite.
+[0:38:55] Ceci étant dit, après ce moment d'émotion il faut que je reboive un petit coup, tiens je vais boire un petit coup d'eau, vous inquiétez pas c'est de l'eau.
+[0:39:01] Une petite annonce de zette parce que c'est vrai que les cadeaux que nous allons offrir sont d'une valeur de 90 000 euros comblés je bois.
+[0:39:11] 90 000 euros en effet, le cadeau avec des cadeaux magnifiques, une télé 8K géante,
+[0:39:17] un voyage pour deux aux échelles, un chèque de 20 000 euros et la Ford Mustang Fastback.
+[0:39:23] Alors inscrivez-vous au 36.80 par SMS le mot midi au 7.13.13, le tirage de sort ce sera le 24 décembre.
 [0:39:30] Voilà, et 36.80 c'est maintenant le mot midi au 7.13.13.
 [0:39:35] Et puis voilà, juste on voit Thibaut Pupat à l'antenne avec toute l'équipe des 12 coups de midi.
 [0:39:41] C'est la grande photo que nous avons prise, rien que pour Thibaut.
-[0:39:45] Elle est là, merci encore Thibaut Pupat !
-[0:39:53] Question pour vingt mille euros.
+[0:39:45] Elle est là. Merci encore Thibaut Pupat !
+[0:39:53] Question pour 20 000 euros.
 [0:39:59] Dans quelle direction se propagent les ondes émises par une antenne omnidirectionnelle ?
-[0:40:08] Vers le haut.
-[0:40:11] Dans toutes les directions.
-[0:40:13] Le haut.
-[0:40:14] Dans toutes les directions.
-[0:40:16] Derrière l'autre, il y a un...
-[0:40:21] Vers chez moi.
-[0:40:23] Entre autres.
+[0:40:08] Vers le haut, dans toutes les directions, l'eau.
+[0:40:14] Dans toutes les directions ?
+[0:40:16] Derrière l'autre, il y a un verre chez moi.
+[0:40:22] Entre autres.
 [0:40:24] Et c'est une bonne réponse.
 [0:40:28] En cette journée du pull, tout le monde a mis ses beaux pulls.
-[0:40:35] Encore merci à tous ceux qui ont joué le jeu, c'est sincère.
-[0:40:38] Merci sincèrement.
-[0:40:40] Dans le journal de Bridget Jones,
-[0:40:42] quel animal est tricoté sur le pull de Mark Darcy ?
-[0:40:47] Un chat, un yap, l'autre ?
-[0:40:54] Il me semble y voir un cerf, donc je vais dire l'autre.
-[0:40:57] Derrière l'autre !
-[0:41:00] Ah, et non, il y a un renne !
+[0:40:35] Encore merci à tous ceux qui ont joué le jeu, c'est sincère, merci sincèrement.
+[0:40:39] Dans le journal de Bridget Jones, quel animal est tricoté sur le pull de Mark Darcy ?
+[0:40:47] Un chat.
+[0:40:50] Un yape.
+[0:40:53] L'autre.
+[0:40:55] Il me semble y voir un cerf, donc je vais dire l'autre.
+[0:40:58] Derrière l'autre.
+[0:41:00] Ah, et non, il y a un renne.
 [0:41:03] Oui, d'accord.
-[0:41:04] Et c'est la bonne réponse.
-[0:41:09] 20 000 euros.
-[0:41:16] On peut partager donc cette somme, 36,80 avec le mot midi au 7 13 13.
-[0:41:21] Question suivante.
-[0:41:23] Quelle race de vaches
-[0:41:26] à des taches de couleurs autour des yeux qui ressemblent à des lunettes
-[0:41:30] la blonde d'Aquitaine
-[0:41:37] la Normande
-[0:41:39] l'autre
-[0:41:43] là je vois pas du tout donc je vais dire l'autre
-[0:41:49] derrière l'autre il y a
-[0:41:51] la primolstein
-[0:41:55] la bonne réponse est
-[0:41:57] la Normande
-[0:42:03] d'accord oh qu'est ce qu'elle est belle moi je l'adore d'ailleurs j'adore les
-[0:42:10] normands c'est tout ce que j'ai à vous dire
-[0:42:12] vous êtes oui merci on perd un zéro avant dernière question
-[0:42:19] en anatomie humaine qu'est ce que la mandibule un muscle un os l'autre
-[0:42:33] c'est un os de mandibule
-[0:42:35] derrière l'autre
-[0:42:41] il y a une veine
-[0:42:43] et
-[0:42:45] pas de veine
-[0:42:47] avec vous c'est de la culture
-[0:42:49] c'est les mandibules
-[0:42:51] regardez
-[0:42:53] à s'en décrocher les mandibules
-[0:42:57] c'est l'os qui forme la mâchoire inférieure
-[0:42:59] c'est ça
-[0:43:01] dernière question
-[0:43:03] de quel
-[0:43:05] Le rappeur, le chanteur, Dadju, est-il le petit frère, Black M, Soprano, Sopra l'autre ?
-[0:43:19] Sopra l'autre, c'est Maître Gims.
-[0:43:22] Derrière l'autre, il y a Maître Gims. Et c'est la bonne réponse, il est très fort !
-[0:43:29] Et 2000 euros donc partagés. Écoutez !
-[0:43:33] ça c'est votre culture
-[0:43:37] Je vais t'élever au rond de Réine
-[0:43:39] au rond de Réine
-[0:43:41] Bravo, bravo, bravo, bravo, bravo
-[0:43:43] 2 000 euros partagés
-[0:43:45] et 4 cases
-[0:43:47] emballées sur l'étoile
-[0:43:55] C'est énorme, c'est énorme
-[0:43:57] elle est énorme
-[0:43:59] cette télé 4K
-[0:44:01] 4K de 163 cm
-[0:44:03] rétro éclairé par LED
+[0:41:05] Et c'est...
+[0:41:07] La bonne réponse, vingt mille euros.
+[0:41:17] On peut partager donc cette somme, 36,80 et le mot midi au 7 13 13.
+[0:41:22] Question suivante, quelle race de vaches a des taches de couleur autour des yeux qui ressemblent à des lunettes ?
+[0:41:30] La blonde d'Aquitaine, la Normande, l'autre ?
+[0:41:40] Là je ne vois pas du tout donc je vais dire l'autre.
+[0:41:46] Derrière l'autre il y a un
+[0:41:52] La Primoelstein
+[0:41:55] La bonne réponse est la Normande
+[0:42:04] D'accord. Oh qu'est ce qu'elle est belle. Moi je l'adore celle-là
+[0:42:09] D'ailleurs j'adore les Normands. C'est tout ce que j'ai à vous dire. Zed? Oui? Merci
+[0:42:16] On perd un zéro avant dernière question
+[0:42:18] question. En anatomie humaine, qu'est-ce que la mandibule ? Un muscle, un os, l'autre.
+[0:42:33] C'est un os, la mandibule. Derrière l'autre, il y a une veine. Et pas de veine avec
+[0:42:48] Vous, c'est de la culture, c'est les mandibules, c'est ça, regardez, à s'en décrocher, les mandibules.
+[0:42:57] C'est l'ose qui forme la mâchoire inférieure.
+[0:43:00] Oui, c'est ça.
+[0:43:02] Dernière question.
+[0:43:05] De quel rappeur le chanteur Tadju est-il le petit frère ?
+[0:43:13] Black M, soprano, soprano l'autre.
+[0:43:19] Sauf que l'autre, c'est maître Gims.
+[0:43:22] Derrière l'autre, il y a maître Gims.
+[0:43:26] Et c'est la bonne réponse, il est très fort.
+[0:43:29] Et 2000 euros donc partagés.
+[0:43:31] Écoutez !
+[0:43:32] Et délevé au rand de Ré.
+[0:43:35] Ça c'est votre culture.
+[0:43:36] J'aime bien, ouais.
+[0:43:37] Je vais délever au rand de Ré.
+[0:43:41] Bravo, bravo, bravo, bravo, bravo.
+[0:43:43] 2000 euros partagés et 4 cases emballées sur l'étoile.
+[0:43:49] C'est énorme, c'est énorme, elle est énorme, cette télé 4K
+[0:44:00] 4K de 163 centimètres, rétro éclairé par LED

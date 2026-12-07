@@ -1,68 +1,130 @@
-# 10213213196257256 16/05/2018 fenêtre 0:32:42 -> 0:37:20 (Whisper medium)
-[0:32:42] Quant à un mâle, pas une femelle.
-[0:32:57] Mesdames, messieurs et messieurs, il est super sympathique.
+# 10213213196257256 16/05/2018 fenêtre 0:30:12 -> 0:37:20 (Whisper medium)
+[0:30:12] Le Bassard d'Arcachon, je le vois aussi pareil, et Palavas-les-Flots, là j'ai vraiment un doute, donc je ne me prononce pas.
+[0:30:22] C'est effectivement cher Maud parce que Palavas-les-Flots se dit-on sur le côté méditerranéen.
+[0:30:30] Lionel, ça marche bien, vos 23 élèves sont fiers de vous.
+[0:30:34] Monsieur le professeur des écoles du côté du Man, prend la cagnotte de Anne-Sophie de Bordeaux à qui l'on offre le cadeau photo.
+[0:30:41] photo. Anne-Sophie, pour immortaliser vos plus beaux instants et en profiter immédiatement,
+[0:30:45] voici un appareil photo instantané avec sa large palette d'options. Merci beaucoup et
+[0:30:49] bravo Lionel, excellent professeur des écoles qui va tenter le coup fatale.
+[0:30:54] Agin, Dijon, Saint-Brieu. Oui, Saint-Brieu, Dijon, Agin. Samedi 26 mai. Attention les yeux,
+[0:31:07] invasion de sélection, invasion de fun. Si vous avez la maître de midi attitude
+[0:31:12] Vous pouvez aussi aller sur le site pour vous inscrire, c'est mytf1.fr
+[0:31:19] Véronique, prête ? Vous jouez, je vous le rappelle, pour une 43e participation.
+[0:31:24] Quel conflit opposa le général Lee au général Grant ?
+[0:31:30] Guerre de sécession.
+[0:31:32] Excellent. Lionel, top !
+[0:31:35] Qu'est-ce qui peut être de risque de bec, de judo ou de courant ?
+[0:31:39] Une prise.
+[0:31:40] Excellent. Véronique ?
+[0:31:43] Dans une course, quelle est la position de celui qui arrive en proms ?
+[0:31:49] Ben premier.
+[0:31:51] Oui, Lionel.
+[0:31:53] Dans et au milieu coule une rivière, quel type de pêche Brad Pitt pratique-t-il ?
+[0:31:59] Pêche à la mouche.
+[0:32:01] Dans quel film de Gérard Junio, Jean-Paul Rouve joue-t-il le rôle d'un collabo pendant la guerre ?
+[0:32:05] Monsieur Batignolle.
+[0:32:07] Au bistro, par quelle couleur qualifie-t-on un café sans lait ?
+[0:32:11] La crème.
+[0:32:13] Un café noir.
+[0:32:15] Quel est l'autre titre du tableau de Dali ?
+[0:32:17] Persistence de la mémoire.
+[0:32:19] Les montres molles.
+[0:32:21] Dans la chanson de Diane Tell, si j'étais un homme, quelles sont les couleurs de son bateau ?
+[0:32:25] Blanc.
+[0:32:26] Vert et blanc.
+[0:32:27] De quel enfant terrible de la poésie ?
+[0:32:29] La ville de Charleville-Mézières.
+[0:32:31] Est-elle particulièrement fière ?
+[0:32:33] Arthur Rambeau.
+[0:32:35] Dans quoi enfonce-t-on normalement une prise mâle ?
+[0:32:37] Dans une presse femelle.
+[0:32:39] Ça a toujours été ça. Quand t'as un mâon, t'as une femelle.
+[0:32:44] Mesdames et messieurs, il est super sympathique.
 [0:32:59] Je dois vous avouer qu'il m'a fait une petite confession pendant la pause.
 [0:33:02] Qu'est-ce que vous m'avez dit Lionel ?
 [0:33:04] Que ici, tout le monde est vraiment...
-[0:33:07] C'est vraiment, voilà, une journée vraiment fantastique
+[0:33:07] C'est vraiment une journée vraiment fantastique
 [0:33:11] et une des meilleures journées de ma vie, je pense,
-[0:33:13] puisque on est accueillis comme des chefs et voilà, ça fait plaisir de vous voir.
-[0:33:18] C'est une des meilleures journées de sa vie, il nous a dit ça.
-[0:33:21] C'est Lionel Lulman, professeur des écoles, 22-23 enfants, qui ont quel âge à progrès ?
-[0:33:30] Entre 3 et 4 ans.
-[0:33:31] Entre 3 et 4 ans.
-[0:33:32] Et vous dites donc, là au moment ça va...
-[0:33:35] J'espère qu'ils vont me regarder, en plus on est mercredi, donc ils peuvent regarder, ils ne sont pas à la cantine.
-[0:33:40] Mais oui, non mais en plus, il doit y avoir quand même un certain respect parce que quand ils vous voient arriver...
-[0:33:46] Les premiers jours il y en a certains qui ont pleuré en me voyant.
-[0:33:49] A rendez-vous d'année, il y en a qui n'avaient encore que deux ans, il ne m'a risé même pas à la taille.
-[0:33:57] C'est vrai qu'un homme de ma corpulence barbu en plus, ça peut impressionner.
-[0:34:03] Ça fait combien de temps que vous êtes prof des écoles ?
-[0:34:06] Là, c'est la première année.
-[0:34:08] On est très très très heureux de vous accueillir. Sincèrement, la France est belle Véronique.
+[0:33:13] puisque on est accueillis comme des chefs.
+[0:33:16] Et voilà, ça fait plaisir de vous voir.
+[0:33:18] C'est une des meilleures journées de sa vie.
+[0:33:20] Il nous a dit ça !
+[0:33:22] C'est Lionel Lument, professeur des écoles !
+[0:33:26] Vingt-deux-trois enfants !
+[0:33:28] Qui ont quel âge à Popoë ?
+[0:33:30] Entre trois et quatre ans.
+[0:33:32] Entre trois et quatre ans !
+[0:33:34] Là, au moment, ça va...
+[0:33:36] J'espère qu'ils vont me regarder.
+[0:33:38] En plus, on est mercredi.
+[0:33:40] Ils peuvent regarder, ils ne sont pas à la cantine.
+[0:33:42] Mais oui !
+[0:33:44] Il doit y avoir quand même un certain respect,
+[0:33:46] quand ils vous voient arriver.
+[0:33:48] certains qui ont pleuré en me voyant. Non !
+[0:33:52] Au début d'année, il y en a qui n'avaient encore que deux ans.
+[0:33:55] Voilà, il m'a risé, même pas à la taille.
+[0:33:58] C'est vrai qu'un homme de ma corpulence, barbu en plus,
+[0:34:02] ça peut impressionner. Oui, ça peut impressionner.
+[0:34:05] Ça fait combien de temps que vous êtes prof des écoles ?
+[0:34:07] Là, c'est la première année.
+[0:34:09] On est très très très heureux de vous accueillir.
+[0:34:11] Sincèrement, la France est belle, Véronique.
 [0:34:14] Car Véronique est également encore notre maître de midi, également sur notre plateau Véronique.
-[0:34:22] Bravo à vous, vous avez pas mal d'avance, mais on ne lâche rien.
+[0:34:21] Bravo à vous, vous avez pas mal d'avances mais on ne lâche rien.
 [0:34:25] Comme vous le savez, je vous connais bien, maintenant on ne lâche rien Véronique.
 [0:34:29] C'était à vous.
-[0:34:32] Vers 1160.
+[0:34:31] Vers 1160.
 [0:34:34] Quel auteur français a écrit le roman Arthurien, Érec et Hénide ?
 [0:34:39] Passe.
 [0:34:40] Chrétien de Troie.
 [0:34:41] Quelle viande se découpe en beefsteak ?
-[0:34:43] Le bœuf.
-[0:34:44] C'est ça !
+[0:34:44] Le bœuf.
+[0:34:45] C'est ça !
 [0:34:46] Lionel, elle ne lâche rien, ne lâchez rien non plus.
-[0:34:49] Top !
-[0:34:50] À la télé, quels mots anglais de trois lettres qualifient une voix qu'on entend sans voir la personne qui parle ?
-[0:34:56] La voix off.
+[0:34:50] Top !
+[0:34:51] À la télé, quels mots anglais de trois lettres qualifient une voix qu'on entend sans voir la personne qui parle ?
+[0:34:57] La voix off.
 [0:34:58] La voix off.
 [0:34:59] C'est ça un Z, la voix off.
-[0:35:04] Véonique, top !
+[0:35:01] Véonique.
+[0:35:05] Top !
 [0:35:06] Quel dessert est composé de bananes, de crème glacée, de chantilly ?
-[0:35:09] Banana split.
-[0:35:10] Oui, c'est ça un Z.
-[0:35:12] Oui c'est ça.
-[0:35:13] Merci.
-[0:35:14] Lionel, top !
-[0:35:16] Top! Compléter le titre d'un film avec Julia Roberts, mange prix... euh... face M.
-[0:35:24] Ah, et bien Véronique, aujourd'hui reste maître de minuit.
-[0:35:34] Il nous a touché au cœur, c'est Lionel, tu vas pouvoir séjourner en famille ou entre amis.
-[0:35:49] Pour satisfaire vos envies de pleine et de soleil,
-[0:35:51] Le soleil, Yonel, nous vous offrons un week-end sur mesure au bord de mer, pour 2, pour 3, pour 4, pour 5 !
-[0:36:00] Je voudrais que vous embrassiez vos 23 élèves.
-[0:36:04] Vous allez dans la classe et vous dites c'est la part de Jean-Luc et Z.
-[0:36:09] C'était un super plaisir.
-[0:36:12] Yonel, professeur des écoles !
-[0:36:15] Magnifique, regardez, regardez, regardez, mais quel bonheur !
-[0:36:18] Oui, il y a peut-être un nouveau coup de maître.
-[0:36:26] Est-ce qu'elle a toutes les infos sous son chapeau pour faire un nouveau coup de maître ?
-[0:36:37] C'est ce que nous allons voir tout de suite.
-[0:36:39] Première question, quel personnage de bande dessinée est doté d'une force herculéenne et d'une queue démesurée ?
-[0:36:47] Tarzan, le Marsupilani, l'autre.
+[0:35:10] Banana split.
+[0:35:11] Oui, c'est ça un Z.
+[0:35:13] Oui c'est ça.
+[0:35:14] Merci.
+[0:35:15] Lionel.
+[0:35:16] Top ! Compléter le titre d'un film avec Julia Roberts
+[0:35:20] Mange prix face M
+[0:35:24] Ah et bien Véronique
+[0:35:27] Aujourd'hui, reste maître de minuit
+[0:35:31] C'est un taillon les gars
+[0:35:35] Il y a beaucoup d'infos
+[0:35:40] Il nous a touché au coeur
+[0:35:43] C'est Lionel qui va vous voir séjourner
+[0:35:46] En famille ou entre amis
+[0:35:48] Ah oui, pour satisfaire vos envies de plage et de soleil, Lionel nous offre un week-end sur mesure au bord de mer, pour 2, pour 3, pour 4, pour 5 !
+[0:36:00] Je voudrais que vous embrassiez vos 23 élèves, vous allez dans la classe et vous dites c'est la part de Jean-Luc et Zed.
+[0:36:09] Que le fait, y'a pas de souci.
+[0:36:10] C'était un super plaisir.
+[0:36:11] Merci beaucoup.
+[0:36:12] Lionel, professeur des écoles !
+[0:36:14] Magnifique ! Regardez, mais regardez, mais regardez, mais quel bonheur !
+[0:36:19] Oui ! Il y a peut-être un nouveau coup de maître ?
+[0:36:27] Est-ce qu'elle a toutes les infos sous son chapeau pour faire un nouveau coup de maître ?
+[0:36:38] C'est ce que nous allons voir tout de suite.
+[0:36:40] Première question, quel personnage de bande dessinée est doté d'une force herculéenne et d'une queue démesurée ?
+[0:36:48] Marsupilani ?
+[0:36:51] Tarzan !
+[0:36:53] Marsupilani, l'autre.
 [0:36:56] Oui, je dirais Marsupilani.
 [0:36:58] Il me tarde de voir l'autre.
-[0:37:01] CUBITUS, non il a une toute petite...
-[0:37:06] Ah bah non, c'est un gros chien blanc...
-[0:37:08] Oui, juste au pépère...
-[0:37:11] Oui, pépère, oui...
-[0:37:13] CUBITUS, étarçant, c'est pas ça du tout, c'est une bonne réponse !
+[0:37:02] Cubitus.
+[0:37:04] Il a une toute bonne réponse.
+[0:37:06] Non, c'est un gros chien blanc.
+[0:37:09] Oui, juste au pépère.
+[0:37:11] Oui, pépère.
+[0:37:13] Cubitus.
+[0:37:14] Et Tarzan, c'est pas ça du tout.
+[0:37:16] C'est une bonne réponse.

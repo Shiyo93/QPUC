@@ -1,131 +1,168 @@
-# 10214740902168949 30/12/2018 fenêtre 0:31:58 -> 0:37:59 (Whisper medium)
-[0:31:58] Je suis désolé pour Cécile, cette question était à sa portée, et vous vous emportez quand même un beau cadeau.
-[0:32:06] Et alors, on ne s'est pas mouché du coude, parce que pour cette fête de fin d'année, on vous offre un superbe smartphone.
-[0:32:13] Cécile, appareil photo, 8 mégas, écran 14 cm, double carte et signe. Voici pour vous, le smartphone qui va faire fureur en 2019.
-[0:32:21] Avec Z, et si on passe à Novelle, on ira dormir dans votre hôtel.
-[0:32:24] Mais on pire à la chambre et tout !
-[0:32:26] Pas de soucis, vous êtes bienvenue !
-[0:32:28] Il s'appelle comment l'hôtel ?
-[0:32:29] Les Chemins du Léman
-[0:32:30] C'est tellement beau en plus !
-[0:32:32] Et bien là vous allez prendre les chemins des bancs !
-[0:32:34] Merci !
-[0:32:35] Merci à vous ! Et maintenant, coup fatal !
-[0:32:37] Totalement bougaronné !
-[0:32:41] Nous sommes un peu dans toute la France !
-[0:32:48] Oui monsieur et dame !
-[0:32:49] Samedi 5 janvier prochain, les villes de Lille, Charles-Louis-les-Médières et époux
-[0:32:53] sont à la fête sous le charme de nos très joyeuses sélections !
-[0:32:56] Oui !
-[0:32:57] Participer, c'est simple ! 0149 34520 pour le téléphone ou bien le site maitf1.fr
-[0:33:03] David, un petit mot à Tristan ?
-[0:33:05] Bon courage, bonne chance...
-[0:33:07] Oui.
-[0:33:09] Voilà. Merci.
-[0:33:11] Tristan, un petit mot à David ?
-[0:33:13] Quoi qu'il arrive là-haut, Garonne l'emportera, donc c'est l'essentiel.
-[0:33:15] Oui, c'est ça, oui. Bien joué, bien fair play, Tristan.
-[0:33:19] Pop ! Quel membre de la famille peut-être qualifié de germain ?
-[0:33:22] Le cousin.
-[0:33:23] Oui. David ? Pop !
-[0:33:25] Sur quel petit meuble, un violoniste pose-t-il sa partition ?
-[0:33:28] Un trépied.
-[0:33:29] Un pupitre.
-[0:33:31] Quel nom prend le fioul domestique quand il pollue nos plages ?
-[0:33:35] Du pétrole.
-[0:33:38] Mazout !
-[0:33:39] Quel figue est le fruit de la plante grasse appelé nopal ?
-[0:33:43] La figue de Barbary.
+# 10214740902168949 30/12/2018 fenêtre 0:29:28 -> 0:37:59 (Whisper medium)
+[0:29:28] Avec un collet chancré, un décolleté.
+[0:29:31] Un décolleté, D, E, C, décolleté.
+[0:29:34] Ça marche, oui.
+[0:29:38] Cécile.
+[0:29:39] Je dirais une épreuve d'athlétisme, le décathlon.
+[0:29:42] Là, jusque là, ça va très très bien.
+[0:29:46] David.
+[0:29:48] Je vais dire les gravadus de maison.
+[0:29:50] Pour les décombres.
+[0:29:52] Les décombres, bien sûr.
+[0:29:55] Tristan.
+[0:29:56] Une période de 10 jours, une décade.
+[0:29:59] Décade, mais oui, point de décadence, ce n'est pas une décade, Cécile.
+[0:30:05] La révocation d'une parole.
+[0:30:07] La révocation d'une parole.
+[0:30:14] C'est un dédi.
+[0:30:19] Le dixième du bel.
+[0:30:21] Le décibel.
+[0:30:23] Tout simple.
+[0:30:25] Oui, tout simple. Et la réduction d'impôts.
+[0:30:28] C'est une décote.
+[0:30:30] Et on décote au rouge pour Cécile.
+[0:30:33] C'est le second et dernier duel de la matinée,
+[0:30:36] car le public le sait qu'il est rougedé.
+[0:30:38] Jouez !
+[0:30:40] Merci Inès.
+[0:30:42] Alors il reste deux hommes face à vous.
+[0:30:47] David de Haute-Garonne.
+[0:30:50] Tristan de Haute-Garonne.
+[0:30:54] Je vais défier le maître de minis.
+[0:30:57] Héhé, on ne met pas des sentues des montagnes de Haute-Savoie pour rien.
+[0:31:02] Tristan, attention.
+[0:31:05] Tout à l'heure, nous avions Galerie Domido.
+[0:31:10] Alors, Domido sur un clavier ou alors peut-être sur des instruments de musique.
+[0:31:17] Car je vois le xylophone, le tambourin, la grosse caisse.
+[0:31:25] Et le piano, Tristan, quel instrument de musique existe sous différents modèles comme le
+[0:31:35] droit, le haqueu, le demi-queu ?
+[0:31:41] Un droit, un queu, un demi-queu.
+[0:31:52] C'est un piano, mais oui Tristan !
+[0:31:57] Je suis désolé pour Cécile, cette question était à sa portée et vous vous emportez quand même un bon cadeau.
+[0:32:06] Et alors on ne s'est pas mouché du coude parce que pour ces fêtes de fin d'année, on vous offre un superbe smartphone.
+[0:32:13] Cécile, appareil photo 8 mégas, écran 14 centimètres, double carte et signe. Voici pour vous le smartphone qui va faire fureur en 2019.
+[0:32:20] Avec Z, et si on passe à Novelle, on ira dormir dans votre hôtel.
+[0:32:24] Vous êtes bien venu ?
+[0:32:25] Mais on verra la chambre et tout.
+[0:32:26] Pas de soucis, vous êtes bien venu.
+[0:32:27] Ah non non, il s'appelle comment l'hôtel ?
+[0:32:29] Les chemins du Léman
+[0:32:30] C'est tellement beau en plus
+[0:32:32] Et bah là vous allez prendre les chemins des bancs
+[0:32:34] Merci
+[0:32:35] Merci à vous et maintenant coup fatal, totalement au Garonne
+[0:32:40] Nous sommes un peu dans toute la France
+[0:32:48] Oui monsieur, dames, samedi 5 janvier prochain, les villes de Lille, Charles-Louis-les-Médières et époux
+[0:32:53] sont à la fête sous le charme de nos très joyeuses sélections
+[0:32:57] Pour participer c'est simple
+[0:32:59] à 49 34 50 20 pour le téléphone ou bien le site mytf1.fr
+[0:33:03] David un petit mot à Tristan
+[0:33:05] Bah bon courage bonne chance
+[0:33:07] Oui
+[0:33:09] Voilà
+[0:33:10] Merci
+[0:33:11] Tristan un petit mot à David
+[0:33:13] Quoi qu'il arrive la garantie n'emportera donc c'est l'essentiel
+[0:33:15] Oui c'est ça oui
+[0:33:17] Bien joué bien fair play Tristan
+[0:33:19] Top ! Quel membre de la famille peut être qualifié de germain ?
+[0:33:22] Le cousin
+[0:33:23] Oui
+[0:33:24] David
+[0:33:25] Sur quel petit meuble un violoniste pose-t-il sa partition ?
+[0:33:29] Un trépied.
+[0:33:30] Un pupitre.
+[0:33:31] Qu'est-ce qu'il y a ?
+[0:33:32] Quel nom prend le fioul domestique quand il pollue nos plages ?
+[0:33:36] Du pétrole.
+[0:33:38] Mazoute !
+[0:33:40] Quel figue est le fruit de la plante grasse appelé nopale ?
+[0:33:44] Je ne sais pas.
+[0:33:45] La figue de Barbary.
 [0:33:46] Quel acteur joue le père dans la série Une Famille Formidable ?
-[0:33:50] Je ne sais pas.
+[0:33:51] Je ne sais pas ça.
 [0:33:52] Bernard Lecoq.
-[0:33:53] Sur quel arbre poussent les reines Claude ou les Mirabelles ?
-[0:33:56] Un poirier.
-[0:33:57] Un prunier !
-[0:33:58] Top !
-[0:34:00] Un poirier, c'est la William la poire.
+[0:33:53] Par le coq, sur quel arbre poussent les reines Claude ou les Mirabelles ?
+[0:33:57] Un poirier.
+[0:33:58] Un prunier !
+[0:33:59] Top !
+[0:34:01] Un poirier, c'est la William, la boire.
 [0:34:04] Attention David, ressaisissez-vous. Vous êtes prêt David ?
 [0:34:07] Je suis prêt.
 [0:34:08] Top !
 [0:34:09] Quel doigt hitit l'extraterrestre et Eliott se touche-t-il sur l'affiche du fil ?
-[0:34:12] L'index.
-[0:34:13] Ah bah ça vous savez !
-[0:34:14] Ah bah oui.
-[0:34:16] Mais bon...
+[0:34:13] L'index.
+[0:34:14] Ah bah ça vous savez !
+[0:34:15] Ah bah oui ça le fait.
+[0:34:16] Mais non...
 [0:34:18] Tristan.
 [0:34:19] Top !
-[0:34:20] Quel pain provincial à l'huile d'olive est souvent agrémenté d'oignons, de lardons ou d'anchois ?
-[0:34:25] Passe, passe.
-[0:34:26] La fogasse.
-[0:34:27] De quel pays cléopâtre fut-elle la veine ?
-[0:34:29] Égypte.
+[0:34:20] Top ! Quel pain provincial à l'huile d'olive et souvent agrémentée d'oignons, de lardons ou d'anchois ?
+[0:34:25] Pass, passe.
+[0:34:26] La Fogasse.
+[0:34:27] De quel pays ? Cléopâtre fut-elle la reine ?
 [0:34:30] Égypte.
-[0:34:31] Ça va la poire, la poigne, tout ça ?
-[0:34:35] Pour aller mieux.
-[0:34:36] Oui, je me doute.
-[0:34:37] Concentrez-vous.
-[0:34:38] Vous êtes ailleurs là.
-[0:34:39] Attention.
-[0:34:40] Vous entendez ma voix ?
-[0:34:41] Je l'entends.
-[0:34:42] Vous entendez rien que ma voix ?
-[0:34:43] Que la votre.
-[0:34:44] Eh bien attention, c'est la pub.
-[0:34:47] Dernier jour du mois de décembre.
-[0:35:03] Avant dernier jour, surtout en ce qui concerne cette année 2018, avec la Haute-Garonne qui
-[0:35:09] est montée en force à la capitale, accueillons le célèbre David de Poucharamé ! Entre
-[0:35:18] le prunier et le poirier ! Et face à lui, Tristan, toujours maître de minis ! Excellent
-[0:35:27] Tristan de 23 ans, 20e participation ! David, c'était à vous, est-ce que vous
-[0:35:32] êtes concentré ?
-[0:35:33] J'ai bu un petit coup d'eau, ça m'a fait du bien, là.
-[0:35:36] De l'eau ?
-[0:35:37] Non mais dites au téléspectateur, parce qu'après ils vont dire oui à la télé.
+[0:34:31] Égypte ! Ça va la poire, la prune, tout ça ?
+[0:34:36] Pour aller mieux.
+[0:34:37] Oui, je me doute.
+[0:34:38] Concentrez-vous. Vous êtes ailleurs, là.
+[0:34:40] Attention. Vous entendez ma voix ?
+[0:34:42] Je l'entends.
+[0:34:43] Vous n'entendez rien que ma voix ?
+[0:34:44] Que la vôtre.
+[0:34:45] Eh bien attention, c'est la pub.
+[0:34:47] dernier jour du mois de décembre avant dernier jour surtout en ce qui concerne cette année 2018
+[0:35:07] avec la haute garonne qui est montée en force à la capitale accueillons le célèbre David de
+[0:35:14] Poucharamé entre le prunier et le poirier et face à lui Tristan toujours maître de minis
+[0:35:24] Excellent Tristan, de 23 ans, 20ème participation.
+[0:35:30] David, c'était à vous, est-ce que vous êtes concentré ?
+[0:35:33] J'ai bu un petit coup d'eau, ça m'a fait du bien là.
+[0:35:36] De l'eau ? De l'eau ?
+[0:35:37] Non mais dites au téléspectateur, parce qu'après ils vont dire oui.
 [0:35:40] Non non non, véritablement je n'ai bu que de l'eau.
 [0:35:42] On est d'accord.
 [0:35:43] Je le jure.
-[0:35:44] Allez, c'est à vous.
-[0:35:48] Vous êtes concentrés ?
+[0:35:44] Allez c'est à vous, vous êtes concentré ?
 [0:35:50] Je suis prêt.
 [0:35:52] David, top !
-[0:35:53] Quel personnage d'RG ne se sépare jamais de son pendule ?
-[0:35:57] Tournesol.
-[0:35:58] Vous voyez quand vous êtes concentré, ça change tout.
-[0:36:00] Ça y est, j'y suis.
-[0:36:02] Tristan.
+[0:35:54] Quel personnage d'RG ne se sépare jamais de son pendule ?
+[0:35:58] Tond de sol.
+[0:35:59] Vous voyez quand vous êtes concentré. Ça change tout.
+[0:36:03] Tristan.
 [0:36:04] Quelle oeuvre Mozart composa-t-il sur son lit de mort ?
-[0:36:07] La Marche turque.
-[0:36:08] Le Requiem.
+[0:36:08] La Marche turque.
+[0:36:09] Le Requiem.
 [0:36:10] Que fabrique-t-on dans une bétonnière ?
-[0:36:12] Du béton.
-[0:36:13] Ça c'était super dur n'empêche.
-[0:36:15] David.
-[0:36:17] Quelle Michel a réalisé le film Voyer comme on danse ?
-[0:36:21] Michel Audior.
-[0:36:22] Blanc.
+[0:36:13] Du béton.
+[0:36:14] Ça c'était super dur n'empêche.
+[0:36:16] David, top !
+[0:36:18] Quel Michel a réalisé le film Voyez comme on danse ?
+[0:36:22] Michel Audior.
+[0:36:22] Blanc !
 [0:36:23] Quel acronyme désigne les femmes de footballeurs ?
-[0:36:26] Franchement je ne sais pas les femmes de footballeurs.
-[0:36:28] Quels noms spécifiques portent les feuilles vertes d'un navet ?
-[0:36:32] J'en sais rien du tout !
-[0:36:33] Les fans !
-[0:36:34] Eh ben c'est Fanny et Boreau !
-[0:36:36] Mais Tristan et Béton, car il reste maître de mini !
-[0:36:40] Ils sont chers !
-[0:36:44] Cade, cadeau !
-[0:36:45] Merci !
+[0:36:27] Franchement, je sais pas les femmes de footballeurs.
+[0:36:28] Et les WAC ?
+[0:36:29] Quel nom spécifique porte les feuilles vertes d'un navet ?
+[0:36:33] J'en sais rien du tout.
+[0:36:34] Les fans !
+[0:36:35] Eh ben c'est pas des Boreaux.
+[0:36:37] Mais Tristan et Béton, car il reste Maître de Mini !
+[0:36:41] Ils sont chez les Boreaux !
+[0:36:45] Jaddy, cadeau !
 [0:36:46] Pour la vie, David !
-[0:36:49] David, voici un séjour princier pour deux personnes !
-[0:36:52] Château, manoir, hôtel, 4 étoiles !
-[0:36:54] 3 jours d'évasions à choisir parmi plus de 1300 destinations.
-[0:36:59] Vous avez créé une espèce de club de théâtre pour les enfants.
-[0:37:04] Moi je suis très fier de vous. Je peux vous le dire.
-[0:37:07] Merci beaucoup.
-[0:37:09] Merci à vous.
-[0:37:12] Tristan va tenter un énorme coup de maître.
-[0:37:18] La dernière fois qu'il y a eu 30 000 euros, tout le monde était ravi.
-[0:37:27] Et je sais que les téléspectateurs ont été enchantés de partager ces 30 000 euros et peut-être qu'aujourd'hui vous allez pouvoir réitérer
-[0:37:35] Composer le 36-80, envoyer le mot midi au 7-13-13, c'est ouvert pour partager 30 000 euros, êtes-vous prêts ?
-[0:37:43] Oui.
-[0:37:44] Première question.
-[0:37:47] Lors de la mission Apollo 13, cadie l'équipage de la fusée pour avertir la NASA d'un grave accident.
-[0:37:55] soit...
-[0:37:57] c'est la merde
+[0:36:48] David, voici un séjour princier pour 2 personnes, château, manoir, hôtel, 4 étoiles, 3 jours d'évasion à choisir parmi plus de 1300 destinations.
+[0:36:58] Vous avez créé une espèce de club de théâtre pour les enfants.
+[0:37:04] Moi je suis très fier de vous.
+[0:37:06] Merci beaucoup.
+[0:37:08] Merci à vous.
+[0:37:10] Tristan va tenter un énorme coup de maître.
+[0:37:17] La dernière fois qu'il y a eu 30 000 euros, tout le monde était ravi.
+[0:37:26] Je sais que les téléspectateurs ont été enchantés de partager ces 30 000 euros.
+[0:37:31] Et peut-être qu'aujourd'hui, vous allez pouvoir réitérer.
+[0:37:34] Composez le 36 80, envoyez le mot midi au 7 13 13.
+[0:37:37] C'est ouvert pour partager 30 000 euros.
+[0:37:41] Êtes-vous prêts ?
+[0:37:42] Oui.
+[0:37:43] Première question.
+[0:37:46] Lors de la mission Apollo 13,
+[0:37:48] l'équipage de la fusée pour avertir la NASA d'un grave accident, soit c'est la merde.

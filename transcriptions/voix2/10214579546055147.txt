@@ -1,67 +1,128 @@
-# 10214579546055147 07/12/2018 fenêtre 0:32:11 -> 0:36:27 (Whisper medium)
-[0:32:11] Troisièmement, Marc, sur quel arbre récolte-t-on les noix de Pécan ?
-[0:32:21] Le paquet nier, quel célèbre réalisateur allemand vient de signer un documentaire sur le pape ?
-[0:32:27] Wim Wenders, que loue-t-on pour la nuit dans un hôtel ?
-[0:32:31] il chambre. Stop ! On loue pas une nuit ! Une nuitée ? Ouais mais vous n'avez pas dit nuitée !
-[0:32:37] Non, j'ai pas dit nuitée. Nuit, nuit, nuit. Chambre, chambre. Vous voyez ce que je veux dire ? Oui, j'ai vu, j'ai vu.
-[0:32:42] Bon, restons bien centrés, restons bien concentrés. Bien évidemment, on marque une petite virgule
-[0:32:48] et on revient ce soir final de The Voice Kids.
-[0:32:53] C'est un grand plaisir de vous retrouver tous les midis et tous les soirs en ce moment à 18h30
-[0:33:10] pour c'est déjà noël et c'est déjà noël aussi sur notre plateau en compagnie d'enfants merveilleux
-[0:33:16] de parents également regardez papa de deux enfants il s'appelle ma papa d'un enfant qui est également
-[0:33:26] maître de midi maître au barreau maître avocat grégory papa d'un petit sachas il est fier de son
-[0:33:34] papa marc c'était à vous est ce que vous êtes prêts est ce que vous avez eu la bonne
-[0:33:39] Bonne nuitée.
+# 10214579546055147 07/12/2018 fenêtre 0:29:41 -> 0:36:27 (Whisper medium)
+[0:29:41] Pour la lettre R.
+[0:29:43] Écoutez, vous en sortez super bien !
+[0:29:45] Marc, bravo !
+[0:29:47] Et c'est Alice qui en paye les frais.
+[0:29:51] Alice !
+[0:29:53] Faut en passer de belles fêtes de fin d'année
+[0:29:55] parce que vous êtes seuls dans la vie et vous ne serez plus seuls
+[0:29:57] car on vous offre une enceinte.
+[0:29:59] Alice, je suis votre nouveau partenaire de danse.
+[0:30:01] C'est une adorable enceinte avec vous tous.
+[0:30:03] Elle se déange au rythme de vos playlists.
+[0:30:05] C'était super de vous avoir.
+[0:30:07] C'est super de vous avoir embrassé 50 ans d'apôtrie.
+[0:30:11] Moi j'ai passé un très bon moment avec vous.
+[0:30:13] Et nous aussi, de belles fêtes de fin d'année.
+[0:30:15] Merci.
+[0:30:16] C'était super agréable. Merci à vous.
+[0:30:18] Et maintenant, coup fatal entre Marc et Grégory.
+[0:30:28] Anzette, écoutez le Père Noël.
+[0:30:31] Oui, depuis le 1er décembre, les cadeaux de Noël prennent place et vivent devant la cheminée.
+[0:30:36] Oui.
+[0:30:37] Alors chaque jour, il y a un nouveau cadeau qui sort de la haute du Père Noël.
+[0:30:40] Et tous ces cadeaux vous seront offerts le samedi 22 décembre pour la grande soirée des discours de Noël.
+[0:30:46] Oh quel plaisir, et là c'est le numéro 7, alors tous ces cadeaux effectivement s'amoncèlent.
+[0:30:53] On va vous promettre bonnes et merveilles et on va tenir nos promesses !
+[0:30:58] Question, attention, attention Grégory, 60 secondes maintenant de concentration, êtes-vous prêt ?
+[0:31:10] Je suis prêt.
+[0:31:11] Nous commençons avec vous.
+[0:31:12] Top ! Combien d'enfants Homer et Marge Simpson ont-ils ?
+[0:31:16] Trois.
+[0:31:17] Trois.
+[0:31:18] Oui.
+[0:31:19] Marc.
+[0:31:20] Top ! Quel bâtiment où l'on mou le grain était autrefois à vent ou à eau ?
+[0:31:24] Moulin.
+[0:31:25] Oui.
+[0:31:26] Gregory.
+[0:31:27] Top ! De quel pays dépend l'île de Guernesez ?
+[0:31:31] Je passe.
+[0:31:32] Royaume-Uni.
+[0:31:33] Quel instrument accompagne Maria Carey au début de sa chanson Without You ?
+[0:31:37] Je passe.
+[0:31:38] Un piano.
+[0:31:39] Dans quel dessin animé de Disney, un rat prénommé Rémi est un cuisinier accompli ?
+[0:31:42] Rat A Toi
+[0:31:43] Oui !
+[0:31:45] Marc ?
+[0:31:46] Top !
+[0:31:46] Dans un poème de Robert Desnos, quel insecte mesure 18 mètres ?
+[0:31:51] Fanny
+[0:31:52] Une faumée !
+[0:31:53] Qui tient le rôle de Ron Kovic, le héros du film d'Oliver Stone, né un 4 juillet ?
+[0:31:58] Passe
+[0:31:58] Tom Cruise
+[0:32:00] Dans quelle grande ville américaine peut-on arpenter Times Square ?
+[0:32:03] New York
+[0:32:04] Oui !
+[0:32:06] Grégory ?
+[0:32:07] Top !
+[0:32:07] En quelle classe passe-t-on le diplôme national du brevet ?
+[0:32:10] Troisième.
+[0:32:11] Oui.
+[0:32:13] Marque.
+[0:32:14] Top !
+[0:32:15] Sur quel arbre récolte-t-on les noix de Pécan ?
+[0:32:19] Noisté.
+[0:32:20] Le Pâcannier.
+[0:32:21] Quel célèbre réalisateur allemand vient de signer un documentaire sur le pape ?
+[0:32:25] Je passe.
+[0:32:26] Wim Wenders.
+[0:32:27] Que loue-t-on pour la nuit dans un hôtel ?
+[0:32:30] Une nuit... une chambre.
+[0:32:31] Top !
+[0:32:32] On loue pas une nuit !
+[0:32:33] Une nuitée ?
+[0:32:34] Ouais, mais vous n'avez pas dit nuitée !
+[0:32:36] J'ai pas dit nuiter !
+[0:32:38] Jombe, jombe !
+[0:32:40] Oui, j'ai vu, j'ai vu !
+[0:32:42] Bon, restons bien concentrés, restons bien concentrés.
+[0:32:45] Bien évidemment, on marque une petite virgule et on revient ce soir final de The Voice Kids.
+[0:32:52] C'est un plaisir de vous retrouver tous les midis et tous les soirs en ce moment à 18h30 pour C'est Déjà Noël.
+[0:33:12] Et C'est Déjà Noël aussi sur notre plateau en compagnie d'enfants merveilleux, de parents également.
+[0:33:18] Papa de deux enfants, il s'appelle Marc ! Papa d'un enfant qui est également maître de midi, maître au barreau, maître avocat, Grégory, papa d'un petit Sacha !
+[0:33:32] Il est fier de son papa ! Marc, c'était à vous ! Est-ce que vous êtes prêt ? Est-ce que vous avez eu la bonne nuit ?
 [0:33:41] Oui, ça va.
-[0:33:42] Ça va. Vous êtes un très très bon candidat, hein, Marc.
+[0:33:42] Ça va, vous êtes un très très bon candidat, hein Marc ?
 [0:33:44] Merci.
-[0:33:45] Avec plaisir et c'est sincère.
-[0:33:46] Attention, Marc.
-[0:33:47] Top !
+[0:33:45] Avec plaisir et c'est sincère. Attention Marc, top !
 [0:33:48] De quoi remplit-on régulièrement les bacs d'un photocopieur ?
-[0:33:51] De feuilles.
+[0:33:52] De feuilles.
 [0:33:53] Eh oui, ça marche beaucoup mieux.
-[0:33:56] Grégory.
-[0:33:57] Top !
-[0:33:58] Quel Éric, auteur de l'Exposition coloniale
-[0:34:01] et membre de l'Académie française depuis 1998 ?
-[0:34:05] Éric Orséna, sur quel continent se trouve le Maghreb ?
-[0:34:09] Afrique.
-[0:34:10] Oui.
-[0:34:11] Marc, top !
-[0:34:13] Quelle boisson l'expression « jus de la treille » désigne-t-elle ?
-[0:34:17] Le vin.
-[0:34:18] Le vin !
-[0:34:19] Quel lien de sang uni Babar à Céleste ?
-[0:34:22] Son fils.
-[0:34:23] Cousin ?
-[0:34:24] En Autriche, quel titre porte l'équivalent de notre premier ministre ?
-[0:34:27] Chancelier, le chancelier !
-[0:34:33] Ah oui.
+[0:33:57] Grégory.
+[0:33:58] Top !
+[0:33:59] Quel Éric, auteur de l'Exposition coloniale et membre de l'Académie française depuis 1998 ?
+[0:34:06] Éric Orséna.
+[0:34:07] Sur quel continent se trouve le Maghreb ?
+[0:34:10] Afrique.
+[0:34:11] Oui.
+[0:34:12] Marc.
+[0:34:13] Top !
+[0:34:14] Quelle boisson, l'expression, jus de la treille, désigne-t-elle ?
+[0:34:18] Le vin.
+[0:34:20] Quel lien de sang uni, babar à Céleste ?
+[0:34:23] Son fils.
+[0:34:24] Cousin ?
+[0:34:25] En Autriche, quel titre porte l'équivalent de notre premier ministre ?
+[0:34:28] Chancelier, le chancelier !
 [0:34:34] Grégory, Grégory, Grégory, reste maître à Davidu !
 [0:34:38] Sur un petit vent à la haine,
-[0:34:44] Marco, vous avez très très très très très bien joué avec nous.
-[0:34:52] On va vous en faire quand même un très beau week-end.
-[0:34:55] Marco, vous voulez un Bastille maison de maître ?
-[0:34:59] Voici pour deux personnes un week-end raffiné que vous pourrez choisir parmi 350 destinations.
-[0:35:04] Esteban il a été très fort papa
-[0:35:06] et je vais offrir à Esteban
-[0:35:08] le calendrier de l'avent
-[0:35:10] venez on va y aller ensemble
-[0:35:12] il a été très très bon papa
-[0:35:14] c'est pour toi mon poutin
-[0:35:16] oh tu es un amour
-[0:35:18] une belle fête de fin d'année
-[0:35:20] et avec plaisir
-[0:35:24] et maintenant avec le ours
-[0:35:26] on va aller toucher l'étoile
-[0:35:28] Et je rappelle qu'aujourd'hui, vu que vous avez 10 000 euros à votre compteur,
-[0:35:39] et bien il y a automatiquement 5 000 euros pour noter les spectateurs.
-[0:35:44] Et oui, on va décider de faire Noël avant Noël.
-[0:35:47] Et 5 000 euros pour vous, 36,80 tout de suite.
-[0:35:50] Maintenant on vous appellait, le mot midi au 7 13 13.
-[0:35:53] Tirage au sort dans un court instant, juste après le générique.
-[0:35:58] Donc, n'hésitez pas, un petit coup de fil, un petit sms, et le sapin sera bien gardé.
-[0:36:05] Une première question. De quoi Harry Potter et ses amis sorciers ne se séparent-ils jamais ?
-[0:36:13] Soit de leur flûte, soit de leur miche, soit l'autre. Soit de leur baguette.
+[0:34:45] Marco vous voulez un Bastille maison de maître voici pour deux personnes un week-end raffiné
+[0:35:02] que vous pourrez choisir parmi 350 destinations Esteban il a été très fort papa et je
+[0:35:07] vais offrir à Esteban le calendrier de l'avent venez on va y aller ensemble il a
+[0:35:13] Il a été très très bon papa, c'est pour toi mon poutin.
+[0:35:16] Oh tu es un amour.
+[0:35:18] Une belle fête de fin d'année.
+[0:35:20] Et avec plaisir, une division comme nous.
+[0:35:24] Et maintenant avec le ours, on va aller toucher l'étoile.
+[0:35:27] Boum boum boum boum boum boum.
+[0:35:35] Et je rappelle qu'aujourd'hui,
+[0:35:37] vu que vous avez 10 000 euros à votre compteur,
+[0:35:40] eh bien il y a automatiquement 5 000 euros pour noter les spectateurs.
+[0:35:45] Oui, on a décidé de faire Noël avant Noël et 5000 euros pour vous, 36,80 tout de suite maintenant, on vous appellait le bon midi au 7 13 13.
+[0:35:54] Tirage au sort dans un court instant juste après le générique, donc n'hésitez pas, un petit coup de fil à une sms et le sapin sera bien gardé.
+[0:36:06] Une première question, de quoi Harry Potter et ses amis sorciers ne se séparent-ils jamais ?
+[0:36:14] Soit de leur flûte, soit de leur miche, soit l'autre, soit de leur baguette.
 [0:36:25] Petit coucou à Julien.

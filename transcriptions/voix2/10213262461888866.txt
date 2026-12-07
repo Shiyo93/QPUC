@@ -1,109 +1,146 @@
-# 10213262461888866 24/05/2018 fenêtre 0:32:59 -> 0:41:03 (Whisper medium)
-[0:33:05] Et nous n'oublions pas que dimanche c'est la fête des mamans et alors là et alors là le voyage il est pour vous avec qui vous voulez où vous voulez quand vous voulez
-[0:33:42] c'est où vous voulez vous avez entendu avec qui vous voulez et quand vous voulez
-[0:33:49] c'est vraiment le rêve ensuite on vous offre une voiture la voiture que vous
-[0:33:54] voulez la couleur que vous voulez la marque le modèle enfin tout tout tout
-[0:33:58] tout tout tout tout vous nous donnez tout et on s'occupe de tout et enfin
-[0:34:03] pour vous gâter et gâter pourquoi pas toute la famille on ajoute un chèque
-[0:34:07] de 10 000 euros il est là il est beau il est signé z et l'économiste depuis 10 ans c'est vrai
-[0:34:15] j'ai tout donné vous pouvez donner encore un peu plus s'il vous plaît je vais voir on verra
-[0:34:21] ça quoi qu'il en soit le tirage au sort c'est par le 36 80 ou par les textos le mot midi au
-[0:34:27] 7 13 13 et ce tirage au sort c'est dimanche donc en revêtement sur le téléphone première
-[0:34:39] Question. 20 000 euros sont à la clé aujourd'hui.
-[0:34:45] Quel instrument de musique est le demi-queu? Le demi-queu c'est un accordéon, un piano.
-[0:34:58] L'autre? Je dirais un piano.
-[0:35:01] Derrière l'autre il y a un saxophone et le demi-queu c'est le piano.
-[0:35:10] C'est l'intermédiaire entre le piano à queue et le quart de queue.
-[0:35:21] Ah le quart de queue ça existe aussi.
-[0:35:22] Ah le quart de queue oui.
+# 10213262461888866 24/05/2018 fenêtre 0:30:29 -> 0:41:03 (Whisper medium)
+[0:30:29] Les Beatles, que cherche un orpailleur.
+[0:30:33] Pass.
+[0:30:34] De l'or, quel animateur a créé l'émission Le Petit Rapporteur.
+[0:30:38] Pass.
+[0:30:39] Jacques Martin, quel médecin-animateur a lancé le magazine santé Dr Good en librairie.
+[0:30:44] Pass.
+[0:30:45] Michèle Finesse, quel adjectif signifie au-delà des Alpes.
+[0:30:49] Alpe.
+[0:30:50] Transalp.
+[0:30:51] Transalp.
+[0:30:52] Quelle série télé des années 1980 a pour titre original Murder She Wrote.
+[0:30:57] Je sais pas.
+[0:30:58] Arabesque, quel mot désigne un copain et un membre du parti communiste ?
+[0:31:02] Un pote.
+[0:31:03] Camarade ! De quel pays l'Holster est-il une province ?
+[0:31:07] L'Allemagne.
+[0:31:08] L'Irlande, qu'est-ce qui peut être de golf à souder ou à repasser ?
+[0:31:12] Un fer.
+[0:31:13] Voilà, c'est ça ! Et bien maintenant, on va faire la pub.
+[0:31:18] ... sont venus défier évidemment notre grande maître de midi, elle s'appelle Milam !
+[0:31:36] Elle est venue avec sa maman Edith, bonjour madame, merveilleux, et puis Véronique, elle
+[0:31:47] prend racine ici avec sa fille Angélique, et elle en est à sa 49ème émission, c'est
+[0:31:54] un bonheur de vous recevoir toutes les deux.
+[0:31:58] Véronique, c'était à vous, vous avez de l'avance, ne lâchons rien.
+[0:32:03] Comment appelait-on une jeune fille de noble naissance au service d'une maison princière espagnole ?
+[0:32:10] Une ménine. Quel cardinal associe-t-on à Louis XIII ?
+[0:32:15] Richelieu ?
+[0:32:17] Nylène, à vous de jouer !
+[0:32:19] Quel féculent trouve-t-on dans une choucroute alsacienne ?
+[0:32:23] La pomme de terre, le fécure !
+[0:32:25] Quel film de Steven Spielberg a causé beaucoup de torts aux grands requins blancs ?
+[0:32:33] Les dents de la mer.
+[0:32:34] Mais oui !
+[0:32:35] Et bien il est pas venu.
+[0:32:36] Mais oui, et oui !
+[0:32:37] Angélique est en train de se frotter les mains car maman reste maître de minute !
+[0:32:48] C'est bien pour l'anniversaire de zèle !
+[0:32:52] Cadeau pour Bella Milaine !
+[0:32:55] Pour satisfer vos envies de plage, de soleil !
+[0:32:57] Milaine nous le prend week-end sur Mejoo en bord de mer !
+[0:32:59] Pour deux, pour trois, ou pour quatre !
+[0:33:02] Merci.
+[0:33:05] Je veux dire...
+[0:33:12] Merci beaucoup, j'ai passé un super moment.
+[0:33:13] C'était cool, hein ?
+[0:33:14] C'était chouette.
+[0:33:15] C'était la place.
+[0:33:16] Merci à Maman Edith, évidemment.
+[0:33:20] Et...
+[0:33:21] Je vous emmène pour un nouveau coup de main,
+[0:33:23] demain, 50ème participation de Madame Véronique, quand même !
+[0:33:28] Et n'oublions pas que dimanche c'est la fête des mamans et alors là et alors là le voyage il est pour vous avec qui vous voulez où vous voulez quand vous voulez c'est où vous voulez vous avez entendu avec qui vous voulez et quand vous voulez c'est vraiment le rêve ensuite on vous offre une voiture la voiture que vous voulez la couleur que vous voulez la marque le modèle enfin tout tout tout tout tout tout tout vous nous donnez tout et on s'occupe de tout et
+[0:34:02] Et enfin, pour vous gâter, et gâter pourquoi pas toute la famille, on ajoute un chèque de 10 000 euros.
+[0:34:09] Il est là, il est beau, il est signé Z, et l'économiste depuis 10 ans.
+[0:34:14] C'est vrai, j'ai tout donné.
+[0:34:16] Vous pouvez donner encore un peu plus s'il vous plaît ?
+[0:34:20] Je vais voir.
+[0:34:21] On verra ça. Quoi qu'il en soit le tirage au sort, c'est par le 36,80 ou par les textos le mot midi au 7,13,13.
+[0:34:28] Ce tirage au sort, c'est dimanche donc, revoyez-vous sur les téléphones !
+[0:34:39] Première question !
+[0:34:41] 20 000 euros sont à la clé aujourd'hui.
+[0:34:47] Quel instrument de musique est le demi-queu ?
+[0:34:52] Le demi-queu, c'est ?
+[0:34:55] Un accordéon.
+[0:34:57] Un piano.
+[0:34:59] L'autre ?
+[0:35:01] Je dirais un piano.
+[0:35:02] Et derrière l'autre il y a un saxophone et le demi-queu c'est le piano.
+[0:35:15] C'est l'intermédiaire entre le piano à queues et le quart de queues.
+[0:35:20] Ah le quart de queues ça existe aussi ?
+[0:35:22] Ah le quart de queues oui.
 [0:35:23] D'accord.
-[0:35:24] Et un peu plus petit vous avez le crapon.
+[0:35:24] Et un peu plus petit vous avez le crapaud.
 [0:35:26] D'accord.
 [0:35:27] Z ?
 [0:35:28] Oui.
-[0:35:29] Ça existe le crapon ?
+[0:35:29] Ça existe le crapaud ?
 [0:35:30] Oui.
 [0:35:31] C'est un battration.
-[0:35:32] Question suivante.
+[0:35:34] Question suivante.
 [0:35:35] Quel animal est le symbole de la ville de Belfort ?
 [0:35:40] Un cheval.
-[0:35:43] Un lion.
-[0:35:44] Un loutre.
-[0:35:45] un lion
-[0:35:47] l'autre
-[0:35:49] derrière l'autre
-[0:35:51] il y a une
-[0:35:53] vache
-[0:35:55] et c'est la vache
-[0:36:02] j'ai jamais vu
-[0:36:06] question suivante toujours
-[0:36:08] c'est 20 000 euros qui est l'auteur et le premier
-[0:36:10] interprète de la chanson
-[0:36:12] blowin' in the wind
-[0:36:16] john baez
-[0:36:18] hugues au frère
-[0:36:20] l'autre
-[0:36:22] Je sais que Bob Dylan l'a chanté, mais est-ce que c'est lui qui l'a écrit et chanté en premier ?
-[0:36:30] Je dirais l'autre, pour Bob Dylan, si c'est Bob Dylan derrière l'autre.
-[0:36:38] Derrière l'autre, il y a Bob Dylan et...
-[0:36:46] Son anniversaire aujourd'hui.
-[0:36:57] Anniversaire de Bob Dylan aujourd'hui, félicitations parce que là,
-[0:37:01] Il fallait vraiment avoir cette référence.
-[0:37:04] Blowing in the wind.
-[0:37:07] Avant dernière question.
-[0:37:10] Quel ingrédient de cuisine est utilisé comme gélifiant et est extrait d'algues ?
-[0:37:16] Le tofu ?
-[0:37:18] Le quinoa ?
-[0:37:21] L'autre ?
-[0:37:22] Je dirais l'autre.
+[0:35:44] Un lion.
+[0:35:46] L'autre.
+[0:35:47] Un lion ?
+[0:35:48] Derrière l'autre ?
+[0:35:49] Il y a une vache.
+[0:35:53] Et c'est la vache.
+[0:35:58] J'ai jamais vu !
+[0:36:04] Question suivante toujours, c'est 20 000 euros.
+[0:36:08] Qui est l'auteur et le premier interprète de la chanson ?
+[0:36:10] de la chanson Blowing in the Wind, John Baez, Hugues Aufrères, l'autre.
+[0:36:22] Je sais que Bob Dylan l'a chanté, mais est-ce que c'est lui qui l'a écrit et chanté
+[0:36:29] en premier ? Je dirais l'autre pour Bob Dylan, si c'est Bob Dylan derrière l'autre.
+[0:36:38] derrière l'eau, il y a Bob Dylan et son anniversaire de Bob Dylan aujourd'hui, félicitations parce
+[0:37:00] que là il fallait vraiment avoir cette référence. Avant dernière question,
+[0:37:09] Quel ingrédient de cuisine est utilisé comme gélifiant et est extrait d'algues ?
+[0:37:15] Le tofu ?
+[0:37:17] Le quinoa ?
+[0:37:19] L'autre ?
+[0:37:21] Je dirais l'autre.
 [0:37:26] Vous avez une idée ?
-[0:37:27] J'ai deux noms mais je ne suis pas sûre.
+[0:37:28] Alors, j'ai deux noms mais je ne suis pas sûre.
 [0:37:31] Il y a la spiruline et l'agar agar.
-[0:37:34] Mais peut-être que c'est ni l'un ni l'autre.
-[0:37:36] Derrière l'autre, il y a l'Agaragar.
-[0:37:41] Et c'est la bonne réponse.
-[0:37:44] Ya, ya, ya, ya, ya, ya.
-[0:37:47] Vraiment là, c'est vraiment un bonheur votre fille est très heureuse.
-[0:37:51] Nous sommes très très très très très heureux.
-[0:37:54] Effectivement, on parle beaucoup des bienfaits de la spiruline et des algues.
-[0:37:58] Les sportifs pour la récupération en prennent beaucoup.
-[0:38:02] Et l'agar agar Z ?
-[0:38:04] Oui, c'est un très bon gélifiant, au même titre que le kutsu qui vient du Japon.
-[0:38:08] C'est très naturel et ça permet de faire de très bons desserts.
-[0:38:12] Alors là, il y aura un très bon tonifiant, c'est le 36,80 et les textos.
-[0:38:16] Parce que là, il y a 20 000 euros, décidément.
-[0:38:21] Véronique vous fait la vie belle en ce moment.
-[0:38:24] Car celle-ci vous permet quand même de partager toutes ces très très très belles sommes.
-[0:38:28] aujourd'hui peut-être donc 10 000 euros rien que pour vous pour penser un petit
-[0:38:32] peu le plus loin pour penser à des vacances ce serait quand même super
-[0:38:35] et pour faire plaisir à toute sa petite famille c'est la dernière question il
-[0:38:39] faut bien y répondre on l'avait compris à votre avis
-[0:38:42] ah son anniversaire aujourd'hui également dans quel film Jean-Pierre
-[0:38:48] Bakri joue-t-il le rôle d'un chef d'entreprise peu porté sur la culture
-[0:38:52] qui tombe amoureux d'une comédienne, vous donnes de l'iné.
-[0:38:57] Oui, je pense à un film, mais je ne suis pas très sûre si c'est ça.
-[0:39:00] Nous avons une première proposition qui est le goût des autres,
-[0:39:04] une deuxième qui est la vie des autres,
-[0:39:08] une troisième qui est l'autre.
-[0:39:09] Le goût des autres.
-[0:39:13] C'est la proposition à laquelle vous pensez ?
-[0:39:14] Oui, oui.
-[0:39:16] Derrière l'autre, il y a les autres.
-[0:39:20] Non, je crois que c'est le goût des autres.
-[0:39:22] pour 20 000 euros à partager.
-[0:39:26] ...
-[0:39:45] ...
-[0:39:47] 20 000 euros.
-[0:39:49] Là, je crois qu'il faut faire le grand coup du gris, maintenant.
-[0:39:52] C'est moi qui vous le dis, parce que là, c'est un bonheur.
-[0:39:56] 36,80. Le mot midi au 7, 13, 13.
+[0:37:34] Mais peut-être que c'est l'un ni l'autre.
+[0:37:36] Derrière l'autre ?
+[0:37:38] Il y a l'agar agar.
+[0:37:40] et c'est la bonne réponse
+[0:37:43] ya ya ya ya ya ya ya
+[0:37:46] c'est vraiment un bonheur votre fille est très heureuse
+[0:37:50] nous sommes très très très très très heureux
+[0:37:53] effectivement on parle beaucoup des bienfaits de la spiruline et des algues
+[0:37:57] les sportifs pour la récupération en prennent beaucoup
+[0:38:01] et l'agar agar Z
+[0:38:04] oui c'est un très bon gélifiant au même titre que le kudzu qui vient du japon
+[0:38:08] ce sont des... c'est très naturel et ça permet de faire de très bons desserts.
+[0:38:12] Alors là il y aura un très bon tonifiant c'est le 3680 et les textos parce que là il y a 20 000 euros
+[0:38:19] décidément Véronique vous fait la vie belle en ce moment car celle-ci vous permet quand même de
+[0:38:26] partager toutes ces très très très belles sommes aujourd'hui peut-être donc 10 000 euros rien
+[0:38:30] que pour vous pour penser un petit peu plus loin pour penser à des vacances ce serait quand même
+[0:38:35] super et pour faire plaisir à toute sa petite famille c'est la dernière
+[0:38:39] question il faut bien y répondre on l'a compris à votre avis
+[0:38:43] son anniversaire aujourd'hui également dans quel film Jean-Pierre Bachry joue
+[0:38:49] qu'il le rôle d'un chef d'entreprise peut porter sur la culture qui tombe
+[0:38:53] amoureux d'une comédienne vous donne de l'inné oui je pense à un film
+[0:38:58] je suis pas très sûr si c'est ça nous avons une première proposition
+[0:39:02] qui est le goût des autres. Une deuxième qui est la vie des autres. Une troisième qui est l'autre.
+[0:39:09] Le goût des autres. C'est la proposition à laquelle vous pensez ? Oui. Derrière l'autre,
+[0:39:17] il y a les autres. Non, je crois que c'est le goût des autres. Pour 20 000 euros à partager.
+[0:39:50] et je crois qu'il faut faire le grand coup du gris maintenant.
+[0:39:53] Je sais pas qui vous le dit parce que là, c'est un bonheur.
+[0:39:56] 36,80, le mot midi au 7, 13, 13.
 [0:40:00] Aujourd'hui, vous passez le cap des 256 000 euros.
-[0:40:05] Précisément 256.886 euros, qui aurait pu le croire avant d'arriver il y a 49 jours maintenant à nos côtés.
-[0:40:19] Angélique, tu as l'air de vivre un petit rêve éveillé là.
-[0:40:24] Oui, elle est super forte.
-[0:40:26] Comment vous sentez-vous ?
-[0:40:28] Je suis émue, l'intérieur tape fort.
-[0:40:31] Oui, c'est ça, c'est à l'intérieur.
-[0:40:33] Tout est à l'intérieur, mais je sens que ça va être une nouvelle vie après les 12 coups de midi.
+[0:40:07] Précisément 256 000, 886 euros.
+[0:40:13] Qui aurait pu le croire avant d'arriver
+[0:40:15] il y a 49 jours maintenant à nos côtés.
+[0:40:20] Angélique, tu as l'air de vivre un petit rêve éveillé là.
+[0:40:25] Oui, elle est super forte.
+[0:40:27] Comment vous sentez-vous ?
+[0:40:29] Je suis émue. L'intérieur, ça tape fort.
+[0:40:32] Oui, c'est ça, c'est l'intérieur.
+[0:40:34] Tout est à l'intérieur, mais je sens que ça va être une nouvelle vie après les 12 coups de midi.
 [0:40:40] On en a parlé avec beaucoup, beaucoup de maîtres de midi.
-[0:40:43] Hier, une vie avant et puis une vie après les 12 coups de midi.
+[0:40:44] Il y a une vie avant et une vie après les 12 coups de midi.
+[0:40:48] ...

@@ -1,33 +1,77 @@
-# 10213808434457839 13/08/2018 fenêtre 0:32:24 -> 0:37:07 (Whisper medium)
-[0:32:24] Le film aussi a souffert de graves troubles mentaux, mais a fini sa vie dans un autre hôpital, c'était à Suren.
-[0:32:29] Quant au poème, c'était pour Léopoldine, sa fille morte, demain dès l'aube, à l'heure en blanchie à la campagne, je partirai, je sais que tu m'apprises.
-[0:32:35] Je vous invite quand même qu'on applaudisse aux civiques. Non, non, non, mais ça fait partie des connaissances.
-[0:32:40] Et les connaissances sont récompensées. Alors là, je suis désolé pour Solange, il repart quand même avec un très, très beau cadeau.
-[0:32:46] S'il vous plaît !
-[0:32:47] Solange, les broquettes et les merguez vont fêter tout l'été !
-[0:32:50] Voici l'incontournable de vos pique-niques, la magnifique mallette barbecue !
-[0:32:54] Je vous remercie vraiment, embrassez toute la Corse et c'était un plaisir !
-[0:32:59] Merci à vous madame, très très très très belle votre invité !
-[0:33:04] Et maintenant, Victor Nafadi, son dernier mot pour le coup fatal !
-[0:33:09] Sélection, sélection !
-[0:33:16] Samedi 18 août prochain, séjour de sélection et ces dernières se promènent dans toute la France !
-[0:33:21] Vous qui rêvez de devenir maître 2018, n'hésitez plus, inscrivez-vous au 0 à 49, 34 à 59, ou bien allez sur le site www.maitef1.fr
-[0:33:30] Sonia, 30 000 euros au compteur, on joue peut-être pour une dixième participation.
+# 10213808434457839 13/08/2018 fenêtre 0:29:54 -> 0:37:07 (Whisper medium)
+[0:29:54] Sa mère Sophie.
+[0:29:57] Vous auriez opté pour quelle réponse Sonia ?
+[0:30:00] Peut-être son frère Eugène, mais par déduction.
+[0:30:03] Aïe, aïe, aïe.
+[0:30:05] Victor, on parle d'Hugo.
+[0:30:07] Exactement.
+[0:30:09] Victor, Hugo ?
+[0:30:11] J'aurais dit sa fille sans conviction,
+[0:30:13] je me suis dit qu'il avait écrit un poème là-dessus, mais je peux me tromper.
+[0:30:16] Alors Solange ou Sonia, Sonia ou Solange ?
+[0:30:21] Qui va rester parmi nous ?
+[0:30:25] La réponse est après la pub.
+[0:30:41] Bonjour à tous, si vous nous rejoignez, je voudrais qu'on applaudisse
+[0:30:44] Ruth Lilla-Corse, jolie seule enjeuner avec l'homme de sa vie Thierry
+[0:30:50] qui l'accompagne bien sûr de Corse.
+[0:30:52] Applaudissons également Sonia qui est mise en difficulté
+[0:30:55] parce que la prof d'anglais est passée au route.
+[0:30:58] Et une salve d'applaudissements pour Victor.
+[0:31:02] étudiante en histoire très très très très très sympathique et puis alors là on
+[0:31:07] est un petit peu embêté parce que le fait est que vous êtes sur la célé de
+[0:31:11] Sonia suite à l'intitulé de cette question qui disait qu'elle membre de
+[0:31:14] la famille de Victor Hugo atteint de graves troubles mentaux a fini sa vie à
+[0:31:18] l'asile de Charenton vous avez opté Solange pour sa mère sa maman Sophie
+[0:31:27] Alors Sonia, est ce que vous allez continuer avec nous ? La réponse est aïe aïe aïe
+[0:31:39] Et c'est son frère Eugène, et Sonia va continuer notre émission
+[0:31:45] Et aïe aïe aïe, je suis vraiment confus pour Solange
+[0:31:49] On peut applaudir très très fort Solange, il est venu de Corse
+[0:31:53] Vous avez une belle âme, sachez-le, et vous avez beaucoup de connaissances également, et c'était pas évident, évident, on va voir quelques explications.
+[0:32:01] En fait, Victor Hugo et son frère aîné Eugène étaient très très proches jusqu'à ce qu'en 1822 Victor épouse Adèle Fouché qui était le grand amour secret d'Eugène.
+[0:32:10] Et Eugène, voilà, il avait la santé mentale assez fragile, donc il a été précipité dans la folie carrément jusqu'à sa mort à Charenton en 1837.
+[0:32:19] Il est vrai qu'Adèle H, Adèle Hugo, fille de Victor, elle aussi a souffert de graves troublements tôt.
+[0:32:25] Elle a fini sa vie dans un autre hôpital, c'était à Suren.
+[0:32:28] Quant au poème, c'était pour Léopoldine, sa fille morte, demain dès l'aube.
+[0:32:32] À l'heure blanchie, à la campagne, je partirai, je sais que tu m'attends.
+[0:32:35] Je vous invite quand même qu'on applaudisse aussi Victor, parce que ça fait partie des connaissances.
+[0:32:40] Et les connaissances sont récompensées.
+[0:32:42] Alors là, je suis désolé pour Solange, il repart quand même avec un très très beau cadeau.
+[0:32:45] C'est un avocat gauché, il vous plaît !
+[0:32:47] Solange, les brachettes et les merguez vont frediller tout l'été.
+[0:32:50] Voici l'incontournable de vos pique-niques, la magnifique mallette barbecue.
+[0:32:54] Je vous remercie vraiment.
+[0:32:56] Embrassez toute la Corse et c'est un plaisir.
+[0:32:59] Merci à vous, madame. Très, très, très, très, très belle votre santé.
+[0:33:03] Et maintenant, Victor n'a pas dit son dernier mot pour le coup fatal.
+[0:33:08] Sélection, sélection !
+[0:33:16] Samedi 18 août prochain, séjour de sélection.
+[0:33:19] et ces dernières se promènent dans toute la France.
+[0:33:21] Vous qui rêvez de devenir maître de blutin, n'hésitez plus.
+[0:33:25] Inscrivez-vous au 0149 34 55.
+[0:33:28] Vous pouvez aller sur le site maitef1.fr
+[0:33:30] Sonia, 30 000 euros au compteur.
+[0:33:36] On joue peut-être pour une dixième participation.
 [0:33:38] Pop ! Que fait un chien qui jappe ?
 [0:33:41] Il aboie.
-[0:33:42] Il aboie ! Et oui, japper, aboyer. Victor. Pop !
+[0:33:43] Il aboie !
+[0:33:44] Et oui, japper, aboyer, victoire.
 [0:33:47] De quel homme politique la phrase « Yes, we can » est-elle devenue le slogan de campagne ?
-[0:33:51] — Barack Obama. — Oui.
-[0:33:54] Sonia.
-[0:33:55] Pop !
-[0:33:56] Quel instrument appelle-t-on familièrement une six-cordes ?
-[0:33:59] — Une guitare. — Oui.
+[0:33:51] Barack Obama.
+[0:33:52] Oui.
+[0:33:53] Sonia.
+[0:33:54] Pop.
+[0:33:55] Quel instrument appelle-t-on familièrement une six cordes ?
+[0:33:59] Une guitare.
+[0:34:01] Oui.
 [0:34:02] Victor.
-[0:34:03] Pop !
+[0:34:03] Pop.
 [0:34:04] À quel département le vin jaune est-il associé ?
-[0:34:07] — Je passe. — Le jurat.
+[0:34:07] Je passe.
+[0:34:08] Le Jura.
 [0:34:09] Quel collier de diamants porte le nom d'un cours d'eau ?
-[0:34:13] — Paris. — Une rivière.
+[0:34:11] Paris.
+[0:34:12] Une rivière.
+[0:34:13] Une rivière !
 [0:34:15] Quel Français a remporté un Oscar après avoir composé la musique du Dr Jivago ?
 [0:34:19] Pass.
 [0:34:19] Maurice Jarre.
@@ -36,57 +80,63 @@
 [0:34:25] Oui !
 [0:34:26] Sonia.
 [0:34:28] Top !
-[0:34:29] A quelle guerre mirent fin les accords de paix de Dayton signés en 1995 ?
-[0:34:35] Euh, je passe.
+[0:34:29] À quelle guerre mirent fin les accords de paix de Dayton signés en 1995 ?
+[0:34:35] Euh... Je passe.
 [0:34:36] La guerre de la Bosnie-Herzégovine.
-[0:34:38] Dans quel sport s'est illustré l'Autrichien Niki Lauda ?
-[0:34:42] Formule 1.
-[0:34:43] Oui !
-[0:34:45] Victor, top !
+[0:34:38] Dans quel sport s'est illustré l'Autrichien Nikita Oda ?
+[0:34:41] Fournilin.
+[0:34:42] Oui !
+[0:34:44] Victor.
+[0:34:46] Top !
 [0:34:47] Comment s'appelle la petite fille héroïne du magicien d'Oz ?
 [0:34:50] Je passe.
-[0:34:51] Dorothy, au collège, comment appelle-t-on familièrement la salle réservée aux enseignants entre les cours ?
-[0:34:56] Salle des profs ?
-[0:34:57] Eh ben c'est des profs en vente.
-[0:34:59] Eh ben non.
-[0:35:00] Sonia, top !
-[0:35:02] De quelle île Bretonne, la commune du Palais, est-elle le chef lieu de canton ?
-[0:35:07] L'île... je ne sais pas.
+[0:34:51] Dorothy.
+[0:34:52] Au collège, comment appelle-t-on familièrement la salle réservée aux enseignants entre les cours ?
+[0:34:56] Salle des profs.
+[0:34:57] Eh ben c'est des parvenants.
+[0:34:58] Eh ben non.
+[0:34:59] Sonia.
+[0:35:01] Top !
+[0:35:02] De quelle île Bretonne, la commune du Palais, est-elle le chef-lieu de Canton ?
+[0:35:07] L'île...
+[0:35:09] Je ne sais pas.
 [0:35:10] Belle île !
 [0:35:11] Près de quelle capitale les pyramides de Gizeh se trouvent-elles ?
 [0:35:14] Le Caire.
-[0:35:16] Oui.
-[0:35:18] Les chronomètres sont à quasi-égalité.
-[0:35:20] Victor.
-[0:35:22] Dans quel domaine artistique oeuvre
-[0:35:24] Ariane Mnouchkine ?
+[0:35:15] Le Caire, oui.
+[0:35:17] Les chronomètres sont à quasi-égalité.
+[0:35:20] Victor, pop !
+[0:35:22] Dans quel domaine artistique oeuvre Ariane Mnouchkine ?
+[0:35:25] Pass.
 [0:35:26] Le théâtre.
-[0:35:28] Quels animaux trouve-t-on dans une sou ?
-[0:35:30] Les souris.
-[0:35:32] Des cochons.
-[0:35:34] Quelle était la nationalité de Jules Dassin ?
-[0:35:36] Français.
-[0:35:38] Américaine.
-[0:35:40] Quelle était la couleur naturelle des cheveux de Claude François ?
-[0:35:42] Blanc ! Dans quel sport s'illustre le limoges CSP ?
-[0:35:47] Le basketball ! Claude François, il n'était pas brun !
-[0:35:51] Oui, non, mais j'ai pas compris la question.
-[0:35:52] Claude François était blanc !
+[0:35:27] Quels animaux trouve-t-on dans une sou ?
+[0:35:29] Les souris.
+[0:35:30] Des cochons !
+[0:35:31] Quelle était la nationalité de Jules Dassin, le père de Joe Dassin ?
+[0:35:35] Français.
+[0:35:36] Américaine.
+[0:35:37] Quelle était la couleur naturelle des cheveux de Claude François ?
+[0:35:40] Brun.
+[0:35:41] Blanc !
+[0:35:42] Dans quel sport s'illustre le limoges CSP ?
+[0:35:46] Le basketball.
+[0:35:48] Claude François, il n'était pas brun.
+[0:35:50] Non, mais je n'ai pas compris la question.
+[0:35:52] Claude François était blanc.
 [0:35:54] Je pensais qu'il avait fait une couleur sur la question.
-[0:35:57] Eh ben là, la couleur est belle pour Sonia qui reste maître de mini !
-[0:36:02] Bravo ! Désolé !
-[0:36:08] Bravo tout de même à Victor, qui a très bien tenu le pavé.
-[0:36:12] Victor, regardez, écoutez, il y a un superbe week-end, pourquoi pas, avec Noémie.
-[0:36:17] Voilà, si elle est contente oui.
-[0:36:21] Victor, pour vous, pour Noémie, maison d'hôte, château, il y a encore 4 étoiles.
-[0:36:24] Voici un séjour en chanteur de 3 jours pour 2 personnes dans la région qui vous plaira.
+[0:35:56] Et bien là, la couleur est belle pour Sonia qui reste maître de mini.
+[0:36:02] Bravo, désolé.
+[0:36:04] Bravo tout de même à Victor qui a très bien tenu le pavé Victor regardez, écoutez, il y a un superbe week-end pourquoi pas avec Noémie
+[0:36:17] Voilà, c'est à l'écoute de Paris
+[0:36:19] Victor pour vous, pour Noémie, maison d'hôte, château, bien encore 4 étoiles, voici un séjour en chanteur de 3 jours pour 2 personnes dans la région qui vous plaira
 [0:36:28] On tente aujourd'hui la somme maximale à partager avec vos 32 000 euros en coups de mètre.
-[0:36:37] Là, moi, je vous sentez partir.
-[0:36:43] Ah oui, moi aussi, encore, indécidément.
-[0:36:45] Moi, je me suis dit, elle va partir.
-[0:36:46] Je me fais des frayeurs.
-[0:36:47] Mais là, vous passez au rouge. Vous êtes habillée en rouge.
-[0:36:49] Oui, encore. À cause de ça, je vais arrêter le rouge maintenant.
-[0:36:51] Oh la la la la la la. Première question pour Sonia. Oui, je vois bien.
-[0:36:57] C'est beaucoup d'émotions.
-[0:36:58] C'est vrai, première question, qu'achète-t-on chez un primeur de la viande ?
+[0:36:42] Là, moi, je vous sentais partir.
+[0:36:44] Ah oui, moi aussi, encore, indécidément.
+[0:36:46] Moi, je me suis dit, elle va partir.
+[0:36:47] Je me fais des frayeurs.
+[0:36:48] Mais là, vous passez au rouge, vous êtes habillée en rouge.
+[0:36:50] Mais oui, encore, à cause de ça, je vais arrêter le rouge maintenant.
+[0:36:52] Oh la la la la la la. Première question pour Sonia. Oui, je vois bien.
+[0:36:58] C'est beaucoup d'émotions.
+[0:36:59] C'est vrai. Première question.
+[0:37:01] Cachette de thon chez un primeur de la viande.

@@ -1,72 +1,125 @@
-# 10213207318830324 15/05/2018 fenêtre 0:32:35 -> 0:37:33 (Whisper medium)
-[0:32:35] Qu'est-ce que l'on ressent avant de monter sur scène ?
-[0:32:37] Le track.
-[0:32:39] Eh oui ! Alors c'est rigolo.
-[0:32:41] Parce que, effectivement,
-[0:32:43] quand je monte sur scène,
-[0:32:45] j'ai le trick track,
-[0:32:47] l'affaire dans le sac.
-[0:32:49] I, O, Tiens, avec un O.
-[0:33:03] Bonjour à tous, bonjour à toutes.
-[0:33:05] Voici Netco !
-[0:33:09] A, E, I, O.
-[0:33:11] Bonjour à tous, bonjour à tous.
-[0:33:13] Avec un O, il y a Véran !
-[0:33:15] Merci de nous avoir en votre compagnie chaque midi, moi je trouve ça merveilleux Netco, comment vous avez décidé, vous quand même, bon vous vivez à Nice, maintenant vous travaillez dans un grand hôtel, c'est ça à Nice, à la réception, vous parlez plusieurs langues, genre Bulgar, Anglais, Français, tout de même, d'accord je vous félicite, et comment vous avez eu le déclic de venir chez nous comme ça, au Douze Coups ?
-[0:33:44] En fait, votre émission m'a beaucoup aidé quand j'étais arrivé en France.
-[0:33:48] Parce que je cherchais une émission qui pourrait m'aider avec mon français.
-[0:33:53] Et par hasard, je suis tombé sur les 12 coups de midi.
-[0:33:56] J'ai adoré le concept.
-[0:33:58] Et je regardais tous les replays en fait.
-[0:34:00] Je me suis mis tous les replays disponibles.
-[0:34:02] Et j'ai tout regardé, j'écoutais, j'apprenais et voilà.
-[0:34:05] Donc ça m'a beaucoup aidé.
-[0:34:07] Ça fait plaisir !
-[0:34:10] Le parcours était extraordinaire.
-[0:34:13] Il a vraiment choisi son destin à l'âge de 18 ans. Partir de Bulgarie comme ça, ça mérite l'esprit.
-[0:34:21] Ah oui, il faut du courage.
-[0:34:23] Et tout le temps. Et je sais que vous en avez aussi Véronique. Alors là, courage, courage. Attention, c'était à vous Véron.
-[0:34:29] En boucherie, de quel animal provient le morceau appelé épigramme ?
-[0:34:35] L'anion en peinture. Quelle est, par définition, la spécialité d'un portraitiste ?
-[0:34:42] Ben les portraits.
+# 10213207318830324 15/05/2018 fenêtre 0:30:05 -> 0:37:33 (Whisper medium)
+[0:30:05] Une dévotion, pourquoi pas, une religion.
+[0:30:09] L'hindouisme.
+[0:30:11] L'islam.
+[0:30:13] Le bouddhisme.
+[0:30:15] Le christianisme.
+[0:30:19] Netko, à votre avis, de quelle religion Shiva, Brahma et Vishnu sont-ils des divinités ?
+[0:30:27] Je dirais l'hindouisme.
+[0:30:29] Je vous parle.
+[0:30:32] Vaguement.
+[0:30:33] C'est... et bien oui Netco !
+[0:30:38] Je vais pouvoir en profiter immédiatement.
+[0:30:53] Voici un appareil photo instantané avec la large palette d'options.
+[0:30:56] Vous êtes super, super. Merci à vous.
+[0:30:58] Un plaisir de vous avoir eu à midi.
+[0:31:00] Allez rejoindre bien évidemment vos amis, la famille dans le public.
+[0:31:03] Netco, Véro, Coupatot.
+[0:31:12] On ne dit pas Coupatot.
+[0:31:14] Ben non.
+[0:31:15] Bon alors les sélections, samedi prochain, 19 mai, rendez-vous à Saint-Quentin, à Nice et à Orléans
+[0:31:21] pour participer à nous supprimer dans la sélection.
+[0:31:23] Très bien.
+[0:31:24] Asscrivez-vous au 0149 34 5020 ou bien allez sur le site mytf1.fr
+[0:31:29] On croise les voies devant vous.
+[0:31:31] Évidemment, Netco, on commence avec Véronique.
+[0:31:34] Aujourd'hui, prête Véron ?
+[0:31:36] Oui.
+[0:31:37] Pop ! Quelle danse sert à désigner la lettre T dans l'alphabet de l'aviation ?
+[0:31:41] Tango.
+[0:31:43] Tango.
+[0:31:45] Netco.
+[0:31:46] Pop ! Au tribunal, comment appelle-t-on le résultat de la délibération du jury ?
+[0:31:51] Pass.
+[0:31:52] Le verdict, quel mot est associé à la fois à une autoroute et à un soutien-gorge ?
+[0:31:58] Pass.
+[0:31:58] La bretelle, qui fut secrétaire général de la CFDT pendant les années 70 et 80 ?
+[0:32:04] Pass.
+[0:32:04] Aide-mon-mer, par quel océan la Tanzanie est-elle bordée ?
+[0:32:09] Pacifique.
+[0:32:10] Indien, quel oiseau dont on utilise les plumes dans les édredons est l'héder ?
+[0:32:15] Pass.
+[0:32:16] Canard, quel morinement avec esthétique désigne les produits de beauté ?
+[0:32:21] Je passe.
+[0:32:22] Cosmétique.
+[0:32:23] Au cinéma début 2018, quel acteur incarne Winston Churchill dans Les heures sombres ?
+[0:32:29] Je passe.
+[0:32:31] Gary Oldman.
+[0:32:32] Quel mot désigne la peur que l'on ressent avant de monter sur scène ?
+[0:32:36] Je traque.
+[0:32:37] Alors c'est rigolo parce que effectivement, maintenant que je monte sur scène, j'ai
+[0:32:46] le trick-trap, l'affaire dans le sac.
+[0:32:49] Qui tient avec un haut ? Bonjour à tous, bonjour à toutes.
+[0:33:05] NETCO !
+[0:33:07] A, E, I, O !
+[0:33:09] Tiens, bonjour à toutes, bonjour à tous
+[0:33:11] avec Aoya Véran !
+[0:33:13] Merci
+[0:33:15] de nous avoir en votre compagnie
+[0:33:17] chaque midi. Moi je trouve ça
+[0:33:19] merveilleux, NETCO, comment vous avez décidé
+[0:33:21] vous quand même, bon
+[0:33:23] vous vivez à Nice, maintenant
+[0:33:25] vous travaillez dans un grand hôtel, c'est ça, à Nice
+[0:33:27] à la réception ?
+[0:33:29] Absolument oui. Vous parlez plusieurs langues ?
+[0:33:31] Oui. Genre Bulgar ?
+[0:33:33] anglais, français. Tout de même? Oui. D'accord, je vous félicite. Merci. Et comment vous avez eu le déclic de venir chez nous comme ça aux 12 coups?
+[0:33:43] En fait, votre émission m'a beaucoup aidé quand j'étais arrivé en France. Oui. Parce que je cherchais une émission qui pourrait m'aider avec mon français.
+[0:33:52] Et par hasard, je suis tombé sur les 12 coups de midi. J'ai adoré le concept. Et je regardais tous les replays.
+[0:33:59] Je me suis mis tous les replays disponibles et j'ai tout regardé, j'écoutais, j'apprenais.
+[0:34:04] Donc ça m'a beaucoup aidé.
+[0:34:07] Ça me fait plaisir !
+[0:34:10] Le parcours est extraordinaire.
+[0:34:13] Il a vraiment choisi son destin à l'âge de 18 ans.
+[0:34:17] Partir de Bulgarie comme ça, ça mérite le respect.
+[0:34:20] Ah oui, il faut du courage.
+[0:34:23] Et tout le temps. Et je sais que vous en avez aussi Véronique.
+[0:34:25] Alors là, courage, courage, attention, c'était à vous, Véran.
+[0:34:30] Top !
+[0:34:30] En boucherie, de quel animal provient le morceau appelé épigramme ?
+[0:34:35] Pass.
+[0:34:36] L'anion en peinture.
+[0:34:38] Quelle est, par définition, la spécialité d'un portraitiste ?
+[0:34:42] Bah les portraits.
 [0:34:44] Ça semblait effectivement évident.
-[0:34:46] Sur la cuisine moins bien, mais sur les portraits beaucoup mieux.
-[0:34:49] Je vous ai dit, je n'aime pas faire la cuisine, donc...
-[0:34:51] Oui, non, on ne parle même pas, on ne va pas l'énerver avec ça.
-[0:34:54] Pas de sang entre nous.
-[0:34:56] Vous faites la cuisine, vous ?
-[0:34:58] Non, il n'aime pas non plus.
-[0:35:00] Il n'aime pas non plus.
-[0:35:05] Je peux ?
-[0:35:07] Mais pas du tout la cuisine, alors Netco ?
+[0:34:47] Sur la cuisine, moins bien, mais sur les portraits, beaucoup mieux.
+[0:34:49] Je vous ai dit, j'aime pas faire la cuisine, donc...
+[0:34:51] Ouais, ça, non, on parle même pas, on va pas l'énerver avec ça, hein.
+[0:34:54] Pompompompompompompompompompompompompompomp...
+[0:34:55] Pas de sang entre nous hein? Oh! Vous faites la cuisine vous?
+[0:34:58] Non, je déteste. Non, il aime pas non plus.
+[0:35:00] Il aime pas non plus.
+[0:35:05] Je peux?
+[0:35:09] Mais pas du tout la cuisine alors, Nettko?
 [0:35:12] Non, j'aime pas trop.
-[0:35:14] Mais quand vous êtes seul, vous faites quoi ?
+[0:35:13] Ouais! Mais quand vous êtes seul, vous faites quoi?
 [0:35:16] Je m'achète des choses à réchauffer ou je me fais des pâtes.
-[0:35:20] Netco, c'est à vous.
+[0:35:19] Oui, je viens aussi!
+[0:35:22] Nettko, c'est à vous!
 [0:35:25] Quel symbole compose généralement le code d'un cadenas ?
-[0:35:30] Des chiffres.
-[0:35:32] En 2017, dans quel pays a été organisé le mondial de handball masculin ?
-[0:35:36] C'était la France.
-[0:35:37] Véronique reviendra demain midi
-[0:35:45] pour Netgoo et ses amis de la Joie Festival Z
-[0:35:51] Netgoo pour satisfeurs aux envies de plage, de soleil
-[0:35:54] nous vous offrons un week-end sur mesure en barre de mer
-[0:35:56] pour 2, pour 3 ou pour 4 personnes
-[0:36:00] Merci infiniment, je vous embrasse, vous êtes un super Netgoo
-[0:36:04] C'était ta plaisir
-[0:36:07] Netco était dans la place, et maintenant Véronique tente un nouveau coup de maître.
-[0:36:20] Fantastique de découvrir des gens différents tous les jours au 12 coups de midi de tous les horizons.
-[0:36:27] Et moi j'adore, j'adore, j'adore, j'adore.
-[0:36:29] Véronique, là hier on a passé effectivement ce cap des 200 000 euros.
+[0:35:30] Je ne sais pas.
+[0:35:31] Des chiffres !
+[0:35:32] En 2017, dans quel pays a été organisé le mondial de handball ?
+[0:35:35] Max Tudelin, c'était la France !
+[0:35:37] Véronique reviendra demain midi !
+[0:35:41] Bravo !
+[0:35:45] Pour René Chou et ses amis de la Joie Festival Zest !
+[0:35:51] Necto pour satisfeurs aux envies de plage, de soleil !
+[0:35:54] Nous vous offrons un week-end sur mesure en barre de mer
+[0:35:56] pour 2, pour 3 ou pour 4 personnes !
+[0:36:00] Merci infiniment, je vous embrasse, vous êtes un super netco.
+[0:36:04] C'était un plaisir, netco était dans la place et maintenant Véronique tente un nouveau coup de mètre.
+[0:36:13] Fantastique de découvrir des gens différents tous les jours, au 12 coups de midi, de tous les horizons et moi j'adore, j'adore, j'adore, j'adore.
+[0:36:29] Véronique, là, hier, on a passé effectivement ce cap des 200 000 euros.
 [0:36:35] Les téléspectateurs furent nombreux à s'inscrire par le 3680.
-[0:36:41] Nous avons aujourd'hui cette possibilité de partager 10 000 euros également par Texto.
+[0:36:41] Nous avons aujourd'hui cette possibilité de partager 10 000 euros également par texto.
 [0:36:48] Première question, quelle arme de tir les athlètes utilisent-ils lors d'un biathlon ?
-[0:36:55] Un lance-pierre, un harpon, l'autre ?
-[0:37:00] L'autre, une carabine.
-[0:37:02] Derrière l'autre, il y a une carabine, c'est la bonne réponse.
-[0:37:09] Deuxième question, quelle ville des Etats-Unis est surnommée la grosse pomme?
-[0:37:18] Est-ce Los Angeles?
-[0:37:20] New York?
-[0:37:22] L'autre?
-[0:37:24] New York.
-[0:37:26] Derrière l'autre, il y a Las Vegas et ça marche.
+[0:36:54] Un lance-pierre, un harpon, l'autre ?
+[0:36:59] L'autre ? Une carabine ?
+[0:37:01] Derrière l'autre, il y a une carabine, c'est la bonne réponse.
+[0:37:09] Deuxième question, quelle ville des Etats-Unis est surnommée la grosse pomme ?
+[0:37:18] S. Los Angeles. New York.
+[0:37:22] L'autre ?
+[0:37:23] New York.
+[0:37:25] Derrière l'autre, il y a Las Vegas et ça marche !

@@ -1,64 +1,109 @@
-# 10213201826813027 14/05/2018 fenêtre 0:32:23 -> 0:37:03 (Whisper medium)
-[0:32:23] Tout simplement. Véronique. Top !
-[0:32:26] De quel pays d'Europe est-elle originaire, l'écrivain Cervantes ?
-[0:32:30] Espagne. Oui. Neige. Top !
+# 10213201826813027 14/05/2018 fenêtre 0:29:53 -> 0:37:03 (Whisper medium)
+[0:29:53] Véronique ou Neige ?
+[0:29:55] Je vais défier Neige.
+[0:29:59] Neige, attention.
+[0:30:02] Tempête sur le placeau.
+[0:30:04] Tout à l'heure nous avions les excellents thèmes,
+[0:30:07] îles et des nôtres.
+[0:30:09] Les îles ont réussi à Véronique avec les Baléars et Mayork.
+[0:30:14] Maintenant, qui sont des nôtres ?
+[0:30:17] Nous avons Balzac, Baudelaire, Flaubert, Sade.
+[0:30:21] Sade, ils sont des nôtres, ils sont de chez nous.
+[0:30:24] À votre avis, qui parmi ces quatre se prénommait honoré ?
+[0:30:29] Balzac, honoré de Balzac.
+[0:30:33] Gustave Flaubert, les autres je ne sais plus mais Balzac c'est...
+[0:30:38] Marquis de Sade.
+[0:30:39] Ah oui, Marquis de Sade.
+[0:30:40] Charles Baudelaire.
+[0:30:42] Je ne sais pas comment il s'appelait Sade en fait, vous savez ça Véran ?
+[0:30:45] Peut-être Maximilien ou un nom un peu long il me semble, un prénom un petit peu long.
+[0:30:49] Vous êtes, on va nous le dire dans un instant pour l'instant, est-ce que Balzac est honoré ?
+[0:30:55] Oui !
+[0:30:57] Mais j'ai dit ça, ça s'appelait comment ?
+[0:31:04] Donatien à Donatien, en soi.
+[0:31:06] C'est un verre, c'est des Donatiens.
+[0:31:09] Pour l'instant, eh bien, on va vous Donatier un appareil photo très élégant et très esquivable.
+[0:31:16] Vous pouvez mortaliser vos plus beaux instants et en profiter immédiatement.
+[0:31:20] Voici un appareil photo spontané avec sa large palette d'options.
+[0:31:23] Le morbillon était dans la place. Et puis si vous pouvez me faire les carreaux, ça m'arrangera. Merci à tous.
+[0:31:29] Merci, bravo ! Et voici le fatal coup ! C'est un moment fatal.
+[0:31:45] Samedi prochain, 19 mai, faites passer l'info, les sélections s'installent pour la journée à Saint-Quentin, à Nice et à Orléans.
+[0:31:52] Venez prendre un grand bail de bonne humeur et devenez peut-être maître en appelant le 0149 3450
+[0:31:59] ou bien en allant sur le site mytf.fr
+[0:32:02] Vous êtes prête Véronique ?
+[0:32:04] Oui.
+[0:32:05] Au cinéma, quel mot est associé à Furious dans une saga avec Vin Diesel ?
+[0:32:09] Fast.
+[0:32:10] Très bien.
+[0:32:11] Neige prête ?
+[0:32:12] Prête.
+[0:32:13] Quelle ville est à l'honneur dans le point sonneur des Lydas de Serge Gainsbourg ?
+[0:32:17] Passe.
+[0:32:18] Paris.
+[0:32:19] Habituellement, quelle pâte mettons sur la brosse pour se laver les dents ?
+[0:32:22] Dans le fiffrice.
+[0:32:23] Tout simplement.
+[0:32:25] Véronique.
+[0:32:26] De quel pays d'Europe était originaire l'écrivain Cervantes ?
+[0:32:30] Espagne.
+[0:32:31] Oui, neige.
+[0:32:33] Top !
 [0:32:34] Quel est le plus vaste pays insulaire africain ?
-[0:32:37] L'Afrique. Madagascar.
-[0:32:39] Quelle ancienne chanteuse du groupe No Dupte interprète What You Waiting For ?
+[0:32:37] Madagascar.
+[0:32:39] Quelle ancienne chanteuse du groupe No Dupte
+[0:32:41] interprète What You Waiting For ?
 [0:32:43] Britney Spears. Gwen Stefani.
-[0:32:45] Quelle professionnelle affiche sur sa vitrine et les tarifs du forfait chant point coupe brochet ?
-[0:32:50] Le coiffeur.
-[0:32:52] Vous voulissez les cheveux ou pas ?
-[0:32:54] Je prends rien en soin.
-[0:32:56] Des huiles, des masques.
-[0:32:58] Je les fais moi-même, des fois même.
-[0:33:00] C'est un truc de dingue.
-[0:33:02] C'est la mode quoi.
-[0:33:04] Oui, mais après ça va pas à tout le monde non plus.
-[0:33:06] Ça c'est vrai.
-[0:33:08] C'est comme la pub.
+[0:32:45] Quelle professionnelle affiche sur sa vitrine les tarifs du forfait
+[0:32:48] chant point coupe brochet ? Le coiffeur.
+[0:32:52] Vous vous lisez les cheveux ou pas ?
+[0:32:54] Je prends grains, oui.
+[0:32:56] Des huiles, des masques,
+[0:32:59] J'ai les fait moi-même, des fois même.
+[0:33:01] C'est un truc de dingue, c'est la mode, quoi !
+[0:33:04] Oui, mais après, ça va pas à tout le monde non plus.
+[0:33:07] C'est vrai. C'est comme la pub.
+[0:33:09] C'est comme la pub.
 [0:33:10] Ça va pas à tout le monde quand ça arrive.
-[0:33:24] Je voudrais remercier tous les enfants
-[0:33:26] qui me font des cadeaux extraordinaires.
-[0:33:28] Il y a un petit pingouin qui m'a été offert par une petite fille.
-[0:33:30] tu t'appelles ma puce ? Lève-toi ! Léonie qui m'a fait ce très très très très beau porte-clé.
-[0:33:36] Cette émission est pour tous les enfants. Merci Léonie, tu es un amour. Cette émission est pour toi.
-[0:33:43] Vous m'avez jamais fait le pain de loin. Jamais ! Vous voyez ce que je veux dire ? Voilà, merci à
-[0:33:52] maman. C'est mamie qui est là aussi non ? Il y a maman et mamie, il y a les trois générations de
-[0:33:56] Merci à toutes les trois, merci beaucoup, c'est un plaisir aujourd'hui de recevoir Véronique, 40ème participation, peut-être passer sur le cap des 200 000 euros.
-[0:34:09] Est-ce que Neige va résister ou est-ce que Neige va tomber, nous n'en savons rien pour l'instant, Neige est là !
-[0:34:15] Véronique, c'était à vous si vous êtes prête.
-[0:34:21] Quelle pont vénitien relie les anciennes prisons au palais des doges ?
-[0:34:26] Le pont des soupirs.
-[0:34:28] Excellent dit-elle dans un soupir.
-[0:34:30] Neige.
-[0:34:32] Comment s'appelle la gueunon de Tarzan ?
-[0:34:35] Pass.
-[0:34:36] Cheetah.
+[0:33:14] Je voudrais remercier tous les enfants qui me font des cadeaux extraordinaires.
+[0:33:27] Il y a un petit pingouin qui m'a été offert par une petite fille.
+[0:33:30] Comment tu t'appelles ma puce ? Lève-toi !
+[0:33:32] Léonie, qui m'a fait ce très très très beau porte-clé.
+[0:33:37] Cette émission est pour tous les enfants. Merci Léonie, tu es un amour.
+[0:33:42] Cette émission, elle est pour toi. Vous m'avez jamais fait le pingouin.
+[0:33:48] Jamais. Vous voyez ce que je veux dire. Voilà, merci à maman. C'est mamie qui est là aussi, non ?
+[0:33:54] Il y a maman et mamie, il y a les trois générations de Léonie. Merci à toutes les trois. Merci beaucoup.
+[0:33:59] C'est un plaisir aujourd'hui de recevoir Véronique, 40ème participation.
+[0:34:06] Peut-être passer sur le cap des 200 000 euros.
+[0:34:10] Est-ce que Neige va résister ou est-ce que Neige va tomber ?
+[0:34:13] Nous n'en savons rien pour l'instant. Neige est là !
+[0:34:16] Véronique, c'était à vous si vous êtes prête.
+[0:34:22] Quel pont vénitien relie les anciennes prisons au palais des Doges ?
+[0:34:27] Le pont des soupirs.
+[0:34:29] Excellent, dit-elle dans un soupir.
+[0:34:31] Neige, top !
+[0:34:33] Comment s'appelle la vieux nom de Tarzan ?
+[0:34:36] Passe.
 [0:34:37] Avec le jarret de quel animal prépare-t-on l'osso buco ?
-[0:34:41] Du bœuf.
-[0:34:42] Le veau.
+[0:34:41] Le veau !
 [0:34:43] Qui a dit j'arrêterai de faire de la politique quand les politiciens arrêteront de nous faire rire ?
-[0:34:48] Pass.
-[0:34:49] Coluche.
-[0:34:50] Dans laquelle de ces chansons Jacques Dutronc dit-il
-[0:34:52] Je retourne ma veste toujours du bon côté ?
-[0:34:55] L'opportuniste qui chante Douce France en 1943
-[0:35:00] Brel
-[0:35:01] Charles Trenet
-[0:35:02] Quel personnage de Star Wars l'acteur Mark Hamill incarne-t-il ?
-[0:35:08] C'était Luke Skywalker !
-[0:35:11] Eh bien sachez qu'elle a la tête dans les étoiles
-[0:35:14] C'est un peu notre star dans les étoiles
-[0:35:16] Elle gagne les combats et les guerres
-[0:35:18] C'est Véronique qui reviendra demain !
-[0:35:57] 20 000 euros, la somme est énorme, peut-être ce pic, ce cap va-t-il être franchi aujourd'hui ?
-[0:36:03] 20 000 euros à partager avec vous et les compteurs sont ouverts tout est
-[0:36:07] ouvert bien évidemment pour vous 36 80 le mot midi au 7 13 13
-[0:36:11] préparez-vous à pianoter c'est on jamais première question pour vous
-[0:36:14] cher Véronique de quel ouvrage autobiographique Charles de Gaulle est-il
-[0:36:20] l'auteur il peut être l'auteur de va comprendre Charles ou une vie de
-[0:36:31] déconneur. Ça vous fait rire ça ? Ou l'autre ? Je dirais l'autre. Derrière l'autre,
-[0:36:44] il y a mémoire de guerre. Ah ben c'est peut-être mieux ça. Que la vie de
-[0:36:50] déconneur ? Oui, c'est peut-être mieux. C'est une première bonne réponse à Dites-nous.
-[0:37:00] C'est un ouvrage écrits en 3 temps.
+[0:34:49] Coluche ! Dans laquelle de ses chansons Jacques Dutronc dit-il
+[0:34:53] « Je retourne ma veste toujours du bon côté » ?
+[0:34:56] L'opportuniste qui chante « Douce France » en 1943 ?
+[0:35:01] Charles Renet !
+[0:35:03] Quel personnage de Star Wars, l'acteur Mark Hamill, incarne-t-il ?
+[0:35:09] C'était Luke Skywalker !
+[0:35:11] Eh bien, sachez qu'elle a la tête dans les étoiles. C'est un peu notre star dans les étoiles.
+[0:35:16] Elle gagne les combats et les guerres. C'est Véronique qui reviendra demain !
+[0:35:20] Aujourd'hui de plage et de soleil, nous on vous offre un week-end sur le musée en bord de mer, coups de coups proche pour 4 personnes
+[0:35:37] Vive MIM !
+[0:35:39] C'était cool, merci de vous avoir ici dans le public maintenant et merci à vous de nous avoir chez vous, voici peut-être les 20 000 !
+[0:35:50] 20 000 euros la somme est énorme, peut-être ce pic, ce cap va-t-il être franchi aujourd'hui ?
+[0:36:02] aujourd'hui, 20 000 euros à partager avec vous. Les compteurs sont ouverts, tout est
+[0:36:07] ouvert, bien évidemment pour vous 36,80 le bon midi au 7 13 13. Préparez-vous à
+[0:36:11] pianoter, sait-on jamais. Première question pour vous, cher Véronique, de quel ouvrage
+[0:36:18] autobiographique Charles de Gaulle est-il l'auteur ? Il peut être l'auteur de
+[0:36:25] va comprendre Charles ou une vie de déconneur ou l'autre derrière l'autre
+[0:36:44] il y a mémoire de guerre que la vie de déconneur
+[0:36:52] C'est peut-être mieux.
+[0:36:54] C'est une première bonne réponse.
+[0:36:59] Dites-nous.

@@ -1,143 +1,174 @@
-# 10214664735904840 19/12/2018 fenêtre 0:32:57 -> 0:42:05 (Whisper medium)
-[0:32:57] Ah bah, on n'est pas ravi d'aller à la fourrière municipale.
+# 10214664735904840 19/12/2018 fenêtre 0:30:27 -> 0:42:05 (Whisper medium)
+[0:30:27] Quel sportif est bien associé au sport qu'il pratique ou pratiquait à haut niveau ?
+[0:30:49] Alors là, il n'y a qu'un seul intrus éviteux, c'est Jeanette qui répond en premier.
+[0:30:57] C'est intéressant parce qu'on le connaît du côté rugby, mais est-ce qu'il a pratiqué du foot ?
+[0:31:04] J'en sais rien.
+[0:31:05] Eh ben c'est une bonne réponse !
+[0:31:08] Oui, quand il était tout jeune, c'était la coupe Gambardella. Il a participé.
+[0:31:13] Océane.
+[0:31:14] Sébastien Flut, cyclisme.
+[0:31:16] Flut ? Cyclisme ? Ah bah Flut c'est la mauvaise !
+[0:31:21] Lui il est connu uniquement pour le tir à l'arc du champion olympique en 92.
+[0:31:25] Roi de cyclisme, flûte à l'oeuvre.
+[0:31:27] Alors, Janie Longo a fait du ski ?
+[0:31:29] Oui, quand elle était toute jeunette.
+[0:31:31] Championne de France quand même, à l'époque.
+[0:31:33] Mais non !
+[0:31:34] Oui, en 1979, championne universitaire de ski alpin.
+[0:31:36] Oh flûte !
+[0:31:38] Fabien Barthez !
+[0:31:40] Le automobile, championne de France, grand tourisme en 2013.
+[0:31:43] Mais ça, je le savais !
+[0:31:45] Vous voyez, il avait déjà les lunettes !
+[0:31:48] Bichente Lizaritsu !
+[0:31:50] Et bien oui, championne d'Europe de Jiu-Jitsu !
+[0:31:52] Elle a fait les championnats d'Europe de jiu-jitsu.
+[0:31:55] Lucas Alphorn, pilote automobile, je le savais parce que c'était Paris-Dakar.
+[0:31:58] Ouais, voilà, ainsi que les 24 heures du Mans quand même.
+[0:32:00] Et Sébastien Loeb.
+[0:32:02] Oui, la gym, donc il a été gymnaste de ses 3 à 15 ans et 4 fois champion d'Alsace.
+[0:32:07] Eh ben dis donc, dis donc, dis donc, Océane malheureusement passe au rouge
+[0:32:13] et qui dit à le rouge dit à le duel !
+[0:32:19] Océane, Ginette de Bordeaux, Tristan de Toulouse, c'est le sud-ouest qui est là, vous choisissez ?
+[0:32:30] Bordeaux.
+[0:32:31] Ginette, Ginette, 86 ans, vraiment alors je pense c'est une matinée extraordinaire,
+[0:32:44] Tout à l'heure, nous avions un petit coin de paravis.
+[0:32:49] Alors les petits coins ont réussi pour le premier duel maintenant paravis.
+[0:32:57] Ah bah, on est pas ravis d'aller à la fourrière municipale.
 [0:33:02] Non plus pour les refuges pour animaux.
-[0:33:06] On n'est pas ravi quand on voit un cimetière pour chats.
-[0:33:10] On n'est pas ravi quand on voit une boucherie chevaline.
-[0:33:14] Quel type d'établissement est géré par la SPA ?
-[0:33:19] Ben, le refuge pour animaux.
+[0:33:06] On est pas ravis quand on voit un cimetière pour chats.
+[0:33:10] On est pas ravis quand on voit une boucherie chevaline.
+[0:33:14] Mais le type d'établissement est géré par la SPA.
+[0:33:19] Le refuge pour animaux.
 [0:33:23] Ça semble logique.
-[0:33:25] Est-ce que vous êtes accompagnée d'un animal dans la vie ?
-[0:33:29] J'ai un mari mais elle ne fait pas ouah ouah.
-[0:33:35] Et c'est la bonne réponse !
-[0:33:37] Ginette est en finale !
-[0:33:39] Pour le coup fatal,
-[0:33:41] le caddicado pour Oceane !
-[0:33:43] Oceane c'est votre nouveau partenaire de danse,
-[0:33:45] voici une adorable enceinte avec vous tous
-[0:33:47] et elle se dérange au rythme de vos playlists.
+[0:33:26] Est-ce que vous êtes accompagnée d'un animal dans la vie ?
+[0:33:28] J'ai un mari mais elle ne fait pas ouah ouah.
+[0:33:34] Et c'est la bonne réponse !
+[0:33:36] Ginette est en finale !
+[0:33:39] Pour le coup fatal, le cadicador Rosséane !
+[0:33:43] C'est notre nouveau partenaire de danse, voici une adorable enceinte avec vous tous, et elle se dérange au rythme de vos playlists.
 [0:33:49] Qu'est-ce qu'il y a Ginette ?
-[0:33:51] Je ne pensais pas arriver là.
-[0:33:53] Vous êtes au final et vous êtes au coup fatal. Merci à Océan, c'est un plaisir.
-[0:33:59] Et surtout, joyeux Noël. On sera avec vous samedi soir à 21h sur TF1.
-[0:34:05] Pour rire et rire encore, je me permets de faire un aller et retour avec vous.
-[0:34:11] Vous inquiétez pas, je vous apporterai votre petit potage.
-[0:34:14] C'est pour qu'on s'amuse, ça va, c'est pas long. Mais si vous voulez le faire.
-[0:34:19] Vous inquiétez pas, on va se... Non, non, mais vous inquiétez pas, je vous accompagne, attendez, elle tient une bouche quand même, 86 euros, vous rigolez ou quoi ?
+[0:33:51] Je ne pensais pas arriver.
+[0:33:53] Et bien vous êtes au final et vous êtes au coup fatal. Merci à Océane, c'est un plaisir.
+[0:33:57] Merci.
+[0:33:59] Et surtout un joyeux Noël. On sera avec vous samedi soir à 21h sur TF1.
+[0:34:04] Pour rire et rire encore, je me permets de faire un aller et retour avec vous.
+[0:34:10] Vous inquiétez pas, je vais vous apporter votre petite bouteille.
+[0:34:14] C'est pour qu'on te le dit, ça va, c'est pas long.
+[0:34:17] Mais si vous voulez le faire !
+[0:34:18] Vous inquiétez pas, on va se... Non, non, mais vous inquiétez pas, je vous accompagne, attendez...
+[0:34:23] Elle t'y arrête beaucoup quand même, 86 euros, vous rigolez ou quoi ?
 [0:34:27] J'en ai pas besoin !
-[0:34:30] Ça va pas être très long, j'aime le faire, le gosse ! Coup fatal !
-[0:34:40] Et n'oublions pas que l'on vous a réservé pour plus de 90 000 euros de canaux !
-[0:34:46] Le 24 décembre, il y aura un tirage au soir fantastique !
-[0:34:49] Tous ces canaux, Zest !
-[0:34:51] Une télé 8K, le voyage de rêve au Seychelles pour deux en hôtel de luxe, le chèque de 20 000 euros et la Ford Mustang fastback.
-[0:35:00] Là serai-nous maintenant tout de suite au 36,80 ou par texto le bon midi au 7,13,13.
-[0:35:07] Le tirage au sort c'est le 24 décembre.
-[0:35:15] Pour l'instant concentrez-vous, car c'est le coup fatal. Tristan, vous êtes prêt ?
-[0:35:19] Je suis prêt.
-[0:35:20] Top ! Comme son nom l'indique, de quel pays la musique K-Pop vient-elle ?
-[0:35:24] de la Corée du Sud.
-[0:35:26] Excellent.
-[0:35:27] Ginette.
-[0:35:28] Top.
-[0:35:29] À quelle couleur associent-on les numéros de téléphone gratuits ?
-[0:35:32] Rouge.
-[0:35:35] Vert.
-[0:35:36] Quel jour de la semaine d'émission Dim Dam Dom était-elle diffusé ?
+[0:34:29] Ça va pas être très long, j'aime le faire le gosse !
+[0:34:33] Coup fatal !
+[0:34:35] Et n'oublions pas que l'on vous a réservé pour plus de 90 000 euros de cadeaux le 24
+[0:34:48] décembre, il y aura un tirage au sort fantastique, tous ces cadeaux Z !
+[0:34:52] Une télé 8K, le voyage de rêve au Seychelles pour deux en hôtel de luxe, le chèque
+[0:34:57] de 20 000 euros et la Ford Mustang fastback !
+[0:35:00] Là serai-nous, maintenant tout de suite au 36,80, où part Texlo le vend midi
+[0:35:05] 7 13 13 le tirage ressort c'est le 24 décembre pour l'instant concentrez-vous
+[0:35:16] car c'est le coup fatal tristan vous êtes prêts je suis prêt top comme son
+[0:35:20] nom l'indique de quel pays la musique qui pop vient-elle de la corée du sud
+[0:35:25] excellent ginette top à quelle couleur associer
+[0:35:30] ton les numéros de téléphone gratuit rouge vert quel jour de la
+[0:35:37] la semaine, l'émission Dîmes dames d'Hommes était-elle diffusée ?
 [0:35:41] J'en sais rien.
-[0:35:43] Dimanche.
-[0:35:44] Quelle époque de course dans la boue clôt le pentathlon moderne ?
+[0:35:43] Dimanche, quelle époque de course dans la boue clôt le pentathlon moderne ?
 [0:35:48] J'en sais rien.
-[0:35:50] Le cross.
-[0:35:51] Les véhicules tels que les scooters, vélos et motos sont rangés dans la catégorie des deux ?
-[0:35:55] Et bien vous voyez que vous savez !
-[0:35:57] Ah bah Ginette !
-[0:36:00] Est-ce que vous pouvez dire à nos téléspectateurs
-[0:36:04] chers téléspectateurs
-[0:36:06] on marque une petite pause
-[0:36:08] tout ça parce que vous savez ça va être la pub comme tous les jours
-[0:36:10] et vous le faites comme vous avez envie de le faire
-[0:36:12] c'est à dire à la Ginette
-[0:36:14] Alors chers téléspectateurs
-[0:36:16] on va faire une petite minute de pause
-[0:36:18] une ou deux ou trois parce que
-[0:36:20] il y a beaucoup de publicité
-[0:36:22] et après
-[0:36:26] vous reviendrez parmi nous
-[0:36:28] Parmi nous, regardez l'émission avec Jean-Luc qui est magnifique et qui est gentil, qui a tout pour plaire.
-[0:36:41] Nous serons samedi soir à vos côtés à 21h sur TF1 et tous les cadeaux que le Père Noël a mis dans le traîneau
-[0:37:09] et au pied de la cheminée seront ouverts samedi soir pour un grand, grand, grand prime time.
-[0:37:15] La grande soirée des douze coups de Noël !
-[0:37:19] Il y aura Big Flo et Oli, Jeff Panacla, Chantal Latsu et Eloïse Martin.
-[0:37:30] On va bien s'amuser ensemble.
-[0:37:33] Il va y en avoir des cadeaux peu pour l'heure.
-[0:37:36] C'est un cadeau quotidien d'être à vos côtés en compagnie de belles,
-[0:37:40] voire même de très très très belles personnes dont
-[0:37:43] Ginette de Bordeaux !
-[0:37:45] Tristan de Toulouse !
-[0:37:51] Tristan, c'était à vous de jouer !
-[0:37:53] Top !
-[0:37:54] Quel acteur Robin Wright a-t-elle épousé en 1996 ?
-[0:37:59] Robbie Williams
-[0:38:00] Sean Penn
-[0:38:01] Selon l'expression, un travail mal réalisé est ni fait ni à faire
-[0:38:06] Oui !
-[0:38:08] Ginette
+[0:35:49] Le cross ?
+[0:35:50] Les véhicules tels que les scooters, vélos et motos sont rangés dans la catégorie des deux ?
+[0:35:55] Roues.
+[0:35:56] Eh bien vous voyez que vous savez !
+[0:35:58] La vaginette !
+[0:36:03] Est-ce que vous pouvez dire à nos téléspectateurs, chers téléspectateurs,
+[0:36:07] On marque une petite pause, tout ça, parce que vous savez, ça va être la pub comme tous les jours.
+[0:36:11] Et vous le faites comme vous avez envie de le faire, c'est-à-dire à la gynette.
+[0:36:15] Alors, chers téléspectateurs, on va faire une petite minute de pause, une ou deux ou trois, parce qu'il y a beaucoup de publicité.
+[0:36:23] Et après, vous reviendrez parmi nous, regardez l'émission avec Jean-Luc, qui est magnifique et qui est gentil, qui a tout pour plaire.
+[0:36:42] Nous serons samedi soir à vos côtés à 21h sur TF1
+[0:37:06] et tous les cadeaux que le Père Noël a mis dans le traîneau et au pied de la cheminée seront ouverts
+[0:37:12] samedi soir pour un grand grand grand prime time
+[0:37:16] la grande soirée des Nusko de Noël !
+[0:37:20] Eliroi, Big Flo et Oli
+[0:37:24] Jeff Panaclop
+[0:37:26] Chantal Lassou
+[0:37:29] et Eloïse Martin
+[0:37:31] On va bien s'amuser ensemble.
+[0:37:34] Il va y en avoir, les cadeaux de pour l'heure.
+[0:37:37] C'est un cadeau quotidien d'être à vos côtés
+[0:37:40] en compagnie de belles voire même de très, très, très belles personnes
+[0:37:43] dont Ginette de Bordeaux, Tristan de Toulouse.
+[0:37:49] Tristan, c'était à vous de jouer.
+[0:37:54] Top !
+[0:37:55] Quel acteur Robin Wright a-t-elle épousé en 1996 ?
+[0:38:00] Robbie Williams.
+[0:38:01] Sean Penn.
+[0:38:02] Selon l'expression, un travail mal réalisé n'est ni fait, ni un...
+[0:38:06] Faire.
+[0:38:07] Oui.
+[0:38:08] Ginette.
 [0:38:09] Top !
-[0:38:10] A quel monsieur, à barbe blanche, les enfants envoient-ils leur liste de cadeaux pour Noël ?
-[0:38:15] Père Noël !
-[0:38:18] Vous êtes un peu ma mère Noël aujourd'hui, je dois vous avouer que c'est un cadeau de vous avoir.
-[0:38:23] Tristan Papp, de quel prestigieux festival ? Olivier Pi est-il le directeur depuis 2013 ?
+[0:38:10] A quel monsieur à barbe blanche les enfants envoient-ils leur liste de cadeaux pour
+[0:38:15] Noël ?
+[0:38:16] Père Noël.
+[0:38:17] Vous êtes un peu ma mère Noël aujourd'hui, je dois vous avouer que c'est un cadeau
+[0:38:22] de vous avoir.
+[0:38:23] Tristan.
+[0:38:24] Top !
+[0:38:25] De quel prestigieux festival Olivier Pie est-il le directeur depuis 2013 ?
 [0:38:30] Festival de Cannes.
-[0:38:31] Avignon !
-[0:38:32] Quelle saison est généralement associée aux soirées raclettes ?
+[0:38:31] Avignon. Quelle saison est généralement associée aux soirées raclettes?
 [0:38:36] L'hiver.
 [0:38:37] C'est vrai.
-[0:38:38] Ginette, top ! Durant quelle guerre, la série L'Enfer du Devoir se déroule-t-elle ?
-[0:38:45] La guerre du Vietnam. Qu'est-ce qui est caché quand elle est placée de manière à pouvoir filmer les individus à leur insu ?
+[0:38:38] Ginette.
+[0:38:39] Top.
+[0:38:40] Durant quelle guerre, la série L'Enfer du Devoir, se déroule-t-elle?
+[0:38:45] La guerre du Vietnam.
+[0:38:47] Qu'est-ce qui est caché quand elle est placée de manière à pouvoir filmer les individus à leur insu?
 [0:38:53] La caméra.
-[0:38:54] Bien joué ! Tristan, top ! Quelle langue parle-t-on majoritairement dans la ville de Grozny ?
-[0:39:03] On parle Tchétchène.
-[0:39:06] Vous l'aviez le Tchétchène ?
+[0:38:54] Bien joué.
+[0:38:55] Tristan.
+[0:38:58] Top.
+[0:38:59] Top ! Quelle langue parle-t-on majoritairement dans la ville de Gros-Né ?
+[0:39:05] On parle Tchétchène.
+[0:39:12] Vous l'aviez le Tchétchène ?
 [0:39:13] Non. J'ai le Tchétchène mais pas le Tchétchène.
-[0:39:19] Ginette, êtes-vous prête ?
-[0:39:26] Sous quel nom connait-on mieux le personnage de littérature enfantine Winnie the Pooh ?
-[0:39:33] Paul le lourson.
+[0:39:21] Ginette !
+[0:39:22] Êtes-vous prête ?
+[0:39:26] Sous quel nom connaît-on mieux le personnage de littérature enfantine Winnie the Pooh ?
+[0:39:33] Paul le moulon.
 [0:39:37] Winnie l'ourson !
-[0:39:39] Combien y a-t-il de joueurs sur le terrain dans une équipe de volleyball ?
+[0:39:38] Combien y a-t-il de joueurs sur le terrain dans une équipe de volleyball ?
 [0:39:42] Six.
 [0:39:43] Bonne réponse !
-[0:39:45] Tristan.
+[0:39:44] Christophe.
 [0:39:51] Dans quel pays sud-américain se trouve la ville de Valparaiso ?
-[0:39:57] Au Chili.
-[0:39:59] Comment Ginette ?
-[0:40:01] J'ai fini maintenant.
+[0:39:56] Au Chili.
+[0:39:57] Oui !
+[0:39:58] Comment, Jeanette ?
+[0:40:00] J'ai fini, maintenant.
 [0:40:06] Pas encore, il reste 26 centièmes de secondes.
 [0:40:09] Allez-y pour vous faire plaisir.
-[0:40:13] Faites-vous plaisir Jean-Baptiste.
-[0:40:19] Quel est l'inverse du préfique secret hyper ct hippo ?
+[0:40:12] Faites-vous plaisir, Jeanette.
+[0:40:16] Quel est l'inverse du préfet que se crée Hyper, c'était Hypo, Ginette.
 [0:40:23] Ça je le savais.
-[0:40:27] Tristan reste maître de midi !
-[0:40:34] Bravo !
-[0:40:35] Ginette, un cadeau !
-[0:40:38] Ginette, à vous les moulins, les bastilles, les maisons de maîtres.
-[0:40:41] Voici pour deux personnes un week-end raffiné parmi 350 destinations.
-[0:40:49] Vous avez été extraordinaires.
+[0:40:27] Tristan reste maître de mini !
+[0:40:34] Bravo ! Ginette, galop !
+[0:40:37] Ginette, à vous les moulins, les bassides, les maisons de maîtres.
+[0:40:40] Voici pour deux personnes, un week-end raffiné parmi 350 destinations.
+[0:40:46] Vous avez été extraordinaires.
 [0:40:51] Merci.
 [0:40:52] On va s'en rappeler toute notre vie de Ginette.
-[0:40:55] Et sans forcer.
-[0:40:57] sans forcer, mais on sait que vous n'allez pas forcer, Ginette.
-[0:41:00] Oh là là, voilà.
+[0:40:55] Sans forcer.
+[0:40:57] On est sans forcer mais on sait que vous n'allez pas forcer Ginette.
 [0:41:05] Regardez comme c'est beau, oui ou non ?
-[0:41:07] Alors ?
-[0:41:19] C'était Ginette !
-[0:41:20] Allons tenter un coup de maître avec Tristan !
-[0:41:33] J'en ai connu des Ginettes !
-[0:41:35] Mais comme Ginette de Bordeaux, rarement.
+[0:41:18] C'était Ginette !
+[0:41:20] Et nous allons tenter un coup de maître avec Tristan !
+[0:41:27] J'en ai connu des ginettes, mais comme ginette de Bordeaux, rarement.
 [0:41:39] Elle est exceptionnelle, oui.
-[0:41:40] Fantastique, 86 ans, ma mérite le reste.
-[0:41:44] C'est tout ce que j'ai à vous dire.
-[0:41:49] Première question, quel terme évoquant la préparation de repas
-[0:41:52] désigne la remise en état d'une oeuvre d'art ?
+[0:41:40] Fantastique, 86 ans, ma mérite le reste, c'est tout ce que j'ai à vous dire.
+[0:41:49] Première question, quel terme évoquant la préparation de repas désigne la remise en état d'une œuvre d'art ?
 [0:41:57] Recette.
-[0:42:00] Mangeail.
-[0:42:02] L'autre ?
-[0:42:03] L'autre, la restauration.
+[0:41:59] Mangeaille.
+[0:42:01] L'autre.
+[0:42:02] L'autre ? La restauration.

@@ -1,97 +1,156 @@
-# 10213929670488664 31/08/2018 fenêtre 0:31:54 -> 0:41:04 (Whisper medium)
-[0:31:54] Le Cégou va. Les cégous. Les cégous et les couleurs. Bien évidemment.
-[0:32:02] Top. Selon la tradition, quelle maladie était censée guérir les rois de France en touchant les pauvres ?
-[0:32:08] La lèpre. Les écrouelles. De combien de branches est constituée une paire de lunettes ?
-[0:32:13] Deux. Oui parce que trois, après c'est vraiment... Tiens j'ai des lunettes à trois branches.
-[0:32:21] lunettes à trois branches. Mais peut-être qu'on va en voir dans la pub, sait-on jamais.
-[0:32:26] Bonjour à tous, bonjour à tous, c'est bientôt la rentrée. Je voudrais qu'on applaudisse
-[0:32:41] tous les enfants dans le public qui sont venus spécialement profiter évidemment
-[0:32:47] les portes ouvertes à tous les enfants, y compris à la fille d'Olivier qui s'appelle
-[0:32:51] Clara Olivier parmi nous. Et ils viennent tous les deux du Lanté-Garonne, le 40Z,
-[0:32:58] Évidemment le terroir bien sûr et alors il fait un super parcours c'est vrai qu'il y a
-[0:33:06] c'est quoi c'est Saint-Thérèse de Lisieux qui a vu les miracles et là c'est un petit
-[0:33:10] miracle pour vous aussi car Kevin est parmi nous il représente la Normandie de très très belles
-[0:33:17] personnes à midi puisque effectivement là je regarde les chronomètres c'est à vous Kevin
-[0:33:27] Un petit peu de retard, mais on s'accroche, d'accord, Kevin ?
-[0:33:30] Top !
-[0:33:31] Quel nom portent les deux écureuils qui passent leur temps à faire tourner Donald en bourrique ?
-[0:33:35] Pass.
-[0:33:36] Tic et tac ! Dans quel volcan ?
-[0:33:39] Héphaïstos aurait-il forgé les armes des dieux de l'Olympe ?
-[0:33:43] Je passe.
-[0:33:44] L'Etna !
-[0:33:45] A quelle famille d'animaux appartiennent les braques ?
+# 10213929670488664 31/08/2018 fenêtre 0:29:24 -> 0:41:04 (Whisper medium)
+[0:29:24] Le répand s'il va continuer, il fait tomber Orlan, qui repart évidemment avec une somme magnifique de 15 500 euros à 20 ans, sauf sa merveilleux et le cadeau évidemment de l'été.
+[0:29:40] Orlan pour un été gourmand et festif, voici l'ami fidèle de tous vos pique-niques, il est sensationnel, il m'avait barbé dessus.
+[0:29:48] Vous serez, je suis sûr, un très très grand écrivain.
+[0:29:51] Bravo encore, il va y avoir un nouveau maître de midi, oui mais lequel ? Soit un Kevin, soit un Olivier !
+[0:30:05] Venez tenter votre chance avec nous pour gagner beaucoup de sous-sous !
+[0:30:09] Samedi 8 septembre, les sélections frappent aux portes de Saint-Malo, Rouen et Toulouse !
+[0:30:14] Ouvrez-vous vite la porte du bonheur, appelez le 01 49 34 52, ou bien allez sur le site mytf1.fr pour participer !
+[0:30:23] Olivier, sous les yeux de votre fille, est-ce que vous avez quelque chose à déclarer ?
+[0:30:26] Que le meilleur gagne, Kevin.
+[0:30:29] Que le meilleur gagne, Kevin, sous les yeux de la Normandie.
+[0:30:33] Bonne chance, Olivier.
+[0:30:35] Bonne chance. Merci.
+[0:30:38] Dans quel liquide doivent être cuites des carottes vichies ?
+[0:30:42] De la crème.
+[0:30:43] De l'eau !
+[0:30:44] Tu veux dire le pays de la région Pacard ?
+[0:30:46] Provence. Oui.
+[0:30:49] Olivier, top !
+[0:30:50] De quel mot anglais Showbiz est-il de l'abréviation ?
+[0:30:53] Showbizness.
+[0:30:54] Showbizness, mais...
+[0:30:56] Kevin, top !
+[0:30:58] Quelle ancienne Miss France a affiché sa love story avec Benjamin Pavard pendant la Coupe du Monde ?
+[0:31:03] Rachel Legrand après-ni.
+[0:31:04] Ouais.
+[0:31:06] Olivier, top !
+[0:31:08] Qu'a inventé Benjamin Franklin pour dompter les coups de foudre ?
+[0:31:12] Le paratonnerre.
+[0:31:13] Bravo !
+[0:31:14] Kevin, top !
+[0:31:16] Quelle célèbre sœur était surnommée la chiffonnière du Caire?
+[0:31:20] Je passe.
+[0:31:21] Sœur Emmanuelle, dans quel sport de raquettes utilise-t-on un volant?
+[0:31:25] Le badminton.
+[0:31:26] Bravo!
+[0:31:28] Quel continent est bordé par la mer du Nord?
+[0:31:33] L'Europe.
+[0:31:34] Évidemment.
+[0:31:35] Kevin.
+[0:31:37] Dans quel album de Tintin fait-on la connaissance du professeur Bergamot?
+[0:31:42] Au Congo.
+[0:31:43] Les 7 boules de cristal.
+[0:31:45] Quel océan traverse-t-on quand on se rend de Tokyo à Los Angeles ?
+[0:31:49] Atlantique.
+[0:31:50] Pacifique.
+[0:31:51] Quels canaux souterrains permettent d'évacuer les eaux usées d'une ville ?
+[0:31:54] Les égouts.
+[0:31:55] Les egos.
+[0:31:56] Oui, c'est ça, les égouts.
+[0:31:58] Olivier.
+[0:31:59] Les goûts et les couleurs.
+[0:32:00] Bien évidemment.
+[0:32:02] Top !
+[0:32:03] Selon la tradition, quelle maladie était censée guérir les rois de France en touchant les pauvres ?
+[0:32:08] La lèpre.
+[0:32:09] Les écrouelles.
+[0:32:10] De combien de branches est constituée une paire de lunettes ?
+[0:32:13] lunettes. Deux. Oui parce que trois après c'est vraiment que c'est un... tiens j'ai
+[0:32:20] des lunettes à trois branches. Mais peut-être qu'on va en voir dans la pub, sait-on jamais.
+[0:32:25] Bonjour à tous, bonjour à tous, c'est bientôt la rentrée, je voudrais qu'on applaudisse
+[0:32:41] tous les enfants dans le public qui sont venus spécialement profiter évidemment les
+[0:32:47] portes ouvertes à tous les enfants, y compris à la fille d'Olivier qui s'appelle
+[0:32:51] Clara, Olivier et Parmeno et ils viennent tous les deux du L'Onté-Garonne, le 40Z, évidemment.
+[0:32:59] Le terroir. Le terroir, bien sûr. Et alors, il fait un super parcours. C'est vrai que
+[0:33:05] il y a, c'est quoi, c'est Sainte-Thérèse de Lisieux qui a vu des miracles. Et là,
+[0:33:10] c'est un petit miracle pour vous. Car Kevin et Parmeno, ils représentent la Normandie.
+[0:33:15] de très très belles personnes à midi puisque effectivement là je regarde les
+[0:33:24] chronomètres c'est à vous kévin un petit peu de retard mais on s'accroche
+[0:33:29] d'accord kévin top quel nom porte les deux écureuils qui passent leur temps à
+[0:33:33] faire tourner donald hambouric passe qui qu'est acte dans quel volcans et
+[0:33:39] faïstos aurait-il forgé les armes des dieux de l'olympe
+[0:33:42] Je passe.
+[0:33:43] Letna.
+[0:33:44] A quelle famille d'animaux appartiennent les braques?
 [0:33:47] Les chiens.
-[0:33:48] Excellente réponse !
-[0:33:51] Olivier.
-[0:33:52] Top !
-[0:33:53] Top ! Quelle ville proche de Quimper commence par les 7 mêmes lettres ?
-[0:33:58] Je ne sais pas. Quimper-Lay.
-[0:34:00] Quelle minérale est à la base du mécanisme de certaines montres ?
-[0:34:03] Quartz.
-[0:34:04] Eh ben je vous fais ici.
-[0:34:05] Merci.
-[0:34:06] Kevin.
-[0:34:08] Top ! De quoi entour-t-on le boeuf lorsqu'on le prépare en tournée d'eau ?
-[0:34:12] C'est celle.
-[0:34:13] De ? C'est celle.
-[0:34:14] Non, c'est du lard.
-[0:34:16] Mesdames, mesdemoiselles et messieurs, sous les yeux de Clara,
-[0:34:19] Olivier devient maître de mini sur le plateau du côté de Saint-Sardos, pas loin de Villeneuve.
-[0:34:35] Et là, c'est Villeneuve sur l'autre. En plus, il travaille à Villeneuve.
-[0:34:41] Sa fille est aux anges, Kévin Chateau.
-[0:34:44] Kévin, maison d'eau, château ou encore hôtel 4 étoiles.
-[0:34:47] Voici un séjour enchanteur de 3 jours pour 2 dans la région qui vous plaira.
-[0:34:51] Et les yeux étaient là, vos enfants seront fiers de vous et un jour vous reviendrez et peut-être un jour vous serez maître de midi.
-[0:35:00] Merci à Kevin, très sympathique, qui a été papa à l'âge de 19 ans.
-[0:35:05] Et là c'est un papa fier et heureux qui s'appelle Olivier qui va tenter un coup de mettre à 20 000 euros.
-[0:35:11] Un mille euros !
-[0:35:26] Première question.
-[0:35:28] Dans quelle partie du corps humain se trouve l'iris ?
-[0:35:31] L'iris c'est soit dans l'œil, soit dans la main, soit ailleurs.
-[0:35:41] Moi je vais dire dans l'œil.
-[0:35:42] Derrière l'autre, il y a dans le pied, et c'est le pied parce que c'est l'œil. Iris est là, Iris est là.
-[0:35:55] Deuxième question pour toujours, c'est 20 000 euros. Quel acteur a réalisé Million Dollar Baby ?
-[0:36:01] Peut-être Robert Redford, peut-être Clint Eastwood, ou l'autre ?
-[0:36:11] Le grand Clint Eastwood. Derrière l'autre Warren Beatty et Axel.
-[0:36:26] Clint Eastwood.
-[0:36:28] Question suivante. Quel nom donne-t-on à la jupe de gaz évasée, portée par les danseuses de ballet classique ?
-[0:36:38] La crinoline, la jupette. L'autre ?
+[0:33:48] Excellente réponse.
+[0:33:50] Olivier.
+[0:33:52] Top.
+[0:33:53] Quelle ville proche de Quimper commence par les 7 mêmes lettres?
+[0:33:57] Je ne sais pas.
+[0:33:58] Quimperlé.
+[0:33:59] Quel minéral est à la base du mécanisme de certaines montres?
+[0:34:02] Quartz.
+[0:34:03] Eh ben je vous félicite.
+[0:34:04] Merci.
+[0:34:05] Kevin.
+[0:34:07] Top.
+[0:34:08] De quoi entourte-t-on le bœuf lorsqu'on le prépare en tournée d'eau?
+[0:34:11] Mesdames, Mesdemoiselles et Messieurs, sous les yeux de Clara, Olivier devient maître
+[0:34:23] de midi sur le plateau du côté de Saint-Sardos, pas loin de Villeneuve, et là c'est Villeneuve
+[0:34:36] sur l'autre.
+[0:34:37] En plus il travaille à Villeneuve, sa fille est aux anges, Kévin de Cano.
+[0:34:44] Château, château ou encore hôtel 4 étoiles, voici un séjour enchanteur de 3 jours pour 2 dans la région qui vous plaira.
+[0:34:51] Les yeux étaient là, vos enfants seront fiers de vous, et un jour vous reviendrez, et peut-être qu'un jour vous serez maîtres de Médé.
+[0:35:00] Merci à Kévin, très sympathique, qui a été papa à l'âge de 19 ans.
+[0:35:05] Et là c'est un papa fier et heureux qui s'appelle Olivier, qui va tenter un coup de mettre à 20 000 euros.
+[0:35:10] Dans quelle partie du corps humain se trouve l'iris ?
+[0:35:30] L'iris c'est soit dans l'œil, soit dans la main, soit ailleurs.
+[0:35:39] moi je vais dire dans l'oeil derrière l'autre il y a dans le pied et c'est le pied parce que c'est
+[0:35:50] l'oeil iris est là iris est là deuxième question pour toujours ces vingt mille euros
+[0:35:58] quel acteur a réalisé million dollar baby peut-être robert ratford peut-être clint
+[0:36:08] Clint Eastwood ou l'autre?
+[0:36:11] Le grand Clint Eastwood.
+[0:36:13] Derrière l'autre?
+[0:36:14] Warren Beatty et Excellent.
+[0:36:22] Clint Eastwood.
+[0:36:27] Question suivante.
+[0:36:29] Quel nom donne-t-on à la jupe de gaz évasée portée par les danseuses de ballet classique?
+[0:36:38] La crinoline, la jupette, l'autre?
 [0:36:44] Je vais dire l'autre.
-[0:36:48] Derrière l'autre, il y a le tutu.
-[0:36:54] Olivier, c'est la bonne réponse.
-[0:37:00] Question suivante.
-[0:37:02] En 2005, qui chantait « Luxor, j'adore » ?
-[0:37:05] M. Philippe Catherine.
-[0:37:15] L'autre.
-[0:37:16] Philippe Catherine.
-[0:37:17] Derrière l'autre.
-[0:37:19] Thomas Dutron.
-[0:37:22] Avant dernière réponse.
-[0:37:24] Philippe Catherine.
-[0:37:29] Alors moi, j'adore faire plaisir.
-[0:37:34] Et là, on va se faire plaisir en vous faisant plaisir, parce que les 20 000 euros sont à partager avec vous.
-[0:37:43] Une chance, bien sûr, vous attend 30 680 ou par texto, comme vous le savez, c'est une très très grosse somme pour la rentrée.
-[0:37:54] 20 000 euros, une seule réponse à trouver. Olivier, vous avez le temps de la réflexion.
-[0:38:00] En 1980, quel acteur interprète le rôle de Julian Kay dans American Gigolo, Jeff Bridges ou Eisenford ou l'autre ?
-[0:38:17] Je vais répondre l'autre.
-[0:38:20] Derrière l'autre, pour 20 000 euros, il y a Richard Gere.
+[0:36:49] Derrière l'autre, il y a le tutu.
+[0:36:53] Olivier, c'est la bonne réponse.
+[0:37:01] Question suivante.
+[0:37:02] En 2005, qui chantait Luxor J'adore ?
+[0:37:05] M.
+[0:37:09] Philippe Catherine.
+[0:37:13] L'autre.
+[0:37:15] Philippe Catherine.
+[0:37:16] Derrière l'autre.
+[0:37:17] Thomas Dutronc.
+[0:37:22] Avant dernière réponse, Philippe Catherine.
+[0:37:28] J'adore faire plaisir, et là on va se faire plaisir en vous faisant plaisir parce que les 20 000 euros sont à partager avec vous.
+[0:37:43] Une chance bien sûr vous attend aux 36,80 ou par texto comme vous le savez, c'est une très très grosse somme pour la rentrée.
+[0:37:54] 20 000 euros, une seule réponse à trouver.
+[0:37:57] Olivier, vous avez le temps de la réflexion.
+[0:38:00] En 1980, quel acteur interprète le rôle de Julian Kay dans American Gigolo ?
+[0:38:08] Jeff Bridges ?
+[0:38:11] Ou Aysen Ford ?
+[0:38:15] Ou l'autre ?
+[0:38:18] Je vais répondre l'autre.
+[0:38:21] Derrière l'autre, pour 20 000 euros, il y a...
+[0:38:26] Richard Gere.
 [0:38:28] C'est Richard Gere, je me rappelle de l'affiche du film.
 [0:38:31] C'est-à-dire ? Elle est comment cette affiche ?
 [0:38:35] Je crois qu'il est dessus. Mais ça me dit quelque chose.
-[0:38:39] Je ne peux pas la décrire mais je me rappelle qu'il y a Richard Gere sur la filette du film.
+[0:38:39] Je ne peux pas la décrire, mais je me rappelle qu'il y a Richard Gere sur la filette du film.
 [0:38:43] C'est très très très important. Olivier, pour 20 000 euros, qu'est-ce que vous exercez comme profession ?
-[0:38:50] Je suis inspecteur du permis de conduire et de la sécurité routière.
-[0:38:54] Merci beaucoup.
-[0:39:01] 20 000 euros. Olivier, la réponse est...
-[0:39:52] 20 000 euros, tirage au sort dans un instant, téléphone, SMS, 36 80, le mot midi au 7 13 13.
-[0:40:00] On va faire une rentrée comme jamais, qui va effectivement occuper sur un énorme prime time
-[0:40:08] qui aura lieu en début du mois de septembre. Vous allez voir, ça va être magnifique.
-[0:40:15] Il va y avoir Stéphane Plaza, il y aura Le Professeur, représenté par Christian.
-[0:40:19] Christian sera le professeur, il y aura il s'adoune bien, vous allez voir on vous réserve des surprises pour cette rentrée
-[0:40:24] et là c'est une très belle surprise, 20 000 euros à partager avec Olivier !
-[0:40:36] Oh Z, si vous saviez tous les cadeaux qu'il y a et regardez ce qu'il y a ici !
-[0:40:41] Pour l'ouverture du festival de Deauville, cadeau d'exception, écoutez bien nous vous offrons un abonnement d'un an pour deux personnes au cinéma
-[0:40:48] pour voir autant de films que vous voulez, avec qui vous voulez et quand vous le voulez !
-[0:40:53] Génial, l'alerte du cinéma en illimité, 345 euros.
-[0:40:58] C'est très très bonne idée pour l'ouverture du festival de Deauville, les planches Deauville Festival Amérique.
+[0:38:50] Je suis inspecteur du permis de conduire et de la sécurité routière. Merci beaucoup.
+[0:38:56] Pour 20 000 euros, Olivier, la réponse est...
+[0:39:09] Ils sont réunis sur le plateau, tu peux les bien sûr rejoindre au papa, c'est un plaisir.
+[0:39:40] Sarah, elle est venue avec son papa, moi je suis très très content, 20 000 euros.
+[0:39:53] Tirage au sort dans un instant, téléphote SMS 3680 de Montmidi au 7-13-13.
+[0:40:00] On va faire une rentrée comme jamais qui va effectivement augurer sur un énorme prime time qui aura lieu en début du mois de septembre.
+[0:40:12] Vous allez voir, ça va être magnifique.
+[0:40:15] Il va y avoir Stéphane Plaza, il y aura le professeur représenté par Christian.
+[0:40:19] Christian sera le professeur.
+[0:40:21] Il y aura, il s'adoune bien, vous allez voir, on vous réserve des surprises pour cette rentrée.
+[0:40:24] Et là, c'est une très belle surprise.
+[0:40:26] 20 000 euros à partager avec Olivier !
+[0:40:36] Oh Z, si vous saviez tous les cadeaux qu'il y a, et regardez ce qu'il y a ici.
+[0:40:41] Pour l'ouverture du Festival de Deauville, cadeau d'exception.
+[0:40:44] Écoutez bien, nous vous offrons un abonnement d'un an pour deux personnes au cinéma
+[0:40:48] pour voir autant de films que vous voulez, avec qui vous voulez, et quand vous le voulez.
+[0:40:53] Mais oui, regardez, un an plus tard.
+[0:40:55] C'est très très bonne idée pour l'ouverture du festival de Deauville, les planches de Deauville Festival Amérique.

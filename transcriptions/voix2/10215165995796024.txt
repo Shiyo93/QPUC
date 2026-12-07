@@ -1,106 +1,143 @@
-# 10215165995796024 26/02/2019 fenêtre 0:35:17 -> 0:51:57 (Whisper medium)
-[0:35:17] Vous pouvez profiter avec Mathilde de votre belle, du côté de Blanc-Zac. Un week-end 5 étoiles.
-[0:35:22] 5 étoiles c'est palasse hein. Palasse c'est 12 coups de midi.
-[0:35:26] Je vous embrasse et vous souhaitez du bonheur. C'était très sympa avec votre guitare.
-[0:35:31] Merci.
-[0:35:31] C'est régalé.
-[0:35:32] Mathilde en effet pour vous, pour Mathilde.
-[0:35:34] Jacuzzi, Spa, Saudin, Arles, Bagnoul ou la Bourgoule.
-[0:35:38] Voici un week-end bien-être dans le château ou l'hôtel.
+# 10215165995796024 26/02/2019 fenêtre 0:32:47 -> 0:51:57 (Whisper medium)
+[0:32:47] Est-ce que vous êtes prêt ?
+[0:32:50] Prêt.
+[0:32:51] Top !
+[0:32:52] De quel pilote de rallye français de Daniel Helena est-il le copilote à titrer ?
+[0:32:56] Le passe.
+[0:32:57] Sébastien Loeb !
+[0:32:58] Quel grand procès de guerre appelle-t-on couramment le procès du siècle ?
+[0:33:02] Le procès Nuremberg.
+[0:33:03] Oui, Nuremberg.
+[0:33:05] Mathieu.
+[0:33:06] Top !
+[0:33:07] Dans quelle comédie musicale Hélène Seguera incarnerait-elle la belle Esmeralda ?
+[0:33:12] Notre-Dame de Paris.
+[0:33:13] Excellent.
+[0:33:14] Excellent.
+[0:33:15] Bon anniversaire à Hélène.
+[0:33:17] Benoît.
+[0:33:19] Dans quel pays se trouve l'Oregon ?
+[0:33:22] aux Etats-Unis.
+[0:33:27] Sous quel roi de France eut lieu la fameuse journée des dupes ?
+[0:33:31] Louis XIV.
+[0:33:32] Louis XIII.
+[0:33:33] Quel personnage d'Alfred Jarry a donné un adjectif synonyme de grotesque ?
+[0:33:38] Passe.
+[0:33:39] Ubuesque, Ubu, quel adjectif qualifie un beurre qui n'est ni salé, ni demi-sel ?
+[0:33:45] Nature.
+[0:33:47] Un beurre doux, quel insecte mal aimé a pour nom latin Vespola ?
+[0:33:53] Passe.
+[0:33:54] La guêpe, quel petit cylindre pour enrouler le fil à coudre désignait également le visage ?
+[0:34:00] Bouille.
+[0:34:01] La bobine, dans quel art s'illustrait Brassaille ?
+[0:34:06] Passe.
+[0:34:07] De quel mot apéro est-il le diminutif ?
+[0:34:11] Pass.
+[0:34:12] Apéritif !
+[0:34:13] Quel synonyme de patron désigne un personnage particulièrement difficile à tuer dans un jeu vidéo ?
+[0:34:19] Boss.
+[0:34:20] Là, vous auriez pu en avoir plein, là.
+[0:34:22] Ah oui, la petite bobine, on a déroulé le fil Benoît.
+[0:34:27] À quel réalisateur français doit-on en 1937 la grande illusion ?
+[0:34:35] Renoir.
+[0:34:36] Jean Renoir est une bonne réponse. On sent qu'il a été touché, il va beaucoup moins vite dans sa tête.
+[0:34:42] Mais on sent qu'il y a eu un petit coup d'émotion qui vous permet d'avoir un décalage horaire avec votre cerveau.
+[0:34:51] Mathieu, top ! Quelle composée chimique peut être citrique et chlorhydrique ?
+[0:34:57] L'acide.
+[0:34:58] Et là, c'était l'acide. Et lui reste assis sur son trône. Il reviendra demain !
+[0:35:04] Vous avez été superbe, Mathieu ! Sincèrement, vous allez pouvoir profiter avec Mathieu de votre belle, du côté de Blanzaq, un week-end 5 étoiles !
+[0:35:22] 5 étoiles, c'est palasse ! Palasse, c'est douze côtés, vous embrassez et vous souhaitez du bonheur !
+[0:35:28] C'était très sympa avec votre guitare, c'est régalé !
+[0:35:31] Mathieu, en effet, pour vous, pour Mathieu, de jacuzzi, spa, saudin, harle, bagnoule ou la bourboule, voici un week-end bien-être dans le château ou l'hôtel 5 étoiles !
 [0:35:40] 5 étoiles de votre choix.
-[0:35:42] 30 000 euros. Aïe aïe aïe. Belle gagnante là.
-[0:35:46] là ça a failli mais alors là 40e ça a failli être fatal ça a été le coup
-[0:35:57] fatal avant le coup fatal voilà voilà elle est vraiment la censure
-[0:36:00] émotionnelle voilà il y a des parties comme ça où on est où je suis content
-[0:36:05] d'être là oui là la chance ma souris et bah voilà le public on a eu la
-[0:36:09] démonstration jolie jolie jolie dédiction et puis bravo pour votre
-[0:36:14] humilité parce que vous reconnaissez vous ne l'aviez pas et là on va
-[0:36:18] on va essayer de faire un coup de mètre extraordinaire, 30 000 euros.
-[0:36:20] Vous savez, on fait grimper cette cagnotte du printemps pour nos téléspectateurs
-[0:36:24] qui s'élève à 21 000 euros et qui peut faire un grand bond aujourd'hui.
-[0:36:29] Première question.
-[0:36:30] Selon l'expression, que n'arrive-t-on pas à joindre
-[0:36:33] quand on a des problèmes d'argent ?
-[0:36:35] Les deux roues.
-[0:36:38] Les deux choux.
-[0:36:40] L'autre ?
-[0:36:42] L'autre, on n'arrive pas à joindre les deux bouts.
-[0:36:45] Vous avez de moins en moins de problèmes d'argent.
-[0:36:47] Et maintenant, derrière l'autre, il y a les deux beaux, eh ben restons debout, c'est la bonne raison.
-[0:36:54] Alors une nouvelle étoile s'offre à nous, avec de nouveaux univers et de nouveaux horizons que découvrent nos téléspectateurs.
-[0:37:04] Avec la terre, le feu et l'eau, quel est le quatrième élément ?
-[0:37:09] L'or. L'air. L'eau.
-[0:37:16] l'air. Derrière l'autre il y a l'argent et c'est une bonne. C'est toujours très pragmatique dans
-[0:37:26] la réflexion. Oui c'est simple parce que c'est quand vous posez la question forcément quand j'ai
-[0:37:31] la réponse. Oui on peut amalgamer. Et que ça ne vienne pas le même c'est à dire que c'est
-[0:37:35] plutôt le vent et comme c'est l'air bon voilà pas de soucis. Non mais c'est bien non mais
-[0:37:39] comme quoi la déduction marche très bien également chez vous. On enlève une case de
-[0:37:43] cette étoile question suivante quelle chanson de renault commence par ses mots
-[0:37:48] à m'asseoir sur un banc cinq minutes avec toi
-[0:37:51] s marche à l'ombre s la mer atiti s l'autre l'autre je pense que c'est
-[0:38:02] mistral gagnant derrière l'autre il y a mistral gagnant et c'est encore
-[0:38:09] C'est beau, avant dernière question, dans quel genre littéraire s'est illustré Baudelaire,
-[0:38:35] le roman, le théâtre?
-[0:38:41] l'autre. Pour moi, ça serait plutôt l'autre. C'est plutôt la poésie.
-[0:38:46] Derrière l'autre, il y a la poésie qui est une bonne réponse et 30 000 euros.
-[0:38:55] Allez, pour noter les spectateurs, ce serait génial pour faire grimper,
-[0:38:59] grimper cette cagnotte de printemps qui pourrait s'élever à 36 000 euros.
-[0:39:05] Je rappelle que tout est net d'impôts en plus, c'est plutôt agréable.
-[0:39:08] Ultime question, quel pays a le watersoil pour spécialité ?
-[0:39:14] Est-ce de la Belgique ?
-[0:39:19] Est-ce de la Pologne ?
-[0:39:24] Ou l'autre ?
-[0:39:26] Me semble que c'est chez mes voisins belges, la Belgique.
-[0:39:30] Belge !
-[0:39:32] Derrière l'autre, il y a la Roumanne.
-[0:39:35] J'ai eu la chance de faire une petite tournée.
-[0:39:39] Cette tournée théâtrale est passée par la Pologne.
-[0:39:43] Par la Belgique aussi.
-[0:39:46] Et pour 32 000 euros, j'ai mangé du water soy.
-[0:39:52] En Belgique !
-[0:39:55] La déproché hier, l'étoile de maître de midi
-[0:40:00] en découvrant Laurent Gérard.
-[0:40:03] Et aujourd'hui, il continue son ascension.
-[0:40:08] Il est au zénith des moments extraordinaires.
-[0:40:12] On a failli le faire aujourd'hui.
-[0:40:16] Après l'étoile hier, les étoiles brillent.
-[0:40:20] 32 000 euros, donc effectivement, la cagnotte de printemps s'élève à 36 000 euros pour vous.
-[0:40:28] Je suis très très très heureux pour vous.
-[0:40:34] C'est franchement le type de match le plus stressant.
-[0:40:39] Mais quand la victoire est là, et bien là, c'est les plus belles victoires.
-[0:40:43] Là, si je ne prends que le jeu, il y a deux matchs comme ça qui sont très durs pour le cœur.
-[0:40:51] Mais quand la victoire est là, ce sont les matchs dont je suis le plus fier.
-[0:40:57] Et vraiment merci à vous de me permettre de vivre des moments comme ça.
-[0:41:01] Merci à vous Benoît, c'est un bonheur et un enchantement de simplicité.
-[0:41:06] Voilà que vous dégagez et pour l'instant, eh ben non, vous n'avez pas encore dégagé.
-[0:41:11] Vous êtes belle et bien là pour l'étoile !
-[0:41:14] Cadeau, cadeau, cadeau !
+[0:35:42] 30 000 euros, aïe aïe aïe, belle gagnante là, yo !
+[0:35:52] Là ça a failli, mais alors là 40e, ça a failli être fatal, ça a été le coup fatal avant le coup fatal.
+[0:35:59] Voilà voilà, elle est vraiment l'ascenseur émotionnel, il y a des parties comme ça où on est, où je suis content d'être là.
+[0:36:06] Elle a la chance, ma souris, et le public en a eu la démonstration.
+[0:36:11] Jolie dédiction et puis bravo pour votre humilité parce que vous reconnaissez.
+[0:36:15] connaissez vous ne l'aviez pas et là on va essayer de faire un coup de mètre
+[0:36:19] extraordinaire 30 000 euros vous savez on fait grimper cette
+[0:36:22] cagnotte du printemps pour nos téléspectateurs qui s'élève à 21 000
+[0:36:26] euros qui peut faire un grand bon aujourd'hui première question selon
+[0:36:31] l'expression que n'arrive-t-on pas à joindre quand on a des problèmes
+[0:36:34] d'argent les deux roues les deux choux l'autre l'autre n'arrive pas
+[0:36:43] à joindre les deux bouts. Vous avez de moins en moins de problèmes d'argent,
+[0:36:47] parait-il, et maintenant derrière l'autre il y a les deux bouts, eh ben restons debout,
+[0:36:53] c'est la bonne raison. Alors une nouvelle étoile s'offre à nous, avec de nouveaux
+[0:37:01] univers et de nouveaux horizons que découvrent nos téléspectateurs. Avec la terre, le feu
+[0:37:07] Et l'eau, quel est le quatrième élément ?
+[0:37:11] L'or.
+[0:37:13] L'air.
+[0:37:15] L'eau.
+[0:37:17] L'air.
+[0:37:18] Derrière l'autre, il y a l'argent.
+[0:37:21] Et c'est une bonne réponse.
+[0:37:24] Toujours très pragmatique dans la réflexion.
+[0:37:27] Oui, c'est simple, parce que c'est quand vous posez la question, forcément, quand j'ai la réponse.
+[0:37:32] Oui, on peut amalgamer.
+[0:37:33] Et que ça ne vienne pas le même, c'est-à-dire que c'est plutôt le vent.
+[0:37:36] Et comme c'est l'air, bon voilà, pas de soucis.
+[0:37:38] Non mais c'est bien. Non mais comme quoi la déduction marche très bien également chez vous.
+[0:37:42] On enlève une case de cette étoile.
+[0:37:44] Question suivante. Quelle chanson de Renault commence par ces mots
+[0:37:48] à m'asseoir sur un banc cinq minutes avec toi ?
+[0:37:51] S. Marche à l'ombre.
+[0:37:55] S. La mer à Titi.
+[0:37:58] S. L'autre.
+[0:38:00] L'autre. Je pense que c'est Mistral gagnant.
+[0:38:03] D'ailleurs, l'autre, il y a Mistral gagnant, et c'est encore gagné 30 000 euros.
+[0:38:23] Ça c'est beau.
+[0:38:24] à des pigeons illots, à filer des coups de pied pour de faux.
+[0:38:29] Avant, dernière question.
+[0:38:32] Dans quel genre littéraire s'est illustré Baudelaire ?
+[0:38:36] Le roman ? Le théâtre ? L'autre ?
+[0:38:43] Pour moi, ça serait plutôt l'autre.
+[0:38:45] C'est plutôt la poésie.
+[0:38:47] Derrière l'autre, il y a la poésie qui est une bonne réponse.
+[0:38:53] 30 000 euros. Pour noter les spectateurs, ce serait génial pour faire grimper, grimper
+[0:38:59] cette cagnotte de printemps qui pourrait s'élever à 36 000 euros. Je rappelle que tout est
+[0:39:06] net d'impôts en plus, c'est plutôt agréable. Ultime question, quel pays a le Watersoil
+[0:39:13] pour spécialité. S de la Belgique, S de la Pologne ou l'autre.
+[0:39:26] Me semble que c'est chez mes voisins belges la Belgique.
+[0:39:29] Belge. Derrière l'autre, il y a la Roumaine. J'ai eu la chance de faire une petite tournée.
+[0:39:39] Cette tournée théâtrale est passée par la Pologne, par la Belgique aussi, et pour
+[0:39:47] 30 000 euros, j'ai mangé du Watersoil en Belgique, déproché hier l'Etoile de Maître
+[0:40:00] de Midi en découvrant Laurent Gérard, et aujourd'hui il continue son ascension.
+[0:40:08] Il est au zénith des moments extraordinaires, on a failli le faire aujourd'hui.
+[0:40:15] Après l'étoile hier, les étoiles brillent.
+[0:40:20] 32 000 euros, donc effectivement la cagnotte de printemps s'élève à 36 000 euros pour vous.
+[0:40:29] Appelez 36 capot, le bon vidéo c'est très stress.
+[0:40:32] Je suis très très très heureux pour vous.
+[0:40:34] C'est franchement le type de match le plus stressant, mais quand la victoire est là, et bien là, c'est les plus belles victoires.
+[0:40:44] Là, si je ne prends que le jeu, il y a deux matchs comme ça qui sont très durs pour le cœur, mais quand la victoire est là, c'est les émissions dont je suis le plus fier.
+[0:40:58] Et vraiment merci à vous de me permettre de vivre des moments comme ça.
+[0:41:02] Merci à vous Benoît, c'est un bonheur et un enchantement de simplicité.
+[0:41:07] Voilà que vous dégagez, et pour l'instant, eh ben non, vous n'avez pas encore dégagé.
+[0:41:12] Vous êtes belle et bien là pour l'étoile !
+[0:41:15] Cadeau, cadeau, cadeau !
 [0:41:21] Voyagez tranquille et découvrez l'Europe grâce à ce GPS avec la cartographie de 45 pays
 [0:41:27] et un grand écran de 12 centimètres 7.
-[0:41:30] valeur du guide précieux 149 euros. C'est une très très très très très bonne
-[0:41:35] idée pour aller avec une voiture. Oui pour aller avec une voiture à l'allure
-[0:41:38] sportive et dynamique c'est une forte fiesta, moteur 3 cylindres, 100 chevaux
-[0:41:42] édos stationnement arrière, ordinateur de bord, valeur de la belle de route 17
-[0:41:46] 600 euros et valeur totale de l'étoile 17 749 euros. C'est super alors
-[0:41:52] maintenant on est parti vers de nouveaux horizons comme je le disais
-[0:41:55] voici cette nouvelle étoile de midi. Alors c'est vrai qu'hier on a rencontré l'ami
-[0:42:03] Laurent Gérard avec tous les syndicats que vous avez trouvés. On a découvert
-[0:42:10] l'homme dont il s'agissait. Et aujourd'hui, allez on part vers des horizons.
-[0:42:15] Alors je sais pas si c'est des boules de bowling ou du basket, du genre du basket
-[0:42:20] Peut-être Tony Parker par exemple.
-[0:42:22] Tony Parker décompte.
-[0:42:24] Attention, attention.
-[0:42:32] Aujourd'hui, Mordi,
-[0:42:34] est-ce qu'on commencerait
-[0:42:36] avec une autre étoile ?
-[0:42:38] Non, ça marche pas.
-[0:42:40] Mais très très heureux parce que là,
-[0:42:42] votre cagnotte fait un grand bon.
-[0:42:44] On a eu des émotions comme jamais.
-[0:42:46] En cette 40ème émission, 40ème participation,
-[0:42:48] nous en sommes un gain de...
-[0:42:50] 261 233 euros.
-[0:42:54] Maléfique, merci à un réellement de nous procurer des émotions tous les midis.
-[0:43:01] Pour nous, eh bien, ce sont des émotions de télévision que nous partageons avec vous.
-[0:43:06] On est à vos côtés tous les midis, ne l'oubliez pas !
-[0:43:09] À demain, et joyeux pain au chocolat !
+[0:41:30] Valeurs du guide précieux 149 euros.
+[0:41:33] C'est une très très très très très bonne idée pour aller avec une voiture.
+[0:41:36] Oui, pour aller avec une voiture à l'allure sportive et dynamique, c'est une forte fiesta.
+[0:41:40] Moteur 3 cylindres, 100 chevaux et 2 stationnements arrière, ordinateur de bord.
+[0:41:44] Valeurs de la belle de route, 17 600 euros et valeurs totales de l'étoile, 17 749 euros.
+[0:41:51] C'est super, alors maintenant on est parti vers de nouveaux horizons, comme je le disais.
+[0:41:55] Voici cette nouvelle étoile de midi.
+[0:41:58] Alors, c'est vrai qu'hier on a rencontré l'ami Laurent Gérard avec tous les saint-dix que vous avez trouvé, on a découvert l'homme dont il s'agissait et aujourd'hui, allez, on part vers des horizons.
+[0:42:15] Alors, je ne sais pas si c'est des boules de bowling ou du basket, du genre du basket peut-être, genre Tony Parker par exemple.
+[0:42:22] Tony Parker, décompte !
+[0:42:31] Attention, attention !
+[0:42:33] Aujourd'hui, mordi !
+[0:42:35] Est-ce qu'on commencerait avec une autre étoile ?
+[0:42:38] Non, ça marche pas !
+[0:42:40] Mais très très heureux parce que là votre cagnotte fait un grand bon !
+[0:42:43] On a eu des émotions comme jamais !
+[0:42:45] En cette quarantième émission, quarantième participation !
+[0:42:48] Nous en sommes un gain de...
+[0:42:50] 261 233 euros !
+[0:42:54] Benoît !
+[0:42:56] Magnifique ! Merci à un réellement !
+[0:42:58] Pour nous, ce sont des émotions de télévision que nous partageons avec vous.
+[0:43:03] On est à vos côtés tous les midis, ne l'oubliez pas !
+[0:43:06] À demain, et joyeux pain au chocolat !
