@@ -3458,6 +3458,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!r) { r = addDeck(REVNAME, [c]).deck; }
     else r.questions.push(c);
     commitQuestions(r, true);
+    try { if (window.revisionPush && (c.q || c.a)) window.revisionPush({ q: c.q, a: c.a, from: own ? own.name : "", s: c.s || "" }); } catch (e) {}
     if (!quiet) revToast("Ajoutée au deck Révision");
     return "ajoutée";
   }
@@ -3878,7 +3879,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   +'#cm-sh .cm-m{margin-top:10px;font-size:.9rem;min-height:1.2em}#cm-sh .cm-e{color:var(--bad,#b7371f)}#cm-sh .cm-o{color:var(--good,#17794a)}#cm-sh .cm-h{font-size:.85rem;color:var(--muted,#5b6783);margin:4px 0 0}';
   document.head.appendChild(css);
   function cfg(){try{var c=JSON.parse(localStorage.getItem(GHK));return c&&c.token&&c.repo&&c.path?c:null}catch(e){return null}}
-  function url(c){var p=c.path.split('/');p[p.length-1]=FILE;return 'https://api.github.com/repos/'+c.repo+'/contents/'+p.map(encodeURIComponent).join('/')}
+  function url(c,f){var p=c.path.split('/');p[p.length-1]=f||FILE;return 'https://api.github.com/repos/'+c.repo+'/contents/'+p.map(encodeURIComponent).join('/')}
   function hd(c,raw){return {'Authorization':'Bearer '+c.token,'Accept':raw?'application/vnd.github.raw+json':'application/vnd.github+json'}}
   function b64e(s){var b=new TextEncoder().encode(s),r='';for(var i=0;i<b.length;i+=8192)r+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return btoa(r)}
   function b64d(s){var r=atob(s.replace(/\s/g,'')),b=new Uint8Array(r.length);for(var i=0;i<r.length;i++)b[i]=r.charCodeAt(i);return new TextDecoder().decode(b)}
@@ -3908,6 +3909,39 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if(cur.length)out.push(cur.join(' '));
     return out.map(function(x){return x.replace(/^[\s«»"“”'’(),.;:!?…-]+|[\s«»"“”'’(),.;:!?…-]+$/g,'')}).filter(Boolean);
   }
+  /* Révision : chaque question qui entre dans le deck Révision est envoyée (groupée) dans revision-demandes.json pour que Claude rédige la note courte */
+  var REVQ=[],REVT=null,REVBUSY=false,REVFILE='revision-demandes.json';
+  async function revFlush(){
+    var c=cfg();if(!c||REVBUSY||!REVQ.length)return;
+    REVBUSY=true;var batch=REVQ.splice(0,REVQ.length);
+    try{
+      for(var k=0;k<3;k++){
+        var r=await fetch(url(c,REVFILE),{headers:hd(c),cache:'no-store'}),sha=null,arr=[];
+        if(r.status===404){}else if(!r.ok)throw new Error('GitHub '+r.status);
+        else{var j=await r.json();sha=j.sha;try{arr=JSON.parse(b64d(j.content||''))}catch(e){arr=[]}}
+        if(!Array.isArray(arr))arr=[];
+        var have={};arr.forEach(function(x){if(x&&x.etat!=='traite')have[(x.q||'')+'|'+(x.a||'')]=1});
+        var add=batch.filter(function(x){return !have[(x.q||'')+'|'+(x.a||'')]});
+        if(!add.length)break;
+        arr=arr.concat(add);
+        var body={message:'Révision : '+add.length+' question(s) à noter',content:b64e(JSON.stringify(arr,null,1))};
+        if(sha)body.sha=sha;
+        var h=hd(c);h['Content-Type']='application/json';
+        var w=await fetch(url(c,REVFILE),{method:'PUT',headers:h,body:JSON.stringify(body)});
+        if(w.ok)break;
+        if(w.status!==409&&w.status!==422)throw new Error('GitHub '+w.status);
+        if(k===2)throw new Error('conflit');
+      }
+    }catch(e){REVQ=batch.concat(REVQ);clearTimeout(REVT);REVT=setTimeout(revFlush,30000)}
+    REVBUSY=false;
+    if(REVQ.length){clearTimeout(REVT);REVT=setTimeout(revFlush,4000)}
+  }
+  window.revisionPush=function(rec){
+    if(!cfg())return;
+    rec.id=Date.now().toString(36)+Math.random().toString(36).slice(2,5);rec.at=new Date().toISOString();rec.etat='a_traiter';
+    REVQ.push(rec);clearTimeout(REVT);REVT=setTimeout(revFlush,5000);
+  };
+  window.addEventListener('pagehide',function(){if(REVQ.length)revFlush()});
   window.carteOpen=function(q,a){
     close();
     var ov=document.createElement('div');ov.id='cm-ov';
