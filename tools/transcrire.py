@@ -128,10 +128,11 @@ def browser_download(url, cookies_txt, dst):
     except Exception as ex:
         return False, "navigateur: %s" % str(ex)[:150]
     cands = list(seen)
+    html_txt = html_txt.replace("\\/", "/").replace("\\u0025", "%").replace("\\u0026", "&").replace("&amp;", "&")
     print("diag page: fbcdn=%d, 'dash'=%d, 'playable'=%d, 'unavailable'=%s, extrait=%r" % (html_txt.count("fbcdn"), html_txt.lower().count("dash"), html_txt.count("playable"),
           re.findall(r"(?:indisponible|n.est plus disponible|not available|contenu est introuvable)", html_txt, re.I)[:2], re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html_txt[:200000]))[:0]), flush=True)
-    for m in re.finditer(r'https:[^"\\]{0,300}fbcdn[^"\\]{0,300}\.mp4[^"\\]{0,200}', html_txt):
-        cands.append(H.unescape(m.group(0)))
+    for m in re.finditer(r'https:[^"\\<> ]{0,300}fbcdn[^"\\<> ]{0,300}\.mp4[^"\\<> ]{0,300}', html_txt):
+        cands.append(re.sub(r"[&?](bytestart|byteend)=\d+", "", m.group(0)))
     for m in re.finditer(r'"(?:playable_url|playable_url_quality_hd|browser_native_sd_url|browser_native_hd_url|base_url)":"(https:[^"]+)"', html_txt):
         cands.append(H.unescape(m.group(1).replace("\\/", "/")))
     cands = list(dict.fromkeys(cands))
