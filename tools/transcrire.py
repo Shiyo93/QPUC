@@ -92,6 +92,69 @@ def ignore(vid, url, label, why, title=""):
     index[vid] = {"url": url, "label": label, "titre": title, "ignoree": why}
     print("IGNORÉE :", why, flush=True)
 
+def browser_download(url, cookies_txt, dst):
+    """Dernier recours quand yt-dlp échoue : ouvre la page dans un vrai navigateur connecté, repère les flux vidéo/audio
+    (fichiers mp4 du CDN Facebook, sans les paramètres bytestart/byteend), les télécharge et les fusionne avec ffmpeg."""
+    import urllib.request, html as H
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as ex:
+        return False, "playwright absent: %s" % ex
+    ck = []
+    for l in (cookies_txt or "").splitlines():
+        c = l.strip().split("\t")
+        if len(c) >= 7 and not l.startswith("#") and "facebook" in c[0]:
+            ck.append({"name": c[5], "value": c[6], "domain": c[0], "path": c[2] or "/", "secure": c[3].upper() == "TRUE"})
+    clean = re.sub(r"[?&]idorvanity=\d+", "", url)
+    seen = {}
+    html_txt = ""
+    try:
+        with sync_playwright() as pw:
+            br = pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
+            ctx = br.new_context(locale="fr-FR", viewport={"width": 1280, "height": 900}, user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+            if ck: ctx.add_cookies(ck)
+            pg = ctx.new_page()
+            def on_resp(r):
+                u = r.url
+                if "fbcdn" in u and ".mp4" in u:
+                    base = re.sub(r"[&?](bytestart|byteend)=\d+", "", u)
+                    seen[base] = r.headers.get("content-type", "")
+            pg.on("response", on_resp)
+            pg.goto(clean, wait_until="domcontentloaded", timeout=45000); pg.wait_for_timeout(4000)
+            try: pg.mouse.click(640, 450)
+            except Exception: pass
+            pg.wait_for_timeout(9000)
+            html_txt = pg.content(); br.close()
+    except Exception as ex:
+        return False, "navigateur: %s" % str(ex)[:150]
+    cands = list(seen)
+    for m in re.finditer(r'"(?:playable_url|playable_url_quality_hd|browser_native_sd_url|browser_native_hd_url|base_url)":"(https:[^"]+)"', html_txt):
+        cands.append(H.unescape(m.group(1).replace("\\/", "/")))
+    cands = list(dict.fromkeys(cands))
+    if not cands:
+        keys = sorted(set(re.findall(r'"([a-z_]*(?:video|playable|mp4)[a-z_]*)"', html_txt)))[:15]
+        return False, "aucun flux repéré (page %d car., connexion=%s, clés=%s)" % (len(html_txt), "login" not in html_txt[:3000].lower(), keys)
+    got = []
+    for i, u in enumerate(cands[:6]):
+        f = os.path.join(dst, "part%d.mp4" % i)
+        try:
+            data = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=240).read()
+            if len(data) > 200000: open(f, "wb").write(data); got.append(f)
+        except Exception as ex:
+            print("flux", i, "illisible:", str(ex)[:80], flush=True)
+    if not got: return False, "flux repérés (%d) mais non téléchargeables" % len(cands)
+    out = os.path.join(dst, "v.mp4")
+    if len(got) == 1:
+        os.replace(got[0], out)
+    else:
+        def kind(f):
+            q = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0", f], capture_output=True, text=True).stdout
+            return ("v" if "video" in q else "") + ("a" if "audio" in q else "")
+        vs = [f for f in got if "v" in kind(f)]; as_ = [f for f in got if kind(f) == "a"]
+        cmd = ["ffmpeg", "-y", "-loglevel", "error"] + (["-i", vs[0]] if vs else ["-i", got[0]]) + (["-i", as_[0]] if as_ else []) + ["-c", "copy", out]
+        subprocess.run(cmd)
+    return os.path.exists(out), "navigateur: %d flux, fichier %s" % (len(got), os.path.exists(out))
+
 def fetch_date_browser(url, cookies_txt):
     """Ouvre la page Facebook dans un vrai navigateur (avec la connexion) et lit la phrase « Le replay du … »."""
     try:
@@ -165,8 +228,14 @@ for url, label in todo:
             print("échec avec", u2, "(sans connexion)" if not ck2 and ck else "", r.stderr[-160:].replace("\n", " "), flush=True)
         print(r.stdout, r.stderr[-1500:], flush=True)
         files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith(".json")]
+        msg_nav = ""
+        if (r.returncode or not files) and re.search(r"facebook\.com", url):
+            ok_nav, msg_nav = browser_download(url, os.environ.get("FB_COOKIES", ""), tmp)
+            print("repli navigateur :", msg_nav, flush=True)
+            if ok_nav:
+                files = [os.path.join(tmp, "v.mp4")]; r = subprocess.CompletedProcess([], 0, "|||\n", "")
         if r.returncode or not files:
-            index[vid] = {"url": url, "label": label, "erreur": (r.stderr or "téléchargement impossible")[-300:]}; continue
+            index[vid] = {"url": url, "label": label, "erreur": ((r.stderr or "téléchargement impossible")[-160:] + " | " + msg_nav)[-400:]}; continue
         video = files[0]; meta = (r.stdout.strip().splitlines() or [""])[0].split("|"); title = meta[0]
         info = {}
         try: info = json.load(open(os.path.join(tmp, "v.info.json"), encoding="utf-8"))
