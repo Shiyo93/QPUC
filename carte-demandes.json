@@ -582,5 +582,20 @@
     "CARDINALE (CLAUDIA"
    ]
   }
+ },
+ {
+  "id": "mxcmjith",
+  "at": "2026-12-07T02:01:23.717Z",
+  "q": "Quel nom donne-t-on à l'action d'ajouter du sucre à un vin pour augmenter son degré d'alcool ?",
+  "a": "chaptalisation",
+  "note": "Createur et annee se création",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "chaptalisation"
+   ]
+  }
  }
 ]
