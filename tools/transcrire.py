@@ -151,8 +151,17 @@ for url, label in todo:
         ck = []
         if os.environ.get("FB_COOKIES") and re.search(r"facebook\.com|fb\.watch", url):
             cf = os.path.join(tmp, "cookies.txt"); open(cf, "w").write(os.environ["FB_COOKIES"]); ck = ["--cookies", cf]
-        r = subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "--no-simulate", "--write-info-json", "-o", os.path.join(tmp, "v.%(ext)s"),
-                            "--print", "%(title)s|%(duration)s|%(upload_date)s", url], capture_output=True, text=True)
+        variantes = [url]
+        if re.search(r"facebook\.com", url):
+            variantes += ["https://www.facebook.com/watch/?v=" + vid, "https://m.facebook.com/watch/?v=" + vid,
+                          "https://www.facebook.com/video.php?v=" + vid, "https://www.facebook.com/reel/" + vid]
+        for u2 in variantes:
+            r = subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "--no-simulate", "--write-info-json", "-o", os.path.join(tmp, "v.%(ext)s"),
+                                "--print", "%(title)s|%(duration)s|%(upload_date)s", u2], capture_output=True, text=True)
+            if not r.returncode and glob.glob(os.path.join(tmp, "v.*")):
+                if u2 != url: print("réussi avec la variante", u2, flush=True)
+                break
+            print("échec avec", u2, r.stderr[-160:].replace("\n", " "), flush=True)
         print(r.stdout, r.stderr[-1500:], flush=True)
         files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith(".json")]
         if r.returncode or not files:
