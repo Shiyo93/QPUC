@@ -32,7 +32,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-fra
-          pip install -q yt-dlp faster-whisper
+          pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper
       - name: Relire
         env:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
