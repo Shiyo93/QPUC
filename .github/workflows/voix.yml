@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,8 +38,9 @@ jobs:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           IDS: ${{ github.event.inputs.ids }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
+          PAUSE: "75"
           BACK: ${{ github.event.inputs.avant }}
-          NSHARDS: "4"
+          NSHARDS: "1"
           SHARD: ${{ matrix.shard }}
         run: python tools/voix_fatal.py
       - name: Enregistrer

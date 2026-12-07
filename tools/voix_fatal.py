@@ -53,4 +53,5 @@ def main():
             for s in segs: f.write("[%s] %s\n" % (fmt(a + s.start), s.text.strip()))
         print("fait en %d s" % (time.time() - T1), flush=True)
         subprocess.run(["rm", "-rf", tmp])
+        time.sleep(int(os.environ.get("PAUSE") or 0))   # pause entre deux téléchargements Facebook
 main()
