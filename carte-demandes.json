@@ -393,7 +393,7 @@
   "a": "le Dront",
   "note": "Disparition date, famille oiseau elements descriptifs",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "oiseau",
@@ -411,7 +411,7 @@
   "a": "En Belgique",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxaulogp",
@@ -420,7 +420,7 @@
   "a": "En Belgique",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "l’écrivain Georges Simenon"
@@ -435,7 +435,7 @@
   "a": "Gabriel",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "architecte du 18ème siècle"
@@ -452,7 +452,7 @@
   "a": "Jean-Louis Barrault",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "directeur",
@@ -470,7 +470,7 @@
   "a": "Des holorimes",
   "note": "Exemple",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -485,7 +485,7 @@
   "a": "ILONA SMET",
   "note": "Carte pour chacun",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "DAVID HALLIDAY",
@@ -503,7 +503,7 @@
   "a": "Jean-Louis Barrault",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "directeur",
@@ -522,7 +522,7 @@
   "a": "1985",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "année",
@@ -541,7 +541,7 @@
   "a": "Ivanka",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "fille de Donald Trump"
@@ -558,7 +558,7 @@
   "a": "Jean-François Kahn",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "l’hebdomadaire Marianne"
@@ -575,7 +575,7 @@
   "a": "CARDINALE (CLAUDIA)",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -590,7 +590,7 @@
   "a": "chaptalisation",
   "note": "Createur et annee se création",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -605,7 +605,7 @@
   "a": "NCIS",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Mark Harmon"
@@ -622,7 +622,7 @@
   "a": "HIGELIN Jacques",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
