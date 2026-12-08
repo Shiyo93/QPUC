@@ -832,5 +832,22 @@
     "Adèle Haenel"
    ]
   }
+ },
+ {
+  "id": "mxf34usz",
+  "at": "2026-12-08T19:21:25.235Z",
+  "q": "Quelle île grecque s'appelait autrefois Candie ?",
+  "a": "La Crète",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Candie"
+   ],
+   "a": [
+    "Crète"
+   ]
+  }
  }
 ]
