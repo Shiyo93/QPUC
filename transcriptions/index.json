@@ -5058,8 +5058,13 @@
   "erreur": "-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n"
  },
  "10216753196435048": {
+  "date_diag": "",
   "url": "https://www.facebook.com/Tipere68/videos/10216753196435048/?idorvanity=1544969725524010",
-  "label": "01/10/2019"
+  "label": "01/10/2019",
+  "titre": "Facebook",
+  "date_emission": "2019-10-01",
+  "mise_en_ligne": "",
+  "fichier": "10216753196435048.txt"
  },
  "10217226464066443": {
   "url": "https://www.facebook.com/Tipere68/videos/10217226464066443/?idorvanity=1544969725524010",
