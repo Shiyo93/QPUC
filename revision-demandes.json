@@ -241,5 +241,14 @@
   "id": "mxelbfnm5s0",
   "at": "2026-12-08T11:02:39.106Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "A quelle famille d'instrument appartient le trombone à coulisse ?",
+  "a": "C’est un instrument de musique à vent et à embouchure de la famille des cuivres clairs",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mxelhhzyugx",
+  "at": "2026-12-08T11:07:22.078Z",
+  "etat": "a_traiter"
  }
 ]
