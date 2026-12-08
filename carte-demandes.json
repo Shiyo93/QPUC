@@ -671,5 +671,20 @@
     "bataille de Poitiers"
    ]
   }
+ },
+ {
+  "id": "mxekwq7e",
+  "at": "2026-12-08T10:51:12.938Z",
+  "q": "Quel surnom donnait-ton à Mao Zedong ?",
+  "a": "Le grand Timonier",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Mao Zedong"
+   ],
+   "a": []
+  }
  }
 ]
