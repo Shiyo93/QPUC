@@ -849,5 +849,22 @@
     "Crète"
    ]
   }
+ },
+ {
+  "id": "mxf3bltz",
+  "at": "2026-12-08T19:26:40.199Z",
+  "q": "Sans compter la clé, combien de chiffres a un n° de Sécurité sociale ?",
+  "a": "13",
+  "note": "",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "chiffres",
+    "n°",
+    "Sécurité sociale"
+   ],
+   "a": []
+  }
  }
 ]
