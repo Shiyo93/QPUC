@@ -704,5 +704,21 @@
   "note": "L’exactitude est la politesse des rois",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxemu0aw",
+  "at": "2026-12-08T11:45:05.288Z",
+  "q": "Quel célèbre tableau de Vélasquez a inspiré 58 tableaux à Picasso en 1957 ?",
+  "a": "Les Ménines",
+  "note": "1 fiche par peintre",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Vélasquez",
+    "Picasso"
+   ],
+   "a": []
+  }
  }
 ]
