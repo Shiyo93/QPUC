@@ -614,5 +614,20 @@
     "NCIS"
    ]
   }
+ },
+ {
+  "id": "mxeewg6p",
+  "at": "2026-12-08T08:03:02.257Z",
+  "q": "Quel chanteur est «Tombé du ciel» en 1988?",
+  "a": "HIGELIN Jacques",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "HIGELIN Jacques"
+   ]
+  }
  }
 ]
