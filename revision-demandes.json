@@ -394,5 +394,14 @@
   "id": "mxeyb2frira",
   "at": "2026-12-08T17:06:16.983Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quelle course transatlantique en double est aussi appelée Route du Café ?",
+  "a": "La Transat Jacques-Vabre",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mxeyct7dnae",
+  "at": "2026-12-08T17:07:38.329Z",
+  "etat": "a_traiter"
  }
 ]
