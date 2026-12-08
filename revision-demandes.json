@@ -421,5 +421,14 @@
   "id": "mxeydpcksu5",
   "at": "2026-12-08T17:08:19.988Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quel philosophe français né en 1908 est l’auteur de « Eloge de la philosophie et autres essais » ?",
+  "a": "Maurice MERLEAU-PONTY",
+  "from": "Kimchi 1",
+  "s": "quatre",
+  "id": "mxezanplvld",
+  "at": "2026-12-08T17:33:57.513Z",
+  "etat": "a_traiter"
  }
 ]
