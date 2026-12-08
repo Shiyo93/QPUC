@@ -1,112 +1,173 @@
-# 10216153589765256 13/07/2019 fenêtre 0:32:46 -> 0:38:58 (Whisper medium)
-[0:32:46] C'est Audrey à l'afflux de traversière.
-[0:32:56] Voici un cadeau, un petit cadeau photo.
-[0:32:59] Laurent en couleur roi noir et blanc, vous pourrez immortaliser votre été.
-[0:33:02] Grâce à cet appareil photo, il est instantané.
-[0:33:05] Avec son plage intégré, il est capable d'envoler ses millets.
-[0:33:08] Super, super look !
-[0:33:10] Merci beaucoup ! Je vous adore !
-[0:33:25] Allez prendre la place, car mesdames et messieurs, voici le coup fatal !
-[0:33:29] Un petit mot à Audrey pour le coup fatal.
-[0:33:37] Bonne chance Audrey.
-[0:33:38] À toi aussi.
-[0:33:39] Attention, concentration.
-[0:33:42] Paul, top !
-[0:33:44] À la Mostra de Venise, quel animal est une récompense cinématographique ?
-[0:33:48] Le lion.
-[0:33:50] Oui.
-[0:33:51] Audrey, top !
-[0:33:53] Qui est le chanteur des mots bleus et d'Aline ?
-[0:33:56] Passe.
-[0:33:57] Christophe, quel mot désigne un cheval châtré ?
-[0:34:00] Passe.
+# 10216153589765256 13/07/2019 fenêtre 0:30:16 -> 0:38:58 (Whisper medium)
+[0:30:16] On voit que c'est Florent qui est passé à l'orange, donc c'est à vous dans la règle du jeu. Florent, à vous.
+[0:30:21] Je dirais Paul Pogba.
+[0:30:23] Paul Pogba, évidemment, La France.
+[0:30:26] Plusieurs étoiles sur le maillot.
+[0:30:29] Paul.
+[0:30:31] Lionel Messi, à l'Argentine, ils ont deux étoiles.
+[0:30:34] Mais non.
+[0:30:35] Messi.
+[0:30:38] Audrey.
+[0:30:40] Angel Di Maria.
+[0:30:42] Angel Di Maria, Argentina.
+[0:30:44] Oui, bonne réponse.
+[0:30:46] Paul, à l'air...
+[0:30:47] À l'Argentine.
+[0:30:48] Bah oui, l'Argentine.
+[0:30:49] Avec qui ?
+[0:30:50] Florent.
+[0:30:51] Je dirais Sergio Ramos.
+[0:30:52] Sergio Ramos.
+[0:30:53] Qu'est-ce qu'il y a Paul ?
+[0:30:54] Bah l'Espagne a gagné qu'une coupe du monde, ils ont une étoile.
+[0:30:57] Mais qu'est-ce qu'y raconte le pompier là ?
+[0:30:59] Edinson Cavani.
+[0:31:01] L'Uruguay, deux étoiles.
+[0:31:03] Javier Macerano.
+[0:31:05] L'Argentine, deux étoiles.
+[0:31:06] Et Luis Suarez, l'Uruguay comme Cavani et deux étoiles aussi.
+[0:31:10] Et l'Espagne, c'est une seule étoile en 2010.
+[0:31:12] Et bah un suffot et on y va.
+[0:31:14] Je vais faire Xavier, c'était lors de la Coupe du Monde en Afrique du Sud face à l'Espagne, face au Pays-Bas.
+[0:31:23] Oh l'autre là ! On n'en parle plus ! Oh là là, le pompier est au rouge ! Il y a le feu ! Qu'est-ce qu'il y a ? Oh ! Audrey, Paul, Paul, Audrey !
+[0:31:35] Oh là là, c'est un week-end extraordinaire que nous vivons ! Qui choisissez-vous, Florent ?
+[0:31:39] Je vais choisir Audrey.
+[0:31:42] Audrey, second et dernier duel de la matinée, tout à l'heure nous avions les
+[0:31:48] œufs au plat. Les œufs vous ont réussi grâce à votre culture musicale et les
+[0:31:53] Jackson 5. Maintenant qui dit plat dit la bouillabaisse, la soupe aux choux, un
+[0:32:04] buffet froid, des œufs brouillés. À votre avis quel plat est le titre d'un
+[0:32:09] film avec Louis de Funès, Jean Carmet et Jacques Villeret. Je propose la soupe au chou. Je sais
+[0:32:17] pas pourquoi. Qu'est-ce qu'il y a Paul ? Elle a interprété la bande originale. Raymond Lefebvre,
+[0:32:24] c'est lui qui a fait la bande originale de la soupe au chou à la fin des années 70 avec
+[0:32:27] Louis de Funès et celui qui est un extraterrestre qui parle, je sais plus. Jacques Villeret
+[0:32:33] avec Jean Carmet. Jacques Villeret voilà c'est ça. Merci, j'essaye d'en placer une de
+[0:32:38] de temps en temps, voyez ce que je veux dire ?
+[0:32:40] C'est une bonne réponse, Audrey !
+[0:32:42] Est-ce que vous pouvez la jouer, s'il vous plaît ?
+[0:32:44] Écoutez, Audrey
+[0:32:46] à la flûte traversière !
+[0:32:48] Voici un cadeau,
+[0:32:57] un petit cadeau photo.
+[0:32:59] Laurent en couleur, roi noir et blanc,
+[0:33:01] vous pourrez immortaliser votre été grâce à cet appareil photo.
+[0:33:03] Il est instantané.
+[0:33:05] Avec son plage intégré, il est capable
+[0:33:07] d'endorser les super, super looks.
+[0:33:09] Merci beaucoup !
+[0:33:23] Je vous adore !
+[0:33:25] Allez prendre la place car, mesdames et messieurs, voici le coup fatal !
+[0:33:34] Un petit mot à Audrey pour le coup fatal.
+[0:33:36] Bonne chance Audrey.
+[0:33:37] À toi aussi.
+[0:33:38] Attention, concentration.
+[0:33:41] Paul, top !
+[0:33:43] À la Mostra de Vénise, quel animal est une récompense cinématographique ?
+[0:33:47] Le lion.
+[0:33:49] Oui !
+[0:33:50] Audrey, top !
+[0:33:52] Qui est le chanteur des mots bleus et d'Aline ?
+[0:33:55] Pass.
+[0:33:56] Christophe, quel mot désigne un cheval châtré ?
+[0:34:00] Pass.
 [0:34:01] Un hongre.
-[0:34:02] Dans quelle ville habitent les Nantes ?
+[0:34:02] Dans quelle ville habitent les Nantais ?
 [0:34:04] À Nantes.
 [0:34:05] Ça c'était dur quand même.
-[0:34:06] Amis de Nantes, ou d'ailleurs, surtout revenez, les flamme en rose sont en pleine forme en
-[0:34:12] ce travers de juillet.
-[0:34:13] Qu'elle est fantastique, on est là pendant tout l'été, encore merci aux danseuses du
-[0:34:32] moule rouge, et merci évidemment à Belle Audrey, 21 ans, elle joue de la flûte,
-[0:34:40] mais extraordinairement bien, bravo encore, et bravo à Paul qui égalise aujourd'hui
-[0:34:48] Xavier de Savoie et ça lui fait plaisir ça se sent. Paul nous étions dans le coup fatal
-[0:34:56] est-ce que vous êtes prêt ? Oui. Top ! Quel peintre italien est l'auteur des
-[0:35:02] Toiles les Tricheurs et la mort de la Vierge ? Le Tintori. Le Caravage. Sur
-[0:35:10] quel continent se trouve le Vietnam ? L'Asie. L'Asie oui. Audrey. Top ! Quel
-[0:35:17] Quel élément chimique a pour symbole pété ?
-[0:35:20] Pass.
-[0:35:21] Le platine.
-[0:35:22] Sur quelle partie du visage se trouvent les narines ?
+[0:34:07] Carrément.
+[0:34:08] Amis de Nantes, ou d'ailleurs, surtout revenez, les flamme en rose sont en pleine
+[0:34:12] forme en ce 13 juillet.
+[0:34:13] Un week-end fantastique, on est là pendant tout l'été, encore merci aux danseuses
+[0:34:32] du Moulin rouge.
+[0:34:34] Et merci évidemment à Belle Audrey, 21 ans, elle joue de la flûte, mais extraordinairement
+[0:34:42] bien.
+[0:34:43] Oui, c'est gentil.
+[0:34:44] Bravo encore.
+[0:34:45] Et bravo à Paul, qui égalise aujourd'hui Xavier de Savoie, et ça lui fait plaisir,
+[0:34:52] ça se sent.
+[0:34:53] Paul, nous nous étions dans le coup fatal.
+[0:34:57] Est-ce que vous êtes prêts ? Oui ? Top ! Quel peintre italien est l'auteur
+[0:35:02] d'étoiles, les tricheurs et la mort de la vierge ?
+[0:35:05] Le Tintori.
+[0:35:08] Le Caravage.
+[0:35:09] Sur quel continent se trouve le Vietnam ?
+[0:35:12] L'Asie.
+[0:35:13] L'Asie oui.
+[0:35:14] Audrey.
+[0:35:15] Top.
+[0:35:16] Quel élément chimique a pour symbole pété ?
+[0:35:20] Le platine.
+[0:35:21] Sur quelle partie du visage se trouvent les narines ?
 [0:35:25] Sur le nez.
 [0:35:26] C'était dur.
-[0:35:29] Paul.
-[0:35:30] Pop.
-[0:35:31] Quel est le prénom usuel du poète Lamartine ?
-[0:35:34] Alphonse.
-[0:35:35] Oui.
-[0:35:36] Audrey.
-[0:35:37] Pop.
+[0:35:27] Paul.
+[0:35:28] Top.
+[0:35:29] Top !
+[0:35:30] Quel est le prénom usuel du poète Lamartine ?
+[0:35:34] Alphonse
+[0:35:35] Oui
+[0:35:36] Audrey
+[0:35:37] Top !
 [0:35:38] Quel animal rataque cesse l'ennemi de Babar ?
-[0:35:41] Pass.
-[0:35:42] Un rhinocéros.
+[0:35:41] Passe
+[0:35:42] Un rhinocéros
 [0:35:43] Quel footballeur est familièrement surnommé Ibra ?
-[0:35:46] Ibrahimovic.
+[0:35:46] Ibrahim...
+[0:35:47] Passe
+[0:35:48] Ibrahimovic
 [0:35:49] Quelle pierre précieuse imite-t-on avec l'oxyde de zirconium ?
-[0:35:54] Un diamant ? Oui.
-[0:35:57] Paul.
-[0:35:59] En 2016, quel pays a signé un accord de paix historique avec la guérilla des Farques ?
+[0:35:53] Un diamant
+[0:35:54] Oui !
+[0:35:57] Paul
+[0:35:58] En 2016, quel pays a signé un accord de paix historique avec la guérilla des Farques ?
 [0:36:05] La Colombie.
 [0:36:07] Ça c'est fort.
 [0:36:09] Audrey.
-[0:36:11] Quelle zoo se situe à Saint-Aignan dans le Loir-et-Cher ?
+[0:36:11] Quel zoo se situe à Saint-Aignan dans le Loir-et-Cher ?
 [0:36:14] Le zoo de Beauval.
-[0:36:16] Quelle boisson est appelée familièrement Kawa?
-[0:36:18] Pass.
-[0:36:20] Le café!
-[0:36:22] Dans la série Bubbly Hills,
-[0:36:24] quel personnage Luc Perry incarnait-il?
-[0:36:26] Pass.
-[0:36:28] Dylan, qui a réalisé le film Do the Right Thing
-[0:36:30] en 1989?
-[0:36:32] Pass.
-[0:36:34] Et ses vols qui restent
-[0:36:36] maître de midi!
-[0:36:38] C'est un cadeau
-[0:36:40] pour Audrey!
-[0:36:42] Audrey, Tiffy, Félix, Cabane, Roulotte pour assommer toutes nos envies de nature, d'aventure.
-[0:36:48] Nous offrons un magnifique week-end, très authentique, 3 jours pour 2 personnes et un été enchanté.
-[0:36:55] Je sais que vous êtes venus avec maman et mamie, c'est ça ?
+[0:36:16] Quelle boisson est appelée familièrement Kawa ?
+[0:36:19] Le café.
+[0:36:21] Dans la série Bubbly Hills, quel personnage Luc Perry incarnait-il ?
+[0:36:26] Dylan, qui a réalisé le film Do The Right Thing en 1989.
+[0:36:31] Spice & Lee.
+[0:36:33] Et c'est Paul qui reste maître de midi!
+[0:36:38] Cadeau pour Audrey!
+[0:36:41] Audrey!
+[0:36:43] Tiffy, Félix, Cabane, Roulade,
+[0:36:45] pour assommer toutes nos envies de nature, d'aventure.
+[0:36:48] Nous offrons un magnifique week-end,
+[0:36:50] très authentique, trois jours pour deux personnes
+[0:36:52] et un été enchanté.
+[0:36:54] Je sais que vous êtes deux avec maman et mamie, c'est ça ?
 [0:36:58] Oui, c'est ça.
-[0:36:59] Il y avait 3 générations sur le plateau.
-[0:37:01] Merci beaucoup.
-[0:37:02] Tient vous.
-[0:37:03] Bel été à vous et joli parcours aujourd'hui de Paul.
+[0:36:59] Il y avait trois générations sur le plateau.
+[0:37:01] Merci beaucoup, bel été à vous et joli parcours aujourd'hui de Paul.
 [0:37:10] Allez, c'est une belle journée, non ?
-[0:37:13] Ben, c'est comme le jour d'avant, il est toujours à fond.
-[0:37:19] Oui.
+[0:37:13] C'est comme le jour d'avant, il est toujours à fond.
 [0:37:19] Ma vie est tout changé grâce à lui.
-[0:37:22] Je suis le star à grand nombre maintenant.
-[0:37:24] Grâce ou à cause, parce que...
-[0:37:26] Oui, c'est ça, c'est grâce.
-[0:37:28] C'est grâce, à Paul.
-[0:37:30] Parce que c'est vrai que ça peut pas être toujours évident de sortir et de se faire connaître.
+[0:37:22] et je suis le star à grand nombre maintenant.
+[0:37:24] Grâce ou à cause ?
+[0:37:26] Oui c'est ça, c'est grâce.
+[0:37:28] C'est grâce à Paul.
+[0:37:30] Parce que c'est vrai que
+[0:37:32] ça peut pas être toujours évident
+[0:37:34] de sortir et de se faire connaître.
 [0:37:36] Comme il dit, je suis une star pour plaisanter,
-[0:37:38] Je dis, ça peut être à cause ou grâce, parce qu'il y a des revers de la médaille.
-[0:37:42] Mais là, il n'y a que du positif sur cette belle aventure, Paul.
-[0:37:45] Ah bon, t'en mettons mieux, alors.
-[0:37:47] C'est le coup de maître !
-[0:37:54] Et puis, évidemment, il y a une cagnotte qui ne cesse de grandir.
-[0:37:58] Elle s'élève aujourd'hui, pour nos téléspectateurs, à...
+[0:37:38] je dis ça peut être à cause ou grâce
+[0:37:40] parce qu'il y a des revers de la médaille.
+[0:37:42] Mais là il y a que du positif
+[0:37:44] sur cette belle aventure Paul.
+[0:37:46] Tant mieux alors.
+[0:37:48] C'est le coup de maître.
+[0:37:50] Et puis évidemment, il y a une cagnotte qui ne cesse de grandir, elle s'élève aujourd'hui pour nos téléspectateurs à
 [0:38:01] 67 900 euros.
-[0:38:03] Continuez à appeler, continuez à envoyer les SMS, le mot-milleau 71313.
-[0:38:08] 250 000 euros approximativement, on essaye de devoir un petit peu mais c'est vrai que ça va très très vite parce que Paul est un grand maître de midi
-[0:38:16] Donc on s'est donné une date effectivement en fin d'été pour vous offrir le plus gros chèque jamais
-[0:38:24] Bien sûr, donnez sur un compte en direct pour vous
-[0:38:29] Vous allez passer une rentrée fantastique, on vous réserve énormément de surprises avec les plus grands maîtres de midi
-[0:38:35] Vous verrez, on va se régaler.
-[0:38:37] Merci de votre fidélité, je suis très heureux.
-[0:38:39] Première question.
-[0:38:43] Quelle ville évoque par son nom l'hymne national français ?
-[0:38:48] Est-ce l'île Narbonne ou l'autre ?
-[0:38:53] L'autre, Marseille.
+[0:38:03] Continuez à appeler, continuez à envoyer les SMS, le mot midi au 7 13 13, 250 000 euros approximativement.
+[0:38:12] On essaye de devoir un petit peu, mais c'est vrai que ça va très très vite parce que Paul est un grand maître de midi.
+[0:38:17] Donc on s'est donné une date effectivement en fin d'été pour vous offrir le plus gros chèque jamais.
+[0:38:25] Bien sûr, donnez sur un compte en direct pour vous. Vous allez passer une rentrée fantastique.
+[0:38:32] On vous réserve énormément de surprises avec les plus grands maîtres de midi. Vous verrez, on va se régaler.
+[0:38:38] Merci de votre fidélité, je suis très heureux.
+[0:38:42] Première question.
+[0:38:44] Quelle ville évoque par son nom l'hymne national français ?
+[0:38:49] Est-ce l'île Narbonne ou l'autre ?
+[0:38:54] L'autre, Marseille.
 [0:38:55] Derrière l'autre, il y a...

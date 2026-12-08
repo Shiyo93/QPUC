@@ -1,93 +1,150 @@
-# 10215278599931057 15/03/2019 fenêtre 0:32:31 -> 0:38:45 (Whisper medium)
-[0:32:31] Regroupe le cochon et tous les animaux possédant un groin.
-[0:32:36] Pass.
-[0:32:37] Les suisés. Au lycée, quelle classe vient logiquement après la seconde ?
-[0:32:42] La première.
-[0:32:43] Ça c'était super dur, n'empêche.
-[0:32:44] Ah ouais, c'est compliqué.
-[0:32:45] Ça c'était hyper compliqué.
-[0:32:47] Non, Dédé, les 421 ?
-[0:32:49] Oui, oui, Dédé, oui, c'est vrai.
-[0:32:51] Descartes, on joue avec René.
+# 10215278599931057 15/03/2019 fenêtre 0:30:01 -> 0:38:45 (Whisper medium)
+[0:30:01] C'est beau hein !
+[0:30:03] Un petit mot Jennifer ?
+[0:30:05] À Benoît ?
+[0:30:07] Croche-toi Benoît !
+[0:30:09] Benoît !
+[0:30:11] Top !
+[0:30:13] Dans quel club, Paul Pogba joue-t-il depuis 2016 ?
+[0:30:15] La Juventus
+[0:30:17] Manchester United
+[0:30:19] Selon l'expression, quand on commence à se fâcher,
+[0:30:21] où la moutarde nous montre-t-elle ?
+[0:30:23] Au nez !
+[0:30:25] La Juventus
+[0:30:27] Bon anniversaire à Paul Pogba !
+[0:30:29] Attendez, Manchester, en plus avec le piégid.
+[0:30:35] Jennifer, profitez-en, il est pas concentré.
+[0:30:38] Jennifer, top !
+[0:30:40] Quel était le prénom du personnage d'Eva Longoria dans Disparate Housewives ?
+[0:30:43] Mario.
+[0:30:44] Gabrielle.
+[0:30:45] Quel insecte est le grand monarque ou le grand pan de nuit ?
+[0:30:49] Un oiseau.
+[0:30:50] Un papillon.
+[0:30:51] De quel magazine féminin Cosmo est-il le diminutif ?
+[0:30:56] Cosmopolitan.
+[0:30:57] Cosmopolitan, mais je vais l'accepter, bah bien sûr, bah bien sûr, c'est cosmopolitan, c'est cosmo.
+[0:31:06] Publicité, c'est pub.
+[0:31:09] Le blessier Rosin-Villiers est parmi nous aujourd'hui, c'est la somme, mon somme, que nous accueillons Jennifer !
+[0:31:30] Face à elle, eh bien le lance-voix Benoît est toujours dans la place, il tient haut les couleurs des sangs et or.
+[0:31:39] Benoît ! Benoît, est-ce que vous vous sentez bien ?
+[0:31:45] Aussi bien que je puisse être.
+[0:31:47] C'est beau ça, Benoît. C'était à vous ?
+[0:31:50] Oui.
+[0:31:51] Benoît, pendant la révolution française, qui était surnommé l'Autrichienne ?
+[0:31:57] Marie Antoinette.
+[0:31:59] Oui, Jennifer.
+[0:32:02] Dans la mythologie grecque, quel dragon garde le jardin des espérides ?
+[0:32:07] Passe.
+[0:32:08] De quel mot pneu est-il l'abréviation?
+[0:32:12] Pneumatique
+[0:32:14] Benoît
+[0:32:16] Dans quel pays se trouve la benzine de vanille?
+[0:32:20] Etats-Unis
+[0:32:22] Jennifer
+[0:32:24] Avec quoi joue-t-on au 421?
+[0:32:26] Descartes
+[0:32:28] Dédé
+[0:32:30] Quelle famille de mammifères regroupe le cochon et tous les animaux possédant un groin?
+[0:32:34] Passe
+[0:32:36] Les suisées au lycée. Quelle classe vient logiquement après la seconde ?
+[0:32:41] La première.
+[0:32:42] Ça, c'était super dur, n'empêche.
+[0:32:44] C'est compliqué.
+[0:32:45] Ça, c'était hyper compliqué.
+[0:32:47] Des dés, les 421 ?
+[0:32:49] Oui, oui, des dés, c'est vrai.
+[0:32:50] Des cartes, on joue avec René.
 [0:32:56] Benoît.
-[0:32:57] Top !
-[0:32:58] Dans la série Mentalist, quel est le prénom de Lisbonne ?
-[0:33:01] Thérésa alors pourquoi vous avez fait comme ça avant de dire Thérésa
-[0:33:06] parce que il ya le personnage principal c'est patrick de jane
-[0:33:09] oui et donc c'est tout de suite voilà c'est je suis passé au personnage
-[0:33:13] secondaire mais son acolyte donc voilà donc l'isbonne thérésa
-[0:33:17] non non mais c'est super bien parce qu'il ya des petits détails mémotechniques
-[0:33:22] voilà des petites choses qui viennent avec les gestes et c'est la première fois que je vois ça chez un maître de midi
-[0:33:28] c'est que vous accompagnez le geste à la parole et ça vous aide.
-[0:33:33] Ah oui, c'est comme si la réponse, entre guillemets, était écrite Lisbonne-Theresa.
+[0:32:58] Dans la série Mentaliste, quel est le prénom de Lisbonne ?
+[0:33:01] Teresa.
+[0:33:02] Alors, pourquoi vous avez fait comme ça avant de dire Teresa ?
+[0:33:06] Parce que le personnage principal, c'est Patrick Jayne et donc c'est tout de suite, je suis passé au personnage, pas secondaire mais à son acolyte.
+[0:33:15] Donc voilà, Lisbonne, Theresa.
+[0:33:17] Non mais c'est super bien parce qu'il y a des petits détails mémotechniques, des petites choses qui viennent avec les gestes.
+[0:33:26] Et c'est la première fois que je vois ça chez un maître de midi, c'est que vous accompagnez le geste à la parole et ça vous aide.
+[0:33:33] Ah oui, c'est comme si la réponse, entre guillemets, était écrite Lisbonne, Teresa.
 [0:33:37] Non mais c'est très très très intéressant parce que la mémoire du corps aussi,
-[0:33:41] c'est pour ça qu'il faut que les enfants fassent du théâtre pour arriver à s'exprimer,
-[0:33:44] il y a la mémoire du corps, la mémoire sensorale, la mémoire visuelle, intellectuelle, auditive.
-[0:33:49] En fait, c'est ça que je dis souvent aux élèves, mais il n'y a pas que moi,
-[0:33:52] c'est en effet de trouver son type de mémoire.
-[0:33:55] Est-ce qu'on visualise, est-ce qu'on retient en jouant, en fait, comme si on était un acteur, pour s'imaginer les choses encore plus que juste la représentation, ou la mémoire écrite ?
-[0:34:06] Non mais c'est ça parce que, par exemple, ma fille qui fait des études aussi, elle a besoin de faire des fiches parce qu'elle a besoin d'associer le visuel à l'écriture.
-[0:34:15] Et c'est assez étonnant. Mais bravo parce que c'est très intéressant votre discours parce que vous êtes un super prof, j'en suis persuadé.
-[0:34:22] Si, si, si vous êtes supernounours vous êtes superforts.
-[0:34:25] Jennifer POP
-[0:34:28] Quelle boisson alcoolisée un abu-colonosa recontient-il?
-[0:34:32] Du champagne! Comment appelle-t-on chaque moitié d'un abricot dénoyauté?
-[0:34:37] Un oreillon! Quel animal est le serin?
+[0:33:41] c'est pour ça qu'il faut que les enfants fassent du théâtre pour arriver à s'exprimer.
+[0:33:44] Il y a la mémoire du corps, la mémoire sensorialielle, la mémoire visuelle, intellectuelle, auditive.
+[0:33:49] En fait, c'est ça que je dis souvent aux élèves, mais il n'y a pas que moi, c'est en effet de trouver son type de mémoire.
+[0:33:54] Est-ce qu'on visualise, est-ce qu'on retient en jouant, comme si on était un acteur,
+[0:34:01] pour s'imaginer les choses encore plus que juste la représentation ou la mémoire écrite.
+[0:34:06] Non mais c'est ça parce que par exemple ma fille qui fait des études aussi,
+[0:34:09] elle a besoin de faire des fiches parce qu'elle a besoin d'associer le visuel à l'écriture et c'est assez étonnant.
+[0:34:17] Mais bravo parce que c'est très intéressant votre discours parce que vous êtes un super prof, j'en suis persuadé.
+[0:34:22] Si si si si si vous êtes super nounours.
+[0:34:26] Jennifer, Type ?
+[0:34:27] Type ?
+[0:34:28] Quel boisson alcoolisé, un abus condonosor contient-il ?
+[0:34:32] Du Champagne.
+[0:34:32] Du Champagne !
+[0:34:34] Comment appelle-t-on chaque moitié d'un abricot dénoyauté ?
+[0:34:37] Des oreillons.
+[0:34:39] Quel animal est le serein ?
 [0:34:41] Un oiseau.
-[0:34:42] C'est un canari, c'est un serin. Restons sereins.
-[0:34:46] Benoit POP
-[0:34:48] Dans quel sport, Federico Bahamontes s'est-il illustré ?
-[0:34:52] Le golfe.
+[0:34:42] C'est un canari, c'est un serein.
+[0:34:44] Restons sereins.
+[0:34:46] Benoît.
+[0:34:49] Dans quel sport ?
+[0:34:49] Federico Bahamontes, c'est-il illustré ?
+[0:34:52] Le golfe ?
 [0:34:53] Le cyclisme !
-[0:34:54] De quelle grande école, un énarque sort-il ?
-[0:34:57] L'énarque.
-[0:34:59] Vous avez chuté sur Madame Montes.
-[0:35:02] Oui, je suis parti sur Ballesteros.
-[0:35:04] J'ai bien compris.
-[0:35:06] Jennifer, bop !
-[0:35:08] Quel liquide est-il dans le sable pour fabriquer du béton ?
-[0:35:11] Eh bien, c'était de l'eau.
-[0:35:13] Et lui est super béton avec un B !
-[0:35:16] B. Benoît reviendra demain.
-[0:35:20] Un cadeau pour Jennifer.
-[0:35:26] Jennifer, Jacuzzi, Spa, sauna, chalet, manoir, cinq étoiles, voici pour deux.
-[0:35:31] Un week-end vient d'être dans la région de votre choix.
-[0:35:35] C'était un plaisir de vous avoir.
-[0:35:37] Regardez, regardez, regardez. Vous avez vu, c'est maria.
-[0:35:40] Vous voyez, vous voyez, vous voyez, je vous ramène.
-[0:35:42] Voilà.
-[0:35:43] Voilà.
-[0:35:44] Merci à mes noises.
-[0:35:45] Merci Jean-Luc.
-[0:35:46] Le lansoir va tenter un nouveau coup de maître maintenant.
-[0:35:52] Olololololololol, alors la cagnotte du printemps c'est le 20 mars.
-[0:36:03] La cagnotte s'élève à aujourd'hui pour un téléspectateur à...
-[0:36:08] 77 650 euros !
-[0:36:12] Aïe aïe aïe aïe aïe aïe aïe aïe aïe aïe, ça va pas arrêter de planter.
-[0:36:16] Donc il faut appeler appeler appeler le 36 80
-[0:36:20] Envoyez le bon midi au 7 13 13, tirage au sort, le 20 mars et on est le 15, c'est dans 5 jours, vous avez bien entendu dans 5 jours tirage au sort.
-[0:36:32] Ne ratez pas cette occasion parce que là elle est en or.
-[0:36:38] Première question, à qui est décerné le prix Goncourt ? Un architecte ? Un sportif ?
-[0:36:50] L'autre ?
+[0:34:54] De quelle grande école ? Un Nénar, que sort-il ?
+[0:34:57] Nénar.
+[0:35:00] Vous avez chuté sur Mme Montes ?
+[0:35:03] Oui, je suis parti sur Balesterof.
+[0:35:05] J'ai bien compris.
+[0:35:07] Jennifer Bopp !
+[0:35:09] Quel liquide est indispensable pour fabriquer du béton ?
+[0:35:12] Eh bien, c'était de l'eau !
+[0:35:14] Et lui est super béton avec un bé-penois !
+[0:35:18] Reviendra demain !
+[0:35:20] C'est un cadeau pour Jennifer.
+[0:35:26] Jennifer, Jacuzzi, Ispas, Sona, Chalamet, Manoir,
+[0:35:30] vos 5 étoiles, voici pour deux un week-end bien-être
+[0:35:33] dans la région de votre choix.
+[0:35:36] C'était un plaisir de vous avoir.
+[0:35:38] Vous avez vu, c'est le mariage.
+[0:35:41] Je vous ramène.
+[0:35:44] Merci Anne-Ménoise.
+[0:35:46] Et Le Lansois va tenter un nouveau coup de maître.
+[0:35:51] Maintenant !
+[0:35:53] Olalala
+[0:35:59] Alors la cagnotte du printemps
+[0:36:01] c'est le 20 mars
+[0:36:03] La cagnotte s'élève à
+[0:36:05] aujourd'hui pour un téléspectateur
+[0:36:07] à 77
+[0:36:09] 650 euros
+[0:36:11] Aïe aïe aïe aïe
+[0:36:13] ça va pas arrêter de franter
+[0:36:15] Donc il faut appeler
+[0:36:17] appeler appeler le 3680
+[0:36:19] Envoyer le mot
+[0:36:21] midi au 7 13 13
+[0:36:23] tirage au sort le 20 mars et on est le 15 c'est dans cinq jours vous avez bien
+[0:36:30] entendu dans cinq jours tirage au sort ne ratez pas cette occasion parce que
+[0:36:36] là elle est en or première question à qui est décerné le prigon court un
+[0:36:46] Un architecte, un sportif, l'autre ?
 [0:36:52] L'autre.
 [0:36:53] Derrière l'autre ?
 [0:36:54] Un écrivain.
-[0:36:55] Il y a un écrivain.
-[0:36:58] Et c'est effectivement le Salon du Livre.
-[0:37:01] Ça marche très bien.
-[0:37:02] Nous sommes en plein dans l'actualité.
-[0:37:05] Le Salon du Livre a ouvert aujourd'hui ses portes.
-[0:37:09] La porte de Versailles.
-[0:37:11] Question suivante.
-[0:37:12] Au cours de quatre siècles, la ville de Barcelone a-t-elle délivré un permis de construire à la Sagrada Familia ?
-[0:37:19] plus au XXIe siècle, plus au XXIe siècle où Gaudí, qui a été chargé de la plus grande partie de l'édifice, c'était du XXe siècle. Donc je dirais le XXe siècle.
-[0:37:44] Antonio Gaudi, derrière l'autre il y a au 19e siècle et alors ce monument est magnifique
-[0:38:01] comme vous disiez c'était et vous aviez cette référence culturelle de Antonio Gaudi et
-[0:38:07] s'affiche au 21e siècle, quelle est la petite finesse que je ne connais pas ?
-[0:38:14] Et bien officiellement le chef d'oeuvre jamais achevé de l'architecte Antonio
-[0:38:17] Gaudi était dans l'illégalité depuis son premier coup de pioche en 1982, les promoteurs
-[0:38:24] de la célèbre basilique catalane et la mairie de Barcelone ont signé le 18 octobre 2018,
-[0:38:30] c'est tout récent, un accord historique de régularisation des travaux et l'édifice
-[0:38:35] devrait être achevé d'ici 2026 pour le centenaire de la mort de Gaudi.
-[0:38:38] Alors on a appris quelque chose à vos dépens, je suis désolé, mais bon cet
-[0:38:41] ainsi que le jeu, mais c'est bien d'apprendre des choses.
+[0:36:55] Il y a un écrivain et c'est effectivement le Salon du Livre.
+[0:37:01] Ça marche très très bien, nous sommes en plein dans l'actualité.
+[0:37:06] Le Salon du Livre a ouvert aujourd'hui ses portes à la Porte de Versailles.
+[0:37:11] Question suivante, au cours de quatre siècles, la ville de Barcelone a-t-elle délivré un permis de construire à la Sagrada Familia?
+[0:37:20] Fus au XXIe siècle? Fus au XXe siècle? Où l'eau?
+[0:37:36] Gaudí, qui a été chargé de la plus grande partie de l'édifice, c'était le XXe siècle. Donc je dirais le XXe siècle.
+[0:37:44] d'Antonio Gaudi. Derrière l'autre, il y a au 19e siècle et alors ce monument est magnifique
+[0:38:01] comme vous disiez c'était et vous aviez cette référence culturelle de Antonio
+[0:38:06] Gaudi et s'affiche au 21e siècle. Quelle est la petite finesse que je ne connais
+[0:38:14] pas.
+[0:38:15] Et bien officiellement le chef d'oeuvre jamais achevé de l'architecte Antonio Gaudi
+[0:38:18] était dans l'illégalité depuis son premier coup de pioche en 1982.
+[0:38:22] Les promoteurs de la célèbre basilique catalane et la mairie de Barcelone
+[0:38:27] ont signé le 18 octobre 2018, c'est tout récent, un accord historique de régularisation des travaux.
+[0:38:34] L'édifice devrait être achevé d'ici 2026 pour le centenaire de la mort de Gaudi.
+[0:38:38] Alors on a appris quelque chose à vos dépensées, désolé, mais c'est un signe valant le jeu,
+[0:38:42] mais c'est bien d'apprendre des choses.

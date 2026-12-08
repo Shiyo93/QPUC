@@ -1,181 +1,205 @@
-# 10216481539283789 26/08/2019 fenêtre 0:34:07 -> 0:50:47 (Whisper medium)
-[0:34:07] C'est la bonne réponse, Monsieur Thibautet, en finale, face à notre capitaine de gendarmerie, désolé pour Émilie, mais il n'y a qu'à l'applaudir très très fort, elle va être là toute la semaine.
-[0:34:19] Elle est venue du Calvados, la Normandie, c'est super d'être là, en plus on est là pour les téléspectateurs.
-[0:34:28] Merci, et n'oubliez pas qu'on vous aime énormément.
-[0:34:31] Nous aussi en fait, mais on s'aime tous en fait, c'est une colo de vacances quand on vient ici, c'est ça le truc ?
-[0:34:36] la Jolie Colonie pendant toutes les semaines. Merci beaucoup. Et maintenant qui sera présent
-[0:34:41] samedi soir ? Fabrice ou Timothée dans l'équipe de Kev Adams à 21h sur TF1 samedi. On va
-[0:34:48] le savoir puisque c'est le coup fatal. Les Jolies Colonies de vacances vous permettent,
-[0:34:59] vous le savez, de vous inscrire parce que cette semaine tous nos maîtres de
-[0:35:03] midi jouent pour vous et uniquement pour vous. Et je voulais encore vous en remercier
-[0:35:07] Tout ce qui est là, ici présent, il y aura systématiquement 30 000 euros en jeu à chaque début de coup de mètre.
-[0:35:15] Et bien là maintenant, ça va aller très vite. Est-ce qu'on est prêt ? Timothée ?
-[0:35:19] Oui.
-[0:35:20] Pop ! Quel nom d'araignée Scarlett Johansson porte-t-elle dans Iron Man et Avengers ?
-[0:35:24] Miguel.
-[0:35:25] La Veuve Noire. Quel poisson Franz Schubert a-t-il mis en musique dans un célèbre morceau ?
+# 10216481539283789 26/08/2019 fenêtre 0:31:37 -> 0:50:47 (Whisper medium)
+[0:31:37] Monsieur, la gendarmeuse, c'est comme ça, pas comme ça, que ça c'est la marine, c'est ça ce que l'on a bien dit.
+[0:31:49] Question suivante, quelle ville fait partie des 10 villes européennes les plus photographiées sur Instagram ?
+[0:31:56] Venise, Paris, Barcelone, Amsterdam, Berlin, Londres.
+[0:32:02] Paris arrive en deux. Paris arrive en deux. Fabrice, Rome. Oui, c'est la quatrième
+[0:32:23] Émilie, je vais dire Venise.
+[0:32:28] Après Rome, Venise, la plus Instagramée, c'est la mauvaise.
+[0:32:34] Incroyablement, mais vraiment, elle n'est même pas dans le top 15.
+[0:32:38] Donc vous disiez que Paris était en deuxième position, donc la première la plus ?
+[0:32:46] La plus c'est Londres, la proms.
+[0:32:48] Londres, ensuite Barcelone ?
+[0:32:50] Barcelone c'est la troisième du classement.
+[0:32:52] Amsterdam ?
+[0:32:53] arrive en septième position et berlin et c'est la cinquième ville la plus
+[0:32:56] représentée sur instagram et c'est émilie qui passe aux rouges maintenant
+[0:33:01] et quilirou il est
+[0:33:05] deux hommes face à vous
+[0:33:09] émilie choisie je vais désigner timothée
+[0:33:15] qui sera
+[0:33:18] samedi soir en prime time sur TF1 il n'y a qu'une place
+[0:33:22] aujourd'hui. Timothée, tout d'ailleurs, nous avions Bandy ou Bambas. Les Bambas
+[0:33:30] sont permis à Emily et Ori de rester avec nous. Maintenant, quels sont les
+[0:33:35] Bandy ? Nous avons Bonnie and Clyde, Scarface, les Incorruptibles, les
+[0:33:42] Affranchis. Donc, on est dans le film, obligatoirement, et dans le septième
+[0:33:47] Timothée, à votre avis, parmi ces quatre, quel film s'inspire de la traque du célèbre mafieux Al Capone par l'agent Eliott Ness ?
+[0:33:57] C'est Les Incorruptibles.
+[0:34:00] Fini.
+[0:34:02] Et ?
+[0:34:06] C'est la bonne réponse, Monsieur Timothée est en finale face à notre capitaine de gendarmerie.
+[0:34:12] Désolé pour Emily, mais on l'applaudit très très fort, elle va être là toute la semaine.
+[0:34:17] Elle est venue du Calvados la Normandie, c'est super d'être là, en plus on est là pour
+[0:34:24] les téléspectateurs.
+[0:34:25] Merci.
+[0:34:26] Et n'oubliez pas qu'on vous aime énormément.
+[0:34:31] Nous aussi en fait, mais on s'aime tous en fait, c'est une colo de vacances quand
+[0:34:34] on vient ici, c'est ça le truc.
+[0:34:35] Eh bah jolie colonie pendant toutes les semaines, merci beaucoup.
+[0:34:38] Et maintenant qui sera présent ? Samedi soir, Fabrice ou Timothée dans l'équipe
+[0:34:44] Kéva-Dames à 21h sur TF1 samedi, on va le savoir puisque c'est le coup fatal !
+[0:34:51] Les jolies colonies de vacances vous permettent, vous le savez, de vous inscrire parce que cette semaine,
+[0:35:02] tous nos maîtres de midi jouent pour vous et uniquement pour vous.
+[0:35:05] Et je voulais encore vous en remercier, tous qui êtes là, ici présents.
+[0:35:09] Il y aura systématiquement 30 000 euros en jeu à chaque début de coup de maître.
+[0:35:15] Et bien là maintenant, ça va aller très vite. Est-ce qu'on est prêt, Timothée ?
+[0:35:19] Ouais.
+[0:35:20] Top !
+[0:35:21] Quel nom d'araignée Scarlett Johansson porte-t-elle dans Iron Man et Avengers ?
+[0:35:25] Miguel.
+[0:35:26] La Veuve Noire.
+[0:35:27] Quel poisson Frant Schubert a-t-il mis en musique dans un célèbre morceau ?
 [0:35:30] Truite.
 [0:35:31] Fabrice.
-[0:35:34] Dans quel parc de New York, l'U.S. Open de tennis se déroule-t-il chaque année ?
+[0:35:34] Top !
+[0:35:35] Dans quel parc de New York, l'US Open de tennis se déroule-t-il chaque année ?
 [0:35:39] Je passe.
-[0:35:40] Flushing Mido, quelle lettre surnaturelle est clochette dans Peter Pan ?
+[0:35:40] Flushing Meadow.
+[0:35:41] Quelle lettre surnaturelle est clochette dans Peter Pan ?
 [0:35:45] Une fée.
-[0:35:46] Oui.
-[0:35:47] Timothée, 50 secondes, 39 centièmes, Fabrice, 50 secondes, 39 centièmes.
-[0:35:54] Mesdames, Mesdemoiselles et Messieurs, extraordinaire, c'est le match de l'été,
-[0:36:18] rendez-vous de l'année que l'on vous propose et que tout le monde attend.
+[0:35:46] Timothée, 50 secondes, 39 centièmes. Fabrice, 50 secondes, 39 centièmes.
+[0:35:56] Mesdames, Mesdemoiselles et Messieurs, une semaine extraordinaire, c'est le match de l'été,
+[0:36:17] le rendez-vous de l'année que l'on vous propose et que tout le monde attend.
 [0:36:22] Sachez qu'il y a les plus grands maîtres de midi représentés.
-[0:36:27] On les applaudit tous, tous, tous parce que c'est un bonheur et puis la
-[0:36:32] doyenne s'appelle Roselyne et ça on ne peut pas l'oublier. Et puis il se
-[0:36:39] bat pour avoir une place, la première place, aux côtés de Kev Adam samedi
-[0:36:42] Il y a notre capitaine de gendarmerie Fabrice, l'agriculture française, Monsieur Memo, Timothée de Cantouin.
-[0:36:53] Les chronomètres sont à égalité, vous allez jouer pour 30 000 euros dans un instant pour un téléspectateur.
-[0:36:59] Est-ce que vous êtes prêt Timothée, c'était à vous ?
-[0:37:01] Je suis prêt.
-[0:37:03] Top ! Quel arbre traditionnel au Japon est ligaturé pour rester nain et vie dans un pot ?
-[0:37:08] Banzai.
-[0:37:09] A quelle chanteuse australienne doit-on le tube Chips Thrills ?
-[0:37:17] Kylie Minogue
-[0:37:19] Si il y a combien de mois, un trimestre compte-t-il ?
-[0:37:22] Trois
-[0:37:24] Timothée
-[0:37:28] Dans quel pays peut-on visiter le temple de Borobudur ?
-[0:37:31] Indonésie
-[0:37:33] Excellent !
-[0:37:35] Fabrice
+[0:36:27] et qu'on les applaudisse tous, tous, tous, parce que c'est un bonheur.
+[0:36:30] Et puis, la douaillaine s'appelle Roselyne.
+[0:36:35] Et ça, on ne peut pas l'oublier.
+[0:36:38] Et puis, ils se battent pour avoir une place,
+[0:36:40] la première place aux côtés de Kev Adams samedi soir.
+[0:36:43] Il y a notre capitaine de gendarmerie, Fabrice !
+[0:36:47] L'agriculture française, Monsieur Memeu, Timothée de Cantoy.
+[0:36:54] Les chronomètres sont à égalité.
+[0:36:56] Vous allez jouer pour 30 000 euros dans un instant pour un téléspectateur.
+[0:37:00] Est-ce que vous êtes prêts, Timothée ? C'était à vous.
+[0:37:02] Je suis prêt.
+[0:37:04] Top !
+[0:37:05] Quel arbre traditionnel au Japon est ligaturé pour rester nain et vie dans un pot ?
+[0:37:09] Manzai.
+[0:37:10] Oui.
+[0:37:11] Fabrice.
+[0:37:12] Top !
+[0:37:13] A quelle chanteuse australienne doit-on le tube Chip's Thrillz ?
+[0:37:17] Kylie Minogue.
+[0:37:18] Sia !
+[0:37:19] Combien de mois un trimestre compte-t-il ?
+[0:37:22] Trois.
+[0:37:23] Oui.
+[0:37:24] Timothée.
+[0:37:25] Dans quel pays peut-on visiter le temple de Borobudur ?
+[0:37:31] Indonésie.
+[0:37:33] Fabrice.
+[0:37:35] Top !
 [0:37:37] Qui est le dernier président de la Quatrième République ?
-[0:37:40] René Coty
-[0:37:42] C'est très fort
-[0:37:44] Timothée, le public ne se trompe pas
-[0:37:49] Timothée, top !
-[0:37:51] Qui incarne le pédopsychiatre Malcolm Crowe dans le film Sixième Sens ?
-[0:37:57] Jan Holm
-[0:37:58] Bruce Willis
-[0:37:59] En 2003, à quel footballeur ?
-[0:38:01] Pascal Obitzpo a-t-il rendu hommage dans une chanson ?
-[0:38:03] Zidane
-[0:38:04] Oui !
-[0:38:05] La chanson s'appelait Zindine
-[0:38:07] Fabrice, top !
-[0:38:09] Top ! De quel club français de foot le portugais André Villas-Boas est-il le nouvel entraîneur ?
-[0:38:15] L'Olympique de Marseille
-[0:38:16] Oui !
-[0:38:18] Timothée
-[0:38:20] Top ! Que cultive-t-on dans une bambouserée ?
-[0:38:23] Bamboo
-[0:38:24] Oui !
-[0:38:25] Fabrice
+[0:37:40] René Cotty.
+[0:37:42] C'est très fort.
+[0:37:44] Timothée.
+[0:37:46] Le public ne se trompe pas.
+[0:37:49] Timothée.
+[0:37:51] Top !
+[0:37:52] Qui incarne le pédopsychiatre Malcolm Crowe dans le film Sixième Sens ?
+[0:37:56] En 2003, à quel footballeur, Pascal Obitzpo a-t-il rendu hommage dans une chanson ?
+[0:38:04] Le chanson s'appelait Zindine.
+[0:38:08] De quel club français de foot, le portugais André Villas-Boas est-il le nouvel entraîneur ?
+[0:38:15] Le Olympique de Marseille.
+[0:38:17] Que cultive-t-on dans une bambouserée ?
+[0:38:23] Bambou.
+[0:38:24] Oui.
+[0:38:25] Fabrice.
 [0:38:28] Qui était l'animateur du jeu de TF1 The Wall ?
-[0:38:31] Je passe
-[0:38:32] Christophe de Chavannes
-[0:38:34] Dans quel film anglais de 1997, si Chômeur organise-t-il un spectacle de striptease ?
-[0:38:39] Le full monkey
-[0:38:40] Oui, on aurait pu avoir Christophe de Chavannes peut-être.
-[0:38:43] The Wall, Timothée.
+[0:38:31] Je passe.
+[0:38:32] Christophe de Chavanne.
+[0:38:34] Dans quel film anglais de 1997,
+[0:38:36] si Chômeur organise-t-il un spectacle de striptease ?
+[0:38:39] Le Foulement de qui ?
+[0:38:40] Oui.
+[0:38:41] On aurait pu avoir Christophe de Chavanne, peut-être.
+[0:38:43] The Wall.
+[0:38:44] Timothée.
 [0:38:46] Top !
-[0:38:47] Quel poisson carnassier Trévorace vit dans les eaux douces d'Amazonie ?
+[0:38:47] Quel poisson carnassier trèvorat se vit dans les eaux douces d'Amazonie ?
 [0:38:50] Perla.
-[0:38:52] Oui, Fabrice.
-[0:38:56] Top !
-[0:38:57] Sur quel appui au départ, nommé Musical.ly, les ados postent-ils des mini-clips l'émettant en scène ?
+[0:38:51] Oui.
+[0:38:53] Fabrice.
+[0:38:54] Fabrice.
+[0:38:56] Top ! Sur quelle appli au départ, nommé Musical.ly, les ados postent-ils des mini-clips les mettant en scène ?
 [0:39:02] Je passe.
-[0:39:03] TikTok !
-[0:39:04] Quelle abréviation anglaise du mot combinaison est très utilisée dans les jeux vidéo ?
+[0:39:03] TikTok ! Quelle abréviation anglaise du mot combinaison est très utilisée dans les jeux vidéo ?
 [0:39:08] Un combi.
-[0:39:09] Combo !
-[0:39:11] Quelle mer borde l'île de Mallorque ?
-[0:39:13] L'Atlantique
-[0:39:15] La Méditerranée !
-[0:39:17] De quelle célébratérie la phrase de Winter is coming convient-elle ?
-[0:39:19] Game of Thrones était la réponse
-[0:39:21] Mesdames et demoiselles, messieurs
-[0:39:23] Le premier qualifié
-[0:39:25] Pour la finale
-[0:39:27] Du match de l'été
-[0:39:29] Le rendez-vous de l'année samedi soir
-[0:39:31] Officiellement
-[0:39:33] Il va intégrer l'équipe
-[0:39:35] Des Bleus de Kev Adams
-[0:39:37] Mme Timothée, notre première sélectionnée.
-[0:39:49] On applaudit très fort notre capitaine de gendarmerie, Fabrice.
+[0:39:09] Combon ! Quelle mer borde l'île de Mayork ?
+[0:39:13] L'Atlantique.
+[0:39:14] La Méditerranée ! De quelle célébration série la phrase « The winter is coming » combien t-elle ?
+[0:39:19] Game of Thrones était la réponse.
+[0:39:21] Mesdames, mesdemoiselles, messieurs,
+[0:39:23] Le premier qualifié pour la finale du match de l'été, le rendez-vous de l'année samedi soir.
+[0:39:32] Officiellement, il va intégrer l'équipe des Bleus de Kev Adams.
+[0:39:38] Timothée !
+[0:39:46] Notre premier sélectionné.
+[0:39:48] On applaudit très fort notre capitaine de gendarmerie, Fabrice !
 [0:39:56] Et on va monter dans les nuages et monter dans les euros avec vous.
-[0:40:03] 30 000 euros, 36,80 maintenant le mot midi au 7 13 13.
-[0:40:13] La responsabilité grande, vous êtes heureux ?
+[0:40:04] 30 000 euros, 36,80 maintenant le mot midi au 7 13 13. La responsabilité est grande. Vous êtes heureux ?
 [0:40:15] Très, vraiment très content.
 [0:40:17] Donc il va y avoir Keva Dams.
 [0:40:19] Très bien.
-[0:40:21] Mesdames, Messieurs,
-[0:40:23] nous allons avoir un invité
-[0:40:25] de marque, puisque
-[0:40:27] nous aurons sur notre plateau
-[0:40:29] Arsène Wenger, samedi soir.
-[0:40:31] Je sais que c'est
-[0:40:33] l'idole de beaucoup de personnes
-[0:40:35] qui sont là-haut, sur les
-[0:40:37] branches. Arsène Wenger.
-[0:40:39] Car vous jouerez pour premier
-[0:40:41] de cordée pour les enfants.
-[0:40:43] Et Arsène Wenger en est un des par un, donc il sera sur notre plateau, aux côtés de Ken Radam et d'Amel Bentz.
-[0:40:53] Là, il ne faut pas se tromper. Est-ce qu'on est prêt ? On joue pour 30 000 euros sans partage pour les téléspectateurs.
-[0:41:00] Dans quel établissement se rend-on quand on dit qu'on va à la Biblie ?
-[0:41:05] À la piscine ?
-[0:41:08] À la bibliothèque ?
-[0:41:11] A-yeur. A la bibliothèque. A-yeur. Au bowling. Et oui, 30 000 euros. 36,80, le mot vidéo
-[0:41:24] c'est 13,13. Allez-y, lâchez-vous, 30 000 euros sans partage, net d'impôt directement
-[0:41:30] sur votre compte. Deuxième question. Comment est le haran quand il est salé
-[0:41:35] est-ce qu'il est sort, est-ce qu'il est thé ou l'eau ?
-[0:41:43] Le harang sort.
-[0:41:45] Harang sort.
-[0:41:47] Sort, thé ou couvert.
-[0:41:52] Sort, thé, couvert, harang sort.
-[0:41:59] Oui !
-[0:42:01] Plus que trois questions, Timothée.
-[0:42:04] Plus que trois questions Timothée. Que signifie la lettre G dans le sigle O-N-G, gouvernementale ?
-[0:42:16] Et Général ?
-[0:42:18] L'autre.
+[0:40:20] Mesdames, Messieurs, nous allons avoir un invité de marque puisque nous aurons sur
+[0:40:28] notre plateau Arsène Wenger samedi soir.
+[0:40:31] Je sais que c'est l'idole de beaucoup de personnes qui sont là-haut sur les branches.
+[0:40:37] Arsène Wenger, car vous jouerez pour premier de cordée pour les enfants et Arsène
+[0:40:43] Wenger en est un des parents.
+[0:40:45] Donc il sera sur notre plateau, aux côtés de Kéra, dames et dames.
+[0:40:50] C'est la Melbourne, ça !
+[0:40:52] Là, il faut pas se tromper !
+[0:40:54] Est-ce qu'on est prêts ?
+[0:40:56] On joue pour 30 000 euros sans partage pour les téléspectateurs.
+[0:40:59] Dans quel établissement se rend-on quand on dit qu'on va à la Biblie ?
+[0:41:05] À la piscine.
+[0:41:08] À la Biblie au Tech.
+[0:41:11] À ailleurs.
+[0:41:13] À la Biblie au Tech.
+[0:41:15] À ailleurs.
+[0:41:17] Oui, 36,80€. Allez-y, lâchez-vous. 30 000€ sans partage, net d'impôt directement sur votre compte.
+[0:41:29] Comment est le haran quand il est salé puis séché à la fumée ?
+[0:41:37] Est-ce qu'il est sourd ? Est-ce qu'il est té ou lourd ?
+[0:41:45] L'eau.
+[0:41:46] Le harang sort.
+[0:41:47] Harang sort.
+[0:41:49] Sort, thé, ou couvert.
+[0:41:59] Sort, thé, couvert, harang sort.
+[0:42:02] Oui !
+[0:42:04] Plus que trois questions, Timothée.
+[0:42:07] Que signifie la lettre G dans le sigle ONG, gouvernemental ?
+[0:42:15] Général, l'eau.
 [0:42:20] C'est une organisation non gouvernementale.
-[0:42:25] Derrière l'autre il y a
-[0:42:27] gratuite.
+[0:42:22] Derrière l'autre, il y a...
+[0:42:26] Gratuite.
 [0:42:28] C'est une bonne.
-[0:42:32] Plus que deux réponses à trouver pour nos téléspectateurs.
-[0:42:37] Et pour les 30 000 euros, quelle ville du sud de la France a été le siège de la papauté ?
-[0:42:42] Avignon, Aix-en-Provence, l'autre.
+[0:42:34] Il n'y a que deux réponses à trouver pour nos téléspectateurs.
+[0:42:36] Et pour les 30 000 euros,
+[0:42:38] quelle ville du sud de la France a été le siège de la papauté ?
+[0:42:42] Avignon.
+[0:42:46] Aix-en-Provence.
+[0:42:48] L'autre ?
 [0:42:50] Avignon.
-[0:42:51] Derrière l'autre, Montpellier.
-[0:42:58] Et c'est la bonne réponse.
-[0:43:03] 36,80 €, le mot midi au 7 13 13, 30 000 €.
-[0:43:09] Timothée, on connaît l'émission et la responsabilité
-[0:43:12] qu'on a sur les épaules.
-[0:43:14] Qui a réalisé le film
-[0:43:16] Once Upon a Time in Hollywood, sorti cette année avec Brad Pitt et Leonardo DiCaprio, Xavier Dolan, Terrence Malik et l'autre.
-[0:43:33] Je ne sais pas, je n'ai pas vu, je ne suis pas trop ce genre de cinéma.
-[0:43:37] Attention, il faut réfléchir.
-[0:43:40] Je dirais l'autre.
-[0:43:42] L'autre.
-[0:43:43] Et on se calme là-bas.
-[0:43:48] Maxime Lenarbonnet a l'air heureux.
-[0:43:51] Oui, non, je suis ravi parce que c'est l'un de mes réalisateurs préférés.
-[0:43:55] C'est lui qui fait Palpiction aussi.
-[0:43:57] Tarantino, Tarantino.
-[0:43:59] Des armes.
-[0:44:01] Derrière l'autre, il y a Quentin Tarantino.
-[0:44:06] C'est-à-dire que les téléspectateurs vont appeler pour 30 000 euros Doudouchi, n'en pense quoi ?
-[0:44:12] Je pense que c'est une excellente nouvelle.
-[0:44:14] Est-ce que je peux avoir un téléphone s'il vous plait ?
-[0:44:16] La bonne réponse est dans 15 ans.
-[0:44:23] Et finalement, on fait les beaux jeux en dédoucement de minis.
-[0:44:31] Et pour vous, à partir de maintenant, vous avez 12 minutes
-[0:44:35] pour rappeler, vous le savez, l'étoile est suspendue pendant une semaine.
-[0:44:39] Donc notre premier sélectionné se nomme aujourd'hui
-[0:44:43] Timothée de Cantoy.
-[0:44:47] Vous allez aller prendre l'étoile tout là-haut.
-[0:44:51] Parce que c'est vous qui êtes le premier sélectionné dans l'équipe de Kévala, Moussa.
-[0:44:56] Merci à tous, merci à tous.
-[0:44:59] Alors demain on aura Lucia dans le public, sachez-le.
-[0:45:03] On est tellement heureux. Merci à tous, merci à tous.
-[0:45:06] Surtout appelez et on se retrouve demain pour le match de l'été, le rendez-vous de l'année.
-[0:45:14] Merci à tous.
-[0:45:16] Bon appétit.
-[0:45:20] Et voilà Timothée, tu es dans mon équipe.
-[0:45:22] Je sache que c'est des gagnants, ça fait vraiment plaisir.
-[0:45:25] Timothée, je te dis à très bientôt et un bisou au perdant.
+[0:42:54] Derrière l'autre ?
+[0:42:56] Montpellier.
+[0:42:59] La bonne réponse, 36,80 le mot midi au 7 13 13, 30 000 euros, Timothée on connait l'émission et la responsabilité qu'on a sur les épaules
+[0:43:14] qui a réalisé le film Once Upon a Time in Hollywood, sorti cette année avec Brad Pitt et Leonardo DiCaprio
+[0:43:24] Xavier Dolan, Terrence Malik
+[0:43:32] L'autre
+[0:43:34] Je sais pas, je l'ai pas vu, je suis pas trop ce genre de sienmane
+[0:43:38] Il faut réfléchir
+[0:43:41] Je dirais l'autre
+[0:43:44] Mais on se calme là-bas
+[0:43:49] Maxime le Narbonnet a l'air heureux
+[0:43:51] Oui non je suis ravi parce que c'est l'un de mes réalisateurs préférés
+[0:43:56] Celui qui fait Palpiction aussi
+[0:43:58] Tarantino
+[0:44:00] Donc, derrière l'autre, il y a Quentin Tarantino.
+[0:44:07] C'est-à-dire que les téléspectateurs vont appeler pour 30 000 euros Dutucci, n'en pense quoi ?
+[0:44:13] Je pense que c'est une excellente nouvelle. Est-ce que je peux avoir un téléphone s'il vous plaît ?
+[0:44:17] La bonne réponse est Quentin Tarantino !
+[0:44:23] L'après-l'autre, et finalement, on fait les gros jeux, on est tous sur une mini.
+[0:44:31] Et pour vous, à partir de maintenant, vous avez 12 minutes pour rappeler, vous le savez, l'étoile est suspendue pendant une semaine.
+[0:44:39] Donc, notre premier sélectionné se nomme, aujourd'hui, Timothée de Cantoy.
+[0:44:48] Vous allez aller prendre l'étoile, tout là-haut.
+[0:44:51] Parce que c'est vous qui êtes le premier sélectionné dans l'équipe de Kevala.
+[0:44:56] Merci à tous, merci à tous, alors demain on aura Lucia dans le public, sachez-le, on est tellement heureux, merci à tous, merci à tous, surtout appelez, et on se retrouve demain pour le match de l'été, le rendez-vous de l'année. Merci à tous, bon appétit !
+[0:45:20] Et voilà Timothée, tu es dans mon équipe, je sache que c'est l'équipe des gagnants, ça fait très bien plaisir. Timothée, je te dis à très bientôt, et un bisou perdant !

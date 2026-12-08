@@ -1,62 +1,105 @@
-# 10216168658381962 15/07/2019 fenêtre 0:32:25 -> 0:37:15 (Whisper medium)
-[0:32:25] Il faut que je remette ici, là.
-[0:32:28] Ah oui, ça marche.
+# 10216168658381962 15/07/2019 fenêtre 0:29:55 -> 0:37:15 (Whisper medium)
+[0:30:00] Je me permets de vous accompagner, de mettre ici même votre siège, parce que comme ça, ça va vous faire plaisir.
+[0:30:07] Merci.
+[0:30:08] C'est plutôt sympa. Oh ! Regardez, Martine, elle a oublié ses lunettes.
+[0:30:11] C'est rouge aussi.
+[0:30:12] Oh ! Alors attendez, qu'est-ce que c'est ça ?
+[0:30:15] Mon cadeau.
+[0:30:16] Oh, Martine a oublié une sorcière.
+[0:30:18] Oui, c'est pour vous.
+[0:30:19] Qu'est-ce que c'est Martine ?
+[0:30:20] C'est la sorcière de Wielsan, donc c'est une mackerel.
+[0:30:24] Et c'est sorti le 21 juillet, le jour de la fête nationale belge.
+[0:30:28] Eh ben c'est très très gentil. Merci à vous, je garde vos lunettes, en passant des jeux, je vous les rendre maintenant, parce qu'en plus Z, on n'en a pas besoin de lunettes.
+[0:30:38] Non, pas nous, pas nous.
+[0:30:39] Ben oui, pas nous, pas nous, pas nous. Est-ce que vous êtes prêt M. Paul ?
+[0:30:44] Oui, je suis prêt.
+[0:30:45] Oui, ça va, c'est une petite mackerel.
+[0:30:47] Oui.
+[0:30:49] Qu'est-ce qu'on dit à Marius ?
+[0:30:50] Bonne chance Marius.
+[0:30:51] Bonne chance Paul et franchement je te porte un grand respect parce que tout ce que tu fais c'est génial et bravo, bravo.
+[0:30:57] Merci.
+[0:31:02] Paul, est-ce qu'on est prêt ?
+[0:31:04] Oui oui, mais il y a le chapeau par terre.
+[0:31:09] Quand il y a tout qui n'est pas en ordre, c'est une histoire de fou.
+[0:31:12] C'est une histoire de dingue. Ok, d'accord, j'ai compris.
+[0:31:23] Le chapeau des Douze Coups de Midi était par terre.
+[0:31:25] Je vais en profiter pour les distribuer. Ok, Paul, j'ai compris.
+[0:31:28] C'est vous qui m'avez fait les dessins, c'est ça ?
+[0:31:34] Voilà, tous les trois ?
+[0:31:36] Alors, il y en a un bleu, il y en a un blanc, il y en a un noir.
+[0:31:40] Il y a eu un autre dessin ?
+[0:31:44] Quel est ton prénom ?
+[0:31:46] Théo ?
+[0:31:47] Voilà, c'est pour toi. À chaque fois qu'on me fait un dessin, je fais des cadeaux.
+[0:31:49] C'est comme ça.
+[0:31:51] Est-ce que tout va bien ?
+[0:31:53] Oui, oui, ça va.
+[0:31:54] Tout est en ordre ?
+[0:31:55] Ça va. Bon, c'est vrai que depuis le début que je suis là, je ne le dis pas, mais c'est pas bien dans l'arc de cercle du roulou.
+[0:32:07] Dans l'arc de cercle ?
+[0:32:08] Oui, pile poil avec le roulou.
+[0:32:09] Pile poil avec le roulou. Une caméra, s'il vous plaît. Effectivement, ce n'est pas du boulot. Venez ici.
+[0:32:16] Regardez ici le souci du détail. Effectivement, mesdames et messieurs, ici, là, ça ne va pas du tout.
+[0:32:24] Donc, il faut que je remette ici, là.
+[0:32:28] Ah oui, ça marche, je pense.
 [0:32:30] Est-ce que là, ça va mieux ?
 [0:32:32] Oui, oui, c'est bon.
-[0:32:42] On peut commencer maintenant la pub.
-[0:32:58] On s'est souhaité tout ce qu'on pouvait se souhaiter. Les bonnes chances, les
-[0:33:01] bons jours, les bienvenus, le bon soleil, les bonnes vacances.
-[0:33:04] Paul, on est prêt ? Je suis prêt. C'est le coup fatal. Top !
-[0:33:08] Dans quel pays se trouve la ville d'Aswan ?
-[0:33:11] Euh... Tunisie.
+[0:32:34] On peut commencer maintenant la pub.
+[0:32:44] On s'est souhaité tout ce qu'on pouvait se souhaiter.
+[0:32:59] Les bonnes chances, les bons jours, les bienvenus, le bon soleil, les bonnes vacances.
+[0:33:03] Paul, on est prêt ?
+[0:33:04] Je suis prêt.
+[0:33:05] C'est le coup fatal.
+[0:33:06] Top !
+[0:33:07] Dans quel pays se trouve la ville d'Aswan ?
+[0:33:10] Tunisie.
 [0:33:12] Égypte !
-[0:33:14] À quel groupe doit-on le tube ?
-[0:33:15] Hey Jude !
-[0:33:17] Euh... Je sais plus.
-[0:33:18] Les Beatles !
-[0:33:19] Quelle est la nationalité du peintre et sculpteur Fernando Botero ?
-[0:33:23] Colombien.
-[0:33:25] Eh oui, c'était pas Kierouan.
-[0:33:27] C'était Assouan.
-[0:33:28] Ah, j'ai confondu.
-[0:33:28] Ouais, c'est l'Égypte.
-[0:33:29] Bah oui, le barrage d'Assouan, le lac Nasser, bah oui.
-[0:33:32] Concentration !
-[0:33:33] Marius...
-[0:33:35] Pop !
+[0:33:13] A quel groupe doit-on le tube ?
+[0:33:15] Hey Jude ?
+[0:33:16] Je sais plus.
+[0:33:17] Les Beatles ?
+[0:33:18] Quelle est la nationalité du peintre et sculpteur Fernando Botero ?
+[0:33:22] Colombien.
+[0:33:24] Eh oui c'était pas Kerouan, c'était Assouan.
+[0:33:27] Ah j'ai confondu, c'est l'Egypte.
+[0:33:29] Ben oui, le barrage d'Assouan, le lac Nasser, ben oui.
+[0:33:31] Concentration, Marius.
+[0:33:34] Pop !
 [0:33:35] Quelle émission télé Anne Sinclair a-t-elle présenté le dimanche soir de 1984 à 1997 ?
-[0:33:41] Pass.
-[0:33:42] 7 sur 7.
-[0:33:43] Quel film de Colin Serow réunit Vincent Lindon et Patrick Timsit en 1992 ?
-[0:33:48] Pass.
-[0:33:49] La crise.
-[0:33:50] Que fumait Winston Churchill ?
-[0:33:53] Des cigarettes.
-[0:33:54] Le cigare.
-[0:33:55] Dans quel sport ? Harald Schumacher.
-[0:33:58] C'est-il illustré ?
+[0:33:40] Pass.
+[0:33:41] 7 sur 7.
+[0:33:42] Quel film de Colin Serow réunit Vincent Lindon et Patrick Timsit en 1992 ?
+[0:33:47] Pass.
+[0:33:48] La crise.
+[0:33:49] Que fumait Winston Churchill ?
+[0:33:52] Des cigarettes.
+[0:33:53] Le cigare.
+[0:33:54] Dans quel sport ? Harald Schumacher.
+[0:33:57] C'est-il illustré ?
 [0:33:59] La Formule 1.
 [0:34:00] Le football.
-[0:34:01] De quelle alphabet sont issues les lettres Alpha et Kappa ?
-[0:34:05] Grèque.
-[0:34:06] C'était Harald Schumacher.
-[0:34:09] Oui, j'ai entendu Schumacher, je me suis dit la course automobile, tout ça, et puis, tant pis, c'est pas grave.
-[0:34:15] Paul, top ! En 1947, dans quelle ville l'architecte Le Corbusier a-t-il édifié sa cité radieuse ?
-[0:34:23] Nice.
-[0:34:25] Marseille. Quel musée parisien était auparavant une gare ?
-[0:34:29] Quai d'Orsay.
-[0:34:31] Et oui. Attention, attention, Marius, top !
-[0:34:37] Dans quelle série télé, la fille d'Yves Rénier incarne-t-elle depuis peu l'épouse d'Arnaud Molina ?
+[0:34:01] De quelle alphabet sont issues les lettres alpha et kappa ?
+[0:34:04] Grèque.
+[0:34:06] Et oui, c'était Harald Schumacher.
+[0:34:08] Oui, j'ai entendu Schumacher.
+[0:34:10] Je me suis dit la course automobile, tout ça, et puis tant pis, ce n'est pas grave.
+[0:34:14] Paul, top ! En 1947, dans quelle ville l'architecte Le Corbusier a-t-il édifié sa cité radieuse ?
+[0:34:22] Nice.
+[0:34:24] Marseille. Quel musée parisien était auparavant une gare ?
+[0:34:28] Quai d'Orsay.
+[0:34:30] Et oui, attention, attention, Marius, top !
+[0:34:36] Dans quelle série télé, la fille d'Yves Rénier incarne-t-elle depuis peu l'épouse d'Arnaud Molina ?
 [0:34:42] Pass.
-[0:34:43] Deux mains nous appartient.
-[0:34:44] Quel mot commençant par un dé désigne une tranche de gros poisson ?
-[0:34:49] Pass.
-[0:34:50] La d'Arne.
-[0:34:51] Quelle comédienne joue aux côtés de Jean Dujardin dans le film The Artist ?
-[0:34:58] Bérénice Béjaud.
-[0:34:59] Bravo, il faut forcer sa mémoire.
-[0:35:01] Bravo, il faut faire un effort et c'est bien.
-[0:35:07] Paul.
+[0:34:42] Deux mains nous appartient.
+[0:34:44] Quel mot commençant par un D désigne une tranche de gros poisson ?
+[0:34:48] Pass.
+[0:34:49] La d'Arne.
+[0:34:50] Quelle comédienne joue aux côtés de Jean Dujardin dans le film The Artist ?
+[0:34:55] Bérénice Béjaud.
+[0:34:59] Bravo, il faut forcer sa mémoire. Bravo, il faut faire un effort et c'est bien.
+[0:35:03] Paul.
 [0:35:08] Top.
 [0:35:09] Quel était le prénom du célèbre peintre de la Croix ?
 [0:35:12] Eugène.
@@ -68,18 +111,22 @@
 [0:35:22] Fred Vargas.
 [0:35:23] De quelle couleur est la fleur de l'iris des marais ?
 [0:35:26] Jaune.
-[0:35:27] C'était juste après le gong.
+[0:35:27] Ah, c'était juste après le gond.
 [0:35:29] Je suis désolé.
-[0:35:30] Il lui restait quand même 26 secondes 15 centièmes.
-[0:35:33] Et donc, Paul reste maître de midi !
-[0:35:39] Marius, vous avez été un très très bon gondidat, souriant, comme je le disais, solaire, jeunesse, 18 ans, un très bel été, et puis j'espère que ça va aller très bien, très rapidement, pour pouvoir danser la macarena.
-[0:36:02] Hippie, Péniche, Kavan, Roulotte, pour assumir toutes vos envies de nature et d'aventure, et bien nous vous offrons un magnifique week-end, fort authentique, trois jours pour vous, pour deux personnes, pour un été enchanté.
-[0:36:14] Et voici le coucou, le coucou, le coucou, le maître.
-[0:36:23] La cagnotte de l'été s'envole. Elle s'élève à...
-[0:36:28] 72 900 euros.
+[0:35:30] Il lui restait quand même 26 secondes qu'un centième.
+[0:35:33] Et donc, Paul, reste maître de midi !
+[0:35:39] Marius, vous avez été un très très bon candidat, souriant comme je le disais, solaire, jeunesse, 18 ans, un très bel été et puis j'espère que ça va aller très bien, très rapidement pour pouvoir danser la macarena.
+[0:36:03] Hippie, péniche, cavane, roulotte pour assumir toutes vos envies de nature et d'aventure et bien nous vous offrons un magnifique week-end fort authentique, trois jours pour vous, pour deux personnes pour un été enchanté.
+[0:36:15] Et voici le coucou, le coucou, le coucou, le maître.
+[0:36:23] La cagnotte de l'été s'envole.
+[0:36:26] Elle s'élève à...
+[0:36:28] 72 900 euros aujourd'hui.
 [0:36:30] Téléphonez, téléphonez 36 80, mais allez-y, régalez-vous.
-[0:36:34] Lâchez des petits SMS de temps en temps parce qu'il est bon de temps en temps de se lâcher des petits SMS.
+[0:36:34] Lâchez des petits SMS de temps en temps, parce qu'il est bon de temps en temps de se lâcher des petits SMS.
 [0:36:40] Le mot MIDI au 7 13 13.
 [0:36:42] Je pense que nous allons atteindre environ 250 000 euros sans partage.
-[0:36:47] Rien que pour vous, pour que vous ayez une rentrée un été merveilleux et ce tirage au sort ce sera le plus gros chèque et la plus grosse cagnotte que nous n'ayons jamais fait gagner au 12 coups de Midi.
-[0:37:08] Une première question. Combien y a-t-il de points cardinaux ?
+[0:36:47] Rien que pour vous, pour que vous ayez une rentrée un été merveilleux et ce tirage
+[0:36:55] au sort ce sera le plus gros chèque, la plus grosse cagnotte que nous n'ayons jamais
+[0:37:00] fait gagner aux 12 coups de Midi.
+[0:37:08] Une première question.
+[0:37:10] Combien y a-t-il de points cardinaux ?

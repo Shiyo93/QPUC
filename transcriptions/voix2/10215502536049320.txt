@@ -1,121 +1,174 @@
-# 10215502536049320 16/04/2019 fenêtre 0:33:14 -> 0:41:32 (Whisper medium)
-[0:33:14] Vous téniez la queue de votre chien en fonction de la teinture de vos cheveux ?
-[0:33:19] Oui.
-[0:33:20] C'est quand même spécial en ce moment.
-[0:33:37] La jeunesse s'est emparée du plateau.
-[0:33:40] Louisa, 18 ans, venue avec son papa de Begles.
-[0:33:45] Les Begles et les Girondets sont là, bien sûr, la nouvelle Aquitaine.
-[0:33:50] Face à la Normandie, Maxence surnommé Bernière.
-[0:33:56] Car il habite Bernières-sur-Mer, le seul homme qui défend l'équipe de camp bec et ongles et qui souffre en ce moment.
-[0:34:04] Ouais parce que je les défends devant tout le monde, même s'il est critique, je les défends quand même.
+# 10215502536049320 16/04/2019 fenêtre 0:30:44 -> 0:41:32 (Whisper medium)
+[0:30:44] Malheureusement, on a tout tenté du côté de l'Alsace, mais Jérémy offre sa cagnotte à Maxence.
+[0:30:53] Jérémy, vous allez vous régaler. On vous offre une enceinte sans fil.
+[0:30:58] Jérémy, canards, dinosaures, lapins, cactus ou encore licorne.
+[0:31:02] Voici pour vous cette enceinte sans fil lumineuse qui deviendra votre compagnon idéal grâce à sa connexion Bluetooth.
+[0:31:07] Ils vont être super heureux vos enfants, vous allez voir. C'est un très beau cadeau et merci infiniment.
+[0:31:12] Et merci à votre papa, merci à l'Alsace !
+[0:31:16] Merci, et voici le coup à l'âle.
+[0:31:20] Mais où se jouent les sélections ?
+[0:31:26] À Jean-Claire Montferrand, Lyon.
+[0:31:28] Samedi prochain, c'est le 20 avril
+[0:31:30] et ne cherchez plus, vous n'êtes plus disponible,
+[0:31:32] vous êtes aux sélections.
+[0:31:34] Pour devenir maître de midi,
+[0:31:36] appelez-y le 01 49 34 5020
+[0:31:38] ou bien allez sur le site
+[0:31:40] maitef1.fr
+[0:31:42] On est très très heureux
+[0:31:44] d'avoir Maxence, 21 ans,
+[0:31:46] Louisa, 18 ans,
+[0:31:48] Le Papa, Maxence, sous les yeux de Papé, c'est vous qui commencez.
+[0:31:53] Top ! À quelle saison le festival de musique de Bourges est-il associé depuis 1977 ?
+[0:31:59] Le printemps.
+[0:32:00] De Bourges.
+[0:32:01] Il commence aujourd'hui, c'est pour ça que nous en parlons puisque c'est dans tous les journaux.
+[0:32:06] Louisa, top ! Dans Les Bronzés, quel personnage se fait traiter de peignoir ?
+[0:32:12] Jean-Claude Duss. De quel sens une personne aveugle est-elle privée ?
+[0:32:17] La vue ?
+[0:32:18] C'est ça !
+[0:32:19] Maxence ?
+[0:32:20] Top !
+[0:32:21] Qui interviewait des célébrités dans l'émission Mon zénith à moi ?
+[0:32:26] Pass.
+[0:32:27] Michel Deniso ?
+[0:32:28] Quel personnage terrifie les lecteurs du roman ça de Stephen King ?
+[0:32:32] Un clown.
+[0:32:33] Oui, un clown.
+[0:32:35] Louisa ?
+[0:32:36] Top !
+[0:32:37] Selon le dessin animé des années 80, qui est le roi des phoques ?
+[0:32:42] Je passe.
+[0:32:43] Bibi Phoque ?
+[0:32:44] Quelle île tunisienne surnomme-t-on la douce ?
+[0:32:48] Passe.
+[0:32:48] Djerba !
+[0:32:49] De quelle couleur sont les boîtes aux lettres publiques dans les rues de France ?
+[0:32:52] Jaune.
+[0:32:53] Vous avez dit ça ? Essayez le jaune sur la tête.
+[0:32:55] Bah blond.
+[0:32:56] Blond.
+[0:32:57] Blond oui.
+[0:32:58] Mais pas jaune.
+[0:32:59] Mais c'est comme si c'est moi qui décolore toute seule si ça fait jaune.
+[0:33:01] Ah bah oui quand vous décolorez.
+[0:33:03] Bah oui.
+[0:33:04] Et après vous recolorez.
+[0:33:05] Mais pas de suite donc j'ai deux, trois, quatre jours jaune.
+[0:33:08] Et le chien il est comment ?
+[0:33:09] Ah non.
+[0:33:10] Le chien il reste la couleur d'avant pour...
+[0:33:12] Parce que je rappelle aux téléspectateurs que vous teignez la queue de votre chien en fonction de la teinture de vos cheveux.
+[0:33:18] Oui.
+[0:33:19] C'est quand même spécial en ce moment.
+[0:33:22] La jeunesse s'est emparée du plateau.
+[0:33:40] Louisa, 18 ans, venue avec son papa de Begle.
+[0:33:45] Les Beglés, les Girondet sont là, bien sûr.
+[0:33:49] La nouvelle Aquitaine face à la Normandie.
+[0:33:52] Maxence surnommé Bernière.
+[0:33:56] Car il habite Bernière-sur-Mer, le seul homme qui défend l'équipe de camp bec et ongles et qui souffre en ce moment.
+[0:34:04] Oui, parce que je les défends devant tout le monde, même s'il est critique, je les défends quand même.
 [0:34:07] Mais bien sûr !
-[0:34:08] Parce que je les critique mais je les aime.
-[0:34:10] Mais bien sûr !
-[0:34:11] Je suis sûr que les joueurs doivent dormir dans le camping de camp en ce moment.
-[0:34:15] Ouais.
-[0:34:16] Il y a un camping à camp ?
+[0:34:08] Oui, oui, parce que je les critique, mais je les aime.
+[0:34:10] Mais bien sûr ! Je suis sûr que les joueurs doivent dormir dans le camping de camp en ce moment.
+[0:34:15] Oui.
+[0:34:16] C'est un camping, à quand ?
 [0:34:17] Bah mon papa tient un camping.
-[0:34:22] Votre père tient un camping de camp ?
-[0:34:24] Ouais c'est vrai ouais.
-[0:34:24] A quand ?
-[0:34:25] À Bernières-sur-Mer.
-[0:34:26] Mais attendez, ça doit être un arbre de paix !
-[0:34:28] Ah oui, compagniazo, il n'y a personne à ce moment-là.
-[0:34:31] On est vraiment avec vous, hein.
-[0:34:35] Oh, Bernière, je suis avec toi, mon pote.
-[0:34:37] Merci, merci.
-[0:34:38] Non, non, mais tout ira bien, ne t'inquiète pas.
-[0:34:40] On tient le bon bout.
-[0:34:41] Maxence, vous êtes prêt ?
-[0:34:43] Oui, je suis prêt.
-[0:34:44] Top ! À quel pays la Nouvelle-Calédonie est-elle rattachée ?
-[0:34:47] La France.
-[0:34:48] Regardez, ça c'est de la connaissance.
-[0:34:50] Louisa, top !
-[0:34:52] Que dit-on à voir de dur quand on ne mâche pas ses mots ?
-[0:34:56] Les dents.
-[0:34:59] Je suis encore ému par la question, c'est pour ça que je suis désolé, mais que dit-on à voir de dur ?
-[0:35:04] Et la dent, vous avez répondu ? La dent ? Et bien la dent dure est une bonne réponse.
-[0:35:10] Maxenss, top ! Dans la mythologie grecque, qui est le père des muses ?
-[0:35:15] Pass.
+[0:34:19] Votre père tient un camping de camp ?
+[0:34:24] Oui, c'est vrai, oui.
+[0:34:25] À quand ?
+[0:34:26] À Bernière-sur-Mer.
+[0:34:27] être un arbre de paix. Ah oui, il doit y avoir personne à ce moment-là. On est vraiment
+[0:34:34] avec vous. Bernière, je suis avec toi mon pote. Merci. Non mais tout ira bien, ne t'inquiète
+[0:34:39] pas. On tient le bon bout. Maxence, vous êtes prêts ? Oui, je suis prêt. Top !
+[0:34:44] À quel pays la Nouvelle-Calédonie est-elle rattachée ? La France. Regardez, ça
+[0:34:49] c'est de la connaissance. Louisa, top ! Que dis-tu à voir de dur quand on ne
+[0:34:54] Je ne vache pas ces mots.
+[0:34:56] Les dents ?
+[0:34:58] Je suis encore ému par la question, c'est pour ça je suis désolé.
+[0:35:02] Mais que dit-on à voir de dur ?
+[0:35:04] Et la dent, vous avez répondu ?
+[0:35:06] Oui.
+[0:35:07] Et bien la dent dure est une bonne réponse.
+[0:35:09] Maxence, top !
+[0:35:12] Dans la mythologie grecque, qui est le père des muses ?
+[0:35:15] Passe.
 [0:35:16] Zeus !
 [0:35:17] Quelle est la couleur de cheveux de la chanteuse Axel Red ?
-[0:35:20] Allé rousse.
-[0:35:22] Pfff...
-[0:35:23] Ah mais j'allais dire vert.
-[0:35:25] Je sais pas où valait cette émission.
-[0:35:39] Louisa, top !
-[0:35:41] Dans le barbier de Séville, quel comte est l'ancien maître de Figaro ?
-[0:35:45] Le comte Almaviva.
-[0:35:47] D'après la chanson, de quelle couleur est la Java la plus belle ?
-[0:35:51] Rose.
-[0:35:52] Bleu !
-[0:35:53] Quelle lamelle de ranzon fait-on vibrer dans une clarinette ou un hautbois pour en tirer un son ?
-[0:35:59] Une hanche.
-[0:36:01] Quel temps de l'indicatif utilise-t-on pour parler de ce qui est en train d'avoir lieu ?
-[0:36:05] Au présent ?
-[0:36:06] Ah oui, bah oui, bah oui.
-[0:36:07] Je ne vais pas arriver jusqu'au bout de l'émission.
+[0:35:20] Allier rousse.
+[0:35:22] Non mais j'allais dire vert. Je sais pas où valait cette émission.
+[0:35:39] Louisa, top ! Dans le barbier de Séville, quel conte est l'ancien maître de Figaro ?
+[0:35:45] Le conte Almaviva. D'après la chanson, de quelle couleur est la Java la plus belle ?
+[0:35:50] Rose.
+[0:35:51] Bleue ! Quelle lamelle de ranzo fait-on vibrer dans une clarinette ou un haut-bois pour en tirer un son ?
+[0:35:58] Une hanche. Quel temps de l'indicatif utilise-t-on pour parler de ce qui est en train d'avoir lieu ?
+[0:36:04] Au présent ?
+[0:36:05] Ah oui, bah oui, bah oui. Je ne vais pas arriver jusqu'au bout de l'émission.
 [0:36:12] Maxence.
-[0:36:13] Top !
-[0:36:14] Quel célèbre frère, prénommé Noël et Lyam, formait le groupe Oasis ?
+[0:36:13] Top ! Quel célèbre frère, prénommé Noël et Layam, formait le groupe Oasis ?
 [0:36:19] Pass.
-[0:36:20] Gallagher !
-[0:36:21] Sur quel moyen de déplacement freine-t-on en chasse-neige ?
-[0:36:25] Un ski ?
+[0:36:20] Gallagher. Sur quel moyen de déplacement freine-t-on en chasse-neige ?
+[0:36:25] Un ski.
 [0:36:26] Oui !
-[0:36:28] Louisa.
-[0:36:29] Dans le roman de Marcel Pagnol, qui est le père de Manon Des Sources,
-[0:36:34] Jean de Florent et Maxence de Bernière restent maîtres de Midi !
-[0:36:41] Chateau pour Luisa !
-[0:36:46] Luisa Roulotte, maison normande de demeure du 19e siècle, voici pour vous
-[0:36:51] un voyage en hébergement insolite de 3 jours en famille à choisir parmi 430 destinations.
-[0:36:57] Super Luisa était dans la place. Embrassez évidemment votre chien Fiona, bien sûr.
-[0:37:07] Et on tente un nouveau coup de maître avec Maxence de Bernière.
-[0:37:12] Je vous rappelle que le week-end de Pâques, il y aura la cagnotte de Pâques qui sera tirée au sort le lundi de Pâques.
-[0:37:23] Inscrivez-vous au 36.80, et au midi au 7.13.16. Superbe cagnotte de Pâques qui s'élève déjà à...
-[0:37:29] à 25 150 euros.
-[0:37:36] Question première.
-[0:37:37] Selon l'expression, quand on rougit sous l'effet de l'émotion,
-[0:37:40] que pique-t-on ?
-[0:37:43] Une voiture,
-[0:37:46] un rétroviseur,
-[0:37:49] l'autre.
-[0:37:51] Je veux dire l'autre.
-[0:37:52] Piquer un phare.
-[0:37:53] On pique le rétro, on pique la voiture
-[0:37:56] ou on pique un phare ?
-[0:37:58] Et c'est une bonne réponse.
-[0:38:05] D'après le nouveau carnet de santé des enfants,
-[0:38:06] avant quel âge vaut-il éviter de mettre un enfant dans une pièce où la
-[0:38:10] télévision est allumée soit avant 3 ans soit avant 5 ans ou l'autre je veux dire
-[0:38:22] l'autre vous dites l'autre derrière l'autre
-[0:38:28] Je pense que j'aurais dit peut-être huit ans.
+[0:36:27] Oui, Louisa, top dans le roman de Marcel Pagnol qui est le père de Manon Des Sources.
+[0:36:34] Jean de Florette et Maxence de Bernière restent maîtres de minuit.
+[0:36:42] Chateau pour Louisa.
+[0:36:47] Louisa Roulotte, maison normande de demeure du 19e siècle.
+[0:36:50] Voici pour vous un voyage en hébergement insolite de 3 jours en famille à choisir parmi 430 destinations.
+[0:36:57] Super ! Super Louise a été dans la place !
+[0:37:01] Embrassez évidemment votre chien Fiona, bien sûr !
+[0:37:07] Et on tente un nouveau coup de maître avec Maxence de Bernière !
+[0:37:13] Je vous rappelle que le week-end de Pâques, il y aura la Cagnotte de Pâques
+[0:37:22] qui sera tirée au sort le lundi de Pâques, inscrivez-vous au 36.80
+[0:37:26] et au midi au 7.13.16, superbe Cagnotte de Pâques qui s'élève déjà à...
+[0:37:30] 25 150 euros
+[0:37:32] question première
+[0:37:37] selon l'expression quand on rougit
+[0:37:39] sous l'effet de l'émotion
+[0:37:41] que pique-t-on ?
+[0:37:43] une voiture
+[0:37:46] un rétroviseur
+[0:37:48] l'autre
+[0:37:50] je veux dire l'autre
+[0:37:52] piquer un phare
+[0:37:54] on pique le rétro, on pique la voiture
+[0:37:56] ou on pique un phare
+[0:37:58] et c'est une bonne réponse
+[0:38:00] d'après le nouveau carnet de santé
+[0:38:06] enfants avant quel âge faut-il éviter de mettre un enfant dans une pièce où la
+[0:38:10] télévision est allumée soit avant trois ans soit avant cinq ans ou l'autre je
+[0:38:22] veux dire l'autre vous dites l'autre derrière l'autre
+[0:38:28] J'aurais dit peut-être huit ans.
 [0:38:30] Avant sept ans.
 [0:38:32] La réponse est avant trois ans.
-[0:38:39] Et déjà même trois ans.
-[0:38:42] Dites-nous.
-[0:38:45] Oui, c'est le nouveau carnet de santé qui a été distribué en avril dernier.
-[0:38:49] Donc aucun programme télévisé ne peut être adapté au moins de trois ans.
-[0:38:53] Quel animal possède un délicieux magret ?
-[0:38:58] le canard le ragondin l'autre magret de canard derrière l'autre ce peut être un magret de
-[0:39:14] yorkshire c'est avant dernière question de quel pays sont originaire les petits restaurants appelés
-[0:39:32] Trattoria. L'Italie. Le Portugal. L'autre. Je veux dire l'Italie. Derrière l'autre, il y a l'Espagne.
-[0:39:48] Et Trattoria. Et ça marche. C'est un restaurant italien. Trattoria. Alors voilà, nos téléspectateurs ont pu découvrir cette nouvelle étoile.
-[0:40:03] aujourd'hui on vous a offert 20 cases puisque hier vous avez découvert Florence Foresti et il y a déjà
-[0:40:12] trois cases nouvelles donc 20 plus 3 et peut-être une quatrième pour cette dernière question
-[0:40:18] michel obama a une formation mais quel genre de formation est une formation d'avocat une formation
-[0:40:33] de médecin ou l'autre.
+[0:38:40] Et déjà même trois ans.
+[0:38:42] C'est jeune.
+[0:38:44] Dites-nous.
+[0:38:46] C'est le nouveau carnet de santé qui a été distribué en avril dernier.
+[0:38:48] Aucun programme télévisé ne peut être adapté au moins de trois ans.
+[0:38:54] Quel animal possède un délicieux magret ?
+[0:38:58] Le canard. Le ragondin. L'autre.
+[0:39:07] Le magret de canard. Derrière l'autre.
+[0:39:11] Ce peut être un magret de Yorkshire. C'est une bonne idée.
+[0:39:28] Avant dernière question, de quel pays sont originaires les petits restaurants appelés Trattoria ?
+[0:39:34] L'Italie, le Portugal, l'autre.
+[0:39:42] Je vais dire l'Italie.
+[0:39:44] Derrière l'autre, il y a l'Espagne et Trattoria.
+[0:39:52] Et ça marche !
+[0:39:54] C'est un restaurant italien, Trattoria.
+[0:39:58] Alors voilà, nos téléspectateurs ont pu découvrir cette nouvelle étoile.
+[0:40:03] aujourd'hui on vous a offert 20 cases puisque hier vous avez découvert florence foresti et il
+[0:40:12] y a déjà trois cases nouvelles donc 20 plus 3 et peut-être une quatrième pour cette dernière
+[0:40:18] question michelle obama a une formation mais quel genre de formation est ce une formation
+[0:40:29] Une formation d'avocate, une formation de médecin ou l'autre ?
 [0:40:36] J'aurais dû une formation de médecin.
-[0:40:41] Elle peut avoir une formation de prof de lettres.
-[0:40:46] Michelle Obama, une formation d'avocat.
-[0:40:55] Malheureusement, avocat, ça ne fait pas nos affaires.
-[0:40:59] Mais quand même, il y a trois cases
-[0:41:02] en volée sur cette nouvelle étoile mystérieuse
-[0:41:05] que nous découvrons maintenant.
-[0:41:14] Et qui dit nouvelle étoile, dit nouveau cadeau
-[0:41:17] Oui Jean-Luc pour l'ouverture du printemps de Bourges
-[0:41:20] Voici une batterie complète et polyvalente pour débuter ou se perfectionner
-[0:41:23] Mais non !
-[0:41:24] Valeur du rythme endiablée, 469 euros
-[0:41:27] Eh bah décidément on est vraiment dans la queue entre Michelle Obama et la batterie
+[0:40:40] Elle peut avoir une formation de prof de lettres.
+[0:40:46] Michelle Obama.
+[0:40:50] Une formation d'avocat.
+[0:40:55] Malheureusement, avocate, ça ne fait pas nos affaires.
+[0:40:59] Mais quand même, il y a trois cases envolées sur cette nouvelle étoile mystérieuse
+[0:41:05] que nous découvrons maintenant et qui dit nouvelle étoile dit nouveau cadeau
+[0:41:16] oui jean-luc pour l'ouverture du printemps de bourges voici une batterie
+[0:41:20] complète et polyvalente pour débuter ou se perfectionner mais non alors du
+[0:41:23] rythme en diable et 469 euros et bah décidément on est vraiment dans la
+[0:41:28] queue entre michel obama et la batterie

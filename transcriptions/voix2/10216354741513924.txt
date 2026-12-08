@@ -1,98 +1,145 @@
-# 10216354741513924 09/08/2019 fenêtre 0:33:13 -> 0:38:29 (Whisper medium)
-[0:33:13] 36-80 le mot midi au 7-13-13. Le 25 août, on va vous remettre le plus gros chèque de l'histoire des 12 coups de midi.
-[0:33:23] Oui, à vous, sans partage, jusqu'à 250 000 euros. Alors, tentez votre chance aujourd'hui.
-[0:33:30] On prend tous les appels en considération et on fera un tirage au sort. Ça marche aussi aujourd'hui, ne l'oubliez pas.
-[0:33:37] Maxime, le petit mot à Paul, avant de se lancer dans 60 secondes effrénées.
-[0:33:42] Bravo pour tout ce que tu as fait jusqu'ici et bonne chance.
-[0:33:48] Merci, bonne chance à toi Maxime. Effectivement, 102e participation.
-[0:33:53] Maxime, vous avez quel âge ? 20 ans. Paul a également 20 ans.
-[0:33:57] Égalité de cagnotte, égalité d'âge, égalité de chronomètre.
+# 10216354741513924 09/08/2019 fenêtre 0:30:43 -> 0:38:29 (Whisper medium)
+[0:30:43] Moulin-Sartre de Toronto chez le capitaine.
+[0:30:45] Même, un petit peu.
+[0:30:46] Jenna !
+[0:30:47] Il bosse pour le soir.
+[0:30:48] Il bosse pour...
+[0:30:51] Ouais, non !
+[0:30:54] Pour le petit vingtième.
+[0:30:55] C'est pour le petit vingtième, malheureusement, c'est le titre du journal.
+[0:31:00] Le petit vingtième.
+[0:31:01] Le docteur Muller.
+[0:31:03] Oui, le docteur Muller, il le croise plusieurs fois.
+[0:31:07] C'est pas lui qui a un monocle ?
+[0:31:08] Si.
+[0:31:09] Il me semblait bien qu'il avait un monocle.
+[0:31:10] Il le croise en Écosse.
+[0:31:11] et Al Capone
+[0:31:14] C'est le seul personnage historique qui apparaît sous son vrai nom
+[0:31:17] Je suis en train de regarder, Jenna malheureusement c'est la deuxième erreur dans cette configuration de coups par coup
+[0:31:22] donc c'est vous qui passez au rouge la première
+[0:31:26] et vous savez ce que c'est carton rouge hein ?
+[0:31:28] Chez les rouges !
+[0:31:32] Handballeuse professionnelle
+[0:31:34] qui choisissez-vous entre Paul et Maxime ?
+[0:31:39] Je vais choisir d'affronter Paul.
+[0:31:42] Ah c'est une compétitrice quand il y a des grands sportifs ou des grands compétiteurs.
+[0:31:47] Et Paul, tout à l'heure nous avions les excellents thèmes.
+[0:31:50] Bienvenue chez nous.
+[0:31:53] On va prendre les bienvenue.
+[0:31:56] Alors les velus sont aujourd'hui...
+[0:32:00] Ah ben ce sont des chiens.
+[0:32:02] Un Terre-Neuve.
+[0:32:05] Un Soberna.
+[0:32:08] Un berger allemand, un husky.
+[0:32:13] Quelle race de chien a été élevée pour tirer des traîneaux ?
+[0:32:17] Un husky.
+[0:32:19] On a bien pris les paramètres ? Oui.
+[0:32:23] Et c'est la bonne réponse, on a essayé Jenna et on a tenté, on a bien fait.
+[0:32:31] Il faut tenter sa chance à un instant T. On vous offre quand même le beau cadeau photo de l'été.
+[0:32:38] Vous pourrez immortaliser votre été grâce à cette épreuve photo instantanée super fondant, c'est très loupé.
+[0:32:46] Merci beaucoup. Et tenez, je vous offre ce petit souvenir, ça nous fera plaisir de penser à vous quand même.
+[0:32:52] Merci à vous. Et maintenant, fatal sera le coup entre Paul et Maxime de Corse.
+[0:32:59] La cagnotte s'élève à 160 000 euros et des brouettes, donc elle va monter, monter, monter.
+[0:33:10] Je vous rappelle que le standard est ouvert, 36,80 le mot midi au 7 13 13, le 25 août on va vous remettre le plus gros chèque de l'histoire des 12 coups de midi, oui à vous sans partage, jusqu'à 250 000 euros, alors tentez votre chance aujourd'hui, on prend tous les appels en considération et on fera un tirage au sort, ça marche aussi aujourd'hui, ne l'oubliez pas.
+[0:33:36] Maxime, le petit mot à Paul, avant de se lancer dans 60 secondes effrénées.
+[0:33:42] Bravo pour tout ce que tu as fait jusqu'ici, et bonne chance.
+[0:33:48] Merci, bonne chance à toi Maxime.
+[0:33:50] Effectivement, 102e participation. Maxime, vous avez quel âge ?
+[0:33:54] 20 ans.
+[0:33:55] Paul a également 20 ans. Égalité de cagnotte, égalité d'âge, égalité de chronomètre.
 [0:34:02] Et il aura 21.
 [0:34:04] Donc c'est pas totalement égalité.
 [0:34:06] Moi j'y ai eu là.
 [0:34:10] Vous êtes né en quelle année ?
 [0:34:12] 98. Et vous ?
 [0:34:14] 99.
-[0:34:17] Ok, il faut être super précis.
-[0:34:19] Excusez-moi.
-[0:34:21] Je suis en train de...
-[0:34:23] Ah la pub !
-[0:34:25] En ce festival interceltique
-[0:34:40] de l'Orient, je dois vous avouer
-[0:34:42] que c'est un festival de bonnes réponses
-[0:34:44] Avec Monsieur Paul qui est toujours présent dans sa marinière aujourd'hui face à lui, 20 ans également, Maxime de Bastia !
+[0:34:16] Ok, il faut être super précis.
+[0:34:20] Excusez-moi, je suis en train de...
+[0:34:22] Ah la pub.
+[0:34:39] En ce festival interceltique de l'Orient
+[0:34:41] je dois vous avouer que c'est un festival
+[0:34:43] de bonnes réponses.
+[0:34:44] Avec monsieur Paul qui est toujours présent dans sa marinière aujourd'hui.
+[0:34:49] Face à lui, 20 ans également, Maxime de Bastia.
 [0:34:57] Vous êtes venu avec qui alors, outre votre compagne Andréa ?
 [0:35:00] Avec mon oncle, ma tante et mon cousin.
-[0:35:03] Eh ben ça fait plaisir, c'est très très agréable d'avoir toute la petite famille de Corse.
+[0:35:03] Eh ben ça fait plaisir.
+[0:35:04] C'est très très agréable d'avoir toute la petite famille de Corse.
 [0:35:07] Paul, on est prêt ?
 [0:35:09] Je suis prêt.
-[0:35:11] Top ! Dans quel pays se trouvent les villes de Zurich et Berne ?
+[0:35:10] Top !
+[0:35:11] Dans quel pays se trouvent les villes de Zurich et Berne ?
 [0:35:14] Suisse.
-[0:35:15] Oui, Maxime ! Top !
+[0:35:15] Oui.
+[0:35:16] Maxime.
+[0:35:17] Top.
 [0:35:18] Quel célèbre acteur espagnol a été le mari de Melanie Griffith pendant 19 ans ?
 [0:35:22] Pass.
 [0:35:23] Antonio Banderas.
 [0:35:24] Quel membre est relié au thorax par l'épaule ?
-[0:35:28] L'épec, l'épectoro.
-[0:35:30] Non, le bras !
+[0:35:28] L'épec.
+[0:35:29] L'épectoro.
+[0:35:30] Non, le bras.
 [0:35:31] Quelle actrice de X-Files va jouer Margaret Thatcher dans la série The Crown ?
 [0:35:36] Pass.
 [0:35:37] Gillian Anderson.
 [0:35:38] Quel est le prénom du judoka français Riner ?
+[0:35:41] Teddy.
 [0:35:42] Teddy.
-[0:35:43] Et c'est Teddy qui l'a dit ?
-[0:35:44] Paul, top ! En 1987, qui chantait le tube là-bas avec Sirima ?
-[0:35:53] Marc Lawan ?
-[0:35:54] Jean-Jacques Goldman. Le palais au sein de la cité impériale de Pékin est appelé Cité ?
-[0:35:59] Interdite.
-[0:36:00] Là-bas ? Tout est neuf et tout est sauvage.
-[0:36:03] Je veux aller vers autre chose.
-[0:36:05] Maxime, top ! Dans quel département le Massif des Morts se situe-t-il ?
-[0:36:11] Passe.
-[0:36:12] Pass.
-[0:36:13] Le VAR.
-[0:36:14] A quel mammifère compartons une personne atteinte de myopie?
-[0:36:17] Poisson.
-[0:36:19] Mammifère marin.
-[0:36:20] La taupe.
-[0:36:21] Quel est le chef vieux du Gers?
-[0:36:24] Pass.
-[0:36:25] Hoche.
-[0:36:26] Quel type de bougie brûle-t-on dans une église?
-[0:36:29] Sierges.
-[0:36:30] Alléluia.
+[0:35:43] C'est Teddy qui l'a dit.
+[0:35:47] Paul.
+[0:35:48] En 1987, qui chantait le tube là-bas avec Sirima ?
+[0:35:53] Marc Lawan.
+[0:35:54] Jean-Jacques Goldman.
+[0:35:56] Le palais au sein de la cité impériale de Pékin est appelé cité ?
+[0:36:00] Interdite.
+[0:36:01] Là-bas.
+[0:36:02] Tout est neuf et tout est sauvage.
+[0:36:04] Je veux aller vers autre chose.
+[0:36:06] Maxime.
+[0:36:07] Dans quel département le massif des morts se situe-t-il ?
+[0:36:12] Passe.
+[0:36:13] À quel mammifère compartons une personne atteinte de myopie ?
+[0:36:17] Poisson. Mammifère marin.
+[0:36:20] La taupe !
+[0:36:21] Quel est le chef vieux du Gers ?
+[0:36:23] Passe.
+[0:36:25] Hoche !
+[0:36:26] Quel type de bougie brûle-t-on dans une église ?
+[0:36:28] Sierre.
+[0:36:29] Alléluia.
 [0:36:31] Paul.
-[0:36:34] Top.
-[0:36:35] Quel est l'emblème des médecins et des pharmaciens?
-[0:36:39] Le cas du C.
-[0:36:41] Le cas du C est une bonne réponse.
-[0:36:44] Maxime, top ! Quelle est la forme de la zone de combat dans un match de sumo ?
-[0:36:50] Carré, rectangulaire ?
-[0:36:52] Non, c'est un cercle !
+[0:36:34] Top !
+[0:36:35] Quel est l'emblème des médecins et des pharmaciens ?
+[0:36:38] Le caducé.
+[0:36:40] Le caducé est une bonne réponse, Maxime.
+[0:36:45] Top ! Quelle est la forme de la zone de combat dans un match de sumo ?
+[0:36:50] Euh... carré, rectangulaire ?
+[0:36:53] Non, c'est un cercle !
 [0:36:54] Quel groupe chantait Just Can't Get Enough en 1981 ?
-[0:36:58] Pass.
-[0:36:59] Dépêche, Mod !
-[0:37:01] Et c'est Paul Cuiré, ce maître de midi !
+[0:36:59] Pass.
+[0:37:00] Dépêche, Maud !
+[0:37:01] Et c'est Paul Cuirè, ce maître de midi !
 [0:37:05] Il tient pour la barre, il tient pour le vent !
-[0:37:08] 3-2-1, 3-2-1 à Bastia, grand-grand-brasse maintenant spontanément la Corse.
-[0:37:13] Vous allez être heureux.
-[0:37:15] On va vous offrir un séjour de 3 jours avec Andrea dans des lieux totalement insolites.
-[0:37:21] Là, c'est en yourt, en roulotte, en piloti. Vous allez vous régaler.
-[0:37:26] Mathieu Mehri pour vous, pour Andrea pour satisfaire vos envies d'aventure.
+[0:37:08] Roi le vent à Bastia, Paul embrasse maintenant spontanément la corse !
+[0:37:13] Vous allez être heureux, on va vous offrir un séjour de 3 jours avec Andréa dans des lieux totalement insolites.
+[0:37:21] Là c'est en yurt, en roulotte, en pilotis, vous allez vous régaler.
+[0:37:26] Mathieu Méli pour vous, pour Andréa pour satisfaire vos envies d'aventure.
 [0:37:29] Une nouvelle chance de partir en vacances avec ce week-end authentique, 3 jours pour 2.
-[0:37:34] Et Paul tente un nouveau coup de maître.
-[0:37:37] Attention, on va essayer de faire grimper cette cagnotte dont j'ai parlé tout à l'heure qui s'élève aujourd'hui à 160 700 euros.
+[0:37:34] Et Paul tente un nouveau coup de mètre.
+[0:37:38] Attention, on va essayer de faire grimper cette cagnotte dont j'ai parlé tout à l'heure qui s'élève aujourd'hui à 160 700 euros.
 [0:37:51] Rien que pour vous, pour un téléspectateur. Voici la première question.
 [0:37:55] Où doit se rendre une personne qui a décidé de faire des emplettes ?
-[0:37:59] Chez le coiffeur ? Dans un magasin ? Ailleurs ?
-[0:38:05] Dans un magasin.
-[0:38:07] C'est bien hein ?
+[0:38:01] Chez le coiffeur ?
+[0:38:03] Dans un magasin ?
+[0:38:04] Ailleurs ?
+[0:38:06] Dans un magasin.
+[0:38:08] C'est bien, hein ?
 [0:38:09] De quoi ?
 [0:38:10] Faire des emplettes.
 [0:38:11] Ah oui, faire les courses ?
-[0:38:13] Oui, derrière l'autre.
-[0:38:15] Il y a un à l'hôpital.
-[0:38:17] Faire les emplais de minuit.
-[0:38:19] C'était une bonne réponse.
-[0:38:24] Une petite case s'envole.
-[0:38:26] Quel onglicisme emploie-t-on dans la pression ?
+[0:38:12] Oui, derrière l'autre, il y a... à l'hôpital !
+[0:38:17] C'est une bonne réponse !
+[0:38:20] Une petite case s'envole.
+[0:38:27] Quel onglicisme emploie-t-on dans la pression ?

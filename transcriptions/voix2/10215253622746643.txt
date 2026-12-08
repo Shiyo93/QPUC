@@ -1,49 +1,74 @@
-# 10215253622746643 11/03/2019 fenêtre 0:39:39 -> 0:56:19 (Whisper medium)
-[0:39:42] C'est ce qu'on se demande, c'est jusqu'où ça va s'arrêter, mais c'est pour eux.
-[0:40:08] Non mais c'est affolant, mais encore une fois, je vous embête avec ça à chaque fois,
-[0:40:14] mais il y a l'idée de petits coups comme ça, du sort qui font que je me trouve là,
-[0:40:19] et c'est vrai que par exemple le coup fatal qui a eu lieu juste avant, ça aurait très bien pu être Julien,
-[0:40:23] ça s'est joué à pas grand chose, et à chaque coup c'est une émotion d'être ici,
-[0:40:28] c'est une émotion de réussir mais entre guillemets j'ai conscience de ce qui s'est passé pour en arriver là mais c'est
-[0:40:36] c'est une aventure
-[0:40:38] c'est indescriptible tellement
-[0:40:41] tellement c'est c'est prenant à chaque instant merci enfin merci vous merci les 12 coups de midi merci tous ceux qui sont derrière
-[0:40:49] c'est
-[0:40:50] l'aventure
-[0:40:53] extraordinaire demain vous fasserez peut-être le cap des
-[0:40:55] C'est 300 000 euros, notre professeur, qui vraiment se porte, on ne peut mieux, et cette
-[0:41:05] émotion, effectivement, quand on est prof d'éducation cynique et morale, ça prend tout son sens.
-[0:41:10] Destination, l'étoile mystérieuse.
-[0:41:13] Qu'est-ce que c'est que ça ?
-[0:41:20] Alors, écoutez bien, pour une journée de dure labeur, vous allez adorer ce masseur
-[0:41:24] de pied qui associe Chiazzo, le presseau de thérapie.
-[0:41:29] Donc en plus, pour réconforter vos petits petons délicats, il est magique car il est chauffant !
-[0:41:35] Valeur du doudou de pied, 129 euros !
-[0:41:38] Ma soeur de pied !
-[0:41:40] C'est quand même trop génial !
-[0:41:41] Oh là là là !
-[0:41:42] Chauffant en plus !
-[0:41:43] Mais je vais en parler à ma soeur !
-[0:41:45] Alors sinon, l'on a le robot cuvisse, d'ailleurs le lot de consoles de jeu rétro,
-[0:41:50] un an de produits de beauté plus de bijoux,
-[0:41:52] le quad pour enfants, la machine à thé, la table de chevet connecté,
-[0:41:55] la lampe enceinte, l'appareil photo, le GPS, la télé 4K et la voiture.
+# 10215253622746643 11/03/2019 fenêtre 0:37:09 -> 0:56:19 (Whisper medium)
+[0:37:09] L'autre. L'excellent jeu burger quiz.
+[0:37:14] Et à l'autre. Il y a les amours.
+[0:37:19] Et c'est une bonne réponse.
+[0:37:23] C'est sur TMC.
+[0:37:30] Avant dernière question, selon le titre d'un de ces premiers tubes, de qui ?
+[0:37:34] Patrick Bruel en a-t-il marre ?
+[0:37:37] De cette fille-là ?
+[0:37:40] De cette nana là, l'autre.
+[0:37:44] Il en a marre de cette nana là.
+[0:37:46] Et derrière l'autre, il y a marre de cette gonzesse là.
+[0:37:51] 1983.
+[0:37:53] Rappelez-vous !
+[0:37:54] J'en ai marre de cette nana là, marre de cette nana.
+[0:37:59] C'était bien mieux avant, qu'elle n'est pas maman.
+[0:38:08] Dernière question pour 20 000 euros, ce serait extraordinaire.
+[0:38:12] On traît la cagnotte du printemps à 72 000 cent euros.
+[0:38:18] Quel nom d'organe désigne aussi un métier ?
+[0:38:26] Pied, nez, l'autre.
+[0:38:30] C'est le nez ?
+[0:38:32] Derrière l'autre, il y a langue et un conseiller parfumeur.
+[0:38:47] Et là, vous avez beaucoup de néanthrômes en passant à faire un grand bon.
+[0:38:53] Vos amis des Hauts-de-France, les Viennes, du Pas-de-Calais, du Nord, de la Ficardie.
+[0:38:59] Pour vous soutenir maintenant, la France indienne vous soutient.
+[0:39:02] La cagnotte de printemps se lève à 72 100 € pour l'Inde entre vos 36 80.
+[0:39:10] Envoyez le bon milieu aux 7 13 13.
+[0:39:13] Là, dans 9 jours, il va y avoir un heureux et ce sera peut-être vous, aujourd'hui.
+[0:39:26] Votre gagnant s'élève à 297 333 euros.
+[0:39:43] C'est ce qu'on se demande, c'est jusqu'où ça va s'arrêter, mais c'est pour eux.
+[0:40:06] C'est affolant, mais encore une fois, je vous embête avec ça à chaque fois,
+[0:40:13] mais il y a l'idée de petits coups comme ça, du sort qui font que je me trouve là.
+[0:40:18] Et c'est vrai que par exemple, le coup fatal qui a eu lieu juste avant, ça aurait très bien pu être Julien, ça s'est joué à pas grand chose.
+[0:40:24] Et à chaque coup, c'est une émotion d'être ici, c'est une émotion de réussir.
+[0:40:29] Mais entre guillemets, j'ai conscience de ce qui s'est passé pour en arriver là.
+[0:40:34] Mais c'est une aventure, c'est indescriptible tellement c'est prenant à chaque instant.
+[0:40:44] Merci, enfin merci vous, merci les 12 coups de midi, merci tous ceux qui sont derrière.
+[0:40:48] C'est l'aventure que nous avons.
+[0:40:51] Une aventure extraordinaire. Demain vous passerez peut-être le cap des 300 000 euros.
+[0:40:57] professeur qui vraiment supporte on ne peut mieux et à cette émotion
+[0:41:06] effectivement quand on est prof d'éducation cynique et morale ça prend
+[0:41:09] tout son sens destination l'étoile mystérieuse
+[0:41:14] qu'est ce que c'est que ça alors écoutez bien une journée de dur labeur
+[0:41:22] vous allez adorer ce masseur de pied qui associe schiazzo et presso
+[0:41:28] Donc en plus, pour réconforter vos petits petons délicats, il est magique car il est chauffant.
+[0:41:34] Valeur du doudou de pied, 129 euros.
+[0:41:37] Ma soeur de pied.
+[0:41:39] C'est quand même trop génial.
+[0:41:40] Oh la la la.
+[0:41:41] Chauffant en plus.
+[0:41:42] Mais je vais en parler à ma soeur.
+[0:41:44] Alors sinon l'ombre, le robot cuvisse, d'ailleurs le lot de consoles de jeu rétro.
+[0:41:49] Un an de produits de beauté plus de bijoux.
+[0:41:51] Le quad pour enfants, la machine à thé, la table de chevet connectée,
+[0:41:54] de cheveux connectés, la lampe enceinte, l'appareil photo, le GPS, la télé 4K et la voiture.
 [0:41:59] Valeurs de l'étoile ?
 [0:42:00] 23 531.
 [0:42:03] Neuro.
-[0:42:04] Neuro ? C'est pas des hyènes.
+[0:42:04] Neuro ? C'est pas des hyènes ?
 [0:42:06] Neuro.
 [0:42:07] Voici les 12 coups.
 [0:42:10] Alors hier, on s'est dit pourquoi pas Madonna.
-[0:42:14] On s'est dit pourquoi pas Victoria Abril, Pierre Perret, François Berléan, ce n'est pas Raïa Tenzetti,
-[0:42:19] C'est pas Léonardo DiGabrio, Renaud, Yannick Noah, Catherine Frou, Tony Parker, c'est peut-être...
-[0:42:27] Alors, en relation avec Tony Parker, puisqu'il a le basket et qu'elle a été majorette, enfin tier leader, pom-pom-girl,
-[0:42:34] il y a Eva Longoria qui pourrait coller.
-[0:42:39] Ah, je vois, je vois. Des comptes.
-[0:42:44] 5, 4, 3, 2, 1.
-[0:42:51] des enfants, des parents, des grands-parents, des arrière-grands-parents
+[0:42:14] On s'est dit pourquoi pas Victoria Abril, Pierre Perret, François Berléand, ce n'est pas Raïa Penzetti,
+[0:42:20] C'est pas Léonardo DiCaprio, Renaud, Yannick Noah, Catherine Frou, Tony Parker, c'est peut-être...
+[0:42:27] Alors, en relation avec Tony Parker, puisqu'elle basquette et qu'elle a été majorette, enfin cheerleader, pom-pom-girl,
+[0:42:34] il y a Eva Longoria.
+[0:42:36] Aha !
+[0:42:38] Qui pourrait coller.
+[0:42:40] Ah, je vois, je vois. Des comptes !
+[0:42:45] Sous les yeux des enfants, des parents, des grands-parents, des arrière-grands-parents
 [0:42:55] venus de Saint-Etienne, venus de Montpellier, venus de toute la France.
-[0:43:00] Ce n'est pas elle, mais on va revenir demain. Quelle cagnotte faramineuse.
-[0:43:07] 297 333 euros.
-[0:43:10] Non, ce sera là demain, la France aussi, pour vous donner toujours autant de bonheur. Merci.
-[0:43:16] À demain, bon appétit.
+[0:43:01] Ce n'est pas elle, mais on va revenir demain. Quelle cagnotte faramineuse !
+[0:43:07] 197 333 euros !
+[0:43:10] Non, ce sera là demain, la France aussi, pour vous donner toujours ce temps de bonheur. Merci !
+[0:43:16] À demain, bon appétit !

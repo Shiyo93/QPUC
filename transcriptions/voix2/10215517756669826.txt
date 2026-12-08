@@ -1,103 +1,159 @@
-# 10215517756669826 18/04/2019 fenêtre 0:31:52 -> 0:37:22 (Whisper medium)
-[0:31:52] A quelle religion Henry IV s'est-il converti afin de pouvoir devenir roi de France ?
+# 10215517756669826 18/04/2019 fenêtre 0:29:22 -> 0:37:22 (Whisper medium)
+[0:29:22] Bonjour Mamie, ça va bien ? Oui, ça va très bien.
+[0:29:28] Quel parcours ? Je suis très ravie pour lui.
+[0:29:32] Nous sommes super heureux que vous soyez là surtout.
+[0:29:35] Oui, j'ai fait un grand effort.
+[0:29:37] Ça ne m'étonne pas. Oui, oui.
+[0:29:39] Dans la vie, au quotidien, comment ça se passe ?
+[0:29:42] Je suis à la maison, je suis à la retraite il y a très longtemps et je vis toute seule.
+[0:29:49] Et qu'est-ce que vous exercez comme profession au préalable ?
+[0:29:53] Autrefois j'étais agricultrice.
+[0:29:55] J'avais des vaches, du maïs, du blé et tout ça.
+[0:30:00] Toujours dans la région de Pau là-bas ?
+[0:30:02] Oui, toujours au même endroit.
+[0:30:04] Ça fait plaisir.
+[0:30:07] Petite commune, très petite, mais bon.
+[0:30:10] Je me doute, un petit mot à votre mamie ?
+[0:30:13] Merci d'avoir fait l'effort parce que je sais que la région parisienne c'est compliqué dans le sud.
+[0:30:18] Je t'ai un peu fait vivre à l'enfer avec le métro et tout, mais voilà, merci d'être là quand même.
+[0:30:22] Elle est venue dans le métro ?
+[0:30:24] On a pris le métro, le RER. J'ai vécu en région parisienne pendant quelques années,
+[0:30:28] dont moi je connaissais, donc je lui ai fait un petit peu prendre tous les transports en commun.
+[0:30:32] Oui, Mamie dans le métro.
+[0:30:34] Mamie dans le métro.
+[0:30:35] Mamie dans le RER.
+[0:30:37] J'ai découvert beaucoup de choses.
+[0:30:39] Oui, et Mamie est montée en train aussi ?
+[0:30:41] Oui, oui, oui.
+[0:30:42] Et vous pouvez être fiers de vous Pierre, bravo d'avoir amené Mamie là ici.
+[0:30:46] Max, êtes-vous prêt ? Nous commençons avec vous.
+[0:30:53] Je suis prêt.
+[0:30:54] Dans une chanson, quel prénom Frankie Vincent a-t-il fait rimer avec sa glisse ?
+[0:30:59] Alice.
+[0:31:01] C'est l'anniversaire non pas d'Alice mais de Frankie Vincent.
+[0:31:06] Et de Papy.
+[0:31:07] Et de votre Papy Roger.
+[0:31:09] Évidemment.
+[0:31:10] Pierre, quel martyr est la sotte patronne des jeunes filles célibataires ?
+[0:31:17] Hum... Bernadette.
+[0:31:19] Catherine !
+[0:31:20] Quel homme de télévision a écrit la pièce Sexe, Magouille et Culture Générale ?
+[0:31:25] Je passe.
+[0:31:25] Laurent Baffi.
+[0:31:27] Au Royaume Unis, tout quel sigle connait-on mieux la British Broadcasting Corporation ?
+[0:31:34] Je passe, oui, je passe.
+[0:31:35] La BBC.
+[0:31:36] Dans l'imagerie populaire, quel est le légume préféré du lapin ?
+[0:31:41] J'ai pas envie, excusez-moi, je passe.
+[0:31:42] La Carotte.
+[0:31:44] Comment s'intitule le film avec Madonna dans le rôle d'Eva Perron ?
+[0:31:48] Euh...
+[0:31:49] Je ne l'ai pas, je passe.
+[0:31:50] Et Vita Perron ?
+[0:31:51] A quelle religion Henri IV s'est-il converti afin de pouvoir devenir roi de France ?
 [0:31:56] Catolicisme ?
-[0:31:57] Ouiiii ! Il faut être super concentré !
-[0:32:00] J'étais pas du tout... La carotte, je l'avais mais...
-[0:32:02] Ah mais on a tous la carotte à un moment donné !
-[0:32:05] Et à TF1, la carotte, nous, ça s'appelle la pub. C'est ça la carotte.
-[0:32:22] Merci, merci de nous retrouver avec deux garçons super sympas.
-[0:32:26] Un est venu avec sa grand-mère de Pau, c'est Pierre de Pau !
-[0:32:33] Salut avec Mamila ! Non, mais regardez la fierté !
-[0:32:36] Et puis l'autre qui a souhaité l'anniversaire à son grand-père, 83 ans,
-[0:32:41] Rogé aujourd'hui, venu avec son papa et sa petite sœur, Maxence le Normand de Caen !
-[0:32:48] Enfin, précisément, on l'appelle Bernière !
-[0:32:52] Il va y avoir des drapeaux à Bernière ! Maxence !
-[0:32:57] Au camping de Bernière !
-[0:32:59] Waouh Maxenss Maxenss, une histoire de dingue !
-[0:33:03] C'est une histoire de dingue, de toute façon depuis le début c'est une histoire de dingue donc...
+[0:31:57] Oui !
+[0:31:58] Il faut être super concentré.
+[0:32:00] J'étais pas du tout... La carotte, je l'avais, mais...
+[0:32:02] Ah mais on a tous la carotte, à un moment donné.
+[0:32:05] Et à TF1, la carotte, nous, ça s'appelle la pub.
+[0:32:09] C'est ça, la carotte.
+[0:32:22] Merci, merci de nous retrouver
+[0:32:24] avec deux garçons super sympas, un est venu avec sa grand-mère de Pau, c'est Pierre de Pau !
+[0:32:33] Venu avec Mamina, non mais regardez la fierté !
+[0:32:36] Et puis l'autre qui a souhaité l'anniversaire à son grand-père 83 ans, Roger aujourd'hui,
+[0:32:42] venu avec son papa et sa petite sœur, Maxence le Normand de Caen !
+[0:32:49] Enfin, précisément on l'appelle Bernière !
+[0:32:52] Il va y avoir des drapeaux à Bernières, au camping de Bernières, waouh, Maxence, Maxence, une histoire de dingue !
+[0:33:03] C'est une histoire de dingue, de toute façon depuis le début c'est une histoire de dingue, donc...
 [0:33:06] Mais c'est vrai, vous vous y attendiez pas du tout, hein ?
 [0:33:08] Bah non, impossible, impossible.
-[0:33:10] Et l'histoire c'est le pari avec maman.
-[0:33:12] Alors c'est depuis tout petit, dire sans trop y croire à mes grands-parents que je vais y aller.
-[0:33:18] Ma mère qui me laisse pas le choix, qui m'envoie aux sélections, et je me retrouve là.
-[0:33:22] C'est plutôt cool.
-[0:33:23] Ah ben j'ai un an mais voilà.
-[0:33:25] Je suis super content d'être sur le plateau en plus.
-[0:33:27] Quand je repars, le plateau me manque en fait.
-[0:33:29] C'est vrai que la première fois, on est un peu anxieux d'arriver sur le plateau et tout.
-[0:33:32] Et là, en fait, on attend que ça.
+[0:33:10] Et l'histoire, c'est le pari avec maman ?
+[0:33:12] Alors c'est depuis tout petit, dire sans trop y croire à mes grands-parents que je vais y aller,
+[0:33:18] ma mère qui me laisse pas le choix, qui m'envoie aux sélections, et je me retrouve là.
+[0:33:22] C'est plutôt cool, j'ai un an, mais voilà.
+[0:33:25] Je suis super content d'être sur Plateau en plus.
+[0:33:27] Quand je repars, le Plateau me manque en fait.
+[0:33:29] C'est vrai que la première fois, on est un peu anxieux d'arriver sur Plateau et tout.
+[0:33:32] Et là, en fait, on n'attend que ça.
 [0:33:34] C'est super chouette.
-[0:33:35] Regardez, il attend tous les bidets, on attend que ça.
+[0:33:35] Regardez, il attend tous les bidets, on n'attend que ça.
 [0:33:38] Il est à la tête de 52 352 euros en 8 jours.
 [0:33:43] Neuvième participation aujourd'hui.
-[0:33:46] Et on attend que ça. Alors attention, Maxenss, c'est à vous.
+[0:33:46] Et on n'attend que ça.
+[0:33:47] Alors attention, Maxence, c'est à vous.
 [0:33:50] Top ! Qui a dessiné l'homme de Vitruve au XVe siècle ?
+[0:33:54] Passe.
 [0:33:55] Léonard de Vinci.
-[0:33:57] Quel animal est une mésange ?
+[0:33:56] Quel animal est une mésange ?
 [0:33:59] Un oiseau.
-[0:34:01] Noiseau, effectivement.
+[0:34:00] Noiseau.
+[0:34:01] Effectivement.
 [0:34:03] Pierre.
-[0:34:05] Selon l'expression, on dit deux choses sûres et définitives.
-[0:34:08] Quel est gravé dans le ?
-[0:34:10] Marbre.
-[0:34:11] Ça y est !
-[0:34:13] Quand on est concentré, ça marche beaucoup.
+[0:34:04] Top ! Selon l'expression, on dit deux choses sûres et définitives.
+[0:34:08] Quelle est gravée dans le ?
+[0:34:09] Marbre.
+[0:34:10] Ça y est !
+[0:34:11] Ouais, c'est bon.
+[0:34:12] Quand on est concentré, ça marche beaucoup mieux.
+[0:34:14] Ouais, ça va beaucoup mieux.
 [0:34:15] Maxence.
-[0:34:17] Top !
-[0:34:18] Quel sportif a croqué l'oreille des Vendeurs Holyfield
-[0:34:21] lors d'un championnat du monde de boxe ?
+[0:34:16] Top !
+[0:34:17] Quel sportif a croqué l'oreille des Vendeurs Holyfield lors d'un championnat du monde de boxe ?
 [0:34:23] Pass.
 [0:34:24] Mike Tyson !
-[0:34:26] Quel moyen de transport était le concorde ?
+[0:34:25] Quel moyen de transport était le concorde ?
 [0:34:28] Un avion.
 [0:34:29] Supersonique.
 [0:34:30] Pierre.
 [0:34:32] Top !
 [0:34:33] Quel numéro de roi porterait Louis de Bourbon s'il régnait aujourd'hui ?
-[0:34:38] Dix-sept.
-[0:34:39] Le vin !
+[0:34:38] 17.
+[0:34:39] Le 20 !
 [0:34:40] Quelle est la couleur du A qui doit être placé à l'arrière du véhicule d'un jeune conducteur ?
 [0:34:43] Rouge.
 [0:34:44] Oui !
-[0:34:46] J'essaye d'aller vite, hein.
-[0:34:48] Votre grand-mère, elle est à fond.
-[0:34:51] Quand je pense que vous lui avez fait prendre
-[0:34:53] le train, le TGV, le métro, le RER, tout !
-[0:34:58] Oui !
-[0:34:59] Oh là là !
-[0:35:01] Maxence !
-[0:35:02] Top !
-[0:35:03] À quel empereur romain, Albert Camus, a-t-il consacré une pièce de théâtre ?
-[0:35:07] Jules César !
-[0:35:08] Caligula !
-[0:35:09] Comment se prénomme la campagne de Tarzan ?
-[0:35:11] Jane !
-[0:35:12] Oui !
-[0:35:14] Pierre !
-[0:35:16] Quel nom familier donne-t-on au pédoncule de la cerise ?
-[0:35:22] C'était la queue de cerise, eh ben écoutez, pas de queue de cerise pour Maxence qui reste maître de midi !
-[0:35:35] Cadeau voyage en famille pour monsieur Pierre Roulotte !
-[0:35:43] Maison Normande, encore demeure du 19e siècle pour 3 à 6 personnes.
+[0:34:45] Je sais d'aller vite. Votre grand-mère, elle est à fond.
+[0:34:49] Quand je pense que vous lui avez fait prendre le train, le TGV, le métro, le RER...
+[0:34:56] Tout ?
+[0:34:57] Oui.
+[0:35:00] Maxence.
+[0:35:02] À quel empereur romain, Albert Camus, a-t-il consacré une pièce de théâtre ?
+[0:35:06] Jules César.
+[0:35:07] Caligula. Comment se prénomme la compagne de Tarzan ?
+[0:35:10] Jane.
+[0:35:11] Oui.
+[0:35:13] Pierre.
+[0:35:14] Quel nom familier donne-t-on au bédoncule de la cerise ?
+[0:35:22] C'était la queue de cerise.
+[0:35:24] Eh ben écoutez pas de queue de cerise pour Maxence qui reste maître de midi !
+[0:35:35] Cadeau voyage en famille pour monsieur Pierre Le Fauche !
+[0:35:42] Oui Pierre Roulotte, maison Normande, encore demeure du XIXe siècle pour 3 à 6 personnes.
 [0:35:47] Voici un voyage insolu, 3 jours pour vous à choisir parmi plein de centaines de destinations.
-[0:35:53] Merci à vous, super, quand on fait plaisir aux grands-parents, moi ça me fait plaisir.
+[0:35:53] Merci à vous, super quand on fait plaisir aux grands-parents, moi ça me fait plaisir
 [0:35:57] et de revoir Maxence encore aujourd'hui en coup de mètre.
-[0:36:07] Evidemment qu'il y a cette cagnotte de Pâques qui s'incrémente.
-[0:36:12] À chaque fois que vous répondez, bien que vous l'avez compris,
-[0:36:14] la moitié de ce que vous gagnez est mise dans cette cagnotte de Pâques.
-[0:36:20] À chaque fois que vous répondez juste, bien évidemment,
-[0:36:22] ça s'incrémente, ça s'incrémente.
-[0:36:24] Essayons de garder pourquoi pas les 20 000 euros aujourd'hui.
-[0:36:29] Prenez un petit moment pour composer le 3680 ou envoyer les SMS de Momini au 713-5.
-[0:36:37] Êtes-vous prêts ?
-[0:36:38] Oui, je suis prêt.
+[0:36:03] Evidemment qu'il y a cette cagnotte de Pâques qui s'incrémente.
+[0:36:11] À chaque fois que vous répondez, bien vous l'avez compris, la moitié de ce que vous gagnez
+[0:36:16] est mise dans cette cagnotte de bâques à chaque fois vous répondez juste bien évidemment ça
+[0:36:22] s'incrémente ça s'incrémente essayons de garder pourquoi pas les 20 000 euros aujourd'hui prenez
+[0:36:29] un petit moment pour composer le 3680 ou envoyer les sms de mon milieux au 713 très
+[0:36:35] Est-vous prêt ?
+[0:36:37] Oui, je suis prêt.
 [0:36:39] Première question.
 [0:36:41] Quel véhicule est appelé bimoteur ?
-[0:36:45] Un tracteur.
-[0:36:48] Un avion.
-[0:36:51] Un l'autre.
-[0:36:53] Je vais prendre un avion.
-[0:36:56] Derrière l'autre.
+[0:36:45] Un tracteur ?
+[0:36:47] Un avion ?
+[0:36:49] L'autre ?
+[0:36:51] Je vais prendre un avion.
+[0:36:55] Derrière l'autre ?
 [0:36:57] J'espère qu'il n'y a pas le bateau.
-[0:36:58] Il y a le quad, un bimoteur, c'est un avion, mais oui il y a deux moteurs, ça va, ça va, c'est l'impression des 20 milles, ça va.
-[0:37:13] Alors là il y a l'impression des 20 milles et vous avez raison pour les téléspectateurs c'est fort, fort important également.
-[0:37:19] Quelle partie de l'oeuf utilise-t-on pour préparer des meufs ?
+[0:36:59] Il y a le quad ?
+[0:37:01] Non, je ne pense pas.
+[0:37:03] C'est un avion. Mais oui, il y a deux moteurs, ça va.
+[0:37:06] Bien sûr, il y a des ailes.
+[0:37:08] Ça va ?
+[0:37:09] C'est l'impression des 20 milles, là.
+[0:37:12] Alors là, il y a l'impression des 20 milles,
+[0:37:14] et vous avez raison, pour les téléspectateurs,
+[0:37:16] c'est fort, fort important également.
+[0:37:18] Quelle partie de l'œuf utilise-t-on pour préparer des meufs ?

@@ -1,91 +1,145 @@
-# 10215344898148471 25/03/2019 fenêtre 0:33:05 -> 0:38:15 (Whisper medium)
+# 10215344898148471 25/03/2019 fenêtre 0:30:35 -> 0:38:15 (Whisper medium)
+[0:30:35] C'est facile.
+[0:30:37] Il marchait comme lui-même.
+[0:30:39] C'est-à-dire ?
+[0:30:41] La classe.
+[0:30:43] Regarde, ça c'est pas la classe.
+[0:30:45] Regarde nos nours là.
+[0:30:47] Il doit tousser faire ça. Benoit, vas-y.
+[0:30:49] Regarde la classe.
+[0:30:53] Est-ce que Gianni a la bonne réponse ?
+[0:30:55] Nous regardons
+[0:30:57] El Dommachon.
+[0:31:01] La bonne réponse !
+[0:31:03] Bravo, désolé pour Mélanie qui offre sa cagnotte et à qui l'on offre évidemment cette superbe montre connectée.
+[0:31:13] Mélanie, voici pour vous la montre connectée avec son micro et son parleur intégré.
+[0:31:17] Un petit coup d'œil sur le poignet, vous pourrez gérer toutes vos activités.
+[0:31:20] Vous étiez super mimi.
+[0:31:22] Merci beaucoup.
+[0:31:23] C'est un plaisir.
+[0:31:24] Mais oui, c'est un plaisir partagé.
+[0:31:26] Et bon retour en Vendée.
+[0:31:27] Merci.
+[0:31:28] Merci beaucoup.
+[0:31:29] Et on souhaite bonne chance tant à Gianni, car Benoît, allez, magie, magie, magie, venez aux sélections, j'ai le foulard encore de mon ami Valentin.
+[0:31:44] Samedi prochain, 30 mars, devinez qui frappe aux portes d'Amiens, de Besançon et de Perpignan, les sélections !
+[0:31:51] Offrez-vous une dose de bonne humeur et devenez maître peut-être en appelant le 0149 34 59 en allant sur le site maitelfan.fr
+[0:32:00] Haute-Pyrénées face à Haute-France.
+[0:32:03] Eh bien écoutez, on tente tout pour le tout et l'on commence avec Benoît.
+[0:32:08] Est-ce que vous êtes prêts ?
+[0:32:10] Prêts.
+[0:32:11] Au foot, quel nom porte l'alignement de joueur ordonné par le gardien pour gêner le tireur d'un coup franc ?
+[0:32:16] Le mur ?
+[0:32:17] Oui ! Il y a France-Islande aujourd'hui.
+[0:32:22] Gianni, on est de tout cœur évidemment, je fais une petite parenthèse avec les hommes de Didier Deschamps.
+[0:32:28] Johnny, top! Pour quel dessin animé Elton John a-t-il chanté Can You Feel the Love Tonight?
+[0:32:34] Pass.
+[0:32:35] Le Roi Lion, quel est le prénom de l'ex-ministre Madame Alio Marie?
+[0:32:40] Michelin.
+[0:32:41] Oui!
+[0:32:43] Benoît, top! Dans le panthéon égyptien, qui est l'époux d'Isis?
+[0:32:48] Osiris.
+[0:32:49] Oui!
+[0:32:50] Johnny.
+[0:32:51] Fait.
+[0:32:52] Top! Dans quelle ville proche de Paris visite-t-on le Musée de la Grande Guerre?
+[0:32:57] Moe ! Dans quelle émission de télévision voyait-on les personnages de Passepartout et de Labole ?
+[0:33:02] Paul Boyard
+[0:33:03] Oui, Benoît
 [0:33:05] Top ! Quel champion d'échec est devenu l'un des plus farouches opposants à Poutine ?
-[0:33:10] Casparov.
-[0:33:12] Excellent.
-[0:33:14] Gianni, c'est top !
-[0:33:16] Sous quel autre nom est également connu le château de Pornic ?
-[0:33:19] Passe.
-[0:33:20] Le château de barbe bleue. Quel est l'ingrédient principal du ketchup ?
-[0:33:23] Tomate.
-[0:33:24] Eh oui !
-[0:33:26] Alors on met un peu de ketchup de la moutarde et on regarde les publicités.
-[0:33:30] Très très très heureux de vous retrouver aujourd'hui en compagnie de Gianni de Haute-Pyrénée.
-[0:33:52] On commence cette semaine en compagnie de Haute-France avec Benoît.
-[0:33:58] Et encore merci à Mélanie et puis à Valentin d'avoir fait une demande en mariage comme personne avec ces petits foulards.
-[0:34:06] Il a fait de la magie. Il a sorti tous les foulards.
-[0:34:08] et puis il a pris le rouge et hop, il y avait une bague, une demande de mariage.
-[0:34:13] Vous êtes très très beaux tous les deux, je vous le dis parce que je vous ai regardé pendant la petite pause
+[0:33:10] Kasparov
+[0:33:12] Excellent
+[0:33:14] Gianni
+[0:33:15] Top ! Sous quel autre nom est également connu le château de Pornic ?
+[0:33:19] Passe
+[0:33:20] Le château de barbe bleue, quel est l'ingrédient principal du ketchup ?
+[0:33:23] Tomate
+[0:33:24] Et oui !
+[0:33:26] Alors on met un peu de ketchup, de la moutarde, et on regarde les publicités.
+[0:33:44] Très très très heureux de vous retrouver aujourd'hui en compagnie de
+[0:33:48] Gianni de Haute-Pyrénée !
+[0:33:52] On commence cette semaine en compagnie des Hauts-de-France avec Benoît !
+[0:33:59] Et encore merci à Mélanie et puis à Valentin
+[0:34:02] d'avoir fait une demande en mariage comme personne avec ces petits foulards.
+[0:34:06] Il a fait de la magie.
+[0:34:07] Il a sorti tous les foulards et puis il a pris le rouge et hop, il y avait une bague, une demande de mariage.
+[0:34:13] Voilà, vous êtes très très beaux tous les deux, je vous le dis parce que je vous ai regardé pendant la petite pause
 [0:34:18] et vous avez une très très belle famille qui va vous accompagner pendant toute votre vie, j'en suis persuadé.
-[0:34:22] Merci à vous six, les parents, les grands-parents qui sont venus du portail.
-[0:34:30] Non mais, je serais à Arras, ce n'est pas très loin de chez vous, c'est ça Valentin ?
-[0:34:35] On viendra sans hésitation.
-[0:34:37] Je viendrai vous embrasser à la fin de la représentation.
+[0:34:23] Merci à vous six, les parents, les grands-parents qui sont venus du portail !
+[0:34:30] Non mais, je serai à Arras, ce n'est pas très loin de chez vous, c'est ça, Valentin ?
+[0:34:36] Je viendrai vous embrasser à la fin de la représentation.
 [0:34:40] J'aimerais beaucoup.
-[0:34:41] Je suis le 12 avril à Arras.
-[0:34:44] Je vais vous inviter en plus au théâtre.
+[0:34:42] Je suis le 12 avril à Aras.
+[0:34:44] Je vais vous inviter au théâtre.
 [0:34:46] Comme ça, ça restera entre nous.
 [0:34:48] Et j'inviterai vos grands-parents et tout le monde.
 [0:34:50] Ça me fera plaisir.
-[0:34:51] Ce sera mon cadeau de mariage à moi.
-[0:34:54] Tous les six vous invite.
-[0:34:56] Et alors, si on ne peut pas faire ça, on ne le fera jamais.
-[0:35:00] Benoît Stétet-Aveau, top.
-[0:35:03] Dans la série télé, quel est le nom de l'équipe de basket des frères ?
-[0:35:06] Scott.
+[0:34:52] Ce sera mon cadeau de mariage à moi.
+[0:34:54] Tous les six vous invitent.
+[0:34:56] Si on ne peut pas faire ça,
+[0:34:58] on le fera jamais.
+[0:35:00] Benoît, c'était à vous.
+[0:35:02] Dans la série télé,
+[0:35:04] Quel est le nom de l'équipe de basket des frères ? Scott !
 [0:35:06] Je passe.
 [0:35:07] Les Ravens.
-[0:35:08] Quel acteur joue le supérieur de Louis de Funès dans la saga du Gendarme de Saint-Tropez?
+[0:35:08] Quel acteur joue le supérieur de Louis de Funès dans la saga du Gendarme de Saint-Tropez ?
 [0:35:12] Michel Galabrou.
-[0:35:13] C'est vrai.
-[0:35:14] Jean Berge.
-[0:35:15] Jean-Yannick.
-[0:35:16] Top.
-[0:35:17] En juin 2013, quelle chanteuse francophone a épousé un magicien italien?
-[0:35:23] Passe.
+[0:35:13] C'est vrai !
+[0:35:14] Robert.
+[0:35:16] Gianni.
+[0:35:17] Top !
+[0:35:18] En juin 2013, quelle chanteuse francophone a épousé un magicien italien ?
+[0:35:23] Pass.
 [0:35:24] Lara Fabian.
-[0:35:25] Quel queue d'animal effectue un automobiliste qui se rabat brusquement après avoir
-[0:35:31] doublé?
+[0:35:26] Quel queue d'animal effectue un automobiliste qui se rabat brusquement après avoir doublé ?
 [0:35:32] Queue de poisson.
-[0:35:33] Oui.
-[0:35:34] Benoît.
-[0:35:35] Benoît, quel canal relie la mer rouge à la mer Méditerranée ?
+[0:35:33] Benoît, top !
+[0:35:37] Quel canal relie la mer Rouge à la mer Méditerranée ?
 [0:35:40] Canal de Suez.
 [0:35:41] Oui.
-[0:35:43] Gianni, quel alcool blanc utilise-t-on pour faire une caille pirozca ?
+[0:35:43] Gianni, top !
+[0:35:45] Quel alcool blanc utilise-t-on pour faire une caille pirozca ?
 [0:35:49] Vodka.
 [0:35:51] Ça vous savez.
-[0:35:53] Benoît, quel groupe est inséparable d'iggy pop ?
+[0:35:53] Benoît, top !
+[0:35:55] Quel groupe est inséparable d'iggy pop ?
 [0:35:58] Les Stooges.
-[0:36:00] Stooges, enfin, ça c'est fort.
-[0:36:05] Johnny, top !
-[0:36:07] Quel héros de James Barry, puis de Disney, et l'enfant qu'il ne voulait pas grandir ?
+[0:36:00] Ça c'est fort.
+[0:36:05] Johnny, quel héros de James Barry, puis de Disney, est l'enfant qu'il ne voulait pas grandir ?
 [0:36:13] Peter Pan !
 [0:36:15] Quelle couleur de vin utilise le ton dans la recette du Lapin Chasseur ?
-[0:36:20] Et non c'était du vin blanc ? Aucun regret ?
-[0:36:23] Benoît reste maître de mini !
-[0:36:27] Vous avez été une personne extraordinaire, vous me permettez de vous embrasser.
-[0:36:42] Et 35 ans d'amour avec votre épouse, elle vous regarde avec les yeux de l'amour, regardez comme c'est beau.
+[0:36:20] Et dans cette édition du vin blanc, aucun regret, Benoît reste maître de vie !
+[0:36:27] Merci, ça a été super, super c'était merveilleux.
+[0:36:36] Merci.
+[0:36:37] Gianni, vous avez été une personne extraordinaire.
+[0:36:40] Merci.
+[0:36:41] Vous me permettez de vous embrasser.
+[0:36:43] Et 35 ans d'amour avec votre épouse.
+[0:36:46] Elle vous regarde avec les yeux de l'amour.
+[0:36:48] Regardez comme c'est beau.
 [0:36:49] Et on vous offre un week-end pour tous les deux.
-[0:36:51] Et c'est dans un hôtel 5 étoiles, un château, un bain noir, c'est vous qui choisirez.
-[0:36:55] Bah écoutez, on va le faire et puis franchement, merci beaucoup pour ça.
-[0:37:00] Merci à vous, John !
-[0:37:02] Jacuzzi, spa ou sauna, chalet, manoir ou encore 5 étoiles.
-[0:37:05] Voici pour vous deux un week-end bien-être dans la région de votre choix.
-[0:37:10] Et on essaye un nouveau coup de mette !
-[0:37:12] Alors, alors, une première question.
-[0:37:21] Quelle est la nationalité de Julio Iglesias ?
+[0:36:51] Et c'est dans un hôtel 5 étoiles, un château, un bânoir.
+[0:36:54] C'est vous qui choisissez.
+[0:36:55] Bah écoutez, j'ai honte, on va le faire.
+[0:36:57] Et puis franchement, merci beaucoup pour ça.
+[0:37:00] Merci à vous Gianni.
+[0:37:01] Jacuzzi, spa ou sauna, chalet, manoir ou encore 5 étoiles, voici pour vous deux un week-end bien-être dans la région de votre choix.
+[0:37:10] Et on essaye un nouveau coup de mètre.
+[0:37:19] Alors une première question, quelle est la nationalité de Julio Iglesias ?
 [0:37:26] Italienne ?
 [0:37:28] Espagnol ?
-[0:37:30] Et l'autre ?
-[0:37:31] Il est espagnol !
+[0:37:30] Et le autre ?
 [0:37:32] Derrière l'autre ?
-[0:37:34] Il y a un portugais, et une bonne réponse.
-[0:37:40] De toi non plus, tu n'as pas changé
-[0:37:45] Toujours les mêmes épargnes
-[0:37:50] Toujours les mêmes petits sourires
+[0:37:34] Il y a ?
+[0:37:35] Portugais est une bonne réponse.
+[0:37:40] Et nous allons plus, tu n'as pas changé
+[0:37:44] Toujours les mêmes épargnes
+[0:37:49] Toujours les mêmes petits sourires
 [0:37:54] Qui en dit long, sans vraiment le dire
-[0:37:58] De toi non plus, tu n'as pas changé
-[0:38:03] Ah, vos lions églésiens!
-[0:38:08] Sur quelle continent se trouve le Botswana?
-[0:38:12] L'Asie?
+[0:37:58] Tu n'as pas changé
+[0:38:02] Ah vos liens églésiens!
+[0:38:07] Sur quelle continent se trouve le...
+[0:38:09] Botswana?
+[0:38:11] L'Asie?
 [0:38:13] L'Amérique centrale?

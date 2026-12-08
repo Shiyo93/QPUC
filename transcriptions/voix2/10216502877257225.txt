@@ -1,34 +1,65 @@
-# 10216502877257225 29/08/2019 fenêtre 0:34:19 -> 0:46:13 (Whisper medium)
-[0:34:19] Dans quel film Clint Eastwood, Ellie Wallach et Livon Cliffe s'écharpent-ils à cause d'un chargement d'or disparu.
-[0:34:29] Alors, si je me trompe pas, Clint Eastwood effectivement est le bon.
-[0:34:35] Et le truand ça doit être Wallach et Livon Cliffe la brute. Donc je dirais le bon, la brute et le truand.
-[0:34:41] Mathieu ?
-[0:34:44] C'est pas mal ouais.
-[0:34:47] C'est la bonne réponse, Strumfy est en finale en coup fatal, très élégamment, petit Mathieu de Bordeaux s'incline et c'est la fiche de ce quatrième jour de compétition.
-[0:34:59] Strumfy face à Sylvain et surtout, surtout, surtout un beau bébé pour l'année qui arrive, le troisième et puis vous envoyez le bonjour à tous vos élèves.
-[0:35:10] Vous savez ce que je vais faire avec vous ?
-[0:35:12] Je vais me permettre de faire un selfie comme ça,
-[0:35:14] au moins tous les élèves pourront le poster dans la classe, tout ça.
-[0:35:17] Et c'est lui.
-[0:35:19] Voilà, c'est lui.
-[0:35:20] Merci, je t'embrasse.
-[0:35:22] Merci beaucoup.
-[0:35:23] Match de Bordeaux !
-[0:35:27] Et maintenant, qui va être le quatrième sélectionné
-[0:35:31] pour cette grande soirée de samedi soir,
-[0:35:33] pour ce rendez-vous de l'année,
-[0:35:35] pour le match de l'été ?
-[0:35:44] Là maintenant, il va y avoir un très très beau match,
-[0:35:47] J'en suis persuadé, Sylvain, j'trouve Fee, bonne chance à vous deux. Sylvain, c'est à vous.
-[0:35:54] Top ! Dans le Lotus Bleu, comment s'appelle l'ami chinois de Tintin ?
-[0:35:57] Chang.
-[0:35:58] Oui, j'trouve Fee.
-[0:36:01] Top ! Quelle couleur associe-t-on à la place principale de Moscou ?
-[0:36:04] Rouge.
-[0:36:05] Oui, Sylvain.
-[0:36:07] Top ! De quel film, avec Mel Gibson et Danny Glover, la série Little Weapon est-elle inspirée ?
-[0:36:13] L'Arme Fatale.
-[0:36:14] Oui, j'trouve Fee.
+# 10216502877257225 29/08/2019 fenêtre 0:31:49 -> 0:46:13 (Whisper medium)
+[0:31:49] Le roi lion, Star Wars, Black Panther, Jurassic Park, The Avengers, Avatar, Les Minions, Plus d'un milliard de dollars, Mathieu de Bordeaux, Le roi lion est une mauvaise réponse.
+[0:32:11] Et hop circulé, alors circulé, il aime bien le rouge, il habite Morneau, circulé.
+[0:32:16] 987 millions de dollars.
+[0:32:19] Seulement.
+[0:32:21] Star Wars.
+[0:32:23] Plus de 2 milliards.
+[0:32:24] Oui blague, puis on peut avoir tous les autres, alors je suis désolé.
+[0:32:27] Sur un air du roi lion, Mathieu repasse au rouge.
+[0:32:30] Acuna Matata
+[0:32:32] Avec les chansons de l'ivite
+[0:32:34] Acuna Matata
+[0:32:36] Acuna Matata
+[0:32:38] Elles sont fantasiques
+[0:32:40] Je remercie encore
+[0:32:42] Merci, regardez Lucien
+[0:32:44] Qui est là haut
+[0:32:46] Comme ça fait plaisir
+[0:32:48] Sans aucun souci
+[0:32:50] Les grands-mèles
+[0:32:52] Acuna Matata
+[0:32:54] Et bien après, Acuna Matata
+[0:32:56] Il va choisir maintenant
+[0:32:58] un des deux tonton-flingueur qui sont là. Mathieu Quillier-Roude ! Qui choisir ? Soit
+[0:33:07] tonton Strumpfé. Vous mesurez combien Strumpfé ? 1m69 au Gareau. Soit Sylvain,
+[0:33:14] vous mesurez combien Sylvain ? Même taille ? Pas mieux. Vous aurez deux fois 1m69
+[0:33:19] au Gareau. Moi c'est presque 1m70. C'est limite. C'est presque 1m68. Moi sur
+[0:33:26] sur la carte, c'est 1m70, c'est vrai ?
+[0:33:28] Mathieu, vous choisissez ?
+[0:33:33] Stromty ?
+[0:33:35] Ou Cyril ?
+[0:33:38] Stromty, vous connaissez bien sûr les thèmes que nous avons proposés tout à l'heure
+[0:33:42] des cowboys ou des jambiens ?
+[0:33:46] Les cowboys ou les jambiens ?
+[0:33:48] Eh bien les jambiens sont partis, les cowboys sont toujours restés.
+[0:33:52] avec des cowboys que l'on peut voir dans des films car je vois il était une fois dans l'ouest
+[0:34:03] le bon la brute et le truant pour une poignée de dollars merci la famille les huit
+[0:34:14] Oui, c'est la maque, ça l'a pas.
+[0:34:17] Jean-Pierre, à votre avis, dans quel film Clint Eastwood, Ellie Wollock et Leven Cliff s'écharpent-ils à cause d'un chargement d'or disparu ?
+[0:34:28] Alors, si je ne me trompe pas, Clint Eastwood est effectivement le bon, et Le Truant, ça doit être Wallach, et Leven Cliff, la brute, donc je dirais Le Bon, la Brute et Le Truant.
+[0:34:40] Mathieu ?
+[0:34:43] C'est pas mal, ouais.
+[0:34:45] C'est la bonne réponse, Ch'troumpfie est en finale en groupe atal, très élégamment,
+[0:34:54] petit Mathieu de Bordeaux s'incline et c'est la fiche de ce quatrième jour de compétition.
+[0:34:59] Ch'troumpfie face à Sylvain et surtout, surtout, surtout un beau bébé pour
+[0:35:05] l'année qui arrive, le troisième et puis vous envoyez le bonjour à tous vos élèves.
+[0:35:10] Vous savez ce que je vais faire avec vous ? Je vais me permettre de faire un
+[0:35:12] selfie comme ça, au moins tous les élèves pourront le poster dans la classe
+[0:35:17] tout ça et c'est lui. Voilà c'est lui. Merci je t'embrasse.
+[0:35:23] Mathieu de Bordeaux et maintenant qui va être le quatrième sélectionné pour cette
+[0:35:32] grande soirée de samedi soir pour ce rendez-vous de l'année pour le match
+[0:35:35] de l'été. Là maintenant il va y avoir un très très beau match, j'en suis
+[0:35:48] persuadé. Sylvain, je trouve me fille, bonne chance à vous deux. Sylvain c'est
+[0:35:52] Dans le lotus bleu, comment s'appelle l'ami chinois de Tintin ?
+[0:35:57] Chang
+[0:35:58] Oui, Strumfy
+[0:36:00] Quelle couleur associe-t-on à la place principale de Moscou ?
+[0:36:04] Rouge
+[0:36:05] Oui, Sylvain
+[0:36:07] De quel film, avec Mel Gibson et Danny Glover, la série Lethal Weapon est-elle inspirée ?
+[0:36:13] L'Arme Fatale
+[0:36:14] Oui, Strumfy
 [0:36:17] Top !
 [0:36:18] Quel petit bloc de pierre font la réputation de la course cycliste Paris Roubaix ?
 [0:36:22] Les Pavés.
@@ -48,7 +79,7 @@
 [0:36:47] Oui, Sylvain.
 [0:36:50] Top !
 [0:36:51] De quel territoire Ménélique II fut-il empereur ?
-[0:36:54] L'Ethiopie.
+[0:36:54] L'Éthiopie.
 [0:36:55] Oui, Stroomfy.
 [0:36:59] Top !
 [0:37:00] Quelle Bernadette aurait vu la Vierge dans la grotte de Massabielle près de Lourdes ?
@@ -57,142 +88,135 @@
 [0:37:06] Et c'est une bonne réponse.
 [0:37:07] Et ça me fait plaisir.
 [0:37:26] Mesdames et messieurs, bonjour.
-[0:37:27] Si vous nous rejoignez aujourd'hui, c'est un face-à-face de très haut vol
+[0:37:27] Si vous nous rejoignez aujourd'hui, c'est un face à face de très haut vol
 [0:37:30] vol entre deux belles personnes, voire même très très belles personnes, ils ne dépassent
 [0:37:34] pas 1m70.
 [0:37:35] Ah non.
 [0:37:36] Mais limite.
 [0:37:37] Ni l'un ni l'autre.
-[0:37:38] Mais alors ils sont extraordinaires, c'est de la haute volée entre Schtroumpfi,
-[0:37:42] M.
-[0:37:43] Cyrille et le grand, le très grand Sylvain qui a toujours répondu présent à nos
-[0:37:48] invitations.
-[0:37:49] Et vous jouez pour être présent aux côtés de Hamel Bent samedi soir, il y aura quand
-[0:37:57] mais ça, ça doit vous toucher, il y aura Arsène Wenger.
-[0:38:00] Est-ce que vous pouvez en parler, parce que les téléspectateurs ne savent peut-être pas qui est Arsène Wenger.
-[0:38:04] C'est un grand monsieur, déjà, c'était un bon joueur de football et ça a été un entraîneur fantastique, magnifique,
-[0:38:09] notamment à Monaco et puis sur tous ces années à Arsenal où il a construit le club, c'est lui qui a...
-[0:38:15] Oui, ça t'a été en faisant au moins ça.
-[0:38:17] Eh ben écoutez, c'est une belle parole et je sais que ça touche énormément de candidats ici,
-[0:38:22] candidat ici que arsène wenger soit là samedi soir en prime time on va se régaler
-[0:38:29] pour l'instant je vous laisse dans vos bulles parce que je sais que vous avez
-[0:38:32] besoin d'énormément de concentration sylvain c'était à vous top dans quel
-[0:38:40] pays peut-on arpenter les rues de Lahore Pakistan quelle fable de la
-[0:38:46] fontaine commence par ces mots la raison du plus fort est toujours la
-[0:38:49] la meilleure ? Le loup et l'agneau. Merci, bravo. De quels groupes ont fait partie
-[0:38:59] Syd Barrett, David Gilmour et Roger Waters ? Pink Floyd. Alors là, si vous ne le sortez
-[0:39:06] pas avec votre côté Philippe Manoeuvre, parce que vous avez quand même un côté
-[0:39:10] Manoeuvre dans la voix. Oui, c'est ça, surtout dans la voix, je crois. Vous êtes
-[0:39:15] obligé de répondre. Sylvain, top ! Les trois totalistes spies du dessin animé s'appellent
-[0:39:22] Alex, Sam et Clover. Quelle série de science-fiction met en scène le Capitaine Kirk ?
-[0:39:27] Star Trek.
-[0:39:28] Oui.
-[0:39:29] Comment appelle-t-on la nuit de 1934 durant laquelle Hitler se débarrassa de ses adversaires
-[0:39:38] du parti ?
-[0:39:39] La nuit des longs couteaux.
-[0:39:40] Excellent.
-[0:39:42] Sylvain.
-[0:39:46] Quelle actrice fétiche de Charlie Chaplin
-[0:39:48] a tourné plus de 30 films sous sa direction ?
-[0:39:50] Edna Jorvian.
-[0:39:52] Quelle émission présentée par Cyril Hanouna
-[0:39:54] a pour titre un synonyme de malchance ?
-[0:39:56] La Skoumoune.
+[0:37:38] Mais alors ils sont extraordinaires, c'est de la haute volée entre Stroumfi,
+[0:37:42] monsieur Cyrille et le grand, le très grand Sylvain qui a toujours répondu
+[0:37:47] présent à nos invitations.
+[0:37:49] Et vous jouez pour être présent aux côtés de Hamel Bent samedi soir.
+[0:37:57] Il y aura quand même, ça ça doit vous toucher.
+[0:37:59] Il y aura Arsène Wenger.
+[0:38:01] Est-ce que vous pouvez en parler parce que les spectateurs ne savent peut-être pas qui est Arsène Wenger ?
+[0:38:05] C'est un grand monsieur. Déjà, c'était un bon joueur de football et ça a été un entraîneur fantastique, magnifique.
+[0:38:10] Notamment à Monaco et puis sur tous ces années à Arsenal, où il a construit le club, c'est lui qui a fait le club.
+[0:38:16] Oui, ça t'a été pendant 10 ans au moins ça.
+[0:38:18] C'est une belle parole et je sais que ça touche énormément de candidats ici que Arsène Wenger soit là.
+[0:38:25] Samedi soir, en prime time, on va se régaler.
+[0:38:29] Pour l'instant, je vous laisse dans vos bulles parce que je sais que vous avez besoin d'énormément de concentration.
+[0:38:36] Sylvain, c'était à vous.
+[0:38:39] Top ! Dans quel pays peut-on arpenter les rues de Lahore ?
+[0:38:43] Je passe.
+[0:38:44] Pakistan. Quelle fable de la fontaine commence par ces mots.
+[0:38:47] La raison du plus fort est toujours la meilleure.
+[0:38:50] Le loup et l'agneau.
+[0:38:53] Merci, bravo !
+[0:38:57] Top ! De quel groupe on fait partie ?
+[0:38:59] Sid Barrett, David Gilmour et Roger Waters ?
+[0:39:03] Pink Floyd.
+[0:39:05] Alors là, si vous ne le sortez pas, avec votre côté Philippe Manœuvre,
+[0:39:09] parce que vous avez quand même un côté Manœuvre.
+[0:39:11] C'est surtout dans la voix, je crois.
+[0:39:14] Vous êtes obligé de répondre.
+[0:39:16] Sylvain ?
+[0:39:18] Top ! Les trois totalistes spies du dessin animé s'appellent Alex, Sam et Clover !
+[0:39:24] Quelle série de science-fiction met en scène le Capitaine Kirk ?
+[0:39:27] Star Trek !
+[0:39:28] Oui !
+[0:39:30] Zomfé !
+[0:39:31] Comment appelle-t-on la nuit de 1934 durant laquelle Hitler se débarrassa de ses adversaires du parti ?
+[0:39:39] La nuit des longs couteaux !
+[0:39:41] Excellent !
+[0:39:43] Sylvain !
+[0:39:45] Top !
+[0:39:46] Quelle actrice fétiche de Charlie Chaplin a tourné plus de 30 films sous sa direction ?
+[0:39:50] Je passe.
+[0:39:51] Edna, je reviens.
+[0:39:52] Quelle émission présentée par Siri Danouna a pour titre un synonyme de malchance ?
+[0:39:56] Je passe.
+[0:39:57] La Skoumoune.
 [0:39:58] A quelle religion appartient le dieu Shiva ?
 [0:40:00] Hinduisme.
-[0:40:02] Bonne réponse sur l'hinduisme.
+[0:40:01] Bonne réponse sur l'hinduisme.
 [0:40:04] La Skoumoune.
 [0:40:06] Ah la la.
 [0:40:08] Attention, je trompe la fille.
-[0:40:10] top qui a écrit jack le fataliste et son maître je passe denis d'hidrond
-[0:40:16] quel ennemi de batman fut regardé par jack nicholson et et le joker
-[0:40:21] oui c'était denis d'hidro non mais je l'avais je sais que c'est un
-[0:40:25] encyclopédiste mais voilà j'arrivais pas à le retrouver
-[0:40:28] sylvain top quel mot anglais citifiant léger s'applique au soda sans sucre
-[0:40:32] c'était light et bien mesdames et messieurs c'est le grand schtroumpfi
-[0:40:37] qui sera samedi soir pour la finale du match de l'été sur TF1.
-[0:40:48] Sylvain, Sylvain, venez-là, Sylvain.
-[0:40:53] Vous m'avez vraiment remercié.
-[0:40:55] Merci à vous.
-[0:40:56] Et vous avez été super.
-[0:40:59] Oui.
-[0:40:59] Vous vous embrassez la femme de votre vie.
-[0:41:01] Ça sera fait.
-[0:41:02] Et je suis très, très heureux et puis encore grand respect.
-[0:41:06] 58 kilos pour moi, c'est une histoire de fou,
-[0:41:09] mais c'est une force mentale que vous avez.
-[0:41:10] Merci à vous et Schtroumpfi va tenter un coup de maître à 30 000 euros uniquement pour vous.
-[0:41:22] Hier le cher Xavier disait jamais 203 et comme on dit chez Peugeot jamais 304.
-[0:41:35] Alors pourquoi pas 30 000 euros pour nos téléspectateurs.
-[0:41:41] Aujourd'hui, le standard est ouvert, le 36,80 ou le mot MIDI au 7,13,30, 30 000 euros, c'est parti.
-[0:41:50] Dans quelle matière scolaire parle-t-on de conjonctions, de périphrases et de métaphores ?
+[0:40:10] Top !
+[0:40:11] Top ! Qui a écrit Jack le Fataliste et son maître ?
+[0:40:15] Je passe.
+[0:40:16] Denis Dideron.
+[0:40:17] Quel ennemi de Batman fut regardé par Jack Nicholson et Heath Ledger ?
+[0:40:21] Le Joker.
+[0:40:22] Oui, c'était Denis Dideron.
+[0:40:24] Je l'avais, je sais que c'était un encyclopédiste, mais j'arrivais pas à le retrouver.
+[0:40:28] Sylvain.
+[0:40:30] Top ! Quel mot anglais scénifiant léger s'applique au soda sans sucre ? C'était Light.
+[0:40:34] Eh bien, mesdames et messieurs, c'est le grand Strumfy qui sera samedi soir pour la finale du match de l'été sur TF1 !
+[0:40:48] Sylvain ! Sylvain, venez-là, Sylvain !
+[0:40:54] Vous m'avez vraiment remercié !
+[0:40:55] Merci à vous !
+[0:40:56] Vous avez été super !
+[0:40:59] Oui !
+[0:41:00] Vous avez embrassé la femme de votre vie !
+[0:41:01] Ça s'est fait !
+[0:41:02] Je suis très très heureux et puis encore grand respect, 58 kg pour moi c'est une histoire de fond mais c'est une force mentale que vous avez.
+[0:41:11] Le grand Rossi de Barret est là, merci à vous. Et Schtroumpfi va tenter un coup de maître à 30 000 euros, uniquement pour vous.
+[0:41:23] Hier, le cher Xavier disait jamais 203 et comme on dit chez Peugeot jamais 304, alors pourquoi pas 30 000 euros pour nos téléspectateurs.
+[0:41:42] Aujourd'hui, le standard est ouvert, le 36,80 ou le mot midi au 7 13 13, 30 000 euros, c'est parti.
+[0:41:49] Dans quelle matière scolaire parle-t-on de conjonctions, de périphrases et de métaphores ?
 [0:41:56] En maths, en histoire, l'autre.
-[0:42:01] Je dirais plutôt que c'est en français.
-[0:42:03] Derrière l'autre, vous qui le maîtrisez comme personne puisque vous êtes auteur de déjà trois livres, le français est bon.
-[0:42:11] Qu'elle est maintenant la plus petite distance de course pour les épreuves olympiques de natation ?
-[0:42:19] 25 mètres, 50 mètres, l'autre ?
+[0:42:00] Je dirais plutôt que c'est en français.
+[0:42:02] Derrière l'autre, vous qui le maîtrisez comme personne, puisque vous êtes auteur de déjà trois livres,
+[0:42:09] le français est une bonne réponse.
+[0:42:14] Quelle est maintenant la plus petite distance de course pour les épreuves olympiques de natation ?
+[0:42:19] 25 mètres, 50 mètres, l'autre.
 [0:42:24] C'est le 50 mètres.
-[0:42:26] Derrière l'autre ? 100 mètres.
-[0:42:29] Et à qui Alexandre Astier a-t-il dédié sa série télévisée Kaamelott ?
-[0:42:41] A Louis de Funès ?
-[0:42:43] Oh mon petit piton, l'autre ?
-[0:42:46] Alors j'ai pas la référence mais je pense que comme c'est quand même assez similaire à l'humour des Monty Python,
-[0:42:51] j'ai envie de dire les Monty Pythons.
-[0:42:53] Monty Pythons, derrière l'autre il y a...
-[0:42:56] à Fernandel.
-[0:43:01] Il y a un petit pompier qui s'excite.
+[0:42:26] Derrière l'autre, 100 m, et à qui Alexandre Astier a-t-il dédié sa série télévisée
+[0:42:40] Kaamelott, à Louis de Funès, au Monty Python.
+[0:42:46] L'autre.
+[0:42:47] Alors j'ai pas la référence, mais je pense que comme c'est quand même assez similaire
+[0:42:50] à l'humour des Monty Pythons, j'ai envie de dire les Monty Pythons.
+[0:42:53] Monty Pythons.
+[0:42:54] Derrière l'autre, il y a, à Fernandel, il y a un petit pompier qui s'excite.
 [0:43:03] J'ai revu le livre 6 de Kaamelott il n'y a pas longtemps et à la toute fin, la série est dédiée à Louis de Funès.
-[0:43:09] Quand est-ce que vous jouez là dans la semaine ?
+[0:43:09] Quand est-ce que vous jouez, là, dans la semaine ?
 [0:43:11] Demain.
-[0:43:12] Alors là il m'épate, il m'épate, il m'épate.
-[0:43:16] Et c'est à lui de finir. Je voudrais qu'on applaudisse Romain, notre petit pompier qui sera là demain.
-[0:43:25] Vous jouez avec qui demain Romain ? Je joue demain avec Benoît, Eloi et Sonia.
-[0:43:31] On va voir, demain ça va être un très très beau match encore.
-[0:43:36] On enlève un zéro mais il y a quand même encore 3000 euros pour nos téléspectateurs, c'est sans partage.
-[0:43:42] Quel planète appelle-t-on l'étoile du BRG ?
+[0:43:12] Alors là, il m'épate, il m'épate, il m'épate !
+[0:43:17] Et c'est à Louis de Funès !
+[0:43:21] Je voudrais qu'on applaudisse Romain, notre petit pompier, qui sera là demain !
+[0:43:25] Vous jouez avec qui, demain, Romain ?
+[0:43:28] Je joue demain avec Benoît, Eloi et Sonia.
+[0:43:31] On va voir demain, ça va être un très très beau match, encore.
+[0:43:36] On enlève un zéro, mais il y a quand même encore 3000 euros pour nos téléspectateurs, c'est sans partage.
+[0:43:42] Quel est le planète, appelle-t-on l'étoile du BRG ?
 [0:43:46] Jupiter ?
 [0:43:48] Mercure ?
-[0:43:50] L'autre ?
-[0:43:51] Je dirais l'autre.
-[0:43:52] Derrière l'autre ?
+[0:43:49] L'autre.
+[0:43:50] Je dirais l'autre.
+[0:43:52] Il y a un autre.
 [0:43:54] Il y a Vénus.
-[0:43:56] 3 000 euros qui marchent encore.
-[0:44:02] Ah ça me fait rire.
-[0:44:04] Elle était piégeuse mais il l'avait Romain.
-[0:44:06] Une finesse.
-[0:44:08] Enfin pour 3 000 euros pour un téléspectateur à la fin de sa vie.
-[0:44:11] Pour quelles particularités anatomiques Sarah Bernard était-elle connue ?
-[0:44:17] Une main de fer ?
-[0:44:19] Une jambe en moins ?
-[0:44:21] L'autre ?
-[0:44:22] Elle avait une jambe en moins, Sarah Bernard.
-[0:44:24] Derrière l'autre ?
-[0:44:26] Un pied beau ?
-[0:44:28] Non, je crois que c'est la jambe en moins.
-[0:44:30] Pour 3000 euros pour un téléspectateur, juste pour la rentrée,
-[0:44:33] histoire d'éponger les têtes de l'été, tout ça, de se renflouer directement sur votre compte, c'est...
-[0:44:39] C'est… Bravo à vous !
-[0:44:42] Appelez le 3680. Là maintenant, il y a 3000 euros au bout du fil.
-[0:44:47] Vous avez entendu ? Vous allez être tirés au sort.
-[0:44:50] De vos mini au sacre à sacre, envoyez les SMS.
-[0:44:53] 3000 euros sur votre compte au bout du fil.
-[0:44:56] Merci à Scholfi !
-[0:45:01] Quatrième sélectionné pour le Parc.
-[0:45:03] Ça me fait un moment.
-[0:45:05] Là, je suis…
-[0:45:07] Nous aussi, je suis très content. Super à ton avis, qui rejoint la folle équipe pour samedi soir.
-[0:45:14] Demain, ce sera le 5e jour pour ce match de l'été.
-[0:45:18] Donc comme vous le savez, vous ferez partie de l'équipe d'Amel Benz.
-[0:45:22] C'est bien, parfait.
-[0:45:23] Et vous allez voir, c'est une personne charmante.
-[0:45:25] J'ai envie de pas.
-[0:45:26] Et puis le fait que vous remboursiez Arsène Van Ders, ça me touche.
-[0:45:28] Moi aussi, ça me fait vraiment plaisir, vraiment.
-[0:45:30] Merci à tous, merci à tous. Et à demain midi pour de nouvelles aventures.
-[0:45:35] On se scoude !
+[0:43:56] 3000 euros qui marchent encore.
+[0:44:02] Elle était piégeuse, mais il l'avait Romain.
+[0:44:06] Enfin, pour 3000 euros pour un téléspectateur à la fin de sa vie,
+[0:44:11] pour quelle particularité anatomique Sarah Bernard était-elle connue ?
+[0:44:17] Une main de fer, une jambe en mode, l'autre ?
+[0:44:22] Elle avait une jambe en mode, Sarah Bernard.
+[0:44:25] Derrière l'autre, un pied beau ?
+[0:44:28] Non, je crois que c'est la jambe en mode.
+[0:44:30] Pour 3000 euros pour un téléspectateur, juste pour la rentrée, histoire d'éponger les dettes de l'été, tout ça, de se renflouer directement sur votre compte, c'est...
+[0:44:40] Bravo à vous ! Appelez le 3680, là maintenant, il y a 3000 euros au bout du fil. Vous avez entendu ? Vous allez être tiré au sort.
+[0:44:50] Le mot mini au 5-15, renvoyez les SMS, 3000 euros sur votre compte, au bout du fil. Merci à Scholfi !
+[0:45:00] Quatrième sélectionné pour le Parc, ça me c'est un moment, là je suis super confi qui rejoint la folle équipe pour samedi soir, demain ce sera le cinquième jour pour ce match de l'été, donc comme vous le savez vous ferez partie de l'équipe d'Amel Benz, et vous allez voir c'est une personne charmante, et puis le fait que vous rencontriez Arsène Wenger, ça me touche.
+[0:45:28] Moi aussi, ça va me faire vraiment plaisir, vraiment !
+[0:45:30] Merci à tous, merci à tous !
+[0:45:32] Et à demain midi pour de nouvelles aventures !
+[0:45:35] Au 12 coups d'œufs !
 [0:45:37] À demain !
-[0:45:39] T'es le premier garçon de ma team.
-[0:45:40] Et avec Lucia, on est super fiers de t'accueillir.
-[0:45:43] Et on sera encore plus fiers de gagner samedi soir.
-[0:45:45] Alors j'ai envie de te dire...
-[0:45:46] Bienvenue, compi !
+[0:45:39] T'es le premier garçon de ma team !
+[0:45:40] Et avec Luciar, on est super fiers de t'accueillir !
+[0:45:42] Et on sera encore plus fiers de gagner samedi soir !
+[0:45:44] Alors j'ai envie de te dire...
+[0:45:45] Bienvenue Troumpie !

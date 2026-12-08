@@ -1,65 +1,99 @@
-# 10216568605140381 07/09/2019 fenêtre 0:33:56 -> 0:37:56 (Whisper medium)
-[0:33:56] C'est comme celui de Pierre, voilà. Je ne sais pas si vous avez un peu envie, mais vous avez un grand cœur.
+# 10216568605140381 07/09/2019 fenêtre 0:31:26 -> 0:37:56 (Whisper medium)
+[0:31:26] Les 11 sont chez vous samedi 14 septembre prochain et elles cherchent leur nouveau maître de midi pour participer à l'inscription 0149 3459 ou bien sur le site mytf1.fr
+[0:31:37] Pierre-Ette, vous concentrez ?
+[0:31:39] Je suis concentré.
+[0:31:41] Paul, êtes-vous prêt ?
+[0:31:43] Oui, je suis prêt.
+[0:31:44] Pourquoi ça sourit là ?
+[0:31:45] Ça fait bizarre, Pierre-Ette, vous prêts ?
+[0:31:48] Pierre-Ette, vous prêts ?
+[0:31:51] Paul-Ette, vous prêts ?
+[0:31:53] Oui, et bonne chance Pierre.
+[0:31:55] Quelle jouet héros de film d'animation a pour devise vers l'infini et au-delà ?
+[0:32:03] Beuze-les-Clairs
+[0:32:07] Quand la France a battu de Brésil 3-0 en finale de la Coupe du Monde, qui gardait les buts des Bleus ?
+[0:32:13] Barthez
+[0:32:16] En quelle année le mur de Berlin a-t-il été érigé ?
+[0:32:21] 1961
+[0:32:24] Top ! Dans quelle série d'animation peut-on suivre les aventures de Stan, Kylie, Kenny et Cartman ?
+[0:32:31] Pass.
+[0:32:32] South Park.
+[0:32:33] En 1979, quel divas noir américaine chantait I Will Survive ?
+[0:32:38] Diana Ross.
+[0:32:39] Gloria Gaynor.
+[0:32:40] A quelle école appartient un Syrah ?
+[0:32:47] Pass.
+[0:32:48] Saint Cyr.
+[0:32:49] Quelle série télévisée avec Michael G-Fox a raconté les péripéties du maire de New York et de ses adjoints ?
+[0:32:58] Spin City, dans le film Out of Africa, que cultive l'héroïne Karen Blixen ?
+[0:33:05] Du maïs.
+[0:33:06] Du café, quel nom donne-t-on à un spationnote chinois ?
+[0:33:11] Pass.
+[0:33:12] Daikonaut, que signifie le E du TER de la SNCF ?
+[0:33:18] Pass.
+[0:33:19] Express ! Et Express, c'est bon, Paul, avec 30 000 euros à son compteur, ayant gagné deux duels, reste maître de midi !
+[0:33:30] Et alors, Pierre se met un genou en plus. Oh, qu'est-ce que c'est beau, cette acolade ! Un très beau geste du Belge !
+[0:33:38] On aimerait en voir plus souvent à la télé des gestes comme Pierre !
+[0:33:44] Pico d'Azur au Finistère, Pierre, voici pour vous un week-end sur mesure au bord de la mer.
+[0:33:50] Vous partirez à deux, à trois ou à quatre personnes. Vous pouvez choisir parmi plus de 200 destinationnes.
+[0:33:55] Des gestes comme celui de Pierre. Voilà. Je ne sais pas si vous avez un peu envie, mais vous avez un grand cœur.
 [0:34:02] Merci beaucoup, vous aussi.
-[0:34:04] Non, mais ça fait vraiment plaisir.
-[0:34:06] J'ai même la larme à l'œil.
-[0:34:08] Vous avez la larme à l'œil, c'est beau, hein, sur vous.
-[0:34:10] Parce que c'est vrai qu'il faut le dire, Pierre.
-[0:34:12] Comment vous le vivez de l'autre côté de l'écran ? Parce que je vois en plus que vous avez les larmes dans les yeux.
-[0:34:18] Comment vous le vivez au quotidien, puisque vous connaissez Paul ?
+[0:34:04] Non, mais ça me fait vraiment plaisir.
+[0:34:06] J'ai même la larmalade.
+[0:34:08] Vous avez la larmalade, c'est beau, hein, sur vous. Parce que c'est vrai qu'il faut le dire, Pierre.
+[0:34:12] Comment vous le vivez, de l'autre côté de l'écran, parce que je vois en plus que vous avez les larmes dans les yeux.
+[0:34:18] Comment vous le vivez, vous, au quotidien, puisque vous connaissez Paul ?
 [0:34:22] Il est fabuleux.
-[0:34:24] Il est merveilleux.
-[0:34:25] Écoutez, monsieur de la police belge, j'ai beaucoup de respect pour vous, merci à vous.
-[0:34:31] Très très belles personnes. Monsieur Pierre de Belgique. L'élégance à l'état pur, le raffinement.
-[0:34:39] Et 30 000 euros peut-être à partager avec vous. C'est extraordinaire s'il se passe un festival d'émotions.
-[0:35:01] Je voudrais vraiment encore qu'on applaudisse Pierre de Belgique, il a été extraordinaire.
-[0:35:06] Les personnes rares et chères, merci à Maudave et on applaudit très fort Paul qui a gagné
-[0:35:13] ses deux douelles à l'arraché ! Il a été cherché les victoires de Polo, et bien oui !
-[0:35:20] C'est trop grande sur le tour de France !
-[0:35:22] Oui c'est comme ça !
+[0:34:24] Il est merveilleux ?
+[0:34:25] Oui, tout à fait.
+[0:34:26] Eh bien, écoutez, monsieur de la police belge, j'ai beaucoup de respect pour vous.
+[0:34:29] Merci beaucoup.
+[0:34:30] Merci à vous. Merci.
+[0:34:32] Très très belles personnes. Monsieur Pierre de Belgique !
+[0:34:36] L'élégance à l'état pur, le raffinement.
+[0:34:40] Et 30 000 euros peut-être à partager avec vous !
+[0:34:59] C'est extraordinaire s'il se passe un festival d'émotions !
+[0:35:02] Je voudrais vraiment encore qu'on applaudisse Pierre de Belgique, il a été extraordinaire !
+[0:35:07] Des personnes rares et chères, merci à Maudave !
+[0:35:11] Et on applaudit très fort Paul qui a gagné ses deux douelles à l'arraché !
+[0:35:15] Il a été cherché les victoires de Polo !
+[0:35:19] Eh ben oui !
+[0:35:20] On se rend sur le tour de France !
+[0:35:22] Oui, c'est comme ça !
 [0:35:24] Bernard Laporte !
-[0:35:26] Alors la porte est grande ouverte justement puisque vous me l'ouvrez pour vous dire
-[0:35:31] simplement qu'il va y avoir un 13e mois à vie pour vous. Vous composez le 36,80, vous
-[0:35:39] envoyez le mot midi au 7,16 parce qu'en plus, sachez qu'aujourd'hui, Paul, qui a réussi
-[0:35:45] ces deux duels, va jouer pour la somme de 30 000 euros à partager avec vous. Alors
-[0:35:50] n'hésitez pas, c'est le moment et c'est l'instant de vous servir de vos smartphones.
-[0:35:56] Première question, quels continents sont séparés par le détroit de Gibraltar ?
+[0:35:26] Alors, la porte est grande ouverte,
+[0:35:28] puisque vous me l'ouvrez,
+[0:35:30] pour vous dire tout simplement
+[0:35:32] qu'il va y avoir un 13e mois à vie pour vous.
+[0:35:36] Vous composez le 36-80,
+[0:35:38] vous envoyez le mot midi au 7-16,
+[0:35:40] parce qu'en plus, sachez qu'aujourd'hui,
+[0:35:43] Paul, qui a réussi ces deux duels,
+[0:35:45] va jouer pour la somme de 30 000 euros à partager avec vous.
+[0:35:50] Alors n'hésitez pas, c'est le moment et c'est l'instant de vous servir de vos smartphones.
+[0:35:57] Première question, quels continents sont séparés par le Détroit de Gibraltar ?
 [0:36:03] Amérique et Europe, Asie et Amérique, l'autre ?
-[0:36:08] L'autre, l'Afrique et l'Europe.
-[0:36:10] Je veux savoir si Louise connait le détroit de Gibraltar, est-ce que tu le situes sur les cartes ou pas ?
-[0:36:15] Oui, je sais mais je ne sais plus c'est entre quels pays. Je crois que c'est, je sais, peut-être entre l'Espagne et quelque chose, non ?
-[0:36:22] Entre l'Espagne et quelque chose, alors qu'est-ce qu'il dit le grand frère ?
-[0:36:24] C'est un territoire britannique en Espagne.
-[0:36:26] L'Espagne et le Maroc, non ?
-[0:36:28] Eh oui, c'est du côté de Ceuta, là-bas, du détroit de Gibraltar.
-[0:36:32] Ceuta, c'est au Maroc, mais Gibraltar, c'est en Espagne, c'est un territoire britannique en Espagne.
-[0:36:37] Eh ben, on était pas mal, hein, Louise, quand même, hein ?
-[0:36:40] On était pas mal, la petite soeur.
-[0:36:42] Derrière l'autre, il y a donc l'Europe et l'Afrique.
-[0:36:48] Et ça marche bien.
-[0:36:51] Alors c'est une nouvelle étoile
-[0:36:57] où vingt cases sont offertes
-[0:37:00] qui s'affichent.
-[0:37:02] Quel est le prénom de La Gaffe,
-[0:37:04] le personnage de bande dessinée Gaffeur ?
-[0:37:08] Manser !
-[0:37:10] Joey !
-[0:37:11] L'autre, Gaston.
-[0:37:16] Derrière l'autre il y a Gaston et Gaston
-[0:37:19] et la bonne réponse !
-[0:37:22] 30 000 euros !
-[0:37:26] Question suivante,
-[0:37:27] Bon, suivante, qu'est-ce qui est un symbole universel de la paix ?
-[0:37:30] La palombe.
-[0:37:35] La colombe.
-[0:37:38] L'autre.
-[0:37:39] La colombe.
-[0:37:40] Et rien à l'autre.
-[0:37:42] Il y a...
-[0:37:43] La palourde.
-[0:37:44] Comment ?
-[0:37:46] La palourde.
+[0:36:09] L'autre, l'Afrique et l'Europe.
+[0:36:11] Je veux savoir si Louise connaît le Détroit de Gibraltar, est-ce que tu le situes sur les cartes ou pas ?
+[0:36:16] Oui je sais mais je ne sais plus c'est entre quel pays, je crois que c'est, je sais peut-être entre l'Espagne et quelque chose non ?
+[0:36:23] Entre l'Espagne et quelque chose alors qu'est-ce qu'il dit le grand frère ?
+[0:36:25] C'est un territoire britannique en Espagne
+[0:36:27] L'Espagne et le Maroc non ?
+[0:36:29] Eh oui c'est du côté de Ceuta là-bas du détroit de Ceuta
+[0:36:33] Ceuta c'est au Maroc mais Gibraltar c'est en Espagne, c'est un territoire britannique en Espagne
+[0:36:37] On était pas mal Louis hein quand même, on était pas mal la petite soeur
+[0:36:42] Derrière l'autre, il y a donc l'Europe et l'Afrique, et ça marche bien.
+[0:36:51] Alors, c'est une nouvelle étoile où 20 cases sont offertes qui s'affichent.
+[0:37:01] Quel est le prénom de Lagaffe, le personnage de bande dessinée gaffeur ?
+[0:37:06] Marseille.
+[0:37:09] L'autre, Gaston.
+[0:37:15] Derrière l'autre, il y a Gaston et Gaston est la bonne réponse.
+[0:37:21] 30 000 euros, question suivante, qu'est-ce qui est un symbole universel de la paix ?
+[0:37:29] La palombe, la colombe, l'autre.
+[0:37:38] La colombe.
+[0:37:39] Derrière l'autre, il y a...
+[0:37:42] La palourde.
+[0:37:43] Comment ?
+[0:37:44] La palourde.
 [0:37:47] La catacombe.
-[0:37:48] Ah ben encore mieux.
-[0:37:49] Ça, c'est la paix.
-[0:37:50] C'est quand on dit ton âme en paix, c'est dans les catacombes, mais...
+[0:37:48] Ah bah encore mieux, ça c'est la paix, c'est quand on dit ton âme en paix c'est dans les catacombes

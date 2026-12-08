@@ -1,91 +1,145 @@
-# 10215843971384990 01/06/2019 fenêtre 0:31:57 -> 0:37:13 (Whisper medium)
-[0:31:57] La bonne réponse ! Eh oui ! Regardez-lui comme il est content ! Le télétravail, effectivement, Z !
-[0:32:05] Oui, en effet, on travaille de chez soi. On se répond de plus en plus.
-[0:32:09] Youna, je trouve que c'est extraordinaire parce que votre père connaît votre compagnon depuis ce matin.
-[0:32:15] Et en plus, on vous offre une enceinte. Il va être content.
+# 10215843971384990 01/06/2019 fenêtre 0:29:27 -> 0:37:13 (Whisper medium)
+[0:29:27] Et qu'en ce jour de la finale de la Ligue des Champions, on est dans l'actu ?
+[0:29:33] Hugo Lloris.
+[0:29:34] Hugo Lloris, bonne réponse. Champion du monde, 2016.
+[0:29:37] Yuna.
+[0:29:40] Bernard Lama.
+[0:29:41] Bernard Lama, 1998.
+[0:29:45] Leroy, 2001.
+[0:29:48] Ah oui, c'était pas le premier gardien, mais ça devait être le deuxième.
+[0:29:51] Le premier, Fabien Barthèse, 1998.
+[0:29:55] Et bravo, bien joué, bien rebondi.
+[0:29:59] Merci Leroy en 2000.
+[0:30:01] Angélique.
+[0:30:02] Alphonse Areola.
+[0:30:04] Alphonse était le troisième gardien à la Coupe du Monde 2018.
+[0:30:08] Excellent, excellent.
+[0:30:12] Youna.
+[0:30:13] Grégory Couper.
+[0:30:15] Grégory Couper est une mauvaise réponse.
+[0:30:20] Il était un finaliste de la Coupe du Monde 2006.
+[0:30:23] et Joël Batz, l'euro 1984, 1er gardien, Ulrich Ramey,
+[0:30:29] c'était l'euro 2000, c'était le 3e gardien.
+[0:30:31] Et je suis désolé, on est habillé en orange rouge, Youna.
+[0:30:35] Eh ben on passe de l'orange au rouge, Youna.
+[0:30:39] Et qui est où, je l'ai.
+[0:30:44] Sous les yeux de Ricardo, sous les yeux de papa Karl,
+[0:30:50] qui désignait entre Angélique et Paul.
+[0:30:54] Frangélique, il y a plus de sous à gagner.
+[0:30:57] Vous pouvez essayer.
+[0:30:59] Frangélique, tout à l'heure, nous avions les thèmes.
+[0:31:03] France, tu bosses.
+[0:31:05] Un petit clin d'oreille à notre ami, Frankie.
+[0:31:08] Du bosque.
+[0:31:10] La France vous a permis de rester parmi nous.
+[0:31:14] Maintenant, tu bosses.
+[0:31:17] Soit chez toi.
+[0:31:20] Soit en open space.
+[0:31:23] soit en co-working, soit en bureau individuel.
+[0:31:28] Angélique, sous les yeux de votre fils Louis qui est en train de prier Saint-Louis,
+[0:31:35] dans quel lieu travaille généralement un employé en télétravail ?
+[0:31:40] Chez soi.
+[0:31:48] Je regarde Louis qui a l'air très content.
+[0:31:52] Chez soi, Angélique, la bonne réponse.
+[0:32:00] Eh oui ! Regardez Louis comme il est content !
+[0:32:03] Le télétravail effectivement Z !
+[0:32:05] Bah oui en effet, on travaille de chez soi !
+[0:32:07] Tout simplement !
+[0:32:08] On se répand de plus en plus !
+[0:32:09] Youna ! Je trouve que c'est extraordinaire !
+[0:32:11] Parce que votre père connaît votre compagnon depuis ce matin !
+[0:32:15] Et en plus on vous offre une enceinte, il va être content !
 [0:32:18] Génial !
-[0:32:19] Youna, enceinte canard, enceinte cactus, licorne, dinosaure, lapin. Voici pour vous cette enceinte lumineuse.
-[0:32:25] et regardez bien à les boutons
-[0:32:27] Vous êtes super
-[0:32:28] et bravo pour ce courage
-[0:32:30] et vous êtes un super couple avec Ricardou
-[0:32:32] je suis sûr que vous allez être très très très heureux tous les deux
-[0:32:35] et voici un coup fatal
-[0:32:43] Sélection Sélection
-[0:32:44] Toulouse, Bruxelles, Lyon, Lyon, Bruxelles, Toulouse
-[0:32:48] Samedi 8 juin, c'est samedi prochain
-[0:32:50] on se le dit, c'est l'heure des sélections
-[0:32:52] vous qui dans l'ombre tapis, souhaitez rayonner de l'aura du maître de midi
-[0:32:56] Médic, inscrivez-vous au 0149 34 50 20, ou bien aller sur le site maitf1.fr
-[0:33:02] Angélique, nous avons un grand maître de Médic, attention attention, ce petit coup fatal, un petit mot à notre ami Paul
+[0:32:19] Youna, enceinte canard, enceinte cactus, licorne, dinosaure, lapin !
+[0:32:23] Voici pour vous cette enceinte lumineuse !
+[0:32:25] Et regardez bien ! Allez !
+[0:32:27] Vous êtes super !
+[0:32:28] Super, et bravo pour ce courage et vous êtes d'un super couple avec Riccardo.
+[0:32:32] Je suis sûr que vous allez être très très très heureux tous les deux et voici un coup fatal.
+[0:32:43] Sélection, sélection !
+[0:32:45] Toulouse, Bruxelles, Lyon, Lyon, Bruxelles, Toulouse.
+[0:32:49] Samedi 8 juin, c'est samedi prochain.
+[0:32:50] On se le dit, c'est l'heure des sélections.
+[0:32:52] Vous qui dans l'ombre tapis, souhaiter rayonner de l'aura du maître de midi,
+[0:32:57] inscrivez-vous au 01 49 34 50 20.
+[0:33:00] Faut bien aller sur le site maitf1.fr
+[0:33:03] Angélique, nous avons un grand maître de midi
+[0:33:05] Attention, attention, ce petit coup fatal, un petit mot à notre amie Paul
 [0:33:09] Bonne chance Paul
 [0:33:10] Wiki Paul
 [0:33:11] Bonne chance Angélique
 [0:33:13] C'est tout
-[0:33:14] Prêt Paul ?
-[0:33:15] Je suis prêt
+[0:33:15] Prêt Paul ?
+[0:33:16] Je suis prêt
 [0:33:17] Top ! Dans quel pays est né le mannequin Heidi Klum ?
-[0:33:22] Allemagne
-[0:33:23] Excellent!
-[0:33:25] Angélique, top!
-[0:33:27] Comment Christine and the Queens souhaitent-elles être appelées depuis la sortie de son album l'an dernier?
-[0:33:31] Je passe.
-[0:33:33] Chris, dans quel sport s'illustre le père des enfants de Shakira?
+[0:33:22] Euh... Allemagne
+[0:33:23] Excellent
+[0:33:25] Angélique, top !
+[0:33:27] Comment Christina the Queen souhaite-elle être appelée depuis la sortie de son album l'an dernier ?
+[0:33:32] Je passe.
+[0:33:33] Chris ! Dans quel sport s'illustre le père des enfants de Shakira ?
 [0:33:37] Tennis.
-[0:33:39] Le football, Gérard Piquet.
-[0:33:41] Quel acteur américain joue le chauffeur dans Miss Daisy et son chauffeur?
-[0:33:43] Je passe.
+[0:33:38] Le football, Gérard Piquet.
+[0:33:40] Quel acteur américain joue le chauffeur dans Miss Daisy et son chauffeur ?
+[0:33:44] Je passe.
 [0:33:45] Morgan Freeman.
-[0:33:47] En France, quelle est la durée du silence quand on rend hommage?
-[0:33:49] Une minute.
-[0:33:51] Alors nous, on nous avait dit que c'était une minute de pub, mais en fait je sais pas si c'est pas un peu plus.
-[0:33:56] Un bonheur extraordinaire en ce samedi, j'étais en train de regarder, mais Angélique est parmi nous avec Louis, son fils, qui m'a décoré aujourd'hui.
-[0:34:17] C'est vrai, il m'a sacré le meilleur animateur. Eh ben écoutez, je trouve ça extraordinaire.
-[0:34:24] Et puis en face de vous, nous avons l'homme qui va fêter ses 20 ans demain.
-[0:34:28] demain. Et sachez quand même que c'est le plus jeune maître de midi à être resté
-[0:34:33] aussi longtemps dans notre émission. 34e participation pour Wikipoll. Bravo Paul. Merci. Super parcours.
-[0:34:47] Merci. Paul, est-ce qu'on est prêt ? Je suis prêt. Top ! Quel personnage de Shakespeare
-[0:34:55] tue sa femme. Desdemona par jalousie.
-[0:34:58] Hum... Hamlet.
-[0:35:01] Othello. Combien un triangle compte-t-il de sommet ?
-[0:35:05] Trois. Oui.
-[0:35:07] Angélique. Top.
+[0:33:46] En France, quelle est la durée du silence quand on rend hommage ?
+[0:33:50] Une minute.
+[0:33:51] Tout simplement.
+[0:33:52] Alors nous, on nous avait dit que c'était une minute de pub, mais en fait, je sais pas si c'est pas un peu plus.
+[0:33:56] Un bonheur extraordinaire en ce samedi, j'étais en train de regarder Angélique est parmi nous avec Louis, son fils qui m'a décoré aujourd'hui.
+[0:34:17] C'est vrai, il m'a sacré le meilleur animateur.
+[0:34:21] Oui.
+[0:34:22] Eh ben écoutez, je trouve ça extraordinaire. Et puis en face de vous, nous avons l'homme qui va fêter ses 20 ans demain.
+[0:34:28] Oui, demain.
+[0:34:29] Et sachez quand même que c'est le plus jeune maître de midi à être resté aussi longtemps dans notre émission
+[0:34:37] 34e participation pour Wiki-Poll
+[0:34:41] Bravo Paul
+[0:34:45] Super parcours
+[0:34:48] Paul est-ce qu'on est prêt ?
+[0:34:52] Top ! Quel personnage de Shakespeare tue sa femme Desdemona par jalousie
+[0:34:59] Heuuu... Hamlet.
+[0:35:01] Othello ! Combien un triangle compte-t-il de sommet ?
+[0:35:05] Trois.
+[0:35:06] Oui !
+[0:35:07] Angélique.
+[0:35:08] Top !
 [0:35:09] Dans quelle ville américaine les voitures de police sont-elles estampillées ?
-[0:35:12] NOPD. New York.
-[0:35:14] Nouvelle-Orléans. De quel titre de noblesse l'humoriste Boudherbala s'est-il affublé ?
-[0:35:21] Je passe. Le comte de Boudherbala.
-[0:35:23] Quel maire borde à la fois la Russie et l'Iran ?
-[0:35:26] Baltique.
-[0:35:27] La maire Caspienne. Dans quel pays le Maoïsme est-il né ?
-[0:35:32] Je passe.
-[0:35:33] En Chine. Dans la série House of Cards.
-[0:35:37] Quel acteur joue le président américain Frank Underwood ?
+[0:35:12] N.O.P.D.
+[0:35:13] New York.
+[0:35:14] Nouvelle Orléans.
+[0:35:16] De quel titre de noblesse l'humoriste Boudherbala s'est-il affublé ?
+[0:35:21] Je passe.
+[0:35:22] Le comte de Boudherbala.
+[0:35:23] Quelle mer borde à la fois la Russie et l'Iran ?
+[0:35:27] Baltique.
+[0:35:28] La Mère Caspienne, dans quel pays ? Le Maoïsme est-il né ?
+[0:35:33] Je passe.
+[0:35:34] En Chine, dans la série House of Cards.
+[0:35:37] Quel acteur joue le président américain, Frank Underwood ?
 [0:35:40] Je passe.
-[0:35:41] Kevin Spacey.
+[0:35:41] Kevin Spacey ?
 [0:35:42] Quelle animatrice est l'ex-femme de Pierre Sled ?
-[0:35:44] Je passe.
-[0:35:45] Sophie Davant. Et Paul revient demain pour son anniversaire.
-[0:35:51] Tu dis qu'il va pouvoir partir avec la famille en voyage.
-[0:36:03] À vous Pastit, Chalen, Maison d'Aude. Voici le cours 3 à 6 personnes.
-[0:36:07] 3 jours de rêve pour toute votre famille.
-[0:36:10] Et là, il passait un bon moment.
-[0:36:12] En plus, Louis, il m'a fait un super cadeau.
-[0:36:15] Et il est heureux. Louis, il vous a marré.
-[0:36:18] On l'a vécu. Il faut le partager dans la vie, autrement ça sert à rien.
+[0:35:45] Je passe.
+[0:35:46] Sophie Davon !
+[0:35:47] Et Paul revient demain pour son anniversaire !
+[0:35:52] Paul Sled va pouvoir partir avec la famille en voyage.
+[0:36:02] À vous Pastit, Chalam, Maison 2, voici pour 3, à 6 personnes, 3 jours de rêve pour toute votre famille.
+[0:36:09] Et là, il passait un bon moment. En plus, Louis m'a fait un super cadeau.
+[0:36:15] Et il est heureux. Louis, nous avons ri.
+[0:36:17] On l'a vécu ensemble. Il faut le partager dans la vie, autrement ça sert à rien.
 [0:36:21] Merci beaucoup.
-[0:36:22] Merci à vous.
-[0:36:23] Louis, tu fais bien attention à ta maman
-[0:36:25] parce que t'as une super maman, d'accord ?
-[0:36:27] Et puis, super Paul
-[0:36:29] l'objectif est quand même un petit peu atteint
-[0:36:31] parce que Paul sera là demain
-[0:36:33] pour son anniversaire
-[0:36:35] et ben l'objectif est atteint
-[0:36:37] on va passer les 20 ans de Paul
-[0:36:39] demain dimanche au dessous de
-[0:36:49] les 20 ans, je crois que c'est
-[0:36:51] la première fois, 20 ans sur un plateau
-[0:36:53] qu'on a un candidat
-[0:36:55] qui va fêter ses 20 ans
-[0:36:57] super première question quel mot utilise-t-on pour désigner un gros camion est-ce un poids léger
-[0:37:07] est-ce un poids moyen est-ce l'autre
+[0:36:22] Merci à vous. Louis, tu fais bien attention à ta maman parce que t'as une super maman, d'accord ?
+[0:36:27] Et puis, super Paul, l'objectif est quand même un petit peu atteint
+[0:36:31] Parce que Paul sera là demain pour son anniversaire.
+[0:36:34] Oui, c'est ça.
+[0:36:35] Eh ben l'objectif est atteint.
+[0:36:36] On va passer les 20 ans de Paul demain dimanche.
+[0:36:40] Au-dessous de...
+[0:36:49] Eh, les 20 ans, je crois que c'est la première fois 20 ans sur un plateau qu'on a un candidat
+[0:36:54] qui va fêter ses 20 ans.
+[0:36:55] Mais je crois qu'on s'en rappellera toute sa vie, hein.
+[0:36:57] Ah ben oui. Du coup, oui.
+[0:36:59] Super. Première question.
+[0:37:02] Quel mot utilise-t-on pour désigner un gros camion ?
+[0:37:04] est-ce un poids léger, est-ce un poids moyen, est-ce l'autre

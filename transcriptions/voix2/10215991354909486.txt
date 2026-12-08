@@ -1,111 +1,172 @@
-# 10215991354909486 21/06/2019 fenêtre 0:34:24 -> 0:40:54 (Whisper medium)
-[0:34:24] Les choses tombent, une à une, Rien ne pourrait nous en passer.
-[0:34:30] La neige tombe du clocher, Ciel bleu tombe la nuit prochaine,
-[0:34:37] La marne tombe dans la Seine, Et la vertu dans le péché,
-[0:34:43] Et moi aux 12 coups de midi.
-[0:34:45] Merci Michel ! Extraordinaire que des musiciens et des chanteurs aujourd'hui !
-[0:34:50] C'est l'accessoire indispensable de l'été, Michel. Vous allez profiter à tout instant de vos romans préférés.
-[0:34:58] C'est une liseuse qui peut contenir jusqu'à 3 000 ouvrages.
-[0:35:01] C'était super, très très bon esprit de Michel. Et maintenant Augustin est en coup fatal.
-[0:35:06] Prenez un jouet avec nous !
-[0:35:14] Lorient, Nice, Lille, samedi 29 juin, faites place à nos joyeuses sélections qui s'installent chez vous.
-[0:35:21] Devenez peut-être le prochain maître de nos midis, appelez le 0149 34520 ou allez sur le site mytf1.fr pour participer.
+# 10215991354909486 21/06/2019 fenêtre 0:31:54 -> 0:40:54 (Whisper medium)
+[0:31:54] Son dernier roman.
+[0:31:56] Oui. Augustin.
+[0:31:58] Là je pense à César Biroto.
+[0:32:00] César Biroto.
+[0:32:02] Mauvaise réponse.
+[0:32:05] Le rose et le vert ?
+[0:32:07] Estindal a aussi écrit
+[0:32:09] Rosé Vert et Rouge et Noir.
+[0:32:11] Vanilla Vanini c'est une pièce de Tate
+[0:32:13] que j'ai lu d'ailleurs.
+[0:32:15] Et Racine Schickfier c'est tout de Estindal
+[0:32:17] sauf César Biroto.
+[0:32:19] Aïe aïe aïe et c'est Augustin
+[0:32:21] qui passe au rouge le premier.
+[0:32:23] Et qui déroule?
+[0:32:28] Augustin, sous les yeux de Michelin et Michel Lelue,
+[0:32:33] il faut soit choisir Michel ou Paul.
+[0:32:37] Paul ou Michel?
+[0:32:38] Je vais choisir Michel Désolé.
+[0:32:42] Le grand Michel Désolé.
+[0:32:44] Michel, tout à l'heure, vous avez gagné le premier duel
+[0:32:50] où les thèmes étaient les compètes de la renommée.
+[0:32:56] La renommée, vous avez bien réussi. Maintenant, qu'allons-nous compéter ?
+[0:33:02] Compète match de foot, compète course d'aviron, compète match de reduit, compète course de demi-fonds.
+[0:33:12] Michel, quelle épreuve sportive opposant les équipes des universités d'Oxford et de Cambridge
+[0:33:18] a vu sa première édition se dérouler en 1873 ?
+[0:33:22] L'AVIRON
+[0:33:26] L'AVIRON vous avez répondu très vite, pas de soucis
+[0:33:30] Peut-être
+[0:33:37] Et non c'était un match de football
+[0:33:41] Et c'est Augustin qui s'en sort très bien
+[0:33:43] Alors dans un premier temps c'est la joie pour Augustin
+[0:33:46] Michelin et Michelin le lui également
+[0:33:48] Mais la question que l'on se pose
+[0:33:51] Quel est ce match de football dont il s'agit ?
+[0:33:53] Et le varsity match qui oppose les équipes des deux universités se déroule chaque année, sauf pendant les deux guerres mondiales, et c'est l'une des plus anciennes compétitions de football qui existe, la célèbre course d'aviron L, date de 1829.
+[0:34:06] 1829, c'était 50 années plus tôt, enfin quasiment. Je suis désolé Michel, vous avez été extorné en ce jour de la fête de la musique, est-ce que vous pouvez nous pousser encore la chansonnette qui vous fait plaisir ?
+[0:34:17] D'ici bas, c'est la loi commune, tout finit un jour par tomber.
+[0:34:24] Les choses tombent une à une, rien ne pourrait nous en passer.
+[0:34:31] La neige tombe du clocher, ciel bleu tombe la nuit prochaine,
+[0:34:37] la marne tombe dans la Seine, et la vertu dans le péché,
+[0:34:43] et moi au douze coups de midi.
+[0:34:45] Merci Michel !
+[0:34:47] Extraordinaire que des musiciens
+[0:34:49] et des chanteurs aujourd'hui !
+[0:34:51] Cadeau pour Mike Long !
+[0:34:53] C'est l'accessoire indispensable de l'été Michel
+[0:34:55] vous allez voir, vous allez profiter
+[0:34:57] à tout l'instant de vos romans préférés.
+[0:34:59] C'est une lise qui peut contenir jusqu'à 3000 ouvrages.
+[0:35:01] C'est des super très très bons esprits de Michel
+[0:35:03] et maintenant Augustin
+[0:35:05] est en coup fatal !
+[0:35:07] Venez jouer avec nous !
+[0:35:14] Lorient, Nice, Lille
+[0:35:16] et la samedi 29 juin faites place à des joyeuses sélections qui s'installent chez vous.
+[0:35:21] Devenez peut-être le prochain maître de nos midis,
+[0:35:24] appelez le 0149 34520 ou allez sur le site mytf1.fr pour participer.
 [0:35:29] En ce jour de l'été, est-ce que Augustin est prêt ?
 [0:35:32] Oui, je suis prêt.
 [0:35:33] Est-ce que Paul est prêt ?
-[0:35:34] Oui, je suis prêt. Et bonne chance, Augustin.
-[0:35:36] Merci à toi aussi.
-[0:35:37] Merci. Et j'ai une question.
-[0:35:39] Oui, Paul ?
-[0:35:39] C'est quoi ?
-[0:35:42] C'est un cocktail, Paul.
-[0:35:43] Oui, oui. Mais il y a de l'alcool dedans ?
-[0:35:46] Ah non, il n'y a pas d'alcool, ça doit être de la grenadine, du jus d'orange.
-[0:35:51] Tropical, oui.
-[0:35:52] Bon, apparemment Paul a soif, on met une petite brucée de l'opéation.
+[0:35:35] Oui, je suis prêt et bonne chance Augustin.
+[0:35:37] Merci à toi aussi.
+[0:35:38] Et j'ai une question.
+[0:35:39] Oui Paul ?
+[0:35:40] C'est quoi ?
+[0:35:42] C'est un cocktail Paul.
+[0:35:44] Oui, oui, mais il y a de l'alcool dedans ?
+[0:35:46] Ah non, il n'y a pas d'alcool.
+[0:35:48] Ça doit être de la grenadine, du jus d'orange.
+[0:35:51] Trop piquel, oui.
+[0:35:52] Bon, apparemment Paul a soif.
+[0:35:54] On met une petite procédure au plage.
 [0:35:55] Ah non, j'ai pas de soif.
-[0:35:59] Bonjour à tous, et bel été sous les yeux de Michelin et Michel Lelue,
-[0:36:15] je vous demande d'accueillir Angustin !
+[0:35:59] Bonjour à tous, des belles étées sous les yeux de Michelin et Michel Lelu.
+[0:36:15] Je vous demande d'accueillir Augustin !
 [0:36:22] Et puis on a notre Paul International toujours présent !
-[0:36:26] International...
-[0:36:28] Paul a goûté le cocktail pendant la pub.
-[0:36:31] C'est du sirop en fait. Mais oui c'est du sirop. Mais sans eau, c'est que du sirop sans eau.
-[0:36:37] Et là on va siroter quelques petites questions. Si on est prêt, Paul est prêt ? Je suis prêt.
-[0:36:43] Top ! Quel club de foot italien a eu Platini et Zidane au poste de meneur de jeu ?
-[0:36:48] Juventus. Excellent, Augustin.
+[0:36:25] Enfermation.
+[0:36:27] Paul a goûté le cocktail pendant la pub.
+[0:36:31] C'est du sirop en fait.
+[0:36:33] Mais oui c'est du sirop.
+[0:36:35] Mais sans eau, c'est que du sirop sans eau.
+[0:36:37] Et là on va siroter quelques petites questions.
+[0:36:40] Si on est prêt, Paul est prêt ?
+[0:36:42] Je suis prêt.
+[0:36:44] Top ! Quel club de foot italien a eu Platini et Zidane au poste de meneur de jeu ?
+[0:36:49] Juventus.
+[0:36:50] Excellent, Augustin.
 [0:36:53] Top ! Quel synonyme de hangar est le titre d'une chanson du groupe ZZ Top ?
-[0:36:58] La grange.
-[0:37:00] La grange ! Dans quelle langue européenne ?
-[0:37:02] Guten tag !
-[0:37:04] Bonjour.
-[0:37:06] Bien.
-[0:37:08] Paul.
-[0:37:10] Top ! Quel était le titre de Napoléon
-[0:37:12] à partir de 1804 ?
-[0:37:14] Empereur.
-[0:37:16] Augustin.
-[0:37:18] Top ! D'après l'expression,
-[0:37:20] quel animal est le meilleur ami de l'homme ?
-[0:37:22] Le chien.
-[0:37:25] Paul.
-[0:37:29] a réalisé le septième saut en 1957.
+[0:36:58] La grange
+[0:36:59] La grange ! Dans quelle langue européenne ?
+[0:37:02] Guten tag ! Veut-il dire bonjour ?
+[0:37:04] L'allemand
+[0:37:05] L'allemand
+[0:37:06] Bien
+[0:37:07] Paul
+[0:37:09] Top ! Quel était le titre de Napoléon à partir de 1804 ?
+[0:37:13] Empereur
+[0:37:14] Oui
+[0:37:15] Augustin
+[0:37:17] Top ! D'après l'expression, quel animal est le meilleur ami de l'homme ?
+[0:37:22] Le chien. Paul.
+[0:37:26] Quel cinéaste suédois a réalisé le septième saut en 1957?
 [0:37:33] Euh... Suédois, je sais plus.
 [0:37:36] Ingmar Bergman.
-[0:37:37] Quel était le prénom du peintre Mathis ?
+[0:37:37] Quel était le prénom du peintre Mathis?
 [0:37:39] Henri.
 [0:37:41] Ingmar Bergman.
 [0:37:43] Augustin.
-[0:37:45] Top !
-[0:37:46] Dans quelle ville française peut-on descendre à la gare Flandre ou Europe ?
-[0:37:50] Passe.
+[0:37:45] Top!
+[0:37:46] Dans quelle ville française veut-on descendre à la gare Flandre ou Europe?
+[0:37:50] Pince.
 [0:37:51] Lille.
 [0:37:52] Quel était le nom de famille de Robin Wright dans la série Santa Barbara ?
 [0:37:57] Passe.
-[0:37:58] Carpwell, quel chanteur est surnommé M. Eddie ?
-[0:38:02] Pass.
-[0:38:03] Eddie Mitchell, avec quel américain François Feldman chantait-il Jou pas ?
-[0:38:09] Pass.
-[0:38:09] Johnny Jamison, quelle femme de télévision fut la grand-mère des Madecon ?
-[0:38:16] Pass.
-[0:38:16] Jacqueline Joubert, à quoi est-on accro quand on est workaholic ?
-[0:38:23] Pass.
-[0:38:24] Au travail, que signifie la lettre C, compte en commun, la CPAM et la CAF ?
+[0:37:58] Capwell.
+[0:37:59] Quel chanteur est surnommé Monsieur Eddie ?
+[0:38:02] Passe.
+[0:38:03] Eddie Mitchell.
+[0:38:04] Avec quel américain François Feldman chantait-il Jou pas ?
+[0:38:09] Passe.
+[0:38:10] Jonathan Jamison.
+[0:38:11] Quelle femme de télévision fut la grand-mère des Madecon ?
+[0:38:15] Passe.
+[0:38:16] Jacqueline Joubert.
+[0:38:18] A quoi est-on accro quand on est workaholic ?
+[0:38:21] Pass.
+[0:38:24] Au travail !
+[0:38:25] Que signifie la lettre C, compte en commun, la CPAM et la CAF ?
 [0:38:30] La caisse.
 [0:38:31] Grosse caisse aujourd'hui, ça tombe bien, c'est la fête de la musique.
 [0:38:35] Paul.
-[0:38:36] Hop !
-[0:38:37] Qui est l'auteur du roman Raison et sentiments ?
+[0:38:37] Qui est l'auteur du roman Raison et Sentiments ?
 [0:38:44] Je sais plus.
 [0:38:45] Jen Hossen.
 [0:38:46] Qui fit croire à une invasion extraterrestre en s'inspirant du roman La guerre des mondes ?
-[0:38:51] Je sais plus.
-[0:38:52] Orson Welles, par quel chiffre faut-il multiplier 30 pour obtenir 90 ?
+[0:38:52] Je sais plus.
+[0:38:53] Orson Welles.
+[0:38:54] Par quels chiffres faut-il multiplier 30 pour obtenir 90 ?
 [0:38:57] 3
-[0:38:59] Attention, attention, on se met en danger Paul.
-[0:39:02] Augustin, concentré, qui est le père de Saint-Ouest ?
-[0:39:10] Et c'est Kenny West, et c'est donc Paul qui reste maître de midi !
-[0:39:17] Augustin, cadeau, cadeau pour cette fête de la musique !
-[0:39:26] St-Venice, Bruxelles, Alicante, des Bastilles, des chalets, des hôtels 4 étoiles.
-[0:39:31] Choisissez votre destination pour ces 3 jours d'évasion et bien entendu, ils sont à savourer à deux.
+[0:38:59] Attention, attention, on se met en danger Paul
+[0:39:02] Augustin concentré
+[0:39:04] Qui est le père de Saint-Ouest ?
+[0:39:10] Et c'est qui dit ouest ? Et c'est donc
+[0:39:12] Paul qui reste maître de midi !
+[0:39:16] Augustin cadeau, cadeau pour cette fête de la musique
+[0:39:26] Augustin, Venise, Bruxelles, Alicante
+[0:39:28] de Bastille, des chalets, des hôtels 4 étoiles.
+[0:39:31] Choisissez votre destination pour ces 3 jours d'évasion
+[0:39:34] et bien entendu ils sont à savourer à deux.
 [0:39:36] Merci beaucoup.
-[0:39:37] Un très bel été à vous et Paul reviendra demain et tend le coup de maître.
-[0:39:52] Et attention, attention, aujourd'hui c'est le début de l'été et on va vivre un été extraordinaire
-[0:39:58] avec pour vous en fin d'été
-[0:40:01] un chèque astronomique. Chaque jour pendant tout l'été
-[0:40:05] on va mettre de côté la moitié des gains du maître de midi.
-[0:40:08] Ça va être énorme, ce sera normalement
-[0:40:11] le plus gros chèque en fin d'été
-[0:40:14] jamais mise en jeu au 12 coups de midi. Vous entendez bien ?
-[0:40:17] Alors on va prendre toutes les instructions pendant tout l'été
-[0:40:20] au 36,80 le mot midi au 7,13,13
-[0:40:23] vous allez voir ça va être une somme astronomique
-[0:40:26] C'est pour fêter l'été au nusqu'au-demis-dix !
-[0:40:33] Ça va être énorme !
-[0:40:34] Énorme ici !
-[0:40:36] Paul, est-ce qu'on est prêts ?
+[0:39:37] Un très bel été à vous.
+[0:39:40] Et Paul reviendra demain étant le coup de maître.
+[0:39:48] Et attention, attention, aujourd'hui c'est le début de l'été
+[0:39:56] et on va vivre un été extraordinaire
+[0:39:58] avec pour vous en fin d'été un chèque astronomique chaque jour pendant tout
+[0:40:04] l'été on va mettre de côté la moitié des gains du maître de midi ça va
+[0:40:09] être énorme ce sera normalement le plus gros chèque en fin d'été jamais
+[0:40:14] mise en jeu aux 12 coups de midi vous entendez bien alors on va prendre
+[0:40:18] toutes les instructions pendant tout l'été au 36 80 le mot midi au 7 13 13
+[0:40:23] vous allez voir ça va être une somme astronomique c'est pour fêter l'été
+[0:40:28] C'est au Douce Coups de Midi !
+[0:40:33] Ça va être énorme, énorme ici !
+[0:40:36] Paul, est-ce qu'on est prêt ?
 [0:40:38] Je suis prêt.
 [0:40:39] Première question.
-[0:40:40] De quoi se plaint un Espagnol qui dit que calore ?
-[0:40:45] Que calore, il se plaint du froid.
+[0:40:40] De quoi se plaint un Espagnol qui dit qu'est-ce qu'alors ?
+[0:40:45] Qu'est-ce qu'alors ?
+[0:40:46] Il se plaint du froid.
 [0:40:48] Il se plaint de la chaleur.
-[0:40:51] Il se plaint d'autre chose.
+[0:40:51] Il se plaint d'autres choses.

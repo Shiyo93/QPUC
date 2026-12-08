@@ -1,146 +1,170 @@
-# 10215239399591073 09/03/2019 fenêtre 0:32:02 -> 0:41:40 (Whisper medium)
-[0:32:02] Quelle actrice britannique est la mère du magicien David Jarre ?
-[0:32:06] Charlotte Rampling.
-[0:32:08] Quel récipient percé de trous désigne également un fromage frais ?
-[0:32:12] La fesselle.
-[0:32:14] Quel sport a rendu célèbre Bichette et les aratsos ?
+# 10215239399591073 09/03/2019 fenêtre 0:29:32 -> 0:41:40 (Whisper medium)
+[0:29:32] Vous vous rappelez puisque vous avez gagné le premier duel par rapport à la Charente Maritime, le numéro 17 de ce département.
+[0:29:41] Alors on a bien tourné maintenant de quel type de patron s'agit-il.
+[0:29:45] Ah, ce sont des patrons de la mode.
+[0:29:47] Thierry Mugler,
+[0:29:50] Jean-Charles de Castel-Bal-Jacques,
+[0:29:53] Jean-Paul Gaultier,
+[0:29:55] Christian Lacroix,
+[0:29:56] croix. Votre... Théo, quel couturier surnommé l'enfant terrible de la mode est célèbre pour les
+[0:30:03] tenues de scène de Madonna et le motif marinière. Je vais vous répondre Jean-Paul Gaultier.
+[0:30:12] Nathalie. C'est juste, c'est la bonne réponse. C'est... Eh bien Théo, les parents sont au
+[0:30:27] zénith, c'est la joie dans l'ombre, il fait un parcours remarquable. Notre préparateur de
+[0:30:33] Je le commande à commander pour Jolie Nathalie une montre hyper connectée.
+[0:30:38] Mais oui Nathalie, voici pour vous une montre super connectée avec son micro, son parleur intégré,
+[0:30:44] un petit coup d'œil sur votre poignet et vous pourrez gérer toutes vos activités.
+[0:30:47] Ça a été super, merci d'être venu de la Suisse.
+[0:30:49] C'est très heureux de vous rencontrer.
+[0:30:51] Et moi aussi, on est ensemble chaque midi et là il va y avoir un coup fatal d'anthologie IE.
+[0:30:59] On parlait de Genève, ça tombe bien, nos équipes y retournent.
+[0:31:09] Samedi prochain, 7-16 mars, étonnez-vous bien, en effet, c'est jour de sélection.
+[0:31:13] Tout qui habite est Paris, Marseille ou bien comme nous le disions Genève.
+[0:31:17] Mobilisation et appelage général au 01-49-34-50-20.
+[0:31:22] Bien, rendez-vous sur le site mytf1.fr
+[0:31:25] Théo, est-ce que vous êtes prêt ?
+[0:31:27] Prêt.
+[0:31:27] Benoît, c'est à vous ?
+[0:31:29] Oui.
+[0:31:29] Pop ! Quelle énergie est produite au pays de l'or noir que visite Tintin dans un de ses albums ?
+[0:31:34] Le pétrole.
+[0:31:35] Pétrole ! Oui, Théo.
+[0:31:38] Pop ! Quel est le nom de l'art martial brésilien qui mêle le combat et la danse ?
+[0:31:42] La capoeira.
+[0:31:43] Benoît. Pop ! Qui est anglais dans le titre d'un film avec Juliette Binoche ?
+[0:31:50] Le patient.
+[0:31:52] Wow, bon anniversaire à madame Juliette Binoche qui a 75 ans.
+[0:32:01] Théo, top !
+[0:32:03] Quelle actrice britannique est la mère du magicien David Jarre ?
+[0:32:07] Charlotte Brampling.
+[0:32:09] Quel récipient percé de trous désigne également un fromage frais ?
+[0:32:13] La fesselle.
+[0:32:15] Quel sport a rendu célèbre Bichente les aratsos ?
 [0:32:18] Le football.
-[0:32:19] Benoît.
-[0:32:22] Dans quel pays peut-on visiter l'île de Koh Samui ?
-[0:32:27] Thaïlande.
+[0:32:20] Benoît, dans quel pays peut-on visiter l'île de Koh Samui ?
+[0:32:28] Thaïlande
 [0:32:30] Mais vous l'avez d'où celle-là ?
-[0:32:34] Kossam oui, c'est par une bêtise, c'est par une chanson de Sébastien Patoche.
-[0:32:40] Qu'est-ce qu'il raconte lui ?
-[0:32:43] Sébastien Patoche, moi je le suis sur Instagram et partout.
-[0:32:48] Et donc il y a une chanson, c'est oui Kossam oui, etc. donc c'est la Thaïlande.
-[0:32:51] J'aime bien Sébastien Patoche, vous êtes mon pote sur Instagram aussi ?
-[0:32:55] Pas sur Instagram, parce que j'y vais pas beaucoup en fait, sinon on sera amis Instagram.
-[0:33:00] Mais Twitter et Facebook quand même.
-[0:33:02] Parce que sur Instagram je me mets à nu.
-[0:33:06] Comme sur scène aussi, il n'y a pas pour l'instant.
+[0:32:32] Koh Samui c'est par une bêtise, c'est par une chanson de Sébastien Patoche
+[0:32:40] Qu'est-ce qu'il raconte ? Sébastien Patoche, moi je le suis sur Instagram et partout
+[0:32:47] Et donc il y a une chanson, c'est oui, custom, oui, etc.
+[0:32:50] Donc c'est la Thaïlande.
+[0:32:51] J'aime bien Sébastien Batoche.
+[0:32:52] Vous êtes mon pote sur Instagram aussi, vous ?
+[0:32:55] Pas sur Instagram, parce que j'y vais pas beaucoup, en fait.
+[0:32:57] Sinon, on sera amis Instagram.
+[0:32:59] D'accord, ok.
+[0:33:00] Mais Twitter et Facebook, oui.
+[0:33:02] Ah oui, oui, oui.
+[0:33:03] Parce que sur Instagram, je me mets à nu.
+[0:33:06] Comme sur scène aussi, enfin, pour l'instant.
 [0:33:08] C'est la publicité qui se met à nu.
-[0:33:12] Merci, un très très très bon week-end.
-[0:33:27] En compagnie de l'aube, Monsieur Théo
-[0:33:29] venu avec sa belle fiancée Pauline.
-[0:33:33] Avec son père, sa mère
-[0:33:35] qui a été sur les canapés des Amours en 97
-[0:33:37] avec mon grand frère.
-[0:33:39] Merci à vous,
-[0:33:41] et Benoît, venus avec des amis des Hauts-de-France, car les Hauts-de-France sont fiers !
-[0:33:47] Oh non ! C'était Benoît en fait, c'est ça, c'est ça !
-[0:33:53] Alors c'était à vous Théo, un tout petit peu de retard, mais pas grand chose au chronomètre.
-[0:33:58] Êtes-vous prêts Théo ?
-[0:33:59] Prêts.
-[0:34:00] Top !
-[0:34:01] Quelle partie du visage est atteinte lorsqu'on souffre d'un orgelé ?
+[0:33:12] C'est un très, très, très bon week-end
+[0:33:27] En compagnie de l'aube, Monsieur Théo, venu avec sa belle fiancée Pauline, avec son père, sa mère, qui a été sur les canapés des Amours en 97 avec mon grand frère.
+[0:33:40] Merci à vous, Biéric et Benoît, venus avec des amis des Hauts-de-France, car les Hauts-de-France sont fiers !
+[0:33:50] Au nord ! C'était Benoît en fait, c'est ça, c'est ça. Alors c'était à vous Théo, un tout petit peu de retard, mais pas grand chose au chronomètre. Êtes-vous prêts Théo ?
+[0:33:59] Prêt.
+[0:34:01] Quelle partie du visage est atteinte lorsqu'on souffre d'un orgelet ?
 [0:34:04] L'œil.
 [0:34:05] Yes !
-[0:34:06] Benoît.
-[0:34:07] Top !
+[0:34:07] Noir.
 [0:34:08] Sur combien de pattes le diplodocus marchait-il ?
-[0:34:12] 2
-[0:34:13] 4
-[0:34:14] À quel poète français doit-on les fêtes galantes ?
-[0:34:17] Verlaine
-[0:34:18] Oui
-[0:34:19] Théo
-[0:34:20] Pop !
-[0:34:21] Quel poète français a écrit en 1913 la prose du trans-sibérien ?
-[0:34:26] Apollinaire
-[0:34:27] Blaise Sandrars
-[0:34:28] Quel groupe chantait C'est comme ça en 1986 ?
-[0:34:31] Pass
-[0:34:32] Les Ritamitsukos
-[0:34:33] Avec la viande de quel animal prépare-t-on l'osso-bouko ?
-[0:34:37] Pass
-[0:34:38] Le veau
-[0:34:39] Quel chanteur a pour surnom ?
-[0:34:41] Easy, Iggy Pop, Kanye West, dans quel pays se trouve Schengen, Allemagne, Luxembourg, chez
-[0:34:52] La Fontaine, qu'est-ce qui casse le pot de terre, le pot de fer, oui, Benoît, top,
-[0:35:01] quel massif montagneux surnomme-t-on le toit de l'Afrique, le Kilimanjaro, c'est
-[0:35:07] marrant ce besoin d'aide physique, mais je trouve que c'est très très bien,
-[0:35:11] Parce que ça vous amène à la réponse, Kili Manjaro.
-[0:35:15] Voilà, Théo, top !
-[0:35:18] De quelle partie du corps le pellicule prend des poings ?
-[0:35:21] De qui ?
-[0:35:21] Eh ben oui, c'est le pied pour lui sur le dos, car il reste Benoît, maître de l'ivy !
-[0:35:32] Il continue sa quête, la quête du Graal.
-[0:35:37] Benoît, et pour Théo, vous allez voyager.
-[0:35:42] Parce que c'était un week-end dans un hôtel, Palace, 5 étoiles, avec Pauline, vous avez 21 ans et choses,
-[0:35:50] et bien vous allez pouvoir y aller, c'est Palace !
-[0:35:53] P.O. pour vous, pour Pauline, en effet, jacuzzi, spa ou sauna, chalet, manoir ou 5 étoiles,
-[0:35:59] voici pour vous deux un week-end bien-être dans la région de votre choix.
-[0:36:03] Alors je voulais juste dire, parce que ça c'est important, à votre papa, Pierrick,
-[0:36:07] je l'ai reçu en 97 sur le plateau des Amours,
-[0:36:11] Eh bien, j'aurais peut-être la joie dans 20 ans de recevoir vos enfants, je suis vraiment ravi.
-[0:36:15] Merci à vous, merci beaucoup Théo !
-[0:36:20] Et maintenant, coup de mette !
-[0:36:29] Je rappelle à nos téléspectateurs, alors que la cagnotte du printemps, en neuf cesse de s'incrémenter,
-[0:36:35] elle est aujourd'hui montée à 56 600 euros pour vous.
-[0:36:42] Alors, je ne sais pas si vous êtes au courant,
-[0:36:44] Mais la moitié des gains de notre ami Benoît s'incrément donc dans une cagnotte.
+[0:34:12] Deux.
+[0:34:13] Quatre !
+[0:34:14] A quel poète français doit-on les fêtes galantes ?
+[0:34:16] Verlaine.
+[0:34:17] Oui.
+[0:34:19] Théo.
+[0:34:20] Quelle poète français a écrit en 1913 la prose du trans-sibérien ?
+[0:34:25] Apollinaire.
+[0:34:26] Blaise Sandras.
+[0:34:28] Quel groupe chantait « C'est comme ça » en 1986 ?
+[0:34:31] Fasse.
+[0:34:32] Les Ritamitsukos.
+[0:34:33] Avec la viande de quel animal prépare-t-on l'ossobouko ?
+[0:34:37] Fasse.
+[0:34:38] Le veau.
+[0:34:39] Quel chanteur a pour surnom Yeezy ?
+[0:34:42] Iggy Pop.
+[0:34:43] Kenny West.
+[0:34:44] Dans quel pays se trouve Schengen ?
+[0:34:47] Allemagne.
+[0:34:50] Luxembourg.
+[0:34:51] Chez La Fontaine, qu'est-ce qui casse le pot de terre ?
+[0:34:55] Le pot de terre.
+[0:34:56] Oui.
+[0:34:57] Benoît.
+[0:34:58] Benoît, quel massif montagneux surnomme-t-on le toit de l'Afrique ?
+[0:35:05] Le Kilimanjaro.
+[0:35:07] C'est vrai, on se besoin d'aide physique, mais je trouve que c'est très très bien.
+[0:35:11] Parce que ça vous amène à la réponse.
+[0:35:13] Oui, oui.
+[0:35:14] Kilimanjaro.
+[0:35:15] Voilà.
+[0:35:16] Théo.
+[0:35:17] Top !
+[0:35:18] De quelle partie du corps le pellicule prend des points ?
+[0:35:20] Le pied.
+[0:35:21] Eh ben oui, c'est le pied pour lui sur le dos, car il reste, Benoît !
+[0:35:25] Maître de Lévis !
+[0:35:33] On continue sa quête, la quête du Graal, Benoît et pour Théo, vous allez vous régaler
+[0:35:42] parce que c'était un week-end dans un hôtel, Palace, 5 étoiles, avec Pauline, vous avez
+[0:35:48] 20 et 1 an et chose, et bien vous allez vous régaler, c'est Palace !
+[0:35:53] Théo pour vous, pour Pauline, on était jacuzzi, spa ou sauna, chalet, manoir ou
+[0:35:58] 5 étoiles, voici pour vous deux un week-end bien-être dans la région de votre choix.
+[0:36:03] Alors je voulais juste dire, parce que ça c'est important à votre papa Pyrrhic, je l'ai reçu en 97 sur le plateau des amours.
+[0:36:11] Eh bien j'aurais peut-être la joie dans 20 ans de recevoir vos enfants, je suis vraiment ravi.
+[0:36:16] Merci à vous, merci beaucoup Théo ! Et maintenant, coup de mette !
+[0:36:24] Je rappelle à nos téléspectateurs, alors que la cagnotte du printemps en 1916 de Saint-Crémonté,
+[0:36:35] Vous êtes aujourd'hui monté à 56 600 euros pour vous.
+[0:36:42] Alors je sais pas si vous êtes au courant, mais la moitié des gains de notre ami Benoît s'incrémente donc dans une cagnotte.
 [0:36:50] À chaque fois, chaque jour, on fait monter, monter, monter.
 [0:36:54] Et le jour du printemps, et bien vous serez tirés au sort.
-[0:36:58] Mais en revanche, l'on prend toutes les inscriptions, y compris aujourd'hui au 36,80.
-[0:37:03] Y compris par SMS le mot video 71313.
-[0:37:06] Tous les jours, on prend vos appels en compte.
-[0:37:10] Et le jour dit, eh bien, il y aura une cagnotte extraordinaire le jour du printemps qui tombe le 20 mars cette année.
-[0:37:20] Le 20 mars nous paie là. Est-ce que vous êtes prêts ?
-[0:37:22] Prêts.
-[0:37:24] Que signifie l'expression tirer sur la corde ?
-[0:37:29] Étendre le linge.
+[0:36:58] Mais en revanche, l'on prend toutes les inscriptions, y compris aujourd'hui au 36 80.
+[0:37:03] Y compris par SMS, le mot video 71313, tous les jours on prend vos appels en compte
+[0:37:09] et le jour dit, eh bien, il y aura une cagnotte extraordinaire le jour du printemps
+[0:37:16] qui tombe le 20 mars cette année, le 20 mars loupé là.
+[0:37:21] Est-ce que vous êtes prêts ?
+[0:37:22] Prêts !
+[0:37:23] Que signifie l'expression tirer sur la corde ?
+[0:37:26] Étendre le linge.
 [0:37:32] Avoir du talent.
 [0:37:34] L'autre.
 [0:37:36] Alors ça correspond à l'autre.
-[0:37:39] Votre idée ?
-[0:37:41] D'accord, c'est qu'on abuse ou...
-[0:37:44] Derrière l'autre, exagéré.
-[0:37:48] C'est un synonyme qui marche bien à la fois.
-[0:37:51] C'est une très bonne question.
+[0:37:38] Votre idée ?
+[0:37:41] Quand on tient sur la corde c'est qu'on, oui, on abuse ou...
+[0:37:44] Bien à l'autre.
+[0:37:46] Exagéré.
+[0:37:48] C'est un synonyme qui marche bien à la fois, c'est une très bonne idée.
 [0:37:59] Qui lançait des avis de recherche à la télé dans les années 80 ?
-[0:38:04] Patrick Sébastien.
+[0:38:03] Patrick Sébastien.
 [0:38:07] Patrick Roi.
 [0:38:10] L'autre.
-[0:38:12] C'est l'autre, c'est Patrick Sabatier.
-[0:38:15] Derrière l'autre.
-[0:38:16] Patrick Sabatier est la bonne réponse oui on le salue évidemment question suivante
-[0:38:32] que perçoit mal un daltonien les sons les odeurs l'autre l'autre ce serait oui les
-[0:38:44] couleurs derrière l'autre il y a les couleurs et ce sont les couleurs
-[0:38:52] pour un couple maintenant que signifie avoir eu le choix du roi lorsque l'on
-[0:38:59] parle de ces enfants ils ont des jumeaux ils ont des jumelles
-[0:39:09] je vais partir sur ils ont des jumeaux le choix du roi derrière l'autre ils ont
-[0:39:19] un garçon et une fille. Avoir le choix du roi, c'est un garçon et une fille.
-[0:39:28] D'accord, non, je ne l'avais pas.
-[0:39:31] Bien, bien, bien, alors on perd un zéro, il reste quand même 1000 euros.
+[0:38:12] l'autre c'est patrick sabatier derrière l'autre patrick sabatier est la
+[0:38:19] bonne réponse oui on le salut évidemment question suivante que
+[0:38:32] perçoit mal un daltonien les sons les odeurs l'autre l'autre ce serait oui
+[0:38:44] les couleurs. D'un à l'autre, il y a les couleurs et ce sont les couleurs. Pour un couple maintenant
+[0:38:56] que signifie avoir eu le choix du roi lorsque l'on parle de ses enfants ? Ils ont des jumeaux,
+[0:39:05] ils ont des jumelles. Léo ? Je vais partir sur ils ont des jumeaux. Le choix du roi,
+[0:39:15] Derrière l'autre ils ont un garçon et une fille. Avoir le choix du roi, c'est un garçon et une fille.
+[0:39:28] D'accord, je l'avais pas.
+[0:39:31] Bien, bien, bien. Alors on perd un zéro, il reste quand même 1000 euros.
 [0:39:35] Quelle Fleming est l'inventeur du premier antibiotique ?
 [0:39:40] D'accord, oui.
-[0:39:42] Il y a un.
-[0:39:44] Alexander.
-[0:39:48] L'autre.
-[0:39:50] C'est Alexander.
-[0:39:52] Il y a un.
-[0:39:54] Et à l'autre.
-[0:39:56] Il y a Colin Fleming.
-[0:39:58] Vous connaissez Colin Fleming ?
-[0:40:00] Ah non.
-[0:40:02] Et c'est une bonne réponse.
-[0:40:09] Bien évidemment, Alexander.
-[0:40:11] En revanche,
-[0:40:13] Colin Fleming est...
-[0:40:15] C'est un genre de tennis.
-[0:40:17] D'accord, on ne l'avait pas.
-[0:40:19] Et donc la cagnotte de printemps monte à 57 100 euros.
-[0:40:24] J'ai bien dit 57 100 euros.
-[0:40:27] Et bien destination, l'Étoile, avec 4 cases en moins.
-[0:40:41] Les enfants, c'est samedi.
-[0:40:43] Les enfants, vous êtes là les enfants, regardez.
-[0:40:46] Pour tous les amateurs de jeux vidéo, voici une sélection de consoles rétro.
-[0:40:50] le rétro des années 80 et 90, console qui intègre, je tiens à le préciser, près
-[0:40:56] de 250 jeux monsieur et dame. Et puis on vous offre aussi une console de jeux dernière
-[0:41:01] génération qui vous permet aussi de vous connecter à internet pour jouer en ligne
-[0:41:05] mais aussi de regarder vos films. Valeur des consoles à gogo, 997 euros ! Alors sinon
-[0:41:12] dans l'étoile il y a aussi un an de produits de beauté ainsi que de bijoux. Il y a le
-[0:41:16] le quad pour enfants, la machine à thé, la table de cheveux connectée, la rampe en
-[0:41:20] ceintes, l'appareil photo, le GPS, la voiture, valeur de l'étoile, 23 000 3 euros, voici
-[0:41:27] les 12 coups de midi. Alors hier on est parti sur Pierre Perret avec regardez les majorettes
-[0:41:35] passées, le petit manège, il y a des boules, des balles, on ne sait pas si c'est du
+[0:39:43] Yann. Alexander. L'autre. C'est Alexander. Yann Fleming c'est Jampong. Et à l'autre,
+[0:39:56] il y a Colin Fleming. Vous connaissez Colin Fleming? Ah non. Et c'est une bonne réponse.
+[0:40:09] Bien évidemment Alexander. En revanche Colin Fleming-Z. C'est un joueur de tennis.
+[0:40:17] D'accord, on l'avait pas. Et donc, la cagnotte de printemps monte à 57 100 euros.
+[0:40:24] J'ai bien dit 57 100 euros. Et bien destination, l'Étoile ! Avec 4 cases en moins.
+[0:40:39] Ah la la la la la la ! Les enfants, c'est samedi. Les enfants, vous êtes là les enfants ? Regardez.
+[0:40:46] Pour tous les amateurs de jeux vidéo, voici une sélection de consoles rétro des années 80 et 90.
+[0:40:53] Consoles qui intègrent, je tiens à le préciser, près de 250 jeux, monsieur et dames.
+[0:40:58] Et puis on vous offre aussi une console de jeux dernière génération, qui vous permet aussi de vous connecter à internet pour jouer en ligne,
+[0:41:05] mais aussi de regarder vos films. Valeur des consoles à gogo, 997 euros !
+[0:41:10] Alors sinon dans l'étoile, il y a aussi un an de produits de beauté, ainsi que de bijoux.
+[0:41:16] Il y a le quad pour enfants, la machine à thé, la table de cheveux connectée,
+[0:41:19] la rempense, un appareil photo, le GPS, le 4K et la voiture.
+[0:41:23] Valeurs de l'étoile !
+[0:41:24] 23 000 3 euros !
+[0:41:27] Voici les 12 coups de midi.
+[0:41:31] Alors hier on est parti sur Pierre Perret.
+[0:41:34] Avec, regardez, les majorettes passées, le petit manège,
+[0:41:37] il y a des boules, des balles, on ne sait pas si c'est du balle.
