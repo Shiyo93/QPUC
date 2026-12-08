@@ -817,5 +817,20 @@
     "Renée Zellweger"
    ]
   }
+ },
+ {
+  "id": "mxf32cvk",
+  "at": "2026-12-08T19:19:28.688Z",
+  "q": "Lors des Césars de 2020, quelle actrice française a quitté la cérémonie pour manifester son opposition au choix du jury?",
+  "a": "Adèle Haenel",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Adèle Haenel"
+   ]
+  }
  }
 ]
