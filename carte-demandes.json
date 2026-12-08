@@ -597,5 +597,22 @@
     "chaptalisation"
    ]
   }
+ },
+ {
+  "id": "mxdxwhd6",
+  "at": "2026-12-08T00:07:10.314Z",
+  "q": "De quelle série policière avec Mark Harmon M6 a-t-elle diffusé les vendredis de l' année 2021 la 18° saison ?",
+  "a": "NCIS",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Mark Harmon"
+   ],
+   "a": [
+    "NCIS"
+   ]
+  }
  }
 ]
