@@ -638,5 +638,21 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxek3zlq",
+  "at": "2026-12-08T10:28:52.094Z",
+  "q": "Quel est le titre du dernier épisode de la trilogie d'Alexandre Dumas, commencée avec \"Les Trois Mousquetaires” ?",
+  "a": "Le Vicomte de Bragelonne",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "trilogie d'Alexandre Dumas, commencée",
+    "Les Trois Mousquetaires"
+   ],
+   "a": []
+  }
  }
 ]
