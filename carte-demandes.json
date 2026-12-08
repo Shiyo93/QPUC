@@ -747,5 +747,20 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxerhspd",
+  "at": "2026-12-08T13:55:33.649Z",
+  "q": "A quel comédien français, décédé en 1983, le film Papy fait de la résistance est-il dédié ?",
+  "a": "Louis de Funès",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Louis de Funès"
+   ]
+  }
  }
 ]
