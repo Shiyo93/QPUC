@@ -654,5 +654,22 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxekfu55",
+  "at": "2026-12-08T10:38:04.889Z",
+  "q": "A l’issue de quelle bataille Jean le Bon est capturé par les Anglais ?",
+  "a": "La bataille de Poitiers",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Jean le Bon"
+   ],
+   "a": [
+    "bataille de Poitiers"
+   ]
+  }
  }
 ]
