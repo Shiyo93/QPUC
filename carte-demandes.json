@@ -720,5 +720,14 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxen19fm",
+  "at": "2026-12-08T11:50:43.714Z",
+  "q": "Quel animal de la famille des tayassuidés vivant du sud-ouest des Etats Unis jusqu'en Amérique du Sud ressemble à un petit sanglier ?",
+  "a": "pécari",
+  "note": "Tayassuides pecari",
+  "frise": false,
+  "etat": "a_traiter"
  }
 ]
