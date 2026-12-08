@@ -729,5 +729,23 @@
   "note": "Tayassuides pecari",
   "frise": false,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxere87e",
+  "at": "2026-12-08T13:52:47.114Z",
+  "q": "Quel préfixe d'origine grecque multiplie une unité de mesure par mille milliards ?",
+  "a": "Téra",
+  "note": "",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "préfixe",
+    "grecque",
+    "unité",
+    "mesure"
+   ],
+   "a": []
+  }
  }
 ]
