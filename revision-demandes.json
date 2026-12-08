@@ -331,5 +331,14 @@
   "id": "mxerkczxte0",
   "at": "2026-12-08T13:57:33.261Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quel numéro porte le département français de l'Yonne ?",
+  "a": "89",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mxerkw71f2k",
+  "at": "2026-12-08T13:57:58.141Z",
+  "etat": "a_traiter"
  }
 ]
