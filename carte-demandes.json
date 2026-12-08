@@ -778,5 +778,20 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxf29ufv",
+  "at": "2026-12-08T18:57:18.427Z",
+  "q": "Dans quel roman de Marguerite Yourcenar suit-on les aventures de Zénon ?",
+  "a": "L'Œuvre au noir",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Marguerite Yourcenar"
+   ],
+   "a": []
+  }
  }
 ]
