@@ -556,5 +556,23 @@
   "id": "mxf4ypoxmm8",
   "at": "2026-12-08T20:12:37.905Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quelle technique utilise la chaleur de la couche superficielle du sol pour chauffer et climatiser un bâtiment ?",
+  "a": "La géothermie",
+  "from": "Kimchi 1",
+  "s": "quatre",
+  "id": "mxf4z2mgomi",
+  "at": "2026-12-08T20:12:54.664Z",
+  "etat": "a_traiter"
+ },
+ {
+  "q": "Quelle opération permet de convertir des hydrocarbures saturés en hydrocarbures plus légers ?",
+  "a": "Le craquage",
+  "from": "Kimchi 1",
+  "s": "quatre",
+  "id": "mxf4z4wwj73",
+  "at": "2026-12-08T20:12:57.632Z",
+  "etat": "a_traiter"
  }
 ]
