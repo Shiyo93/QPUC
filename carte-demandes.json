@@ -802,5 +802,20 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxf2xwvm",
+  "at": "2026-12-08T19:16:01.330Z",
+  "q": "Quelle actrice interprétait le rôle de Bridget Jones en 2001 ?",
+  "a": "Renée Zellweger",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Renée Zellweger"
+   ]
+  }
  }
 ]
