@@ -762,5 +762,21 @@
     "Louis de Funès"
    ]
   }
+ },
+ {
+  "id": "mxerkq16",
+  "at": "2026-12-08T13:57:50.154Z",
+  "q": "Quel numéro porte le département français de l'Yonne ?",
+  "a": "89",
+  "note": "",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "département",
+    "l'Yonne"
+   ],
+   "a": []
+  }
  }
 ]
