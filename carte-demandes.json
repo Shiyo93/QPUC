@@ -875,5 +875,20 @@
   "note": "",
   "frise": false,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxfwiers",
+  "at": "2026-12-09T09:03:46.504Z",
+  "q": "Quelle est cette ville sainte de l´islam où est né Mahomet ?",
+  "a": "La Mecque",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Mahomet"
+   ],
+   "a": []
+  }
  }
 ]
