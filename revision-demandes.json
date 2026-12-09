@@ -700,5 +700,14 @@
   "id": "mxfwjghe66s",
   "at": "2026-12-09T09:04:35.378Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Combien font 10 au carré moins 40 ?",
+  "a": "60",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mxfwjqsb33l",
+  "at": "2026-12-09T09:04:48.731Z",
+  "etat": "a_traiter"
  }
 ]
