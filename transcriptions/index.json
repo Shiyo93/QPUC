@@ -5431,7 +5431,8 @@
  },
  "10217274841915859": {
   "url": "https://www.facebook.com/Tipere68/videos/10217274841915859/?idorvanity=1544969725524010",
-  "label": "30/11/2019"
+  "label": "30/11/2019",
+  "erreur": "t_time_property', 'oz_www_abort_clear_video_node_on_detach', 'oz_www_bandwidth_penalty_additional_video_start', 'oz_www_bandwidth_penalty_per_additional_video', 'oz_www_blue_video_player_force_xhr', 'oz_www_blue_video_player_pass_inline_mpd_xml_empty_string_as_undefined', 'oz_www_cleanup_video_node_on_destroy', 'oz_www_comet_video_player_live_vtt_captions', 'oz_www_estimate_video_bandwidth_only'])"
  },
  "10217021856871391": {
   "date_diag": "",
