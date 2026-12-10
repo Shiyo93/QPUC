@@ -890,5 +890,22 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxi10gym",
+  "at": "2026-12-10T20:45:19.966Z",
+  "q": "Quel était le véritable nom de la chanteuse Barbara ?",
+  "a": "Monique Serf",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Barbara"
+   ],
+   "a": [
+    "Monique Serf"
+   ]
+  }
  }
 ]
