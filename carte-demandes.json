@@ -637,7 +637,7 @@
   "a": "Guerres daciques",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxek3zlq",
@@ -646,7 +646,7 @@
   "a": "Le Vicomte de Bragelonne",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "trilogie d'Alexandre Dumas, commencée",
@@ -662,7 +662,7 @@
   "a": "La bataille de Poitiers",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Jean le Bon"
@@ -679,7 +679,7 @@
   "a": "Le grand Timonier",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Mao Zedong"
@@ -694,7 +694,7 @@
   "a": "Louis XVIII",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxemfc6o",
@@ -703,7 +703,7 @@
   "a": "Louis XVIII",
   "note": "L’exactitude est la politesse des rois",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxemu0aw",
@@ -712,7 +712,7 @@
   "a": "Les Ménines",
   "note": "1 fiche par peintre",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Vélasquez",
@@ -728,7 +728,7 @@
   "a": "pécari",
   "note": "Tayassuides pecari",
   "frise": false,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxere87e",
@@ -737,7 +737,7 @@
   "a": "Téra",
   "note": "",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "préfixe",
@@ -755,7 +755,7 @@
   "a": "Louis de Funès",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -770,7 +770,7 @@
   "a": "89",
   "note": "",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "département",
@@ -786,7 +786,7 @@
   "a": "L'Œuvre au noir",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Marguerite Yourcenar"
@@ -801,7 +801,7 @@
   "a": "Benoit Mandelbrot",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxf2xwvm",
@@ -810,7 +810,7 @@
   "a": "Renée Zellweger",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -825,7 +825,7 @@
   "a": "Adèle Haenel",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -840,7 +840,7 @@
   "a": "La Crète",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Candie"
@@ -857,7 +857,7 @@
   "a": "13",
   "note": "",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "chiffres",
@@ -874,7 +874,7 @@
   "a": "Callisto",
   "note": "",
   "frise": false,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxfwiers",
@@ -883,7 +883,7 @@
   "a": "La Mecque",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Mahomet"
