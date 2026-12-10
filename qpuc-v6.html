@@ -3366,16 +3366,23 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<p class="saved">Espace : pause · flèches : précédente / suivante. Rien n\'est noté dans ce mode.</p>';
     return h;
   }
+  function pageNo() { var m = (S.sess && S.sess.m) || 1, d = S.bsizes ? S.bsizes.length : 0; return { c: d + 1, t: Math.max(d + 1, d + Math.ceil((S.queue.length - S.i) / m)) }; }
+  function multiBtns(cnt, marked, allShown, bottom) {
+    return '<div class="stack mbtns">' + (allShown ? "" : '<button data-act="m-all">Tout révéler</button>') +
+      '<button class="primary" data-act="m-ok"' + (marked === cnt ? "" : " disabled") + ">" + (marked === cnt ? (S.i + cnt >= S.queue.length ? "Terminer" : "Page suivante") : "Note chaque question (" + marked + " / " + cnt + ")") + "</button>" +
+      (bottom ? '<button class="quiet" data-act="dc-play">Copier pour Discord</button>' : "") + (S.i < S.queue.length ? '<button class="quiet" data-act="skip">Page suivante ›</button>' : "") + (S.hist.length ? '<button class="quiet" data-act="back">← Page précédente</button>' : "") + "</div>";
+  }
   function viewMulti() {
     var st = stat(), n = S.base.length, again = pending(), cnt = pageSize(), marked = 0, k;
     for (k = 0; k < cnt; k++) if (S.bm[k] === 0 || S.bm[k] === 1) marked++;
     var allShown = true;
     for (k = 0; k < cnt; k++) if (!S.bshown[k]) allShown = false;
     var h = top('<button class="small quiet" data-act="setup">Quitter</button>') +
-      '<div class="bar"><div class="stats"><span>Vues <b>' + S.seen.size + "</b> / " + n + '</span><span>Trouvées <b>' + st.found + "</b> · Points <b>" + st.pts + '</b></span></div>' +
+      '<div class="bar"><div class="stats"><span>Page <b>' + pageNo().c + " / " + pageNo().t + '</b></span>'+'<span>Vues <b>' + S.seen.size + "</b> / " + n + '</span><span>Trouvées <b>' + st.found + "</b> · Points <b>" + st.pts + '</b></span></div>' +
       (again ? '<div class="stats again-n"><span>À retenter <b>' + again + '</b></span></div>' : "") +
       '<div class="track"><div class="fill" style="width:' + (S.i / S.queue.length * 100) + '%"></div></div></div>';
     h += '<button class="primary dcmulti" data-act="dc-play">Copier pour Discord · ces ' + cnt + ' questions</button>';
+    h += multiBtns(cnt, marked, allShown);
     var canEdit = !findDeck(S.sess.deck).builtin;
     for (k = 0; k < cnt; k++) {
       var q = S.queue[S.i + k], missed = S.missCount.get(q) || 0, shown = !!S.bshown[k], mk = S.bm[k];
@@ -3394,9 +3401,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (canEdit) h += '<button class="small quiet mfix" data-act="play-edit" data-k="' + k + '">Corriger</button>';
       h += "</div>";
     }
-    h += '<div class="stack">' + (allShown ? "" : '<button data-act="m-all">Tout révéler</button>') +
-      '<button class="primary" data-act="m-ok"' + (marked === cnt ? "" : " disabled") + ">" + (marked === cnt ? (S.i + cnt >= S.queue.length ? "Terminer" : "Page suivante") : "Note chaque question (" + marked + " / " + cnt + ")") + "</button>" +
-      '<button class="quiet" data-act="dc-play">Copier pour Discord</button>' + (S.i < S.queue.length ? '<button class="quiet" data-act="skip">Page suivante ›</button>' : "") + (S.hist.length ? '<button class="quiet" data-act="back">← Page précédente</button>' : "") + "</div>" +
+    h += multiBtns(cnt, marked, allShown, true) +
       '<p class="saved">Tes notes sont enregistrées au fur et à mesure.</p>';
     return h;
   }
@@ -3855,6 +3860,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }
     if (S.view !== "play") return;
     if (e.target && /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (S.sess && (S.sess.m || 1) > 1) {
+      if (e.target && /^(BUTTON|SELECT|A)$/.test(e.target.tagName) && e.key === "Enter") return;
+      var cn = pageSize(), mk = 0, ks;
+      for (ks = 0; ks < cn; ks++) if (S.bm[ks] === 0 || S.bm[ks] === 1) mk++;
+      var sh = true; for (ks = 0; ks < cn; ks++) if (!S.bshown[ks]) sh = false;
+      if (e.key === "Enter") { e.preventDefault(); if (!sh) revealAll(); else if (mk === cn) validateBatch(); else skipPage(); }
+      else if (e.key === "ArrowLeft" && S.hist.length) { e.preventDefault(); back(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); if (mk === cn) validateBatch(); else skipPage(); }
+      return;
+    }
     if (!S.shown && (e.key === " " || e.key === "Enter")) { e.preventDefault(); S.shown = true; render(); }
     else if (S.shown && (e.key === "ArrowRight" || e.key === "t")) { answer(true); }
     else if (S.shown && (e.key === "ArrowLeft" || e.key === "r")) { answer(false); }
