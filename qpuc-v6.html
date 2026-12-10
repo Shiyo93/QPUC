@@ -2859,6 +2859,15 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     });
     return qs;
   }
+  function carteRefresh(manual) {
+    fetch("carte-savoirs.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (o) {
+      if (!o || !o.boxes || !o.folders) throw 0;
+      var cur = carteData();
+      if (manual || !cur || (o.at || 0) > (cur.at || 0)) { CARTE = o; if (manual) { COPEN = true; S.msg = { t: "Carte mise à jour : " + o.boxes.length + " fiches-boîtes, " + o.folders.length + " dossiers." }; } if (typeof render === "function") render(); }
+      else if (manual) { COPEN = true; S.msg = { t: "La carte est déjà à jour." }; render(); }
+    }, function () { if (manual) { S.msg = { t: "Impossible de charger la carte (hors ligne ?).", err: true }; render(); } });
+  }
+  setTimeout(function () { try { carteRefresh(false); } catch (e) {} }, 1500);
   function cartePanel() {
     var c = carteData(), h = '<details id="d-carte"' + (COPEN ? " open" : "") + '><summary>Importer depuis la Carte des savoirs</summary><div class="stack">';
     if (!c) return h + '<p class="lead">La carte n’est pas encore chargée sur cet appareil. Charge sa dernière version publiée.</p><button data-act="carte-load">Charger la carte</button></div></details>';
@@ -2870,7 +2879,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var n = carteQs(g, COPT.d, COPT.f).length, ex = findDeck("carte-" + g.id);
       return '<label class="row"><input type="checkbox" data-cs="' + esc(g.id) + '"' + (CSEL[g.id] ? " checked" : "") + '> ' + esc(g.name) + ' · ' + plural(n, "question", "questions") + (ex ? " (déjà importé)" : "") + "</label>";
     }).join("") + "</div>";
-    return h + '<button class="primary" data-act="carte-imp">Importer la sélection</button><button class="small quiet" data-act="carte-all">Tout cocher</button></div></details>';
+    return h + '<button class="primary" data-act="carte-imp">Importer la sélection</button><button class="small quiet" data-act="carte-all">Tout cocher</button><button class="small quiet" data-act="carte-refresh">Actualiser la carte</button></div></details>';
   }
   function carteImport() {
     var c = carteData(); if (!c) return;
@@ -3767,6 +3776,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "again") { start(S.base.slice(), "list"); }
     else if (act === "carte-all") { carteGroups(carteData() || { folders: [], boxes: [] }).forEach(function (g) { CSEL[g.id] = true; }); COPEN = true; render(); }
     else if (act === "carte-imp") { carteImport(); }
+    else if (act === "carte-refresh") { carteRefresh(true); }
     else if (act === "carte-load") { fetch("carte-savoirs.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (o) { CARTE = o; COPEN = true; render(); }, function () { S.msg = { t: "Impossible de charger la carte (hors ligne ?).", err: true }; render(); }); }
     else if (act === "org-copy") { S.orgOut = orgExport(); copyText(S.orgOut, null); S.orgMsg = "Copié dans le presse-papiers. Si ça ne se colle pas, sélectionne tout le texte de la case « Mon organisation » ci-dessous et copie-le."; render(); var d1 = document.getElementById("d-org"); if (d1) d1.open = true; var o1 = document.getElementById("org-out"); if (o1) { o1.focus(); o1.select(); } }
     else if (act === "org-apply") { var oi = document.getElementById("org-in"); S.orgMsg = orgImport(oi ? oi.value : ""); render(); var dd = document.getElementById("d-org"); if (dd) dd.open = true; }
