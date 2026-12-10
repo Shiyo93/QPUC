@@ -3,7 +3,6 @@
 03/05/2018|Selon l'expression, une personne âgée en|LIBELLÉ : entendu « une personne âgée, en parfaite santé, est bon pied » puis « bon œil » par le candidat, fin de la question non audible (pas d'OCR), complétée « bon pied, bon... »
 05/05/2018|En 1982, quel duo commence sa|LIBELLÉ : paroles citées mal retranscrites (« 5 heures du match et des frissons »), reconstituées d'après la chanson, sans OCR
 05/05/2018|Selon la formule qui commence par|LIBELLÉ : fin de la question inaudible (« ou vège si je m'en »), reconstituée « où va-t-on si l'on ment ? » sans OCR, réponse « En enfer » déduite de la formule connue
-10/05/2018|Sur un pipeau, combien de trous|RÉPONSE : voix2 entend « Sept » et l'ancien Whisper « 6 », le candidat est validé sans que le chiffre soit certain, non vérifié sur le web
 13/05/2018|Comment appelle-t-on l'ensemble des ustensiles utilisés|LIBELLÉ : entendu « sustentiles utilisés pour manger et représenter les aliments », reconstitué « ustensiles... présenter » sans OCR
 06/05/2018|D'après le titre d'une de|OMISSION : entendu « D'après le titre d'une de ses chansons, quel chanteur est fan de Paul Knaif / Paul Knife ? » réponse du candidat « Pascal Obispo » validée mais nom propre (Paul ...) impossible à reconstituer
 20/05/2018|Quelle est la langue ancienne étudiée|LIBELLÉ : début du coup fatal hors fenêtre voix2, reconstitué depuis l'ancien Whisper (« qui est le langue ancien étudié par un latiniste »)
@@ -46,7 +45,6 @@
 23/08/2018|Quelle commune provençale célèbre pour son|OMISSION : question coupée entendue « quelle commune provençale célèbre pour son pont à l'automne », fin de la question et réponse jamais audibles (candidate effondrée)
 25/08/2018|Avant que cela soit l'automobiliste lui-même|OMISSION : question coupée entendue « avant que cela soit l'automobiliste lui-même qui distribue le carburant à la station-service », fin de la question illisible, réponse « le pompiste »
 25/08/2018|De quel mot « kéblo » est-il|LIBELLÉ : entendu « qu'éblot » (aucun OCR), orthographe « kéblo » déduite
-25/08/2018|De quel mot « kéblo » est-il|RÉPONSE : le présentateur donne « Blanquet » (transcription incertaine), « black » déduit, non vérifié sur le web
 30/08/2018|Dans quel film Brigitte Bardot|OMISSION : entendu « Dans quel film Brigitte Bardot s'écrie-t-elle ... monter dans votre Alfa Roméo » (début de la citation inaudible) ; réponse Le Mépris donnée par le présentateur
 07/09/2018|Par définition, une cure thermale utilise|LIBELLÉ : fin de la question non nette (« ...utilise les bienfaits de l'eau » en une seule phrase) ; réponse L'eau
 09/09/2018|Qu'appelle-t-on familièrement|OMISSION : entendu « Qu'appelle-t-on familièrement ... ? Apéro ! Apéritif » (mot manquant dans la question, absente de l'OCR)
@@ -97,9 +95,7 @@
 02/01/2019|Où va une personne qui va|LIBELLÉ : « couper les douilles » entendu deux fois (voix2 et ancienne voix), terme inhabituel, réponse « coiffeur » donnée par le présentateur
 03/01/2019|Quelle voiture de luxe américaine porte|LIBELLÉ : voix2 ne donne que « ...porte le nom d'une race de vaches françaises », ancienne voix « Quelle voiture de luxe américaine porte le nom... »
 02/01/2019|Quel est le prénom de la|LIBELLÉ : voix2 « Quel est le prénom de la duchesse du Sussex et du prince Harry ? », reconstitué, question interrompue par la fin du duel
-14/01/2019|Quel cours d'eau est le plus long|RÉPONSE : Le Pô entendu approximativement (« le pot »), non validé par le présentateur ; vérification web non aboutie
 15/01/2019|Les trois neveux de Donald Duck|LIBELLÉ : seule la fin « Les trois neveux de Donald Duck s'appellent… Riri, Fifi » est audible, la question exacte n'est pas à l'écran
-19/01/2019|Comment appelle-t-on un État dirigé|RÉPONSE : le présentateur dit ne pas pouvoir accepter « royaume » à côté de « monarchie » (ancienne voix floue) ; réponse exacte non certaine
 19/01/2019|Selon l'expression, que n'y a-t-il|LIBELLÉ : question entendue très déformée (« que ni a-t-il passe en feu ») ; reconstituée d'après l'expression « pas de fumée sans feu » ; fenêtre voix2 non couvrante
 20/01/2019|(question non reconstituée)|OMISSION : première question du coup fatal juste après « Prêts », entendue seulement « Un touchable » (0:29:08) ; absente de l'OCR et de la fenêtre voix2
 21/01/2019|Quelle encre d'imprimante évoque par son|LIBELLÉ : question absente de l'OCR, entendue « Quel encre d'imprimante évoque par son nom un orage » ; réponse donnée par le présentateur (toner) mais formulation incertaine
@@ -124,12 +120,9 @@
 20/03/2019|Quel son strident parasite émanant|LIBELLÉ : question issue de l'ancien Whisper (« par Asit et manant »), absente de voix2 (fenêtre débute 0:31:06) et de l'OCR, « parasite émanant » reconstitué
 30/03/2019|En 1993, quelle chanteuse à voix|LIBELLÉ : voix2 « quelle chanteuse à voix interprétait le tube Ziggy » (ancien Whisper « quels chanteuses à voix »), mot(s) après « chanteuse » inintelligible, absent de l'OCR
 02/04/2019|Dans quel trou d'une aiguille|LIBELLÉ : OCR « Dans quel trou d'une aiguille » mais voix2 « Donc quel trou d'une aiguille », tournure (Dans/Par quel trou) incertaine
-16/03/2019|En Formule 1, quel tour de préparation|RÉPONSE : candidat dit « tour de chauffe » (accepté sans correction), non confirmé nettement par la voix, nom officiel « tour de formation » non vérifié sur le web
 19/04/2019|Quel fromage persillé français porte|LIBELLÉ : mot « Francfort » entendu « Frankfort » par Whisper, pas d'OCR ; réponse Roquefort déduite
 20/04/2019|Dans Sex and the City, quel est|LIBELLÉ : formulation « nom de famille de Sarah Jessica Parker » incertaine (probablement du personnage Carrie), pas d'OCR
-20/04/2019|Comment appelle-t-on un magazine qui|RÉPONSE : « Un mensuel » répété par le présentateur avec une remarque ironique, non vérifié sur le web
 21/04/2019|L'écrivaine Jane Austen a écrit «|LIBELLÉ : question à trous mal restituée (Whisper entend « Raison et passion »), pas d'OCR
-21/04/2019|Qu'appelle-t-on familièrement un poiscaille|RÉPONSE : « Un poisson » dit par le candidat, validation non explicite, non vérifié sur le web
 30/04/2019|Quelle chanson d'Elvis peut se traduire|LIBELLÉ : la voix ne donne que « Quelle chanson d'Elvis ? » puis l'explication du présentateur (« qui pouvait se traduire par Aime-moi tendrement »), formulation exacte reconstituée
 30/04/2019|Comment dit-on « pâtes » en|OMISSION : question possible « Comment se dit les pâtes en allemand ? » (Nudeln) entendue juste après « Pasta », peut-être une simple plaisanterie du présentateur avec le candidat professeur d'allemand
 01/05/2019|Quel synonyme argotique de « nez »|RÉPONSE : la réponse (pif) n'est pas confirmée par la voix (interruption pub, voix entendue « Yves ») et non vérifiée sur le web
@@ -146,7 +139,6 @@
 05/01/2019|Dans la mythologie, qu'a construit Dédale|LIBELLÉ : voix2 entend « qui a construit des dalles pour enfermer le minotaure », reconstitué en Dédale sans OCR pour confirmer
 24/02/2019|Comment s'appelle le fils de David|OMISSION : entendu « Comment le fils David et Victoria Béka Montille ? » réponse « Pass » non entendue (début du coup fatal avant la fenêtre voix2 qui commence à 0:29:40, ancienne voix seule)
 31/03/2019|Sur quel animal le cow-boy fait-il du|LIBELLÉ : entendu « Sur quel animal le coma, il fait-il du rodeo » (ancienne voix seule, voix2 ne couvre que le coup de maître)
-31/03/2019|Quel était le titre porté par les|RÉPONSE : réponse du candidat inintelligible dans l'ancienne voix (« Mozart »), tsar non confirmé par la voix
 31/03/2019|Avec quel titre la chanteuse Aya Nakamura|OMISSION : entendu « Avec le titre, la chanteuse Aya Nakamura, carte en hôtel depuis l'été dernier » réponse « Dajin » (Djadja ?) (ancienne voix seule)
 31/03/2019|Quel est le nom de famille de|OMISSION : entendu « Quel est le nom de famille de l'inspecteur ? » réponse « Le Calane » (ancienne voix seule)
 31/03/2019|Qu'appelle-t-on l'astre Sédénit|OMISSION : entendu « Qu'appelle-t-on l'astre Sédénit ? » réponse « Une étoile » puis « La Lune » (ancienne voix seule)
@@ -193,12 +185,8 @@
 19/08/2019|Avec l'essuie-tout, quel autre type de|LIBELLÉ : entendu « Avec les suitous / les suits, tout, quel autre type de papier est vendu en 2, 3 ou 4 plis ? », début reconstitué (essuie-tout), pas d'OCR
 15/05/2018|Quel mot lié à l'esthétique désigne|LIBELLÉ : début de la question mal compris (voix2 et ancienne voix : « quel morinement avec esthétique désigne les produits de beauté ») ; réponse « cosmétique » donnée par le présentateur
 16/05/2018|Dans une course, quelle est la|LIBELLÉ : fin de la question mal comprise (voix2 : « celui qui arrive en proms », ancienne voix : « en prince ») ; réponse « premier » validée par le présentateur
-27/06/2018|Quel est le nom de l'hôpital|RÉPONSE : « Marseille Est » dite par un candidat sans validation explicite du présentateur ; non retrouvée sur le web
 19/07/2018|Sur quelle partie du visage une|RÉPONSE : candidats « sur les cils » puis « les yeux » ; le présentateur dit que l'eye-liner se met plutôt sur la paupière, validation finale pas claire
 19/07/2018|Quelle partie de leur corps les|LIBELLÉ : « belfie » reconstitué (voix2 et ancienne voix : « selfest » / « self-fesse », absent de l'OCR) ; réponse « les fesses » dite par une candidate, validation pas claire
-19/07/2018|Dans les cours de récréation, qui|RÉPONSE : « les souris » dite sans validation explicite du présentateur ; non vérifiée sur le web
-29/07/2018|Quelle femme politique avait pour nom|RÉPONSE : « Simone Veil » dite par le candidat sans validation explicite et non retrouvée sur le web (surnom scout « Lièvre agité ») ; émission présente sous deux identifiants (10213706414307399)
-29/07/2018|Quelle femme politique avait pour nom|RÉPONSE : « Simone Veil » dite par le candidat sans validation explicite et non retrouvée sur le web (surnom scout « Lièvre agité ») ; émission présente sous deux identifiants (10213706589591781)
 30/06/2018|Quelle commune du bar est|OMISSION : entendu « Quelle commune du Var est surnommée Saint-Rap… / Saint-Raphaïs-Amitue ? » ; mot-surnom incompris (Saint-Raph ou Saint-Trop ?) et réponse non donnée
 12/07/2018|De quel mammifère marin oum|OMISSION : entendu « De quel mammifère marin oum (nom propre inconnu) et Flipper sont-ils de célèbres représentants ? » ; réponse « dauphin » validée mais nom propre incompris
 21/08/2018|Quelle série espagnole porte un|OMISSION : entendu « Quelle série espagnole porte un titre qui évoque une chanson de Ricky Martin ? » ; réponse inaudible (« une de presse ? ») et non retrouvée sur le web
@@ -224,7 +212,6 @@
 20/12/2018|Quel mot se terminant par le|OMISSION : dernière question entendue « Quel mot se terminant par le son i fait l'exact opposé de décati (voix2 Décatier / ancien Whisper Descens) ? » puis « C'était positif » ; réponse jamais donnée, mot cible incertain
 22/12/2018|En 2004, quelle chanson à succès|LIBELLÉ : seul « Passi » est entendu (« pas si ont-ils chanté en duo ») ; « Calogero et » reconstitué d'après la réponse « Face à la mer » (duo Calogero et Passi, 2004, vérifié)
 24/12/2018|Qui est loup d'oignons pour Jeter|OMISSION : dernière question entendue « Qui est loup d'oignons pour Jeter King » (voix2) / « Qui est l'eau-goyon pour Jet Air King » (ancien Whisper), réponse « C'était sa fille » ; noms propres impossibles à reconstituer
-29/12/2018|De quelle couleur sont les cheveux|RÉPONSE : les deux Whisper entendent « Bleu » sans réaction du présentateur (réponse factuelle attendue : roux, Ariel est rousse, vérifié sur le web) ; réponse réellement donnée à l'antenne incertaine
 08/01/2019|Dans quel pays actuel se situe|LIBELLÉ : « l'héroïne de Babylone » entendu par les deux Whisper, reconstitué en « l'ancienne Babylone » (absent de l'OCR)
 11/01/2019|De quelle province française les chiens|LIBELLÉ : « les chiens bosseront » entendu par les deux Whisper (réponse « De la bosse »), reconstitué en « beaucerons » / La Beauce ; absent de l'OCR
 28/02/2019|À quelle partie du visage se|LIBELLÉ : mot entendu « bro heart » par les deux Whisper (absent de l'OCR), reconstitué en « brow art » d'après la réponse « Les sourcils »
