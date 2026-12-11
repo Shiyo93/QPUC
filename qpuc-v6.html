@@ -3135,12 +3135,17 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return out;
   }
   function viewSearch() {
-    var g = S.gs, res = gsRun(), PER = 30, pages = Math.max(1, Math.ceil(res.length / PER));
-    if (g.page >= pages) g.page = pages - 1;
-    var slice = res.slice(g.page * PER, g.page * PER + PER);
+    var g = S.gs;
     var h = top('<button class="small quiet" data-act="home">Retour</button>') + "<h1>Rechercher des cartes</h1>" +
       '<div class="stack"><label class="fld"><span>Mots-clés (questions et réponses)</span><input type="text" id="gs-q" value="' + esc(g.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex. héron"></label>' +
       '<label class="fld"><span>Où chercher (vide = tous les decks)</span>' + deckCombo("gs-scope", g.scope, true, "Tous les decks") + "</label></div>";
+    h += '<div id="gs-out">' + gsOut() + "</div>";
+    return h;
+  }
+  function gsOut() {
+    var g = S.gs, res = gsRun(), PER = 30, pages = Math.max(1, Math.ceil(res.length / PER));
+    if (g.page >= pages) g.page = pages - 1;
+    var slice = res.slice(g.page * PER, g.page * PER + PER), h = "";
     h += '<p class="lead">' + (g.q.trim() ? plural(res.length, "résultat", "résultats") : "Tape un ou plusieurs mots : toutes les cartes qui les contiennent s’affichent.") + "</p>";
     h += '<div class="list">' + slice.map(function (r) {
       return '<div class="qrow"><div class="qm"><span>' + esc(deckLabel(r.d)) + " · n° " + (r.i + 1) + '</span></div><div class="qt">' + esc(r.x.q || "") + '</div><div class="qa">' + esc(r.x.a || "") + '</div>' +
@@ -3153,9 +3158,6 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function viewBrowse() {
     var d = S.deck;
     if (!d) { S.view = "home"; return viewHome(); }
-    var list = brFiltered(d), PER = 25, pages = Math.max(1, Math.ceil(list.length / PER));
-    if (S.br.page >= pages) S.br.page = pages - 1;
-    var from = S.br.page * PER, slice = list.slice(from, from + PER);
     var h = top('<button class="small quiet" data-act="setup">Retour</button>') + "<h1>Questions</h1>" +
       '<p class="lead">' + esc(d.name) + " · " + plural(d.questions.length, "question", "questions") + ". Touche « Modifier » pour corriger une question, la diviser ou la supprimer.</p>";
     if (S.notice) h += '<div class="msg" role="status"><p>' + esc(S.notice) + "</p></div>";
@@ -3163,6 +3165,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<label class="btn quiet addfile">Ajouter des questions depuis un fichier<input type="file" id="file-add" multiple' + (S.busy ? " disabled" : "") + ' hidden></label>' +
       '<details id="d-addp"><summary>Coller des questions</summary><div class="stack"><textarea id="addp" rows="5" placeholder="Une question et sa réponse par ligne">' + esc(S.br.paste || "") + '</textarea>' + sqSelect() + '<button data-act="addp">Ajouter ces questions</button></div></details></div>';
     h += '<label class="fld"><span>Rechercher dans les questions et les réponses</span><input type="text" id="br-q" value="' + esc(S.br.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex. héron"></label>';
+    h += '<div id="br-out">' + brOut(d) + "</div>";
+    return h;
+  }
+  function brOut(d) {
+    var list = brFiltered(d), PER = 25, pages = Math.max(1, Math.ceil(list.length / PER));
+    if (S.br.page >= pages) S.br.page = pages - 1;
+    var from = S.br.page * PER, slice = list.slice(from, from + PER), h = "";
     h += '<p class="lead">' + (S.br.q.trim() ? plural(list.length, "résultat", "résultats") : "") + "</p>";
     h += '<div class="list">' + slice.map(function (i) {
       var x = d.questions[i];
@@ -4032,8 +4041,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
-    else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
-    else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
+    else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("gs-out"); if (o && S.view === "search") o.innerHTML = gsOut(); else render(); }, 300); }
+    else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("br-out"); if (o && S.deck && S.view === "browse") o.innerHTML = brOut(S.deck); else render(); }, 300); }
     else if (t.getAttribute && t.getAttribute("data-qi") != null && S.qe) {
       var qi = +t.getAttribute("data-qi"), qf = t.getAttribute("data-qf");
       S.qe.pairs[qi][qf] = t.value; S.qe.err = ""; S.qe.cur = { i: qi, f: qf, pos: t.selectionStart };
