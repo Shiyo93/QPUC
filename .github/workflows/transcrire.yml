@@ -30,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0]   # une seule session Facebook à la fois
+        shard: [0, 1, 2]   # 3 sessions en parallèle (autorisé par Flo le 11/12)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,7 +46,7 @@ jobs:
           FB_COOKIES: ${{ secrets.FB_COOKIES }}
           TAIL_MIN: ${{ github.event.inputs.fin || '20' }}
           TOTAL_VIDEOS: ${{ github.event.inputs.max || '12' }}
-          NSHARDS: "1"
+          NSHARDS: "3"
           SHARD: ${{ matrix.shard }}
           ONLY: ${{ github.event.inputs.video }}
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
