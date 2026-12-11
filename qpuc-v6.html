@@ -3063,11 +3063,29 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var ds = orderDecks(S.decks.filter(function (d) { return all || !d.builtin; }));
     return (extraFirst || "") + ds.map(function (d) { return '<option value="' + esc(d.id) + '"' + (d.id === sel ? " selected" : "") + ">" + esc(deckLabel(d)) + " (" + d.questions.length + ")</option>"; }).join("");
   }
+  // choix d'un deck : on peut écrire (avec suggestions) ou choisir dans la liste
+  function nrm(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); }
+  function deckByText(txt, all) {
+    var q = nrm(txt); if (!q) return null;
+    var ds = S.decks.filter(function (d) { return all || !d.builtin; }), i;
+    for (i = 0; i < ds.length; i++) if (nrm(deckLabel(ds[i])) === q || nrm(ds[i].name) === q) return ds[i];
+    var part = ds.filter(function (d) { return nrm(deckLabel(d)).indexOf(q) >= 0; });
+    return part.length === 1 ? part[0] : null;
+  }
+  function deckCombo(id, selId, all, ph) {
+    var d = selId && findDeck(selId), ds = orderDecks(S.decks.filter(function (x) { return all || !x.builtin; }));
+    return '<input id="' + id + '" type="text" list="dl-' + id + '" autocomplete="off" autocapitalize="none" placeholder="' + esc(ph) + '" value="' + esc(d ? deckLabel(d) : "") + '">' +
+      '<datalist id="dl-' + id + '">' + ds.map(function (x) { return '<option value="' + esc(deckLabel(x)) + '"></option>'; }).join("") + "</datalist>";
+  }
+  function deckComboText(id, val) {
+    return '<input id="' + id + '" type="text" list="dl-' + id + '" autocomplete="off" value="' + esc(val) + '"><datalist id="dl-' + id + '">' +
+      orderDecks(S.decks.filter(function (x) { return !x.builtin; })).map(function (x) { return '<option value="' + esc(deckLabel(x)) + '"></option>'; }).join("") + "</datalist>";
+  }
   function toolsHtml() {
     if (!S.decks.length) return "";
     return '<div class="card tools2"><div class="kind">Outils</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button></div>' +
-      '<label class="fld"><span>Étudier un deck</span><select id="study-sel">' + deckOpts(S.lastStudy || "", true, '<option value="">Choisis un deck…</option>') + '</select></label>' +
+      '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
   }
   function gsRun() {
@@ -3089,7 +3107,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var slice = res.slice(g.page * PER, g.page * PER + PER);
     var h = top('<button class="small quiet" data-act="home">Retour</button>') + "<h1>Rechercher des cartes</h1>" +
       '<div class="stack"><label class="fld"><span>Mots-clés (questions et réponses)</span><input type="text" id="gs-q" value="' + esc(g.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex. héron"></label>' +
-      '<label class="fld"><span>Où chercher</span><select id="gs-scope"><option value=""' + (g.scope ? "" : " selected") + ">Tous les decks</option>" + deckOpts(g.scope, true) + "</select></label></div>";
+      '<label class="fld"><span>Où chercher (vide = tous les decks)</span>' + deckCombo("gs-scope", g.scope, true, "Tous les decks") + "</label></div>";
     h += '<p class="lead">' + (g.q.trim() ? plural(res.length, "résultat", "résultats") : "Tape un ou plusieurs mots : toutes les cartes qui les contiennent s’affichent.") + "</p>";
     h += '<div class="list">' + slice.map(function (r) {
       return '<div class="qrow"><div class="qm"><span>' + esc(deckLabel(r.d)) + " · n° " + (r.i + 1) + '</span></div><div class="qt">' + esc(r.x.q || "") + '</div><div class="qa">' + esc(r.x.a || "") + '</div>' +
@@ -3132,8 +3150,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var isNew = qe.idx < 0;
     var h = top('<button class="small quiet" data-act="qe-cancel">Annuler</button>') + "<h1>" + (isNew ? "Nouvelle question" : "Modifier la question") + "</h1>" +
       '<p class="lead">' + (isNew ? "Elle sera ajoutée à la fin de la série (" + plural(d.questions.length, "question", "questions") + "). " : "Question n° " + (qe.idx + 1) + " sur " + d.questions.length + ". ") + "Une question ou une réponse peut être un texte, une image, ou les deux. Pour diviser : touche dans le texte à l'endroit où la 2<sup>e</sup> question commence, puis « Couper ici ».</p><div class=\"stack\">";
-    if (isNew) h += '<label class="fld"><span>Ajouter dans le deck</span><select id="qe-deck">' + deckOpts(qe.nd ? "__new__" : qe.id, false, '<option value="__new__"' + (qe.nd ? " selected" : "") + '>＋ Nouveau deck…</option>') + "</select></label>" +
-      (qe.nd ? '<label class="fld"><span>Nom du nouveau deck</span><input id="qe-ndname" type="text" value="' + esc(qe.ndName || "") + '" placeholder="Ex. : Cinéma"></label>' : "");
+    if (isNew) h += '<label class="fld"><span>Ajouter dans le deck (écris un nom pour en créer un nouveau)</span>' + (qe.nd ? deckComboText("qe-deck", qe.ndName || "") : deckCombo("qe-deck", qe.id, false, "Écris ou choisis un deck…")) + "</label>" +
+      (qe.nd ? '<p class="lead">Nouveau deck « ' + esc(qe.ndName || "") + " » : il sera créé quand tu enregistreras la carte.</p>" : "");
     if (qe.ok) h += '<div class="msg" role="status"><p>' + esc(qe.ok) + "</p></div>";
     qe.pairs.forEach(function (p, i) {
       h += '<div class="pair">' + (multi ? '<div class="pk">Question ' + (i + 1) + "</div>" : "") +
@@ -3815,7 +3833,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "gs-rev") { var gd2 = findDeck(b.getAttribute("data-d")); if (gd2 && gd2.questions[+b.getAttribute("data-k")] && addToRevision(gd2.questions[+b.getAttribute("data-k")])) render(); }
     else if (act === "gs-deck") { var gd3 = findDeck(b.getAttribute("data-d")); if (gd3) openBrowse(gd3, false); }
     else if (act === "qa-open") { var ad = findDeck(S.lastAdd) || S.decks.filter(function (x) { return !x.builtin; })[0]; if (ad) { S.deck = ad; S.qe = { id: ad.id, idx: -1, from: "home", pairs: [{ q: "", a: "", qi: "", ai: "" }], cur: null, err: "", del: false, busy: false }; S.view = "qedit"; render(); window.scrollTo(0, 0); } }
-    else if (act === "study-go") { var sv = document.getElementById("study-sel"), sd = sv && findDeck(sv.value); if (sd) { S.lastStudy = sd.id; openSetup(sd); } }
+    else if (act === "study-go") { var sv = document.getElementById("study-sel"), sd = sv && deckByText(sv.value, true); if (sd) { S.studyMsg = ""; S.lastStudy = sd.id; openSetup(sd); } else { S.studyMsg = sv && sv.value ? "Aucun deck ne correspond à « " + sv.value + " » (ou plusieurs : écris plus précisément)." : "Écris ou choisis un deck."; render(); } }
     else if (act === "qe-new") { S.notice = ""; openNewQuestion(S.deck); }
     else if (act === "addp") { var ap = document.getElementById("addp"); if (ap && ap.value.trim()) addFromText(ap.value); }
     else if (act === "qe-imgdel") { var qq = S.qe; qq.pairs[+b.getAttribute("data-i")][b.getAttribute("data-f") + "i"] = ""; qq.err = ""; render(); }
@@ -3957,10 +3975,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "au-a") { lsSet(K3 + "aa", String(+t.value || 5)); render(); }
     else if (t.id === "dc-pts") { S.dcPts = !!t.checked; render(); }
     else if (t.id === "dc-n") { S.dcTh = t.value === "t"; if (!S.dcTh) S.dcN = +t.value || 10; if (S.dc) { S.dc.keep = false; dcOpen(S.dc.from); } }
-    else if (t.id === "gs-scope" && S.gs) { S.gs.scope = t.value; S.gs.page = 0; render(); }
-    else if (t.id === "qe-deck" && S.qe && t.value === "__new__") { S.qe.nd = true; S.qe.ok = ""; render(); }
-    else if (t.id === "qe-deck" && S.qe) { S.qe.nd = false; S.qe.id = t.value; S.lastAdd = t.value; S.qe.ok = ""; render(); }
-    else if (t.id === "study-sel") { S.lastStudy = t.value; }
+    else if (t.id === "gs-scope" && S.gs) { var gd = deckByText(t.value, true); S.gs.scope = gd ? gd.id : ""; S.gs.page = 0; render(); }
+    else if (t.id === "qe-deck" && S.qe) {
+      var qd = deckByText(t.value, false);
+      if (qd) { S.qe.nd = false; S.qe.id = qd.id; S.lastAdd = qd.id; }
+      else if (String(t.value).trim()) { S.qe.nd = true; S.qe.ndName = String(t.value).trim(); }
+      S.qe.ok = ""; render();
+    }
+    else if (t.id === "study-sel") { var sdd = deckByText(t.value, true); S.lastStudy = sdd ? sdd.id : ""; S.studyMsg = ""; }
     else if (t.id === "nf-sel") { S.nf = t.value; render(); }
     else if (t.id === "multi-n") { S.multi = +t.value || 1; lsSet(K3 + "multi", String(S.multi)); }
     else if (t.id === "ed-folder" && S.ed) {
@@ -3976,7 +3998,6 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
-    else if (t.id === "qe-ndname" && S.qe) S.qe.ndName = t.value;
     else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.getAttribute && t.getAttribute("data-qi") != null && S.qe) {
