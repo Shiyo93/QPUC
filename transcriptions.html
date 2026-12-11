@@ -39,13 +39,15 @@ button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--ln
  try{brut=(await get("coup-fatal-brut.csv")).split("\n").filter(Boolean)}catch(e){}
  try{fin=(await get("coup-fatal.csv")).split("\n").filter(Boolean)}catch(e){}
  brut.forEach(function(r){var id=r.split(";")[3];cnt[id]=(cnt[id]||0)+1});
+ var cd={};fin.forEach(function(r){var d=r.replace(/^\uFEFF/,"").split(";")[0];cd[d]=(cd[d]||0)+1});
+ function cntTxt(e){var d=e.date_emission?e.date_emission.split("-").reverse().join("/"):"";if(d&&cd[d])return" — "+cd[d]+" questions";return cnt[e.id]?" — lecture brute : "+cnt[e.id]+" (à relire)":""}
  $("csvinfo").textContent="· "+brut.length+" question"+(brut.length>1?"s":"")+" lue"+(brut.length>1?"s":"")+" à l'écran · "+fin.length+" avec réponse (dans coup-fatal.csv)";
  $("csv").innerHTML=brut.length?'<table>'+brut.slice(-8).reverse().map(function(r){var c=r.split(";");return'<tr><td>'+esc(c[0])+'</td><td>'+esc(c[1])+'</td></tr>'}).join("")+'</table><div class="mut">Dernières questions lues. Les réponses sont ajoutées quand tu me dis « mets à jour le csv ».</div>':"Pas encore de question.";
  var cache={};
  function render(){var q=$("q").value.toLowerCase().trim();
   var list=ent.slice().sort(function(a,b){return (b.date_emission||"").localeCompare(a.date_emission||"")}).filter(function(e){var t=((e.date_emission||"")+" "+(e.titre||"")+" "+(e.label||"")+" "+(cache[e.id]||"")).toLowerCase();return!q||t.indexOf(q)>=0});
   $("list").innerHTML=list.length?list.map(function(e){var d=e.date_emission?e.date_emission.split("-").reverse().join("/"):"date ?";
-   return'<details class="row" data-id="'+e.id+'"><summary><span class="d">'+d+'</span><span class="'+(e.erreur?"ko":"")+'">'+esc(e.date_emission?"Émission du "+d:(e.label||e.titre||e.id))+(cnt[e.id]?" — "+cnt[e.id]+" questions":"")+(e.erreur?" — échec":"")+(e.ignoree?" — ignorée":"")+'</span></summary><pre>'+(e.erreur?esc(e.erreur):e.ignoree?esc(e.ignoree):"Chargement…")+'</pre></details>'}).join(""):'<div class="mut">Aucune vidéo.</div>'}
+   return'<details class="row" data-id="'+e.id+'"><summary><span class="d">'+d+'</span><span class="'+(e.erreur?"ko":"")+'">'+esc(e.date_emission?"Émission du "+d:(e.label||e.titre||e.id))+cntTxt(e)+(e.erreur?" — échec":"")+(e.ignoree?" — ignorée":"")+'</span></summary><pre>'+(e.erreur?esc(e.erreur):e.ignoree?esc(e.ignoree):"Chargement…")+'</pre></details>'}).join(""):'<div class="mut">Aucune vidéo.</div>'}
  $("q").addEventListener("input",render);
  $("list").addEventListener("toggle",function(ev){var d=ev.target;if(!d.open||!d.dataset.id||cache[d.dataset.id]!=null)return;var e=idx[d.dataset.id];if(!e.fichier)return;
   get("transcriptions/"+e.fichier).then(function(t){cache[d.dataset.id]=t;d.querySelector("pre").textContent=t}).catch(function(){d.querySelector("pre").textContent="Fichier introuvable."})},true);
