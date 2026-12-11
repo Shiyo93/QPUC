@@ -3545,6 +3545,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function oneAll() { var o = []; S.decks.forEach(function (d) { if (!d.builtin && d.name === REVNAME) return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
     var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll();
+    if (o.q) { o.hist = o.hist || []; if (o.hist[o.hist.length - 1] !== o.q) o.hist.push(o.q); if (o.hist.length > 300) o.hist.shift(); }
     if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
     var dueI = -1;
     (o.again || []).forEach(function (a, i) { if (dueI < 0 && o.cnt >= a.due && all.indexOf(a.q) >= 0) dueI = i; });
@@ -3574,7 +3575,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var o = S.one; if (!o || !o.q) { S.view = "home"; return viewHome(); }
     var q = o.q;
     var rc = retryMap()[qKey(q)];
-    var h = top('<button class="small quiet" data-act="one-quit">Quitter</button>') +
+    var oback = (o.hist && o.hist.length) ? '<button class="small quiet" data-act="one-back">← Précédente</button>' : "";
+    var h = top(oback + '<button class="small quiet" data-act="one-quit">Quitter</button>') +
       '<div class="bar"><div class="stats"><span>Question <b>' + o.cnt + '</b> · ' + (o.retry ? "à retenter" : "au hasard") + ' parmi <b>' + o.n + '</b></span><span>Trouvées <b>' + o.ok + "</b></span></div>" +
       '<div class="stats"><span>' + playedLine() + "</span></div></div>" +
       '<div class="card' + (rc ? " retry" : "") + '"><div class="head"><div>' + (rc ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</div>' : "") + '<div class="kind">' + secLabel(q.s) + "</div>" + (originOn() && ownerDeck(q) ? '<div class="theme"><b>Série</b>' + esc((ownerDeck(q).folder ? ownerDeck(q).folder.split(FSEP).join(" › ") + " › " : "") + ownerDeck(q).name) + "</div>" : "") + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
@@ -3584,6 +3586,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += "</div>";
     if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
+    if (oback) h += '<button class="quiet" data-act="one-back">← Question précédente</button>';
     h += retryToggleHtml() + originToggleHtml() + revToggleHtml();
     h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + revBtn(q, "one-rev") + '' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
     h += sideHtml(o);
@@ -3594,7 +3597,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var q = S.queue[S.i], st = stat(), n = S.base.length, missed = S.missCount.get(q) || 0, again = pending();
     var u = missed ? S.seen.size : S.seen.size + 1;
     var theme = (q.t || "").replace(/\s*\(\d+\s*mots\)\s*$/i, "");
-    var h = top('<button class="small quiet" data-act="setup">Quitter</button>') +
+    var pback = S.hist.length ? '<button class="small quiet" data-act="back">← Précédente</button>' : "";
+    var h = top(pback + '<button class="small quiet" data-act="setup">Quitter</button>') +
       '<div class="bar"><div class="stats"><span>Question <b>' + u + "</b> / " + n + '</span><span>Trouvées <b>' + st.found + "</b> · Points <b>" + st.pts + '</b></span></div>' +
       (again ? '<div class="stats again-n"><span>À retenter <b>' + again + '</b></span></div>' : "") +
       '<div class="track"><div class="fill" style="width:' + (S.i / S.queue.length * 100) + '%"></div></div></div>' +
@@ -3611,6 +3615,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (S.shown) h += rateHtml(q, 0);
     if (!S.shown) h += '<button class="primary" data-act="reveal">Voir la réponse</button>';
     else h += '<div class="row"><button class="bad" data-act="miss">Raté</button><button class="good" data-act="hit">Trouvé</button></div>';
+    if (pback) h += '<button class="quiet" data-act="back">← Question précédente</button>';
     h += '<div class="tools"><button class="quiet small" data-act="dc-play">Copier pour Discord</button><button class="quiet small" data-act="carte" data-k="0">＋ Carte</button>' + revBtn(q, "play-rev") + '<button class="quiet small" data-act="copy" data-s="p" data-w="q" data-k="0">Copier la question</button>' + (S.shown ? '<button class="quiet small" data-act="copy" data-s="p" data-w="a" data-k="0">Copier la réponse</button>' : "") + (S.hist.length ? '<button class="quiet small" data-act="back">← Question précédente</button>' : "") +
       (findDeck(S.sess ? S.sess.deck : S.deck.id).builtin ? "" : '<button class="quiet small" data-act="play-edit">Corriger cette question</button>') + "</div>";
     h += '<p class="saved">Ta progression est enregistrée à chaque réponse.</p>';
@@ -3837,6 +3842,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-side-reveal") { S.one.sshown = true; render(); }
     else if (act === "one-side-next") { sidePick(S.one); render(); }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
+    else if (act === "one-back") { var ob = S.one; while (ob && ob.hist && ob.hist.length) { var pq = ob.hist.pop(); if (ownerDeck(pq)) { ob.q = pq; ob.shown = false; break; } } render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
       if (ok3) { S.one.ok++; delete R3[key3]; }
