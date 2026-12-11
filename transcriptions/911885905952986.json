@@ -1,0 +1,2189 @@
+{
+ "coup_fatal": [
+  {
+   "t": 2188,
+   "q": "Quel Français a écrit le Traité élémentaire de chimie\" paru en 1789 ?"
+  },
+  {
+   "t": 2194,
+   "q": "Quelle unité de distance a pour symbole \"km\" ?"
+  },
+  {
+   "t": 2204,
+   "q": "Quel est le métier de Véronique Jannot dans la série \"Pause-café\" ?"
+  },
+  {
+   "t": 2210,
+   "q": "A Ca AL Comment appelle-t-on le solde négatif d'un compte en banque ?"
+  },
+  {
+   "t": 2216,
+   "q": "En 1985, qui avait créé la veste col Mao que Jack Lang portait l'Assemblée ?"
+  },
+  {
+   "t": 2228,
+   "q": "A L'AN C4 9 Le 2 Quel est le principal ingrédient de tous les risottos ?"
+  },
+  {
+   "t": 2238,
+   "q": "A vŸ A PA Pour le compte de quel roi des Espagnes Hernan Cortés a-t-il conquis l'Empire aztèque au XVIe siècle ?"
+  },
+  {
+   "t": 2250,
+   "q": "Quel diable de Tasmanie, personnage des Looney Tunes, dévore tout sur son passage ?"
+  },
+  {
+   "t": 2260,
+   "q": "Quelle machine couper les têtes était surnommée \"la Veuve\" ou \"le Rasoir national\" ?"
+  },
+  {
+   "t": 2280,
+   "q": "Quel est le pluriel du mot \"canal\" ?"
+  },
+  {
+   "t": 2302,
+   "q": "Quel poison Socrate a-t-il été condamné boire ?"
+  },
+  {
+   "t": 2384,
+   "q": "Quand quelqu'un a la bouche ouverte d'étonnement, on dit \"qu'il en reste bouche... Meuh Ouille La ?"
+  },
+  {
+   "t": 2404,
+   "q": "Dans quel film d'animation a-t-on découvert Gru et les Minions ?"
+  },
+  {
+   "t": 2420,
+   "q": "En, 4 nd on... Dans quel film d'animation découvert Gru et les Minions Monstres Cie Trolls ?"
+  },
+  {
+   "t": 2460,
+   "q": "A quel siècle furent publiés les romans de Flaubert EE Au XVille siècle Au XIXe siècle ?"
+  },
+  {
+   "t": 2486,
+   "q": "De quelle région administrative la ville de Nantes dépend-elle ?"
+  },
+  {
+   "t": 2518,
+   "q": "Chez l'homme, sous quel nom connaît-on mieux le lentigo ?"
+  },
+  {
+   "t": 2540,
+   "q": "À Maître WCT ES id Chez l'homme, sous quel nom connaît-on mieux le lentigo Pat TE) de Et La LEE ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/100013947555166/videos/911885905952986/?idorvanity=1544969725524010",
+ "label": "07/05/2020",
+ "titre": "Facebook",
+ "date_emission": "2020-05-07",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1588,
+   "text": "Oui, il entraîne."
+  },
+  {
+   "t": 1590,
+   "text": "Antoine, le chanteur de Mijente."
+  },
+  {
+   "t": 1594,
+   "text": "Mijente, oui."
+  },
+  {
+   "t": 1596,
+   "text": "Mais Willy-William."
+  },
+  {
+   "t": 1598,
+   "text": "Oui, bien sûr."
+  },
+  {
+   "t": 1600,
+   "text": "Merci Paul."
+  },
+  {
+   "t": 1602,
+   "text": "Merci."
+  },
+  {
+   "t": 1604,
+   "text": "Willy-William, oui."
+  },
+  {
+   "t": 1619,
+   "text": "Christophe !"
+  },
+  {
+   "t": 1621,
+   "text": "Le photographe Ronny."
+  },
+  {
+   "t": 1623,
+   "text": "Willy-Rony."
+  },
+  {
+   "t": 1625,
+   "text": "Oui, ça marche."
+  },
+  {
+   "t": 1627,
+   "text": "Oui, il est Ronny, absolument."
+  },
+  {
+   "t": 1629,
+   "text": "Oui, il est Ronny."
+  },
+  {
+   "t": 1633,
+   "text": "Et on termine avec Paul Guiddy."
+  },
+  {
+   "t": 1636,
+   "text": "Le flic créé par Frère de Vargas, Willy."
+  },
+  {
+   "t": 1639,
+   "text": "Willy, c'est une mauvaise erreur."
+  },
+  {
+   "t": 1644,
+   "text": "Il n'y a pas de Willy chez Frère de Vargas."
+  },
+  {
+   "t": 1646,
+   "text": "Par contre, il y a Willy Wonka."
+  },
+  {
+   "t": 1649,
+   "text": "Dans Charlie et la chocolaterie."
+  },
+  {
+   "t": 1651,
+   "text": "Dans le Timber."
+  },
+  {
+   "t": 1653,
+   "text": "On passe à l'orange, aussi, des côtés de Paul."
+  },
+  {
+   "t": 1656,
+   "text": "Attention."
+  },
+  {
+   "t": 1658,
+   "text": "On va se serrer l'écoute, peut-être, pour la dernière question."
+  },
+  {
+   "t": 1660,
+   "text": "Parce que, messieurs, vous êtes tous trois à l'orange."
+  },
+  {
+   "t": 1663,
+   "text": "Quel écrivain est Américain?"
+  },
+  {
+   "t": 1666,
+   "text": "John Steinbeck."
+  },
+  {
+   "t": 1669,
+   "text": "Brad Easton Ellis."
+  },
+  {
+   "t": 1671,
+   "text": "Mark Twain. Edgar Allan Poe."
+  },
+  {
+   "t": 1673,
+   "text": "Rudyard Clickpick. Ernest Hemingway."
+  },
+  {
+   "t": 1676,
+   "text": "Jack London."
+  },
+  {
+   "t": 1678,
+   "text": "On ne fait aucune erreur."
+  },
+  {
+   "t": 1680,
+   "text": "Paul."
+  },
+  {
+   "t": 1682,
+   "text": "Eh bien, on va commencer par la lettre volée."
+  },
+  {
+   "t": 1687,
+   "text": "Edgar Allan Poe. Le corbeau."
+  },
+  {
+   "t": 1690,
+   "text": "C'est une bonne réponse."
+  },
+  {
+   "t": 1694,
+   "text": "Voici Edgar Allan Poe."
+  },
+  {
+   "t": 1696,
+   "text": "Amélie Arbasta."
+  },
+  {
+   "t": 1698,
+   "text": "Eté Amélie Arbasta."
+  },
+  {
+   "t": 1700,
+   "text": "Antoine."
+  },
+  {
+   "t": 1702,
+   "text": "Rudyard Clickpick."
+  },
+  {
+   "t": 1704,
+   "text": "Paul."
+  },
+  {
+   "t": 1706,
+   "text": "C'est le seul britannique."
+  },
+  {
+   "t": 1708,
+   "text": "Parce que..."
+  },
+  {
+   "t": 1710,
+   "text": "Non, mais alors là, vous le faites exprès."
+  },
+  {
+   "t": 1712,
+   "text": "Incroyable."
+  },
+  {
+   "t": 1714,
+   "text": "En plus, on vous demande d'éviter les..."
+  },
+  {
+   "t": 1716,
+   "text": "Steinbeck, c'est en quelque sorte les années 20,"
+  },
+  {
+   "t": 1721,
+   "text": "avec la Grande-Dépression et les raisons de la colère."
+  },
+  {
+   "t": 1724,
+   "text": "Brad Easton Ellis, il est plutôt contemporain."
+  },
+  {
+   "t": 1727,
+   "text": "Je n'ai pas trop lu."
+  },
+  {
+   "t": 1729,
+   "text": "Mark Twain, c'est Euclub Irifine."
+  },
+  {
+   "t": 1731,
+   "text": "Et puis Tom Sawyer."
+  },
+  {
+   "t": 1733,
+   "text": "Ernest Simingway, c'est le vieux homme et la mère, du coup."
+  },
+  {
+   "t": 1736,
+   "text": "Et Jack London, c'est Croblanc,"
+  },
+  {
+   "t": 1738,
+   "text": "ou l'appel de la forêt."
+  },
+  {
+   "t": 1740,
+   "text": "Et c'est des américains."
+  },
+  {
+   "t": 1742,
+   "text": "Oui, c'est l'appel du rouge, Antoine."
+  },
+  {
+   "t": 1745,
+   "text": "C'est qui, le rouge?"
+  },
+  {
+   "t": 1747,
+   "text": "D'aile."
+  },
+  {
+   "t": 1749,
+   "text": "Nous avons, d'un côté, Paul,"
+  },
+  {
+   "t": 1752,
+   "text": "de l'autre côté, Christophe, pour tenter"
+  },
+  {
+   "t": 1755,
+   "text": "de continuer cette belle aventure."
+  },
+  {
+   "t": 1758,
+   "text": "Eh bien, je vais affronter le maître de midi."
+  },
+  {
+   "t": 1761,
+   "text": "Il choisira mon destin."
+  },
+  {
+   "t": 1763,
+   "text": "D'accord."
+  },
+  {
+   "t": 1765,
+   "text": "Alors, Paul, tout à l'heure, nous avions les thèmes."
+  },
+  {
+   "t": 1768,
+   "text": "Rendez-vous au terrain..."
+  },
+  {
+   "t": 1771,
+   "text": "cornu. Rendez-vous au terrain cornu."
+  },
+  {
+   "t": 1775,
+   "text": "Du coup."
+  },
+  {
+   "t": 1776,
+   "text": "Bonjour. Bien évidemment."
+  },
+  {
+   "t": 1778,
+   "text": "Un cornu, du coup."
+  },
+  {
+   "t": 1780,
+   "text": "A tous nos amis, apparemment,"
+  },
+  {
+   "t": 1782,
+   "text": "accordent le zébut."
+  },
+  {
+   "t": 1786,
+   "text": "En terrain cornu, on a le yak."
+  },
+  {
+   "t": 1789,
+   "text": "On a le bison."
+  },
+  {
+   "t": 1791,
+   "text": "On a le gnaud."
+  },
+  {
+   "t": 1796,
+   "text": "À votre avis,"
+  },
+  {
+   "t": 1797,
+   "text": "quelle beau vie dévivante en Himalayas"
+  },
+  {
+   "t": 1800,
+   "text": "est indispensable à la vie des Tibetans?"
+  },
+  {
+   "t": 1804,
+   "text": "Le yak."
+  },
+  {
+   "t": 1807,
+   "text": "Le yak."
+  },
+  {
+   "t": 1811,
+   "text": "Plus de 6 000 mètres d'altitude, il peut aller."
+  },
+  {
+   "t": 1813,
+   "text": "Le gnaud, il est en Afrique."
+  },
+  {
+   "t": 1815,
+   "text": "Le bison, il est..."
+  },
+  {
+   "t": 1817,
+   "text": "Il y a le bison d'Europe et le bison d'Amérique."
+  },
+  {
+   "t": 1819,
+   "text": "Et le zébus, plutôt l'Afrique du Nord."
+  },
+  {
+   "t": 1821,
+   "text": "Donc le seul qui vient en Asie,"
+  },
+  {
+   "t": 1823,
+   "text": "l'Himalaya, c'est le yak."
+  },
+  {
+   "t": 1825,
+   "text": "Vous avez voulu"
+  },
+  {
+   "t": 1827,
+   "text": "mettre le maître de midi"
+  },
+  {
+   "t": 1829,
+   "text": "en péril."
+  },
+  {
+   "t": 1831,
+   "text": "Bien joué."
+  },
+  {
+   "t": 1832,
+   "text": "Bien joué, super Paul!"
+  },
+  {
+   "t": 1834,
+   "text": "Paul est sur un petit nuage."
+  },
+  {
+   "t": 1837,
+   "text": "Maman est aux anges."
+  },
+  {
+   "t": 1839,
+   "text": "Amour, amour, amour,"
+  },
+  {
+   "t": 1841,
+   "text": "qui est passé aux anges."
+  },
+  {
+   "t": 1843,
+   "text": "Regardez le bonheur, le plaisir."
+  },
+  {
+   "t": 1846,
+   "text": "Paul, pas cent trente, mille euros."
+  },
+  {
+   "t": 1849,
+   "text": "Sa canyote et va affronter Christophe pour l'heure."
+  },
+  {
+   "t": 1851,
+   "text": "Antoine, est-ce que vous êtes accompagné dans la vie?"
+  },
+  {
+   "t": 1854,
+   "text": "Dans la vie, non."
+  },
+  {
+   "t": 1856,
+   "text": "J'ai ma famille, mais je suis célibataire."
+  },
+  {
+   "t": 1858,
+   "text": "Et bien, ça tombe bien."
+  },
+  {
+   "t": 1860,
+   "text": "Maintenant, vous avez une enceinte sans fil."
+  },
+  {
+   "t": 1862,
+   "text": "Alors, une enceinte canard"
+  },
+  {
+   "t": 1864,
+   "text": "ou dinosaure, ou une enceinte."
+  },
+  {
+   "t": 1866,
+   "text": "La pincacus ou licor."
+  },
+  {
+   "t": 1868,
+   "text": "Voici pour vous, Antoine, cette enceinte lumineuse."
+  },
+  {
+   "t": 1870,
+   "text": "Allez, Bluto."
+  },
+  {
+   "t": 1872,
+   "text": "Merci d'être venu des hauts de France."
+  },
+  {
+   "t": 1874,
+   "text": "Et bien, venez, venez."
+  },
+  {
+   "t": 1876,
+   "text": "Vous amusez vous aussi avec nous."
+  },
+  {
+   "t": 1878,
+   "text": "Venez tenter votre chance dans la joie et la bonne humeur."
+  },
+  {
+   "t": 1884,
+   "text": "Inscription au 0-1-49-34-5-20."
+  },
+  {
+   "t": 1886,
+   "text": "Vous sur Maïté, fin le site."
+  },
+  {
+   "t": 1888,
+   "text": "On vous reçoit dès que possible."
+  },
+  {
+   "t": 1890,
+   "text": "Chers Christophe, un petit mot à Paul"
+  },
+  {
+   "t": 1892,
+   "text": "avant de commencer les hostilités."
+  },
+  {
+   "t": 1894,
+   "text": "Je vois qu'il y a quand même un très très bon niveau."
+  },
+  {
+   "t": 1896,
+   "text": "Paul est exceptionnel."
+  },
+  {
+   "t": 1898,
+   "text": "Je n'ai qu'à tirer mon chapeau"
+  },
+  {
+   "t": 1900,
+   "text": "et je ne sais pas si je vais faire ça."
+  },
+  {
+   "t": 1902,
+   "text": "Mais, je ne sais pas si je vais faire ça."
+  },
+  {
+   "t": 1904,
+   "text": "Mais, je ne sais pas si je vais faire ça."
+  },
+  {
+   "t": 1906,
+   "text": "Je n'ai qu'à tirer mon chapeau"
+  },
+  {
+   "t": 1908,
+   "text": "et à lui, c'était bonne chance."
+  },
+  {
+   "t": 1910,
+   "text": "Merci, Garret."
+  },
+  {
+   "t": 1912,
+   "text": "On se l'en rappelle."
+  },
+  {
+   "t": 1914,
+   "text": "On tire le chapeau au chérif."
+  },
+  {
+   "t": 1916,
+   "text": "Oui, on tire le chapeau au chérif."
+  },
+  {
+   "t": 1918,
+   "text": "Parce que effectivement, Garret avait dit que c'était le chérif étoilé."
+  },
+  {
+   "t": 1920,
+   "text": "Ah oui."
+  },
+  {
+   "t": 1922,
+   "text": "Merci."
+  },
+  {
+   "t": 1924,
+   "text": "C'est vraiment très sympathique."
+  },
+  {
+   "t": 1926,
+   "text": "Paul, est-ce que maintenant on est prêt à se concentrer ?"
+  },
+  {
+   "t": 1928,
+   "text": "Bonne chance, parfait."
+  },
+  {
+   "t": 1930,
+   "text": "Je dis toujours ça."
+  },
+  {
+   "t": 1932,
+   "text": "Voilà."
+  },
+  {
+   "t": 1934,
+   "text": "Je suis prêt."
+  },
+  {
+   "t": 1936,
+   "text": "Paul."
+  },
+  {
+   "t": 1938,
+   "text": "Quel animal est du chêchaya"
+  },
+  {
+   "t": 1940,
+   "text": "dans les aventures d'Alice au pays des merveilles ?"
+  },
+  {
+   "t": 1942,
+   "text": "Le chat."
+  },
+  {
+   "t": 1944,
+   "text": "Bravo."
+  },
+  {
+   "t": 1946,
+   "text": "Il se dit pas, il disparait."
+  },
+  {
+   "t": 1948,
+   "text": "Il est dis."
+  },
+  {
+   "t": 1950,
+   "text": "Christophe."
+  },
+  {
+   "t": 1952,
+   "text": "En 1989,"
+  },
+  {
+   "t": 1954,
+   "text": "quelle chanteuse belge interprétait"
+  },
+  {
+   "t": 1956,
+   "text": "tout pour un seul homme ?"
+  },
+  {
+   "t": 1958,
+   "text": "Moran."
+  },
+  {
+   "t": 1960,
+   "text": "Quel boisson peut-être de source ou plate ?"
+  },
+  {
+   "t": 1962,
+   "text": "Oui."
+  },
+  {
+   "t": 1964,
+   "text": "Petite pensée pour Moran qui nous a quitté."
+  },
+  {
+   "t": 1966,
+   "text": "Moran, on t'aime."
+  },
+  {
+   "t": 1968,
+   "text": "Coucou, Coucou, Coucou."
+  },
+  {
+   "t": 1981,
+   "text": "Si vous venez de nous rejoindre,"
+  },
+  {
+   "t": 1983,
+   "text": "je pensais à la mémoire et idétique de Paul."
+  },
+  {
+   "t": 1985,
+   "text": "J'ai une petite pensée pour tous les enfants"
+  },
+  {
+   "t": 1987,
+   "text": "qui travaillent de chez eux."
+  },
+  {
+   "t": 1989,
+   "text": "Bien sûr, c'est pas toujours évident,"
+  },
+  {
+   "t": 1991,
+   "text": "mais on aimerait bien avoir la mémoire de Paul quand même."
+  },
+  {
+   "t": 1993,
+   "text": "La mémoire du numéro de téléphone,"
+  },
+  {
+   "t": 1995,
+   "text": "comme je vous le disais en début d'émission,"
+  },
+  {
+   "t": 1997,
+   "text": "vous devez l'avoir 3680 maintenant,"
+  },
+  {
+   "t": 1999,
+   "text": "jusqu'à la fin de l'émission,"
+  },
+  {
+   "t": 2001,
+   "text": "vous vous appelez, vous envoyez le mot"
+  },
+  {
+   "t": 2003,
+   "text": "« Midi au 7, 13, 13 ». Pourquoi ?"
+  },
+  {
+   "t": 2005,
+   "text": "Parce que Isabelle, hier de l'Héro,"
+  },
+  {
+   "t": 2007,
+   "text": "a gagné une semaine en talation,"
+  },
+  {
+   "t": 2009,
+   "text": "mais là, l'un d'entre vous"
+  },
+  {
+   "t": 2011,
+   "text": "va être tiré au sort"
+  },
+  {
+   "t": 2013,
+   "text": "à la fin de l'émission"
+  },
+  {
+   "t": 2015,
+   "text": "et va gagner 15 000 euros"
+  },
+  {
+   "t": 2017,
+   "text": "puisque Paul va emporter en fin d'émission"
+  },
+  {
+   "t": 2019,
+   "text": "30 000 euros. 15 000 euros"
+  },
+  {
+   "t": 2021,
+   "text": "pour vous, net d'impôts."
+  },
+  {
+   "t": 2023,
+   "text": "Et je dois vous avouer que je vais vous appeler"
+  },
+  {
+   "t": 2025,
+   "text": "moi-même sur votre téléphone portable."
+  },
+  {
+   "t": 2027,
+   "text": "Donc profitez de la fin de l'émission"
+  },
+  {
+   "t": 2029,
+   "text": "jusqu'à la fin du générique."
+  },
+  {
+   "t": 2031,
+   "text": "Vous vous inscrivez"
+  },
+  {
+   "t": 2033,
+   "text": "et plus de 15 000 euros, je crois que ça vaut le coup."
+  },
+  {
+   "t": 2035,
+   "text": "En attendant, on retrouve évidemment"
+  },
+  {
+   "t": 2037,
+   "text": "Christophe, j'espère qu'il va pas nous mettre un PV"
+  },
+  {
+   "t": 2039,
+   "text": "face à Paul."
+  },
+  {
+   "t": 2047,
+   "text": "Bonjour à tous et bonjour à tous"
+  },
+  {
+   "t": 2049,
+   "text": "deux personnes extraordinaires à midi"
+  },
+  {
+   "t": 2051,
+   "text": "Christophe d'un côté très élégant"
+  },
+  {
+   "t": 2053,
+   "text": "notre éducateur sportif"
+  },
+  {
+   "t": 2055,
+   "text": "des finals dans les vaux."
+  },
+  {
+   "t": 2057,
+   "text": "J'aimerais bien que vous me coachiez,"
+  },
+  {
+   "t": 2059,
+   "text": "vous-z. Mais avec grand plaisir."
+  },
+  {
+   "t": 2061,
+   "text": "Et alors lui, il n'a plus besoin de coach, il saute au coach."
+  },
+  {
+   "t": 2063,
+   "text": "Évidemment, c'est Paul."
+  },
+  {
+   "t": 2065,
+   "text": "Merci."
+  },
+  {
+   "t": 2070,
+   "text": "Super Paul."
+  },
+  {
+   "t": 2072,
+   "text": "On se reconcentre pour la suite."
+  },
+  {
+   "t": 2074,
+   "text": "Ouais. Je suis prêt."
+  },
+  {
+   "t": 2076,
+   "text": "Top."
+  },
+  {
+   "t": 2078,
+   "text": "Quel Billy a été assassiné par le"
+  },
+  {
+   "t": 2080,
+   "text": "chérif Pat Garrett."
+  },
+  {
+   "t": 2082,
+   "text": "The Kid. Billy The Kid."
+  },
+  {
+   "t": 2084,
+   "text": "81 1881."
+  },
+  {
+   "t": 2086,
+   "text": "Bien sûr."
+  },
+  {
+   "t": 2088,
+   "text": "C'est parce que en fait"
+  },
+  {
+   "t": 2090,
+   "text": "en plus, Pat Garrett, ça me fait penser à Garrett."
+  },
+  {
+   "t": 2092,
+   "text": "Bien fait, un ancien candidat."
+  },
+  {
+   "t": 2094,
+   "text": "Il a été un chérif."
+  },
+  {
+   "t": 2096,
+   "text": "Oui."
+  },
+  {
+   "t": 2098,
+   "text": "Et moi, on m'a souvent dit que je ressemblais"
+  },
+  {
+   "t": 2100,
+   "text": "à... Une fois, on m'a dit que je ressemblais"
+  },
+  {
+   "t": 2102,
+   "text": "à Billy The Kid. Donc je ne suis pas le chérif."
+  },
+  {
+   "t": 2104,
+   "text": "Je suis le bandit."
+  },
+  {
+   "t": 2106,
+   "text": "Voilà. C'est tout ce qu'on avait à dire."
+  },
+  {
+   "t": 2108,
+   "text": "Du coup, Garrett ne m'a pas arrêté."
+  },
+  {
+   "t": 2110,
+   "text": "C'est choupeur. Moi, je dis félicitations."
+  },
+  {
+   "t": 2112,
+   "text": "Christophe."
+  },
+  {
+   "t": 2114,
+   "text": "En quelle année Charles de Gaulle"
+  },
+  {
+   "t": 2116,
+   "text": "est-il décédé?"
+  },
+  {
+   "t": 2118,
+   "text": "Je passe."
+  },
+  {
+   "t": 2120,
+   "text": "1970. De quelle série des années 80,"
+  },
+  {
+   "t": 2122,
+   "text": "je passe."
+  },
+  {
+   "t": 2124,
+   "text": "Dallas."
+  },
+  {
+   "t": 2126,
+   "text": "Par quel acronyme appelle-t-on couramment un procès verbal?"
+  },
+  {
+   "t": 2128,
+   "text": "Un PV."
+  },
+  {
+   "t": 2130,
+   "text": "Ça, vous savez, les PV ont encore pris."
+  },
+  {
+   "t": 2132,
+   "text": "J'en ai mis."
+  },
+  {
+   "t": 2134,
+   "text": "J'étais à SVP."
+  },
+  {
+   "t": 2136,
+   "text": "Agende surveillance de la voie publique."
+  },
+  {
+   "t": 2138,
+   "text": "Avant d'être éducateur sportif,"
+  },
+  {
+   "t": 2140,
+   "text": "j'ai travaillé au sein de la police municipale"
+  },
+  {
+   "t": 2142,
+   "text": "en tant que AISVP."
+  },
+  {
+   "t": 2144,
+   "text": "Et je donnais des contraventions au véhicule"
+  },
+  {
+   "t": 2146,
+   "text": "qui n'avait pas de..."
+  },
+  {
+   "t": 2148,
+   "text": "Je vous aime moins."
+  },
+  {
+   "t": 2150,
+   "text": "On parlera plus de coaching après."
+  },
+  {
+   "t": 2152,
+   "text": "Oui, oui."
+  },
+  {
+   "t": 2154,
+   "text": "Mais moins."
+  },
+  {
+   "t": 2156,
+   "text": "D'accord."
+  },
+  {
+   "t": 2158,
+   "text": "Paul."
+  },
+  {
+   "t": 2160,
+   "text": "Quel français a écrit le traité élémentaire de chimie"
+  },
+  {
+   "t": 2162,
+   "text": "paru en 1789?"
+  },
+  {
+   "t": 2164,
+   "text": "La voisillée."
+  },
+  {
+   "t": 2166,
+   "text": "Quelle unité de distance a pour symbol KM?"
+  },
+  {
+   "t": 2168,
+   "text": "Kilomètre."
+  },
+  {
+   "t": 2170,
+   "text": "Sur la voisine."
+  },
+  {
+   "t": 2172,
+   "text": "Jusoso."
+  },
+  {
+   "t": 2174,
+   "text": "Christophe."
+  },
+  {
+   "t": 2176,
+   "text": "Quel est le métier de Véronique"
+  },
+  {
+   "t": 2178,
+   "text": "Jeannot dans la série Pauze Café?"
+  },
+  {
+   "t": 2180,
+   "text": "Secrétaire."
+  },
+  {
+   "t": 2182,
+   "text": "Assistante sociale."
+  },
+  {
+   "t": 2184,
+   "text": "Comment appellent-on le solde négatif"
+  },
+  {
+   "t": 2186,
+   "text": "d'un compte en banque?"
+  },
+  {
+   "t": 2188,
+   "text": "Créditeur."
+  },
+  {
+   "t": 2190,
+   "text": "Le découvert."
+  },
+  {
+   "t": 2192,
+   "text": "En 1985, qui avait créé la veste"
+  },
+  {
+   "t": 2194,
+   "text": "à Colmau que Jack Lang portait"
+  },
+  {
+   "t": 2196,
+   "text": "à l'Assemblée?"
+  },
+  {
+   "t": 2198,
+   "text": "Thierry Mugler."
+  },
+  {
+   "t": 2200,
+   "text": "Quel est le principal ingrédient"
+  },
+  {
+   "t": 2202,
+   "text": "de tous les risottos?"
+  },
+  {
+   "t": 2204,
+   "text": "Le riz."
+  },
+  {
+   "t": 2206,
+   "text": "Attention."
+  },
+  {
+   "t": 2208,
+   "text": "Paul."
+  },
+  {
+   "t": 2210,
+   "text": "Pour le compte de quel roi des Espagnes"
+  },
+  {
+   "t": 2212,
+   "text": "Hernan Cortes a-t-il conquis l'Empire"
+  },
+  {
+   "t": 2214,
+   "text": "à Stécan XVIe siècle?"
+  },
+  {
+   "t": 2216,
+   "text": "Charles-Lukin."
+  },
+  {
+   "t": 2218,
+   "text": "Charles-Lukin est une bonne réponse."
+  },
+  {
+   "t": 2220,
+   "text": "Christophe."
+  },
+  {
+   "t": 2222,
+   "text": "Quel viable de Tasmania,"
+  },
+  {
+   "t": 2224,
+   "text": "personnage des Lunes et Toons"
+  },
+  {
+   "t": 2226,
+   "text": "dévore tout sur son passage?"
+  },
+  {
+   "t": 2228,
+   "text": "Taz."
+  },
+  {
+   "t": 2230,
+   "text": "Et oui c'est Taz."
+  },
+  {
+   "t": 2232,
+   "text": "Paul."
+  },
+  {
+   "t": 2234,
+   "text": "La veuve ou le rasoir national?"
+  },
+  {
+   "t": 2236,
+   "text": "La guillotine."
+  },
+  {
+   "t": 2238,
+   "text": "Ça vous fait rire."
+  },
+  {
+   "t": 2240,
+   "text": "J'allais dire que ça me connaît mais non."
+  },
+  {
+   "t": 2242,
+   "text": "Merci Paul, à tout de suite."
+  },
+  {
+   "t": 2244,
+   "text": "Christophe."
+  },
+  {
+   "t": 2246,
+   "text": "Qu'est-ce qu'elle est le puriel"
+  },
+  {
+   "t": 2248,
+   "text": "du mot canal?"
+  },
+  {
+   "t": 2250,
+   "text": "Cano."
+  },
+  {
+   "t": 2252,
+   "text": "Cano est une bonne réponse."
+  },
+  {
+   "t": 2254,
+   "text": "Attention à la guillotine."
+  },
+  {
+   "t": 2256,
+   "text": "C'est ça."
+  },
+  {
+   "t": 2258,
+   "text": "Je pense que ça va."
+  },
+  {
+   "t": 2260,
+   "text": "Il reste..."
+  },
+  {
+   "t": 2262,
+   "text": "Je suis en train de regarder le chronomètre."
+  },
+  {
+   "t": 2264,
+   "text": "Il vous reste douce centième."
+  },
+  {
+   "t": 2266,
+   "text": "Ça devrait le faire."
+  },
+  {
+   "t": 2268,
+   "text": "Attention Paul, on est concentrés."
+  },
+  {
+   "t": 2270,
+   "text": "Oui."
+  },
+  {
+   "t": 2272,
+   "text": "Paul."
+  },
+  {
+   "t": 2274,
+   "text": "Quel poison saucrate a-t-il été condamné à boire?"
+  },
+  {
+   "t": 2276,
+   "text": "La cigu."
+  },
+  {
+   "t": 2278,
+   "text": "On reste à cigu?"
+  },
+  {
+   "t": 2280,
+   "text": "Ça marche."
+  },
+  {
+   "t": 2282,
+   "text": "Christophe."
+  },
+  {
+   "t": 2284,
+   "text": "Quel aliment et la girole."
+  },
+  {
+   "t": 2286,
+   "text": "Et le champignon reste"
+  },
+  {
+   "t": 2288,
+   "text": "du côté de Paul"
+  },
+  {
+   "t": 2290,
+   "text": "qui est notre chéri."
+  },
+  {
+   "t": 2292,
+   "text": "Fadmini."
+  },
+  {
+   "t": 2295,
+   "text": "Merci."
+  },
+  {
+   "t": 2297,
+   "text": "Merci beaucoup."
+  },
+  {
+   "t": 2303,
+   "text": "Vous avez été génial jusqu'à cette histoire de PV."
+  },
+  {
+   "t": 2305,
+   "text": "Mais bon, vous allez pouvoir partir en voyage."
+  },
+  {
+   "t": 2307,
+   "text": "A vos souvenirs."
+  },
+  {
+   "t": 2309,
+   "text": "À ma définale."
+  },
+  {
+   "t": 2311,
+   "text": "Merci beaucoup."
+  },
+  {
+   "t": 2313,
+   "text": "Christophe."
+  },
+  {
+   "t": 2315,
+   "text": "À vous Bastille, de Chalet"
+  },
+  {
+   "t": 2317,
+   "text": "ou Maison d'Aude. Voici pour 3"
+  },
+  {
+   "t": 2319,
+   "text": "à 6 personnes."
+  },
+  {
+   "t": 2321,
+   "text": "Trois jours de rêve pour toute votre famille."
+  },
+  {
+   "t": 2323,
+   "text": "Paul qui tente"
+  },
+  {
+   "t": 2325,
+   "text": "le coup de maître"
+  },
+  {
+   "t": 2327,
+   "text": "à la somme maximale de 30 000 euros"
+  },
+  {
+   "t": 2329,
+   "text": "aujourd'hui."
+  },
+  {
+   "t": 2337,
+   "text": "Paul, on oublie tout. Il y a plus de chronomètre"
+  },
+  {
+   "t": 2339,
+   "text": "détendu."
+  },
+  {
+   "t": 2341,
+   "text": "Quand quelqu'un"
+  },
+  {
+   "t": 2343,
+   "text": "à la bouche ouverte d'étonnement"
+  },
+  {
+   "t": 2345,
+   "text": "on dit qu'il en reste"
+  },
+  {
+   "t": 2347,
+   "text": "de bouche."
+  },
+  {
+   "t": 2349,
+   "text": "Soit bouche meu"
+  },
+  {
+   "t": 2351,
+   "text": "ou alors une bouche"
+  },
+  {
+   "t": 2353,
+   "text": "ouille"
+  },
+  {
+   "t": 2355,
+   "text": "ou l'autre."
+  },
+  {
+   "t": 2357,
+   "text": "Il y a"
+  },
+  {
+   "t": 2359,
+   "text": "bouche"
+  },
+  {
+   "t": 2361,
+   "text": "et"
+  },
+  {
+   "t": 2363,
+   "text": "c'est une bonne"
+  },
+  {
+   "t": 2365,
+   "text": "question suivante"
+  },
+  {
+   "t": 2367,
+   "text": "dans quel film d'animation"
+  },
+  {
+   "t": 2373,
+   "text": "a-t-on découvert"
+  },
+  {
+   "t": 2375,
+   "text": "Gru et les Mignons"
+  },
+  {
+   "t": 2377,
+   "text": "un Gru"
+  },
+  {
+   "t": 2379,
+   "text": "S"
+  },
+  {
+   "t": 2381,
+   "text": "Monstres et Gombani"
+  },
+  {
+   "t": 2383,
+   "text": "S Trolls"
+  },
+  {
+   "t": 2385,
+   "text": "S L'Op"
+  },
+  {
+   "t": 2387,
+   "text": "Moi je dis Gru plutôt"
+  },
+  {
+   "t": 2389,
+   "text": "mais après"
+  },
+  {
+   "t": 2391,
+   "text": "parce que Gru et les Mignons"
+  },
+  {
+   "t": 2393,
+   "text": "parce que j'ai toujours abisou de l'entendre comme ça"
+  },
+  {
+   "t": 2395,
+   "text": "D'accord mais il va me dire"
+  },
+  {
+   "t": 2397,
+   "text": "non c'est dans moi mocher mes chans"
+  },
+  {
+   "t": 2399,
+   "text": "du coup"
+  },
+  {
+   "t": 2401,
+   "text": "c'est l'autre tu pense"
+  },
+  {
+   "t": 2403,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2405,
+   "text": "Il y a"
+  },
+  {
+   "t": 2407,
+   "text": "moi mocher mes chans"
+  },
+  {
+   "t": 2409,
+   "text": "cette Gru"
+  },
+  {
+   "t": 2415,
+   "text": "Donc on dit pas Gru on dit Gru"
+  },
+  {
+   "t": 2417,
+   "text": "oui ok"
+  },
+  {
+   "t": 2419,
+   "text": "La question suivante"
+  },
+  {
+   "t": 2421,
+   "text": "est à quelle siècle furent publiés"
+  },
+  {
+   "t": 2423,
+   "text": "les romans de Flaubert"
+  },
+  {
+   "t": 2427,
+   "text": "18ème siècle"
+  },
+  {
+   "t": 2429,
+   "text": "19ème siècle"
+  },
+  {
+   "t": 2431,
+   "text": "ou l'autre"
+  },
+  {
+   "t": 2433,
+   "text": "comme Flaubert est un écrivain du réalisme"
+  },
+  {
+   "t": 2435,
+   "text": "c'est le 19ème"
+  },
+  {
+   "t": 2438,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2440,
+   "text": "il y a au 20ème siècle"
+  },
+  {
+   "t": 2442,
+   "text": "c'est le 19ème siècle"
+  },
+  {
+   "t": 2446,
+   "text": "et c'est une bonne question"
+  },
+  {
+   "t": 2452,
+   "text": "plus que deux questions"
+  },
+  {
+   "t": 2454,
+   "text": "de quelle région administrative"
+  },
+  {
+   "t": 2456,
+   "text": "la ville de Nantes"
+  },
+  {
+   "t": 2458,
+   "text": "dépend-elle"
+  },
+  {
+   "t": 2460,
+   "text": "les pays de la Loire"
+  },
+  {
+   "t": 2462,
+   "text": "la Bretagne"
+  },
+  {
+   "t": 2464,
+   "text": "l'autre"
+  },
+  {
+   "t": 2466,
+   "text": "pays de la Loire"
+  },
+  {
+   "t": 2468,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2470,
+   "text": "il y a"
+  },
+  {
+   "t": 2472,
+   "text": "la Nouvelle Aquitaine"
+  },
+  {
+   "t": 2474,
+   "text": "ce pays de la Loire"
+  },
+  {
+   "t": 2476,
+   "text": "et"
+  },
+  {
+   "t": 2478,
+   "text": "c'est une bonne question"
+  },
+  {
+   "t": 2481,
+   "text": "tout le monde est avec Paul"
+  },
+  {
+   "t": 2483,
+   "text": "il encourage à bien répondre"
+  },
+  {
+   "t": 2485,
+   "text": "chez"
+  },
+  {
+   "t": 2487,
+   "text": "l'homme"
+  },
+  {
+   "t": 2489,
+   "text": "sous quel nom connait-on mieux"
+  },
+  {
+   "t": 2493,
+   "text": "le Lantigo"
+  },
+  {
+   "t": 2495,
+   "text": "L-E-N-T-I-G-O"
+  },
+  {
+   "t": 2499,
+   "text": "l'antigo"
+  },
+  {
+   "t": 2501,
+   "text": "S"
+  },
+  {
+   "t": 2503,
+   "text": "le grain de beauté"
+  },
+  {
+   "t": 2505,
+   "text": "la rosacée"
+  },
+  {
+   "t": 2509,
+   "text": "l'autre"
+  },
+  {
+   "t": 2511,
+   "text": "le grain de beauté"
+  },
+  {
+   "t": 2513,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2515,
+   "text": "l'exemple"
+  },
+  {
+   "t": 2517,
+   "text": "c'est"
+  },
+  {
+   "t": 2519,
+   "text": "un peu"
+  },
+  {
+   "t": 2536,
+   "text": "d'excèsion pour la bière quand même"
+  },
+  {
+   "t": 2538,
+   "text": "quand j'ai vu les autres c'était bon je sais pas"
+  },
+  {
+   "t": 2540,
+   "text": "Paul"
+  },
+  {
+   "t": 2542,
+   "text": "tu peux aller voir maman"
+  },
+  {
+   "t": 2544,
+   "text": "si tu veux l'embrasser c'est de l'avec plaisir"
+  },
+  {
+   "t": 2546,
+   "text": "vraiment c'est un"
+  },
+  {
+   "t": 2548,
+   "text": "un des plus beaux moments"
+  },
+  {
+   "t": 2550,
+   "text": "des 12 coups de mini que nous"
+  },
+  {
+   "t": 2552,
+   "text": "vivons en ce moment"
+  },
+  {
+   "t": 2554,
+   "text": "c'est"
+  },
+  {
+   "t": 2556,
+   "text": "une histoire extraordinaire qui est en train"
+  },
+  {
+   "t": 2558,
+   "text": "de se dessiner aujourd'hui"
+  },
+  {
+   "t": 2561,
+   "text": "un garçon fantastique qui a dit oui"
+  },
+  {
+   "t": 2563,
+   "text": "moi aussi je peux être"
+  },
+  {
+   "t": 2565,
+   "text": "de midi"
+  },
+  {
+   "t": 2567,
+   "text": "je voulais"
+  },
+  {
+   "t": 2569,
+   "text": "aussi"
+  },
+  {
+   "t": 2571,
+   "text": "souhaiter quelque chose aussi"
+  },
+  {
+   "t": 2573,
+   "text": "ce jour du 7 mai aussi"
+  },
+  {
+   "t": 2575,
+   "text": "je voulais souhaiter"
+  },
+  {
+   "t": 2577,
+   "text": "un bon ailleurs serre à ma tente"
+  },
+  {
+   "t": 2579,
+   "text": "parce qu'elle est né le 7 mai 64 ans"
+  },
+  {
+   "t": 2581,
+   "text": "et bien voilà elle est pour"
+  },
+  {
+   "t": 2583,
+   "text": "elle cette victoire"
+  },
+  {
+   "t": 2585,
+   "text": "je passe le bonjour aussi"
+  },
+  {
+   "t": 2587,
+   "text": "à l'école de bayan à istre"
+  },
+  {
+   "t": 2589,
+   "text": "où elle enseigne à toutes les qui pensent"
+  },
+  {
+   "t": 2591,
+   "text": "et autres aux élèves et"
+  },
+  {
+   "t": 2593,
+   "text": "aux aides aussi maternelles"
+  },
+  {
+   "t": 2595,
+   "text": "et bien c'est super merci Paul"
+  },
+  {
+   "t": 2597,
+   "text": "et destination"
+  },
+  {
+   "t": 2599,
+   "text": "l'étoile"
+  },
+  {
+   "t": 2601,
+   "text": "mystérieuse"
+  },
+  {
+   "t": 2603,
+   "text": "attention attention"
+  },
+  {
+   "t": 2610,
+   "text": "il y a du son voici la barre de son"
+  },
+  {
+   "t": 2612,
+   "text": "et oui offrez vous un son cinéma"
+  },
+  {
+   "t": 2614,
+   "text": "confortablement installé dans votre salon"
+  },
+  {
+   "t": 2616,
+   "text": "à cette barre de son et son caisson de base"
+  },
+  {
+   "t": 2618,
+   "text": "puissance de 360 watts"
+  },
+  {
+   "t": 2620,
+   "text": "connectivité bluetooth"
+  },
+  {
+   "t": 2622,
+   "text": "caisson de base sans fil qui peut être positionné partout"
+  },
+  {
+   "t": 2624,
+   "text": "mode de son nocturne"
+  },
+  {
+   "t": 2626,
+   "text": "pour réduire l'intensité des pics sonores"
+  },
+  {
+   "t": 2628,
+   "text": "pour ne pas réveiller la maison mais"
+  },
+  {
+   "t": 2630,
+   "text": "valeur du son très haute gamme"
+  },
+  {
+   "t": 2632,
+   "text": "349 euros"
+  },
+  {
+   "t": 2634,
+   "text": "alors Paul ce n'est pas tout ces cadeaux sont également"
+  },
+  {
+   "t": 2636,
+   "text": "peut-être pour vous avec ce fantastique"
+  },
+  {
+   "t": 2638,
+   "text": "voyage au japon pour 2 personnes"
+  },
+  {
+   "t": 2640,
+   "text": "c'est du jamais vu au 2 scoop"
+  },
+  {
+   "t": 2642,
+   "text": "c'est vrai il y a aussi la barque à moteur"
+  },
+  {
+   "t": 2644,
+   "text": "il y a le matériel de pêche"
+  },
+  {
+   "t": 2646,
+   "text": "l'overboard"
+  },
+  {
+   "t": 2648,
+   "text": "le multi grill de robot pâtissier le casse de réalité"
+  },
+  {
+   "t": 2650,
+   "text": "virtuelle la télé 4k la chocolat"
+  },
+  {
+   "t": 2652,
+   "text": "il y a la tondeuse de jardin la console"
+  },
+  {
+   "t": 2654,
+   "text": "de jeu la batterie la trompette la moto de compète"
+  },
+  {
+   "t": 2656,
+   "text": "pour les ados d'élage de 14 ans"
+  },
+  {
+   "t": 2658,
+   "text": "et nous avons évidemment la voiture"
+  },
+  {
+   "t": 2660,
+   "text": "oui valeur de l'étoile 28.217 euros"
+  },
+  {
+   "t": 2662,
+   "text": "et zet"
+  },
+  {
+   "t": 2664,
+   "text": "je vous aurais bien mis là"
+  },
+  {
+   "t": 2666,
+   "text": "mais vous avez vu la salle"
+  },
+  {
+   "t": 2668,
+   "text": "ah oui que voulez vous"
+  },
+  {
+   "t": 2670,
+   "text": "enfin"
+  },
+  {
+   "t": 2672,
+   "text": "alors"
+  },
+  {
+   "t": 2674,
+   "text": "alors"
+  },
+  {
+   "t": 2676,
+   "text": "alors hier"
+  },
+  {
+   "t": 2678,
+   "text": "Paul a proposé"
+  },
+  {
+   "t": 2680,
+   "text": "avant"
+  },
+  {
+   "t": 2682,
+   "text": "avant on a proposé"
+  },
+  {
+   "t": 2684,
+   "text": "pire moissin"
+  },
+  {
+   "t": 2686,
+   "text": "aujourd'hui Paul réfléchit"
+  },
+  {
+   "t": 2688,
+   "text": "et ben on va dire"
+  },
+  {
+   "t": 2690,
+   "text": "John Hurt"
+  },
+  {
+   "t": 2692,
+   "text": "l'acteur des fountains"
+  },
+  {
+   "t": 2694,
+   "text": "l'acteur des fountains"
+  },
+  {
+   "t": 2696,
+   "text": "John Hurt décompte"
+  },
+  {
+   "t": 2698,
+   "text": "3"
+  },
+  {
+   "t": 2700,
+   "text": "maman réfléchit"
+  },
+  {
+   "t": 2706,
+   "text": "habillé tout en verre aujourd'hui"
+  },
+  {
+   "t": 2708,
+   "text": "la moitié tout en verre"
+  },
+  {
+   "t": 2710,
+   "text": "et c'est"
+  },
+  {
+   "t": 2712,
+   "text": "et j'ai eu"
+  },
+  {
+   "t": 2714,
+   "text": "ah la la la la"
+  },
+  {
+   "t": 2716,
+   "text": "j'ai eu un peu peur"
+  },
+  {
+   "t": 2718,
+   "text": "donc maman est en verre alors"
+  },
+  {
+   "t": 2720,
+   "text": "du coup en verre"
+  },
+  {
+   "t": 2722,
+   "text": "comme l'étoile"
+  },
+  {
+   "t": 2724,
+   "text": "on reste en verre"
+  },
+  {
+   "t": 2726,
+   "text": "tout le monde se met en verre"
+  },
+  {
+   "t": 2728,
+   "text": "c'est bientôt l'été, au-dessous d'un"
+  },
+  {
+   "t": 2730,
+   "text": "votre canyote Paul c'est la va-t-on"
+  },
+  {
+   "t": 2732,
+   "text": "à 7100 euros"
+  },
+  {
+   "t": 2734,
+   "text": "à demain"
+  },
+  {
+   "t": 2736,
+   "text": "à demain"
+  },
+  {
+   "t": 2738,
+   "text": "voilà c'en est terminé pour aujourd'hui"
+  },
+  {
+   "t": 2740,
+   "text": "j'espère que vous allez passer un très joli moment"
+  },
+  {
+   "t": 2742,
+   "text": "et je vous rappelle une dernière fois que c'est"
+  },
+  {
+   "t": 2744,
+   "text": "aujourd'hui je dis que je vais vous"
+  },
+  {
+   "t": 2746,
+   "text": "appeler directement dans un instant"
+  },
+  {
+   "t": 2748,
+   "text": "le temps que lui ici est bien évidemment"
+  },
+  {
+   "t": 2750,
+   "text": "face le tri de tous les numéros de téléphone"
+  },
+  {
+   "t": 2752,
+   "text": "et je vais vous appeler pour vous faire"
+  },
+  {
+   "t": 2754,
+   "text": "gagner 15 000 euros"
+  },
+  {
+   "t": 2756,
+   "text": "oui oui oui oui oui"
+  },
+  {
+   "t": 2758,
+   "text": "3680 le mot midi au 71313"
+  },
+  {
+   "t": 2760,
+   "text": "par texto par sms"
+  },
+  {
+   "t": 2762,
+   "text": "à partir de maintenant vous le savez"
+  },
+  {
+   "t": 2764,
+   "text": "il y a 12 minutes"
+  },
+  {
+   "t": 2766,
+   "text": "pour cumuler tous les numéros dont le vôtre"
+  },
+  {
+   "t": 2768,
+   "text": "je vous souhaite un très joli jeudi"
+  },
+  {
+   "t": 2770,
+   "text": "faites attention bien sûr"
+  },
+  {
+   "t": 2772,
+   "text": "restons encore et toujours chez nous"
+  },
+  {
+   "t": 2774,
+   "text": "je vous envoie ces petites fleurettes de mon jardin"
+  },
+  {
+   "t": 2776,
+   "text": "pour vous souhaiter"
+  },
+  {
+   "t": 2778,
+   "text": "un bon appétit !"
+  },
+  {
+   "t": 2780,
+   "text": "ah oui pardon"
+  },
+  {
+   "t": 2782,
+   "text": "on en est au café"
+  },
+  {
+   "t": 2784,
+   "text": "la tasse de ma grand-mère"
+  }
+ ],
+ "ecran": []
+}
