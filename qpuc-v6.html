@@ -125,6 +125,7 @@ button:focus-visible, .drop:focus-visible, .chip:focus-within { outline: 3px sol
 .answer { background: var(--tint); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
 .answer .tag { font-family: var(--f-label); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 .answer .a { font-size: 26px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.answer .a, .qt, .qa { white-space: pre-line; }
 .src { font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
 
 .res { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: baseline; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
@@ -2927,6 +2928,22 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }, function () { if (manual) { S.msg = { t: "Impossible de charger la carte (hors ligne ?).", err: true }; render(); } });
   }
   setTimeout(function () { try { carteRefresh(false); } catch (e) {} }, 1500);
+  // decks préparés par Claude (decks-claude.json dans le dépôt) : ajoute les decks et les cartes qui manquent, sans toucher à tes modifications
+  function prepImport() {
+    S.msg = { t: "Import des decks préparés…" }; render();
+    return fetch("decks-claude.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (o) {
+      var nd = 0, nq = 0;
+      (o.decks || []).filter(validDeck).forEach(function (x) {
+        var d = findDeck(x.id);
+        if (!d) { d = { id: x.id, name: x.name, created: Date.now(), questions: [], synced: false, folder: typeof x.folder === "string" ? x.folder : "", mt: 0 }; S.decks.push(d); nd++; }
+        var seen = {}; d.questions.forEach(function (q) { seen[nrm(q.q)] = 1; });
+        toQs(x.questions).forEach(function (q) { var k = nrm(q.q); if (k && !seen[k]) { seen[k] = 1; d.questions.push(q); nq++; } });
+        d.synced = false;
+      });
+      sortDecks(); persist();
+      S.msg = { t: nd || nq ? "Decks préparés importés : " + plural(nd, "nouveau deck", "nouveaux decks") + ", " + plural(nq, "carte ajoutée", "cartes ajoutées") + "." : "Les decks préparés sont déjà à jour." }; render();
+    }, function () { S.msg = { t: "Impossible de charger les decks préparés (hors ligne, ou aucun deck publié).", err: true }; render(); });
+  }
   function cartePanel() {
     var c = carteData(), h = '<details id="d-carte"' + (COPEN ? " open" : "") + '><summary>Importer depuis la Carte des savoirs</summary><div class="stack">';
     if (!c) return h + '<p class="lead">La carte n’est pas encore chargée sur cet appareil. Charge sa dernière version publiée.</p><button data-act="carte-load">Charger la carte</button></div></details>';
@@ -3127,8 +3144,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 23</div><div class="stack">' +
-      '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button></div>' +
+    return '<div class="card tools2"><div class="kind">Outils · version 24</div><div class="stack">' +
+      '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
   }
@@ -3901,6 +3918,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
     else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
+    else if (act === "prep-import") { prepImport(); }
     else if (act === "ls-free") { var rr = lsFree(); var nst = S.decks.filter(function (d) { return !d.builtin && !d._stored; }).map(function (d) { return d.name + " (" + d.questions.length + " q.)"; });
       dkDb().then(function (db) { S.lsRep += " Base du navigateur : " + (db ? "disponible" : "INDISPONIBLE") + ". Séries non gardées ici : " + (nst.length ? nst.join(" ; ") : "aucune") + "."; render(); }); S.lsRep = "Espace du navigateur : " + Math.round(rr.before / 1000) + " Ko → " + Math.round(rr.after / 1000) + " Ko (limite ≈ 5000 Ko). Plus gros éléments : " + rr.top.join(" ; ") + "."; S.localFull = false; persist(); render(); }
     else if (act === "qe-cut") { splitAt(+b.getAttribute("data-i")); }

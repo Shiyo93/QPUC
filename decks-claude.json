@@ -1,0 +1,722 @@
+{
+ "decks": [
+  {
+   "id": "prep-presidents-us",
+   "name": "Présidents des États-Unis",
+   "folder": "Decks préparés",
+   "questions": [
+    {
+     "q": "1er président des États-Unis",
+     "a": "George Washington\n\nNaissance : 22 février 1732, Pope's Creek (comté de Westmoreland, Colonie de Virginie)\nMort : 14 décembre 1799, Mount Vernon (Virginie)\nMandat : 1789-1797\nParti : Aucun (sans étiquette)\nVice-président : John Adams\n\nÀ retenir :\n• Commandant en chef de l'armée continentale à partir de 1775\n• Le traité de Paris de 1783 reconnaît l'indépendance, il démissionne de son commandement en décembre 1783\n• Élu à l'unanimité en 1789 puis réélu en 1792\n• N'appartient à aucun parti politique\n• Refuse un troisième mandat et fixe l'usage de deux mandats\nAnecdote : Il n'a jamais habité la Maison-Blanche, qui n'existait pas encore, et il est mort en 1799, un an avant le transfert de la capitale dans la ville qui porte son nom"
+    },
+    {
+     "q": "2e président des États-Unis",
+     "a": "John Adams\n\nNaissance : 30 octobre 1735, Braintree (aujourd'hui Quincy, Massachusetts)\nMort : 4 juillet 1826, Quincy (Massachusetts)\nMandat : 1797-1801\nParti : Parti fédéraliste\nVice-président : Thomas Jefferson\n\nÀ retenir :\n• Premier vice-président des États-Unis, sous Washington\n• Élu fin 1796 face à Jefferson, investi le 4 mars 1797\n• Quasi-guerre navale avec la France pendant son mandat\n• Lois sur les étrangers et la sédition (Alien and Sedition Acts) de 1798\n• Premier président à habiter la Maison-Blanche, installé le 1er novembre 1800\nAnecdote : Il est mort le 4 juillet 1826, le même jour que Jefferson, cinquante ans après la Déclaration d'indépendance"
+    },
+    {
+     "q": "3e président des États-Unis",
+     "a": "Thomas Jefferson\n\nNaissance : 13 avril 1743, Shadwell (comté d'Albemarle, Colonie de Virginie)\nMort : 4 juillet 1826, Monticello (Virginie)\nMandat : 1801-1809\nParti : Parti démocrate-républicain\nVice-présidents : Aaron Burr, George Clinton\n\nÀ retenir :\n• L'un des principaux rédacteurs de la Déclaration d'indépendance en 1776\n• Achat de la Louisiane à la France en 1803\n• Expédition de Lewis et Clark de 1804 à 1806\n• Embargo Act de décembre 1807\n• Vice-présidents : Burr de 1801 à 1805 puis Clinton de 1805 à 1809\nAnecdote : Il est mort le 4 juillet 1826, cinquante ans jour pour jour après l'adoption de la Déclaration d'indépendance"
+    },
+    {
+     "q": "4e président des États-Unis",
+     "a": "James Madison\n\nNaissance : 16 mars 1751, Port Conway (Virginie)\nMort : 28 juin 1836, Montpelier (Virginie)\nMandat : 1809-1817\nParti : Parti démocrate-républicain\nVice-présidents : George Clinton, Elbridge Gerry\n\nÀ retenir :\n• Surnommé le père de la Constitution\n• Présente les dix premiers amendements (Bill of Rights)\n• Guerre de 1812 contre le Royaume-Uni\n• Les Britanniques prennent Washington et brûlent le Capitole et la Maison-Blanche le 24 août 1814\n• Ses deux vice-présidents sont morts en fonction : Clinton le 20 avril 1812 et Gerry le 23 novembre 1814\nAnecdote : Il mesurait environ 1,63 m et est considéré comme le plus petit des présidents"
+    },
+    {
+     "q": "5e président des États-Unis",
+     "a": "James Monroe\n\nNaissance : 28 avril 1758, comté de Westmoreland (Virginie)\nMort : 4 juillet 1831, New York\nMandat : 1817-1825\nParti : Parti démocrate-républicain\nVice-président : Daniel D. Tompkins\n\nÀ retenir :\n• Doctrine Monroe énoncée en 1823\n• Compromis du Missouri de 1820\n• Traité Adams-Onís de 1819 : l'Espagne cède la Floride\n• Période dite de l'ère des bons sentiments\n• Réélu en 1820 avec tous les grands électeurs sauf un\nAnecdote : La capitale du Liberia, Monrovia, porte son nom"
+    },
+    {
+     "q": "6e président des États-Unis",
+     "a": "John Quincy Adams\n\nNaissance : 11 juillet 1767, Braintree (Massachusetts)\nMort : 23 février 1848, Washington\nMandat : 1825-1829\nParti : Parti démocrate-républicain\nVice-président : John C. Calhoun\n\nÀ retenir :\n• Fils du deuxième président John Adams\n• Élu par la Chambre des représentants après l'élection de 1824\n• Secrétaire d'État de Monroe de 1817 à 1825\n• Un seul mandat, Jackson lui succède en 1829\n• Représentant du Massachusetts de 1831 à sa mort\nAnecdote : Il a défendu en 1841 devant la Cour suprême les Africains de l'Amistad, qui ont été libérés"
+    },
+    {
+     "q": "7e président des États-Unis",
+     "a": "Andrew Jackson\n\nNaissance : 15 mars 1767, région des Waxhaws (frontière entre les deux Carolines)\nMort : 8 juin 1845, The Hermitage (près de Nashville, Tennessee)\nMandat : 1829-1837\nParti : Parti démocrate\nVice-présidents : John C. Calhoun, Martin Van Buren\n\nÀ retenir :\n• Vainqueur de la bataille de La Nouvelle-Orléans le 8 janvier 1815\n• Premier président issu du Parti démocrate\n• Indian Removal Act signé le 28 mai 1830\n• Veto contre la Seconde Banque des États-Unis en 1832\n• Vice-présidents : Calhoun jusqu'à sa démission en décembre 1832 puis Van Buren de 1833 à 1837\nAnecdote : Le 30 janvier 1835, un déséquilibré tire sur lui au Capitole et ses deux pistolets font long feu"
+    },
+    {
+     "q": "8e président des États-Unis",
+     "a": "Martin Van Buren\n\nNaissance : 5 décembre 1782, Kinderhook (New York)\nMort : 24 juillet 1862, Kinderhook (New York)\nMandat : 1837-1841\nParti : Parti démocrate\nVice-président : Richard Mentor Johnson\n\nÀ retenir :\n• Premier président né citoyen des États-Unis\n• Vice-président de Jackson de 1833 à 1837\n• Panique de 1837 et crise économique dès le début de son mandat\n• Battu par Harrison en 1840 (234 voix de grands électeurs contre 60)\n• Candidat du Free Soil Party en 1848\nAnecdote : Sa langue maternelle était le néerlandais, il est le seul président dont l'anglais n'était pas la langue première"
+    },
+    {
+     "q": "9e président des États-Unis",
+     "a": "William Henry Harrison\n\nNaissance : 9 février 1773, Berkeley Plantation (comté de Charles City, Virginie)\nMort : 4 avril 1841, Washington\nMandat : 1841 (4 mars - 4 avril)\nParti : Parti whig\nVice-président : John Tyler\n\nÀ retenir :\n• Mandat le plus court de l'histoire, un mois environ\n• Vainqueur de la bataille de Tippecanoe le 7 novembre 1811\n• Slogan de 1840 : Tippecanoe and Tyler Too\n• Premier président mort en cours de mandat\n• Élu en 1840 face à Van Buren\nAnecdote : Son discours d'investiture, le plus long de l'histoire (près de deux heures), a été prononcé par temps froid et humide sans manteau ni chapeau"
+    },
+    {
+     "q": "10e président des États-Unis",
+     "a": "John Tyler\n\nNaissance : 29 mars 1790, comté de Charles City (Virginie)\nMort : 18 janvier 1862, Richmond (Virginie)\nMandat : 1841-1845 (4 avril 1841 - 4 mars 1845)\nParti : Parti whig\nVice-président : aucun\n\nÀ retenir :\n• Premier vice-président devenu président à la mort de son prédécesseur\n• Exclu du Parti whig en septembre 1841 après ses vetos sur la banque nationale\n• L'annexation du Texas est votée par le Congrès dans les derniers jours de son mandat\n• Pas de vice-président pendant son mandat\n• Rallié à la Confédération et élu à son Congrès peu avant sa mort\nAnecdote : Il a eu quinze enfants, un record pour un président, le dernier alors qu'il avait 70 ans"
+    },
+    {
+     "q": "11e président des États-Unis",
+     "a": "James K. Polk\n\nNaissance : 2 novembre 1795, Pineville (comté de Mecklenburg, Caroline du Nord)\nMort : 15 juin 1849, Nashville (Tennessee)\nMandat : 1845-1849\nParti : Parti démocrate\nVice-président : George M. Dallas\n\nÀ retenir :\n• Premier candidat surprise (dark horse) à devenir président, choisi en 1844\n• Guerre américano-mexicaine de 1846 à 1848\n• Accord sur l'Oregon avec le Royaume-Uni en 1846 (49e parallèle)\n• Le Mexique cède la Californie et une grande partie du Sud-Ouest en 1848\n• N'a pas brigué de second mandat comme promis\nAnecdote : Il est mort trois mois après son départ de la Maison-Blanche"
+    },
+    {
+     "q": "12e président des États-Unis",
+     "a": "Zachary Taylor\n\nNaissance : 24 novembre 1784, Barboursville (Virginie)\nMort : 9 juillet 1850, Washington\nMandat : 1849-1850 (4 mars 1849 - 9 juillet 1850)\nParti : Parti whig\nVice-président : Millard Fillmore\n\nÀ retenir :\n• Général devenu héros de la guerre américano-mexicaine (bataille de Buena Vista en 1847)\n• Surnommé Old Rough and Ready\n• Élu en 1848 contre le démocrate Lewis Cass\n• Mort en cours de mandat\n• Débats sur l'esclavage dans les territoires pris au Mexique, menant au compromis de 1850\nAnecdote : Il n'avait jamais voté avant 1848"
+    },
+    {
+     "q": "13e président des États-Unis",
+     "a": "Millard Fillmore\n\nNaissance : 7 janvier 1800, Moravia (comté de Cayuga, New York)\nMort : 8 mars 1874, Buffalo (New York)\nMandat : 1850-1853 (9 juillet 1850 - 4 mars 1853)\nParti : Parti whig\nVice-président : aucun\n\nÀ retenir :\n• Devient président à la mort de Taylor, dont il était le vice-président\n• Compromis de 1850\n• Envoie le commodore Perry au Japon en 1852\n• Dernier président issu du Parti whig\n• Candidat du Parti américain (Know Nothing) en 1856\nAnecdote : Il a grandi dans une famille de fermiers très pauvres et a été mis en apprentissage chez un fabricant de tissu"
+    },
+    {
+     "q": "14e président des États-Unis",
+     "a": "Franklin Pierce\n\nNaissance : 23 novembre 1804, Hillsborough (New Hampshire)\nMort : 8 octobre 1869, Concord (New Hampshire)\nMandat : 1853-1857\nParti : Parti démocrate\nVice-président : William R. King\n\nÀ retenir :\n• Gadsden Purchase de 1853 avec le Mexique\n• Loi Kansas-Nebraska de mai 1854, qui provoque des violences au Kansas\n• Montée des tensions sur l'esclavage\n• Non reconduit par son parti en 1856, Buchanan est désigné\n• Vice-président King : serment à La Havane le 24 mars 1853, mort le 18 avril 1853\nAnecdote : Son fils Benjamin, 11 ans, est mort le 6 janvier 1853 dans un accident de train, avant son investiture"
+    },
+    {
+     "q": "15e président des États-Unis",
+     "a": "James Buchanan\n\nNaissance : 23 avril 1791, Cove Gap (Pennsylvanie)\nMort : 1er juin 1868, Lancaster (Pennsylvanie)\nMandat : 1857-1861\nParti : Parti démocrate\nVice-président : John C. Breckinridge\n\nÀ retenir :\n• Seul président resté célibataire\n• Soutient la décision Dred Scott de la Cour suprême en 1857\n• Panique économique de 1857\n• Sept États font sécession avant son départ\n• Raid de John Brown à Harpers Ferry en 1859\nAnecdote : Son vice-président Breckinridge est le plus jeune de l'histoire (36 ans à son entrée en fonction)"
+    },
+    {
+     "q": "16e président des États-Unis",
+     "a": "Abraham Lincoln\n\nNaissance : 12 février 1809, près de Hodgenville (Kentucky)\nMort : 15 avril 1865, Washington\nMandat : 1861-1865 (4 mars 1861 - 15 avril 1865)\nParti : Parti républicain\nVice-présidents : Hannibal Hamlin, Andrew Johnson\n\nÀ retenir :\n• Président pendant la guerre de Sécession\n• Proclamation d'émancipation en vigueur le 1er janvier 1863\n• Discours de Gettysburg le 19 novembre 1863\n• Le Congrès adopte le 13e amendement le 31 janvier 1865 et il est ratifié le 6 décembre 1865, après sa mort\n• Tiré par John Wilkes Booth au théâtre Ford le 14 avril 1865 et mort le lendemain matin\nAnecdote : Il est le seul président à avoir obtenu un brevet (n° 6469 en 1849, pour soulever les bateaux au-dessus des bas-fonds)"
+    },
+    {
+     "q": "17e président des États-Unis",
+     "a": "Andrew Johnson\n\nNaissance : 29 décembre 1808, Raleigh (Caroline du Nord)\nMort : 31 juillet 1875, Elizabethton (Tennessee)\nMandat : 1865-1869 (15 avril 1865 - 4 mars 1869)\nParti : Union nationale (démocrate)\nVice-président : aucun\n\nÀ retenir :\n• Il devient président après l'assassinat d'Abraham Lincoln, dont il était le vice-président depuis le 4 mars 1865.\n• Il veut réintégrer vite les États du Sud sans garanties pour les droits des Afro-Américains.\n• Il met son veto à des lois de Reconstruction que le Congrès adopte malgré lui.\n• Il est destitué par la Chambre en février 1868 puis acquitté par le Sénat à une voix près.\n• L'achat de l'Alaska a lieu en 1867 sous son mandat.\nAnecdote : Apprenti tailleur, il s'enfuit en 1824 et son employeur publie un avis de récompense."
+    },
+    {
+     "q": "18e président des États-Unis",
+     "a": "Ulysses S. Grant\n\nNaissance : 27 avril 1822, Point Pleasant (Ohio)\nMort : 23 juillet 1885, Mount McGregor, près de Saratoga Springs (New York)\nMandat : 1869-1877 (4 mars 1869 - 4 mars 1877)\nParti : Républicain\nVice-présidents : Schuyler Colfax (1869-1873), Henry Wilson (1873-1875)\n\nÀ retenir :\n• Général en chef de l'Union, il obtient la reddition de Lee à Appomattox en 1865.\n• La prise de Vicksburg en 1863 donne à l'Union le contrôle du Mississippi.\n• Lincoln le promeut lieutenant-général en mars 1864 et lui confie le commandement de toutes les armées de l'Union.\n• Le 15e amendement sur le droit de vote des Afro-Américains est adopté sous sa présidence.\n• Son second mandat est marqué par la panique de 1873 et des scandales de corruption.\nAnecdote : Ses camarades de West Point l'appelaient « Sam » et ses initiales U. S. évoquaient Uncle Sam."
+    },
+    {
+     "q": "19e président des États-Unis",
+     "a": "Rutherford B. Hayes\n\nNaissance : 4 octobre 1822, Delaware (Ohio)\nMort : 17 janvier 1893, Fremont (Ohio)\nMandat : 1877-1881 (4 mars 1877 - 4 mars 1881). Le 4 mars 1877 tombant un dimanche, il prête serment en privé le samedi 3 mars à la Maison-Blanche puis en public le 5 mars.\nParti : Républicain\nVice-président : William A. Wheeler\n\nÀ retenir :\n• Il est élu en 1876 dans une élection très contestée, avec 185 voix contre 184 au Collège électoral.\n• Une commission électorale tranche en sa faveur par 8 voix contre 7.\n• En 1877, il retire les dernières troupes fédérales du Sud, ce qui met fin à la Reconstruction.\n• Il met son veto au Bland-Allison Act sur l'argent-métal mais le Congrès passe outre en 1878.\n• En 1877, il envoie des troupes fédérales lors de la grande grève des chemins de fer, à la demande des autorités locales ou des États.\nAnecdote : Il prête serment en secret le 3 mars 1877 dans le Red Room de la Maison-Blanche."
+    },
+    {
+     "q": "20e président des États-Unis",
+     "a": "James A. Garfield\n\nNaissance : 19 novembre 1831, Orange (Ohio)\nMort : 19 septembre 1881, Elberon (New Jersey)\nMandat : 1881 (4 mars - 19 septembre)\nParti : Républicain\nVice-président : Chester A. Arthur\n\nÀ retenir :\n• Il est élu neuf fois de suite à la Chambre des représentants à partir de 1862.\n• Général pendant la guerre de Sécession, il combat notamment à Shiloh et à Chickamauga.\n• Il obtient l'investiture républicaine de 1880 au 36e tour de scrutin.\n• Le 2 juillet 1881, il est blessé par balle par Charles Guiteau, un quémandeur de poste.\n• Il meurt le 19 septembre 1881 et devient le deuxième président assassiné.\nAnecdote : Alexander Graham Bell a mis au point une balance d'induction pour localiser la balle mais l'appareil n'a rien donné de concluant."
+    },
+    {
+     "q": "21e président des États-Unis",
+     "a": "Chester A. Arthur\n\nNaissance : 5 octobre 1829, Fairfield (Vermont)\nMort : 18 novembre 1886, New York\nMandat : 1881-1885 (19 septembre 1881 - 4 mars 1885). Convention retenue : Garfield meurt le soir du 19 septembre, Arthur prête un premier serment à New York à 2 h 15 le 20 septembre, puis un serment public à Washington le 22 septembre.\nParti : Républicain\nVice-président : aucun\n\nÀ retenir :\n• Il devient président à la mort de Garfield dont il était le vice-président.\n• Il signe en janvier 1883 le Pendleton Act qui crée le recrutement de fonctionnaires au mérite.\n• Son administration lance la modernisation de la marine.\n• Le Chinese Exclusion Act de 1882 suspend l'immigration chinoise pour dix ans.\n• Atteint de la maladie de Bright, il n'est pas réinvesti en 1884 et les républicains choisissent Blaine.\nAnecdote : En 1854, jeune avocat, il défend Elizabeth Jennings, expulsée d'un tramway new-yorkais parce qu'elle était noire, et elle obtient 250 dollars en 1855."
+    },
+    {
+     "q": "22e président des États-Unis",
+     "a": "Grover Cleveland\n\nNaissance : 18 mars 1837, Caldwell (New Jersey)\nMort : 24 juin 1908, Princeton (New Jersey)\nMandat : 1885-1889 (4 mars 1885 - 4 mars 1889)\nParti : Démocrate\nVice-président : Thomas A. Hendricks (4 mars - 25 novembre 1885)\n\nÀ retenir :\n• Il est le premier président élu pour deux mandats non consécutifs, rejoint depuis par Donald Trump.\n• En 1887, il approuve la loi créant l'Interstate Commerce Commission.\n• Il bat Blaine en 1884 puis perd en 1888 face à Benjamin Harrison, malgré plus de voix populaires.\n• Hendricks meurt le 25 novembre 1885, ce qui conduit au Presidential Succession Act de 1886.\n• Le poste de vice-président reste vacant jusqu'à la fin de son premier mandat.\nAnecdote : En 1884, ses adversaires lancent « Ma, Ma, where's my Pa ? » à propos d'un enfant attribué à Cleveland."
+    },
+    {
+     "q": "23e président des États-Unis",
+     "a": "Benjamin Harrison\n\nNaissance : 20 août 1833, North Bend (Ohio)\nMort : 13 mars 1901, Indianapolis (Indiana)\nMandat : 1889-1893 (4 mars 1889 - 4 mars 1893)\nParti : Républicain\nVice-président : Levi P. Morton\n\nÀ retenir :\n• Il est le 23e président, petit-fils du président William Henry Harrison.\n• Le McKinley Tariff de 1890 fixe des droits de douane parmi les plus élevés de l'époque.\n• Le Sherman Antitrust Act permet de combattre les trusts.\n• Six nouveaux États entrent dans l'Union sous son mandat, un record.\n• Il perd en 1892 face à Cleveland, qu'il avait battu en 1888.\nAnecdote : En 1888, il gagne avec environ 90 000 voix populaires de moins que Cleveland, par 233 voix contre 168 au Collège électoral."
+    },
+    {
+     "q": "24e président des États-Unis",
+     "a": "Grover Cleveland\n\nNaissance : 18 mars 1837, Caldwell (New Jersey)\nMort : 24 juin 1908, Princeton (New Jersey)\nMandat : 1893-1897 (4 mars 1893 - 4 mars 1897)\nParti : Démocrate\nVice-président : Adlai E. Stevenson\n\nÀ retenir :\n• Son second mandat suit celui de Benjamin Harrison, qu'il bat en 1892.\n• La panique de 1893 débute en mai et provoque une grave dépression.\n• En juillet 1894, il envoie la troupe à Chicago contre la grève Pullman.\n• En mars 1893, il retire du Sénat le traité d'annexion d'Hawaï après le renversement de la reine.\n• Il est le premier président à porter deux numéros (22e et 24e), rejoint par Trump (45e et 47e).\nAnecdote : En 1893, il subit en secret une opération d'une tumeur à bord du yacht Oneida pour ne pas affoler Wall Street."
+    },
+    {
+     "q": "25e président des États-Unis",
+     "a": "William McKinley\n\nNaissance : 29 janvier 1843, Niles (Ohio)\nMort : 14 septembre 1901, Buffalo (New York)\nMandat : 1897-1901 (4 mars 1897 - 14 septembre 1901)\nParti : Républicain\nVice-présidents : Garret Hobart (1897 - mort le 21 novembre 1899), Theodore Roosevelt (4 mars - 14 septembre 1901)\n\nÀ retenir :\n• Le Congrès déclare la guerre à l'Espagne le 25 avril 1898 et les États-Unis obtiennent Porto Rico, Guam et les Philippines.\n• Hawaï est annexée en 1898.\n• Il signe le tarif Dingley en 1897.\n• Il soutient l'étalon-or et signe le Gold Standard Act en 1900.\n• Il est tiré le 6 septembre 1901 à Buffalo par l'anarchiste Leon Czolgosz et meurt huit jours plus tard.\nAnecdote : En 1896, il mène une campagne depuis le porche de sa maison de Canton au lieu de parcourir le pays."
+    },
+    {
+     "q": "26e président des États-Unis",
+     "a": "Theodore Roosevelt\n\nNaissance : 27 octobre 1858, New York\nMort : 6 janvier 1919, Sagamore Hill, Oyster Bay (New York)\nMandat : 1901-1909 (14 septembre 1901 - 4 mars 1909). McKinley meurt à 2 h 15 le 14 septembre et Roosevelt prête serment l'après-midi même à Buffalo.\nParti : Républicain\nVice-président : Charles W. Fairbanks (1905-1909)\n\nÀ retenir :\n• À 42 ans, il est le plus jeune président de l'histoire.\n• Il supervise la construction du canal de Panama.\n• Il reçoit le prix Nobel de la paix 1906 pour avoir aidé à négocier la fin de la guerre russo-japonaise.\n• Son administration crée cinq parcs nationaux et protège environ 230 millions d'acres.\n• Sa politique intérieure s'appelle le Square Deal, avec par exemple la dissolution du trust Northern Securities.\nAnecdote : Il n'était vice-président que depuis 194 jours quand McKinley est mort."
+    },
+    {
+     "q": "27e président des États-Unis",
+     "a": "William Howard Taft\n\nNaissance : 15 septembre 1857, Cincinnati (Ohio)\nMort : 8 mars 1930, Washington\nMandat : 1909-1913 (4 mars 1909 - 4 mars 1913)\nParti : Républicain\nVice-président : James S. Sherman (1909 - mort le 30 octobre 1912)\n\nÀ retenir :\n• Il est le premier gouverneur civil des Philippines à partir de 1901.\n• Son administration lance 99 poursuites antitrust, plus que celle de Roosevelt.\n• Il pousse l'adoption du 16e amendement qui crée l'impôt sur le revenu.\n• Il finit troisième de l'élection de 1912 avec 8 grands électeurs, Utah et Vermont.\n• Nommé par Harding, il est juge en chef de la Cour suprême de 1921 à 1930, et son lobbying fait passer le Judiciary Act de 1925.\nAnecdote : Il est le seul homme à avoir été président et juge en chef des États-Unis."
+    },
+    {
+     "q": "28e président des États-Unis",
+     "a": "Woodrow Wilson\n\nNaissance : 28 décembre 1856, Staunton (Virginie)\nMort : 3 février 1924, Washington\nMandat : 1913-1921 (4 mars 1913 - 4 mars 1921)\nParti : Démocrate\nVice-président : Thomas R. Marshall\n\nÀ retenir :\n• Le 2 avril 1917, il demande au Congrès de déclarer la guerre à l'Allemagne.\n• En janvier 1918, il présente ses Quatorze points.\n• Il plaide pour la Société des Nations mais les États-Unis n'y adhèrent jamais.\n• Il reçoit le prix Nobel de la paix 1919, remis en décembre 1920.\n• Un AVC le 2 octobre 1919 le laisse en partie paralysé.\nAnecdote : En décembre 1918, il séjourne en France du 14 au 25 décembre avant la conférence de la paix."
+    },
+    {
+     "q": "29e président des États-Unis",
+     "a": "Warren G. Harding\n\nNaissance : 2 novembre 1865, Blooming Grove (Ohio)\nMort : 2 août 1923, San Francisco (Californie)\nMandat : 1921-1923 (4 mars 1921 - 2 août 1923)\nParti : Républicain\nVice-président : Calvin Coolidge\n\nÀ retenir :\n• Il convoque la conférence navale de Washington de 1921-1922 qui limite les flottes.\n• Le scandale du Teapot Dome conduit Albert Fall, secrétaire à l'Intérieur, en prison pour corruption.\n• Son administration réduit fortement l'immigration venue d'Europe du Sud et de l'Est.\n• Le directeur du Bureau des vétérans, Charles Forbes, est condamné pour malversations.\n• Il meurt en cours de mandat et Coolidge lui succède.\nAnecdote : Il meurt le soir du 2 août 1923 à l'hôtel Palace de San Francisco pendant que sa femme lui lit un article de magazine."
+    },
+    {
+     "q": "30e président des États-Unis",
+     "a": "Calvin Coolidge\n\nNaissance : 4 juillet 1872, Plymouth Notch (Vermont)\nMort : 5 janvier 1933, Northampton (Massachusetts)\nMandat : 1923-1929 (2 août 1923 - 4 mars 1929). Convention retenue : Harding meurt le soir du 2 août, Coolidge prête serment à 2 h 47 dans la nuit du 3 août, puis une seconde fois le 21 août à Washington.\nParti : Républicain\nVice-président : Charles G. Dawes (1925-1929)\n\nÀ retenir :\n• Sa gestion de la grève de la police de Boston en 1919 le rend célèbre.\n• Il devient président à la mort de Harding en 1923 et est élu en 1924.\n• Il soutient les baisses d'impôts voulues par Andrew Mellon, en 1924 et 1926.\n• Il signe en 1928 le pacte Briand-Kellogg.\n• Il annonce en 1927 qu'il ne se représentera pas.\nAnecdote : Il prête serment à la lampe à pétrole, dans la maison familiale du Vermont, devant son père notaire."
+    },
+    {
+     "q": "31e président des États-Unis",
+     "a": "Herbert Hoover\n\nNaissance : 10 août 1874, West Branch (Iowa)\nMort : 20 octobre 1964, New York\nMandat : 1929-1933 (4 mars 1929 - 4 mars 1933)\nParti : Républicain\nVice-président : Charles Curtis\n\nÀ retenir :\n• Le krach boursier d'octobre 1929 marque le début de la Grande Dépression.\n• Il signe en 1930 la loi Hawley-Smoot, protectionniste, qui aggrave la crise.\n• Début 1932, le chômage approche 25 % de la population active.\n• Il perd en 1932 face à Franklin D. Roosevelt, 59 grands électeurs contre 472.\n• Charles Curtis est son vice-président de 1929 à 1933.\nAnecdote : Il demande Lou Henry en mariage par télégramme depuis l'Australie avant leur mariage en février 1899."
+    },
+    {
+     "q": "32e président des États-Unis",
+     "a": "Franklin D. Roosevelt\n\nNaissance : 30 janvier 1882, Hyde Park (New York)\nMort : 12 avril 1945, Warm Springs (Géorgie)\nMandat : 1933-1945 (4 mars 1933 - 12 avril 1945)\nParti : Démocrate\nVice-présidents : John Nance Garner (1933-1941), Henry A. Wallace (1941-1945), Harry S. Truman (20 janvier - 12 avril 1945)\n\nÀ retenir :\n• Il est le seul président élu quatre fois (1932, 1936, 1940 et 1944).\n• Son New Deal combat la Grande Dépression et crée la Sécurité sociale.\n• Après Pearl Harbor, il engage les États-Unis dans la guerre.\n• Le 22e amendement, adopté après sa mort, limite à deux les mandats.\n• Il meurt en cours de quatrième mandat.\nAnecdote : Le 15 février 1933 à Miami, alors président élu, il échappe à un attentat et le maire de Chicago Anton Cermak est mortellement blessé."
+    },
+    {
+     "q": "33e président des États-Unis",
+     "a": "Harry S. Truman\n\nNaissance : 8 mai 1884, Lamar (Missouri)\nMort : 26 décembre 1972, Kansas City (Missouri)\nMandat : 1945-1953 (12 avril 1945 - 20 janvier 1953)\nParti : Démocrate\nVice-président : Alben W. Barkley (1949-1953)\n\nÀ retenir :\n• Il devient président à la mort de Roosevelt le 12 avril 1945.\n• Hiroshima (6 août 1945) et Nagasaki (9 août 1945) sont bombardées sous sa présidence.\n• Il prononce le 12 mars 1947 le discours qui fonde la doctrine Truman.\n• Le plan Marshall est voté par le Congrès en avril 1948.\n• Le traité de l'Atlantique Nord (OTAN) est signé le 4 avril 1949.\n• Il renvoie le général MacArthur le 11 avril 1951.\nAnecdote : Le S de son nom n'abrège aucun prénom. C'est un compromis entre les noms de ses deux grands-pères."
+    },
+    {
+     "q": "34e président des États-Unis",
+     "a": "Dwight D. Eisenhower\n\nNaissance : 14 octobre 1890, Denison (Texas)\nMort : 28 mars 1969, Washington (district de Columbia)\nMandat : 1953-1961\nParti : Républicain\nVice-président : Richard Nixon\n\nÀ retenir :\n• Il est réélu le 6 novembre 1956.\n• Il annonce l'armistice de Corée le 26 juillet 1953.\n• Après le lancement de Spoutnik (4 octobre 1957), il propose en avril 1958 une agence civile pour l'espace.\n• La loi du 29 juin 1956 finance le réseau d'autoroutes inter-États.\n• Il envoie des troupes fédérales à Little Rock en septembre 1957.\n• Dans son discours d'adieu du 17 janvier 1961, il met en garde contre le complexe militaro-industriel.\nAnecdote : Son slogan de campagne « I like Ike » est resté célèbre."
+    },
+    {
+     "q": "35e président des États-Unis",
+     "a": "John F. Kennedy\n\nNaissance : 29 mai 1917, Brookline (Massachusetts)\nMort : 22 novembre 1963, Dallas (Texas)\nMandat : 1961-1963 (20 janvier 1961 - 22 novembre 1963)\nParti : Démocrate\nVice-président : Lyndon B. Johnson\n\nÀ retenir :\n• Il est assassiné à Dallas le 22 novembre 1963.\n• Le débarquement de la baie des Cochons échoue le 17 avril 1961.\n• La crise des missiles de Cuba éclate en octobre 1962.\n• Le 25 mai 1961, il demande au Congrès de viser la Lune.\n• Il signe le traité d'interdiction partielle des essais nucléaires en 1963.\nAnecdote : Pendant la Seconde Guerre mondiale, son patrouilleur PT-109 est coulé par un destroyer japonais."
+    },
+    {
+     "q": "36e président des États-Unis",
+     "a": "Lyndon B. Johnson\n\nNaissance : 27 août 1908, Stonewall (Texas)\nMort : 22 janvier 1973, San Antonio (Texas), après un malaise à son ranch\nMandat : 1963-1969 (22 novembre 1963 - 20 janvier 1969)\nParti : Démocrate\nVice-président : Hubert Humphrey (1965-1969)\n\nÀ retenir :\n• Il est élu vice-président en 1960 et succède à Kennedy le 22 novembre 1963.\n• Il signe le Civil Rights Act le 2 juillet 1964.\n• Il quitte le pouvoir le 20 janvier 1969 avec une très faible popularité.\nAnecdote : Il prête serment à bord d'Air Force One à Dallas devant la juge Sarah T. Hughes."
+    },
+    {
+     "q": "37e président des États-Unis",
+     "a": "Richard Nixon\n\nNaissance : 9 janvier 1913, Yorba Linda (Californie)\nMort : 22 avril 1994, New York (État de New York)\nMandat : 1969-1974 (20 janvier 1969 - 9 août 1974)\nParti : Républicain\nVice-présidents : Spiro Agnew, Gerald Ford\n\nÀ retenir :\n• Il arrive en Chine le 21 février 1972.\n• Il se rend à Moscou pour un sommet avec les Soviétiques en mai 1972.\n• Les accords de paix de Paris sont signés le 27 janvier 1973.\n• Il lance en 1970 la création de l'agence de protection de l'environnement (EPA).\n• Agnew démissionne en octobre 1973 et Ford le remplace.\n• Il démissionne à cause du Watergate et Ford lui succède le 9 août 1974.\nAnecdote : Il est le premier président américain à démissionner."
+    },
+    {
+     "q": "38e président des États-Unis",
+     "a": "Gerald Ford\n\nNaissance : 14 juillet 1913, Omaha (Nebraska)\nMort : 26 décembre 2006, Rancho Mirage (Californie)\nMandat : 1974-1977 (9 août 1974 - 20 janvier 1977)\nParti : Républicain\nVice-président : Nelson Rockefeller\n\nÀ retenir :\n• Il devient vice-président en décembre 1973 après la démission d'Agnew.\n• Il succède à Nixon le 9 août 1974.\n• Il gracie Nixon le 8 septembre 1974.\n• Il perd l'élection de 1976 face à Jimmy Carter par 297 grands électeurs contre 240.\nAnecdote : Il n'a jamais été élu ni président ni vice-président par le collège électoral."
+    },
+    {
+     "q": "39e président des États-Unis",
+     "a": "Jimmy Carter\n\nNaissance : 1er octobre 1924, Plains (Géorgie)\nMort : 29 décembre 2024, Plains (Géorgie)\nMandat : 1977-1981\nParti : Démocrate\nVice-président : Walter Mondale\n\nÀ retenir :\n• Il bat Gerald Ford à l'élection de 1976.\n• Les accords de Camp David sont négociés en septembre 1978.\n• Les traités sur le canal de Panama figurent parmi ses réussites.\n• La crise des otages en Iran commence le 4 novembre 1979.\n• L'opération de sauvetage de Desert One échoue le 25 avril 1980.\n• Le comité olympique américain vote le boycott des Jeux de Moscou en avril 1980.\nAnecdote : Le jour de son investiture, il a remonté Pennsylvania Avenue à pied avec sa famille."
+    },
+    {
+     "q": "40e président des États-Unis",
+     "a": "Ronald Reagan\n\nNaissance : 6 février 1911, Tampico (Illinois)\nMort : 5 juin 2004, Los Angeles (Californie)\nMandat : 1981-1989\nParti : Républicain\nVice-président : George H. W. Bush\n\nÀ retenir :\n• Il est blessé par balle lors d'un attentat le 30 mars 1981.\n• Il licencie les contrôleurs aériens grévistes le 5 août 1981.\n• Sa politique de baisses d'impôts et de déréglementation est surnommée « Reaganomics ».\n• Il signe le traité INF avec Gorbatchev le 7 décembre 1987.\n• Il était démocrate avant de rejoindre les républicains en 1962.\nAnecdote : Son surnom « The Gipper » vient de son rôle dans le film Knute Rockne, All American (1940)."
+    },
+    {
+     "q": "41e président des États-Unis",
+     "a": "George H. W. Bush\n\nNaissance : 12 juin 1924, Milton (Massachusetts)\nMort : 30 novembre 2018, Houston (Texas)\nMandat : 1989-1993\nParti : Républicain\nVice-président : Dan Quayle\n\nÀ retenir :\n• Il lance la campagne aérienne contre l'Irak le 17 janvier 1991 (guerre du Golfe).\n• L'invasion du Panama en décembre 1989 mène à la reddition de Noriega en janvier 1990.\n• Il négocie l'ALENA avec le Canada et le Mexique.\n• La réunification allemande a lieu le 3 octobre 1990 pendant sa présidence.\n• Il perd l'élection du 3 novembre 1992 face à Bill Clinton après avoir rompu sa promesse « no new taxes ».\nAnecdote : Pilote pendant la guerre, il est abattu le 2 septembre 1944 et perd ses deux équipiers."
+    },
+    {
+     "q": "42e président des États-Unis",
+     "a": "Bill Clinton\n\nNaissance : 19 août 1946, Hope (Arkansas)\nMandat : 1993-2001\nParti : Démocrate\nVice-président : Al Gore\n\nÀ retenir :\n• Il succède à George H. W. Bush en 1993.\n• Il signe l'ALENA le 8 décembre 1993.\n• Il préside la signature de la déclaration de principes d'Oslo le 13 septembre 1993.\n• Son mandat voit la plus longue expansion économique en temps de paix du pays.\n• La Chambre le met en accusation le 19 décembre 1998 et le Sénat l'acquitte le 12 février 1999.\nAnecdote : Il a serré la main de John F. Kennedy en juillet 1963."
+    },
+    {
+     "q": "43e président des États-Unis",
+     "a": "George W. Bush\n\nNaissance : 6 juillet 1946, New Haven (Connecticut)\nMandat : 2001-2009\nParti : Républicain\nVice-président : Dick Cheney\n\nÀ retenir :\n• Il est élu en 2000 et la Cour suprême arrête le recomptage en Floride le 12 décembre 2000.\n• Après les attentats du 11 septembre 2001, il lance la guerre en Afghanistan le 7 octobre 2001.\n• Il déclare la guerre à l'Irak le 19 mars 2003.\n• Il confie à Tom Ridge un bureau de la sécurité intérieure dès septembre 2001.\n• Il signe en octobre 2008 un plan de sauvetage bancaire de 700 milliards de dollars.\nAnecdote : Refusé à la faculté de droit de l'université du Texas en 1970, il obtient un MBA à Harvard en 1975."
+    },
+    {
+     "q": "44e président des États-Unis",
+     "a": "Barack Obama\n\nNaissance : 4 août 1961, Honolulu (Hawaï)\nMandat : 2009-2017\nParti : Démocrate\nVice-président : Joe Biden\n\nÀ retenir :\n• Il est le premier président afro-américain.\n• Il signe le plan de relance le 17 février 2009 face à la crise économique.\n• Sa réforme de l'assurance maladie est promulguée le 23 mars 2010.\n• Les républicains reprennent la Chambre aux élections du 2 novembre 2010.\n• La Cour suprême valide le mariage homosexuel dans tout le pays le 26 juin 2015.\nAnecdote : Il reçoit le prix Nobel de la paix en 2009."
+    },
+    {
+     "q": "45e président des États-Unis",
+     "a": "Donald Trump\n\nNaissance : 14 juin 1946, Queens (New York)\nMandat : 2017-2021\nParti : Républicain\nVice-président : Mike Pence\n\nÀ retenir :\n• Il bat Hillary Clinton en 2016 avec 304 grands électeurs contre 227.\n• Il signe le 22 décembre 2017 une loi fiscale qui baisse les impôts sur les sociétés et les hauts revenus.\n• Il annonce le 1er juin 2017 le retrait des États-Unis de l'accord de Paris sur le climat.\n• Il nomme trois juges à la Cour suprême : Gorsuch, Kavanaugh et Barrett.\n• Il est mis en accusation le 18 décembre 2019 et le 13 janvier 2021, puis acquitté par le Sénat.\nAnecdote : Mike Pence a départagé un vote au Sénat pour Betsy DeVos en 2017, une première pour une nomination de ministre."
+    },
+    {
+     "q": "46e président des États-Unis",
+     "a": "Joe Biden\n\nNaissance : 20 novembre 1942, Scranton (Pennsylvanie)\nMandat : 2021-2025 (20 janvier 2021 - 20 janvier 2025)\nParti : Démocrate\nVice-président : Kamala Harris\n\nÀ retenir :\n• Il est sénateur du Delaware de 1973 à 2009.\n• Il est vice-président d'Obama de 2009 à 2017.\n• Il prend ses fonctions le 20 janvier 2021, deux semaines après l'assaut du Capitole.\n• Il renonce à un second mandat le 21 juillet 2024 et soutient Kamala Harris.\n• Il quitte la Maison-Blanche le 20 janvier 2025 le jour de l'investiture de Trump.\nAnecdote : En 1972, un mois après son élection au Sénat, sa femme et sa fille meurent dans un accident de la route."
+    },
+    {
+     "q": "47e président des États-Unis",
+     "a": "Donald Trump\n\nNaissance : 14 juin 1946, Queens (New York)\nMandat : 2025- (depuis le 20 janvier 2025)\nParti : Républicain\nVice-président : J. D. Vance\n\nÀ retenir :\n• Il bat Kamala Harris à l'élection de 2024.\n• Il est investi le 20 janvier 2025 avec J. D. Vance comme vice-président.\n• Il annonce en février 2025 des droits de douane de 25 % sur le Canada et le Mexique.\n• Il crée le 20 janvier 2025 le département de l'Efficacité gouvernementale (DOGE).\n• Il retire de nouveau les États-Unis de l'accord de Paris le 20 janvier 2025.\nAnecdote : Le 20 janvier 2025, il gracie environ 1 500 personnes poursuivies pour l'assaut du Capitole du 6 janvier 2021."
+    },
+    {
+     "q": "George Washington",
+     "a": "1er président des États-Unis\n\nNaissance : 22 février 1732, Pope's Creek (comté de Westmoreland, Colonie de Virginie)\nMort : 14 décembre 1799, Mount Vernon (Virginie)\nMandat : 1789-1797\nParti : Aucun (sans étiquette)\nVice-président : John Adams\n\nÀ retenir :\n• Commandant en chef de l'armée continentale à partir de 1775\n• Le traité de Paris de 1783 reconnaît l'indépendance, il démissionne de son commandement en décembre 1783\n• Élu à l'unanimité en 1789 puis réélu en 1792\n• N'appartient à aucun parti politique\n• Refuse un troisième mandat et fixe l'usage de deux mandats\nAnecdote : Il n'a jamais habité la Maison-Blanche, qui n'existait pas encore, et il est mort en 1799, un an avant le transfert de la capitale dans la ville qui porte son nom"
+    },
+    {
+     "q": "John Adams",
+     "a": "2e président des États-Unis\n\nNaissance : 30 octobre 1735, Braintree (aujourd'hui Quincy, Massachusetts)\nMort : 4 juillet 1826, Quincy (Massachusetts)\nMandat : 1797-1801\nParti : Parti fédéraliste\nVice-président : Thomas Jefferson\n\nÀ retenir :\n• Premier vice-président des États-Unis, sous Washington\n• Élu fin 1796 face à Jefferson, investi le 4 mars 1797\n• Quasi-guerre navale avec la France pendant son mandat\n• Lois sur les étrangers et la sédition (Alien and Sedition Acts) de 1798\n• Premier président à habiter la Maison-Blanche, installé le 1er novembre 1800\nAnecdote : Il est mort le 4 juillet 1826, le même jour que Jefferson, cinquante ans après la Déclaration d'indépendance"
+    },
+    {
+     "q": "Thomas Jefferson",
+     "a": "3e président des États-Unis\n\nNaissance : 13 avril 1743, Shadwell (comté d'Albemarle, Colonie de Virginie)\nMort : 4 juillet 1826, Monticello (Virginie)\nMandat : 1801-1809\nParti : Parti démocrate-républicain\nVice-présidents : Aaron Burr, George Clinton\n\nÀ retenir :\n• L'un des principaux rédacteurs de la Déclaration d'indépendance en 1776\n• Achat de la Louisiane à la France en 1803\n• Expédition de Lewis et Clark de 1804 à 1806\n• Embargo Act de décembre 1807\n• Vice-présidents : Burr de 1801 à 1805 puis Clinton de 1805 à 1809\nAnecdote : Il est mort le 4 juillet 1826, cinquante ans jour pour jour après l'adoption de la Déclaration d'indépendance"
+    },
+    {
+     "q": "James Madison",
+     "a": "4e président des États-Unis\n\nNaissance : 16 mars 1751, Port Conway (Virginie)\nMort : 28 juin 1836, Montpelier (Virginie)\nMandat : 1809-1817\nParti : Parti démocrate-républicain\nVice-présidents : George Clinton, Elbridge Gerry\n\nÀ retenir :\n• Surnommé le père de la Constitution\n• Présente les dix premiers amendements (Bill of Rights)\n• Guerre de 1812 contre le Royaume-Uni\n• Les Britanniques prennent Washington et brûlent le Capitole et la Maison-Blanche le 24 août 1814\n• Ses deux vice-présidents sont morts en fonction : Clinton le 20 avril 1812 et Gerry le 23 novembre 1814\nAnecdote : Il mesurait environ 1,63 m et est considéré comme le plus petit des présidents"
+    },
+    {
+     "q": "James Monroe",
+     "a": "5e président des États-Unis\n\nNaissance : 28 avril 1758, comté de Westmoreland (Virginie)\nMort : 4 juillet 1831, New York\nMandat : 1817-1825\nParti : Parti démocrate-républicain\nVice-président : Daniel D. Tompkins\n\nÀ retenir :\n• Doctrine Monroe énoncée en 1823\n• Compromis du Missouri de 1820\n• Traité Adams-Onís de 1819 : l'Espagne cède la Floride\n• Période dite de l'ère des bons sentiments\n• Réélu en 1820 avec tous les grands électeurs sauf un\nAnecdote : La capitale du Liberia, Monrovia, porte son nom"
+    },
+    {
+     "q": "John Quincy Adams",
+     "a": "6e président des États-Unis\n\nNaissance : 11 juillet 1767, Braintree (Massachusetts)\nMort : 23 février 1848, Washington\nMandat : 1825-1829\nParti : Parti démocrate-républicain\nVice-président : John C. Calhoun\n\nÀ retenir :\n• Fils du deuxième président John Adams\n• Élu par la Chambre des représentants après l'élection de 1824\n• Secrétaire d'État de Monroe de 1817 à 1825\n• Un seul mandat, Jackson lui succède en 1829\n• Représentant du Massachusetts de 1831 à sa mort\nAnecdote : Il a défendu en 1841 devant la Cour suprême les Africains de l'Amistad, qui ont été libérés"
+    },
+    {
+     "q": "Andrew Jackson",
+     "a": "7e président des États-Unis\n\nNaissance : 15 mars 1767, région des Waxhaws (frontière entre les deux Carolines)\nMort : 8 juin 1845, The Hermitage (près de Nashville, Tennessee)\nMandat : 1829-1837\nParti : Parti démocrate\nVice-présidents : John C. Calhoun, Martin Van Buren\n\nÀ retenir :\n• Vainqueur de la bataille de La Nouvelle-Orléans le 8 janvier 1815\n• Premier président issu du Parti démocrate\n• Indian Removal Act signé le 28 mai 1830\n• Veto contre la Seconde Banque des États-Unis en 1832\n• Vice-présidents : Calhoun jusqu'à sa démission en décembre 1832 puis Van Buren de 1833 à 1837\nAnecdote : Le 30 janvier 1835, un déséquilibré tire sur lui au Capitole et ses deux pistolets font long feu"
+    },
+    {
+     "q": "Martin Van Buren",
+     "a": "8e président des États-Unis\n\nNaissance : 5 décembre 1782, Kinderhook (New York)\nMort : 24 juillet 1862, Kinderhook (New York)\nMandat : 1837-1841\nParti : Parti démocrate\nVice-président : Richard Mentor Johnson\n\nÀ retenir :\n• Premier président né citoyen des États-Unis\n• Vice-président de Jackson de 1833 à 1837\n• Panique de 1837 et crise économique dès le début de son mandat\n• Battu par Harrison en 1840 (234 voix de grands électeurs contre 60)\n• Candidat du Free Soil Party en 1848\nAnecdote : Sa langue maternelle était le néerlandais, il est le seul président dont l'anglais n'était pas la langue première"
+    },
+    {
+     "q": "William Henry Harrison",
+     "a": "9e président des États-Unis\n\nNaissance : 9 février 1773, Berkeley Plantation (comté de Charles City, Virginie)\nMort : 4 avril 1841, Washington\nMandat : 1841 (4 mars - 4 avril)\nParti : Parti whig\nVice-président : John Tyler\n\nÀ retenir :\n• Mandat le plus court de l'histoire, un mois environ\n• Vainqueur de la bataille de Tippecanoe le 7 novembre 1811\n• Slogan de 1840 : Tippecanoe and Tyler Too\n• Premier président mort en cours de mandat\n• Élu en 1840 face à Van Buren\nAnecdote : Son discours d'investiture, le plus long de l'histoire (près de deux heures), a été prononcé par temps froid et humide sans manteau ni chapeau"
+    },
+    {
+     "q": "John Tyler",
+     "a": "10e président des États-Unis\n\nNaissance : 29 mars 1790, comté de Charles City (Virginie)\nMort : 18 janvier 1862, Richmond (Virginie)\nMandat : 1841-1845 (4 avril 1841 - 4 mars 1845)\nParti : Parti whig\nVice-président : aucun\n\nÀ retenir :\n• Premier vice-président devenu président à la mort de son prédécesseur\n• Exclu du Parti whig en septembre 1841 après ses vetos sur la banque nationale\n• L'annexation du Texas est votée par le Congrès dans les derniers jours de son mandat\n• Pas de vice-président pendant son mandat\n• Rallié à la Confédération et élu à son Congrès peu avant sa mort\nAnecdote : Il a eu quinze enfants, un record pour un président, le dernier alors qu'il avait 70 ans"
+    },
+    {
+     "q": "James K. Polk",
+     "a": "11e président des États-Unis\n\nNaissance : 2 novembre 1795, Pineville (comté de Mecklenburg, Caroline du Nord)\nMort : 15 juin 1849, Nashville (Tennessee)\nMandat : 1845-1849\nParti : Parti démocrate\nVice-président : George M. Dallas\n\nÀ retenir :\n• Premier candidat surprise (dark horse) à devenir président, choisi en 1844\n• Guerre américano-mexicaine de 1846 à 1848\n• Accord sur l'Oregon avec le Royaume-Uni en 1846 (49e parallèle)\n• Le Mexique cède la Californie et une grande partie du Sud-Ouest en 1848\n• N'a pas brigué de second mandat comme promis\nAnecdote : Il est mort trois mois après son départ de la Maison-Blanche"
+    },
+    {
+     "q": "Zachary Taylor",
+     "a": "12e président des États-Unis\n\nNaissance : 24 novembre 1784, Barboursville (Virginie)\nMort : 9 juillet 1850, Washington\nMandat : 1849-1850 (4 mars 1849 - 9 juillet 1850)\nParti : Parti whig\nVice-président : Millard Fillmore\n\nÀ retenir :\n• Général devenu héros de la guerre américano-mexicaine (bataille de Buena Vista en 1847)\n• Surnommé Old Rough and Ready\n• Élu en 1848 contre le démocrate Lewis Cass\n• Mort en cours de mandat\n• Débats sur l'esclavage dans les territoires pris au Mexique, menant au compromis de 1850\nAnecdote : Il n'avait jamais voté avant 1848"
+    },
+    {
+     "q": "Millard Fillmore",
+     "a": "13e président des États-Unis\n\nNaissance : 7 janvier 1800, Moravia (comté de Cayuga, New York)\nMort : 8 mars 1874, Buffalo (New York)\nMandat : 1850-1853 (9 juillet 1850 - 4 mars 1853)\nParti : Parti whig\nVice-président : aucun\n\nÀ retenir :\n• Devient président à la mort de Taylor, dont il était le vice-président\n• Compromis de 1850\n• Envoie le commodore Perry au Japon en 1852\n• Dernier président issu du Parti whig\n• Candidat du Parti américain (Know Nothing) en 1856\nAnecdote : Il a grandi dans une famille de fermiers très pauvres et a été mis en apprentissage chez un fabricant de tissu"
+    },
+    {
+     "q": "Franklin Pierce",
+     "a": "14e président des États-Unis\n\nNaissance : 23 novembre 1804, Hillsborough (New Hampshire)\nMort : 8 octobre 1869, Concord (New Hampshire)\nMandat : 1853-1857\nParti : Parti démocrate\nVice-président : William R. King\n\nÀ retenir :\n• Gadsden Purchase de 1853 avec le Mexique\n• Loi Kansas-Nebraska de mai 1854, qui provoque des violences au Kansas\n• Montée des tensions sur l'esclavage\n• Non reconduit par son parti en 1856, Buchanan est désigné\n• Vice-président King : serment à La Havane le 24 mars 1853, mort le 18 avril 1853\nAnecdote : Son fils Benjamin, 11 ans, est mort le 6 janvier 1853 dans un accident de train, avant son investiture"
+    },
+    {
+     "q": "James Buchanan",
+     "a": "15e président des États-Unis\n\nNaissance : 23 avril 1791, Cove Gap (Pennsylvanie)\nMort : 1er juin 1868, Lancaster (Pennsylvanie)\nMandat : 1857-1861\nParti : Parti démocrate\nVice-président : John C. Breckinridge\n\nÀ retenir :\n• Seul président resté célibataire\n• Soutient la décision Dred Scott de la Cour suprême en 1857\n• Panique économique de 1857\n• Sept États font sécession avant son départ\n• Raid de John Brown à Harpers Ferry en 1859\nAnecdote : Son vice-président Breckinridge est le plus jeune de l'histoire (36 ans à son entrée en fonction)"
+    },
+    {
+     "q": "Abraham Lincoln",
+     "a": "16e président des États-Unis\n\nNaissance : 12 février 1809, près de Hodgenville (Kentucky)\nMort : 15 avril 1865, Washington\nMandat : 1861-1865 (4 mars 1861 - 15 avril 1865)\nParti : Parti républicain\nVice-présidents : Hannibal Hamlin, Andrew Johnson\n\nÀ retenir :\n• Président pendant la guerre de Sécession\n• Proclamation d'émancipation en vigueur le 1er janvier 1863\n• Discours de Gettysburg le 19 novembre 1863\n• Le Congrès adopte le 13e amendement le 31 janvier 1865 et il est ratifié le 6 décembre 1865, après sa mort\n• Tiré par John Wilkes Booth au théâtre Ford le 14 avril 1865 et mort le lendemain matin\nAnecdote : Il est le seul président à avoir obtenu un brevet (n° 6469 en 1849, pour soulever les bateaux au-dessus des bas-fonds)"
+    },
+    {
+     "q": "Andrew Johnson",
+     "a": "17e président des États-Unis\n\nNaissance : 29 décembre 1808, Raleigh (Caroline du Nord)\nMort : 31 juillet 1875, Elizabethton (Tennessee)\nMandat : 1865-1869 (15 avril 1865 - 4 mars 1869)\nParti : Union nationale (démocrate)\nVice-président : aucun\n\nÀ retenir :\n• Il devient président après l'assassinat d'Abraham Lincoln, dont il était le vice-président depuis le 4 mars 1865.\n• Il veut réintégrer vite les États du Sud sans garanties pour les droits des Afro-Américains.\n• Il met son veto à des lois de Reconstruction que le Congrès adopte malgré lui.\n• Il est destitué par la Chambre en février 1868 puis acquitté par le Sénat à une voix près.\n• L'achat de l'Alaska a lieu en 1867 sous son mandat.\nAnecdote : Apprenti tailleur, il s'enfuit en 1824 et son employeur publie un avis de récompense."
+    },
+    {
+     "q": "Ulysses S. Grant",
+     "a": "18e président des États-Unis\n\nNaissance : 27 avril 1822, Point Pleasant (Ohio)\nMort : 23 juillet 1885, Mount McGregor, près de Saratoga Springs (New York)\nMandat : 1869-1877 (4 mars 1869 - 4 mars 1877)\nParti : Républicain\nVice-présidents : Schuyler Colfax (1869-1873), Henry Wilson (1873-1875)\n\nÀ retenir :\n• Général en chef de l'Union, il obtient la reddition de Lee à Appomattox en 1865.\n• La prise de Vicksburg en 1863 donne à l'Union le contrôle du Mississippi.\n• Lincoln le promeut lieutenant-général en mars 1864 et lui confie le commandement de toutes les armées de l'Union.\n• Le 15e amendement sur le droit de vote des Afro-Américains est adopté sous sa présidence.\n• Son second mandat est marqué par la panique de 1873 et des scandales de corruption.\nAnecdote : Ses camarades de West Point l'appelaient « Sam » et ses initiales U. S. évoquaient Uncle Sam."
+    },
+    {
+     "q": "Rutherford B. Hayes",
+     "a": "19e président des États-Unis\n\nNaissance : 4 octobre 1822, Delaware (Ohio)\nMort : 17 janvier 1893, Fremont (Ohio)\nMandat : 1877-1881 (4 mars 1877 - 4 mars 1881). Le 4 mars 1877 tombant un dimanche, il prête serment en privé le samedi 3 mars à la Maison-Blanche puis en public le 5 mars.\nParti : Républicain\nVice-président : William A. Wheeler\n\nÀ retenir :\n• Il est élu en 1876 dans une élection très contestée, avec 185 voix contre 184 au Collège électoral.\n• Une commission électorale tranche en sa faveur par 8 voix contre 7.\n• En 1877, il retire les dernières troupes fédérales du Sud, ce qui met fin à la Reconstruction.\n• Il met son veto au Bland-Allison Act sur l'argent-métal mais le Congrès passe outre en 1878.\n• En 1877, il envoie des troupes fédérales lors de la grande grève des chemins de fer, à la demande des autorités locales ou des États.\nAnecdote : Il prête serment en secret le 3 mars 1877 dans le Red Room de la Maison-Blanche."
+    },
+    {
+     "q": "James A. Garfield",
+     "a": "20e président des États-Unis\n\nNaissance : 19 novembre 1831, Orange (Ohio)\nMort : 19 septembre 1881, Elberon (New Jersey)\nMandat : 1881 (4 mars - 19 septembre)\nParti : Républicain\nVice-président : Chester A. Arthur\n\nÀ retenir :\n• Il est élu neuf fois de suite à la Chambre des représentants à partir de 1862.\n• Général pendant la guerre de Sécession, il combat notamment à Shiloh et à Chickamauga.\n• Il obtient l'investiture républicaine de 1880 au 36e tour de scrutin.\n• Le 2 juillet 1881, il est blessé par balle par Charles Guiteau, un quémandeur de poste.\n• Il meurt le 19 septembre 1881 et devient le deuxième président assassiné.\nAnecdote : Alexander Graham Bell a mis au point une balance d'induction pour localiser la balle mais l'appareil n'a rien donné de concluant."
+    },
+    {
+     "q": "Chester A. Arthur",
+     "a": "21e président des États-Unis\n\nNaissance : 5 octobre 1829, Fairfield (Vermont)\nMort : 18 novembre 1886, New York\nMandat : 1881-1885 (19 septembre 1881 - 4 mars 1885). Convention retenue : Garfield meurt le soir du 19 septembre, Arthur prête un premier serment à New York à 2 h 15 le 20 septembre, puis un serment public à Washington le 22 septembre.\nParti : Républicain\nVice-président : aucun\n\nÀ retenir :\n• Il devient président à la mort de Garfield dont il était le vice-président.\n• Il signe en janvier 1883 le Pendleton Act qui crée le recrutement de fonctionnaires au mérite.\n• Son administration lance la modernisation de la marine.\n• Le Chinese Exclusion Act de 1882 suspend l'immigration chinoise pour dix ans.\n• Atteint de la maladie de Bright, il n'est pas réinvesti en 1884 et les républicains choisissent Blaine.\nAnecdote : En 1854, jeune avocat, il défend Elizabeth Jennings, expulsée d'un tramway new-yorkais parce qu'elle était noire, et elle obtient 250 dollars en 1855."
+    },
+    {
+     "q": "Grover Cleveland",
+     "a": "22e et 24e président des États-Unis (deux mandats non consécutifs)\n\nNaissance : 18 mars 1837, Caldwell (New Jersey)\nMort : 24 juin 1908, Princeton (New Jersey)\n22e président : mandat 1885-1889 (4 mars 1885 - 4 mars 1889) · VP : Thomas A. Hendricks (4 mars - 25 novembre 1885) · Parti : Démocrate\n24e président : mandat 1893-1897 (4 mars 1893 - 4 mars 1897) · VP : Adlai E. Stevenson · Parti : Démocrate\n\nÀ retenir :\n• Il est le premier président élu pour deux mandats non consécutifs, rejoint depuis par Donald Trump.\n• En 1887, il approuve la loi créant l'Interstate Commerce Commission.\n• Il bat Blaine en 1884 puis perd en 1888 face à Benjamin Harrison, malgré plus de voix populaires.\n• Hendricks meurt le 25 novembre 1885, ce qui conduit au Presidential Succession Act de 1886.\n• Le poste de vice-président reste vacant jusqu'à la fin de son premier mandat.\n• Son second mandat suit celui de Benjamin Harrison, qu'il bat en 1892.\n• La panique de 1893 débute en mai et provoque une grave dépression.\n• En juillet 1894, il envoie la troupe à Chicago contre la grève Pullman.\n• En mars 1893, il retire du Sénat le traité d'annexion d'Hawaï après le renversement de la reine.\n• Il est le premier président à porter deux numéros (22e et 24e), rejoint par Trump (45e et 47e).\nAnecdote : En 1884, ses adversaires lancent « Ma, Ma, where's my Pa ? » à propos d'un enfant attribué à Cleveland."
+    },
+    {
+     "q": "Benjamin Harrison",
+     "a": "23e président des États-Unis\n\nNaissance : 20 août 1833, North Bend (Ohio)\nMort : 13 mars 1901, Indianapolis (Indiana)\nMandat : 1889-1893 (4 mars 1889 - 4 mars 1893)\nParti : Républicain\nVice-président : Levi P. Morton\n\nÀ retenir :\n• Il est le 23e président, petit-fils du président William Henry Harrison.\n• Le McKinley Tariff de 1890 fixe des droits de douane parmi les plus élevés de l'époque.\n• Le Sherman Antitrust Act permet de combattre les trusts.\n• Six nouveaux États entrent dans l'Union sous son mandat, un record.\n• Il perd en 1892 face à Cleveland, qu'il avait battu en 1888.\nAnecdote : En 1888, il gagne avec environ 90 000 voix populaires de moins que Cleveland, par 233 voix contre 168 au Collège électoral."
+    },
+    {
+     "q": "William McKinley",
+     "a": "25e président des États-Unis\n\nNaissance : 29 janvier 1843, Niles (Ohio)\nMort : 14 septembre 1901, Buffalo (New York)\nMandat : 1897-1901 (4 mars 1897 - 14 septembre 1901)\nParti : Républicain\nVice-présidents : Garret Hobart (1897 - mort le 21 novembre 1899), Theodore Roosevelt (4 mars - 14 septembre 1901)\n\nÀ retenir :\n• Le Congrès déclare la guerre à l'Espagne le 25 avril 1898 et les États-Unis obtiennent Porto Rico, Guam et les Philippines.\n• Hawaï est annexée en 1898.\n• Il signe le tarif Dingley en 1897.\n• Il soutient l'étalon-or et signe le Gold Standard Act en 1900.\n• Il est tiré le 6 septembre 1901 à Buffalo par l'anarchiste Leon Czolgosz et meurt huit jours plus tard.\nAnecdote : En 1896, il mène une campagne depuis le porche de sa maison de Canton au lieu de parcourir le pays."
+    },
+    {
+     "q": "Theodore Roosevelt",
+     "a": "26e président des États-Unis\n\nNaissance : 27 octobre 1858, New York\nMort : 6 janvier 1919, Sagamore Hill, Oyster Bay (New York)\nMandat : 1901-1909 (14 septembre 1901 - 4 mars 1909). McKinley meurt à 2 h 15 le 14 septembre et Roosevelt prête serment l'après-midi même à Buffalo.\nParti : Républicain\nVice-président : Charles W. Fairbanks (1905-1909)\n\nÀ retenir :\n• À 42 ans, il est le plus jeune président de l'histoire.\n• Il supervise la construction du canal de Panama.\n• Il reçoit le prix Nobel de la paix 1906 pour avoir aidé à négocier la fin de la guerre russo-japonaise.\n• Son administration crée cinq parcs nationaux et protège environ 230 millions d'acres.\n• Sa politique intérieure s'appelle le Square Deal, avec par exemple la dissolution du trust Northern Securities.\nAnecdote : Il n'était vice-président que depuis 194 jours quand McKinley est mort."
+    },
+    {
+     "q": "William Howard Taft",
+     "a": "27e président des États-Unis\n\nNaissance : 15 septembre 1857, Cincinnati (Ohio)\nMort : 8 mars 1930, Washington\nMandat : 1909-1913 (4 mars 1909 - 4 mars 1913)\nParti : Républicain\nVice-président : James S. Sherman (1909 - mort le 30 octobre 1912)\n\nÀ retenir :\n• Il est le premier gouverneur civil des Philippines à partir de 1901.\n• Son administration lance 99 poursuites antitrust, plus que celle de Roosevelt.\n• Il pousse l'adoption du 16e amendement qui crée l'impôt sur le revenu.\n• Il finit troisième de l'élection de 1912 avec 8 grands électeurs, Utah et Vermont.\n• Nommé par Harding, il est juge en chef de la Cour suprême de 1921 à 1930, et son lobbying fait passer le Judiciary Act de 1925.\nAnecdote : Il est le seul homme à avoir été président et juge en chef des États-Unis."
+    },
+    {
+     "q": "Woodrow Wilson",
+     "a": "28e président des États-Unis\n\nNaissance : 28 décembre 1856, Staunton (Virginie)\nMort : 3 février 1924, Washington\nMandat : 1913-1921 (4 mars 1913 - 4 mars 1921)\nParti : Démocrate\nVice-président : Thomas R. Marshall\n\nÀ retenir :\n• Le 2 avril 1917, il demande au Congrès de déclarer la guerre à l'Allemagne.\n• En janvier 1918, il présente ses Quatorze points.\n• Il plaide pour la Société des Nations mais les États-Unis n'y adhèrent jamais.\n• Il reçoit le prix Nobel de la paix 1919, remis en décembre 1920.\n• Un AVC le 2 octobre 1919 le laisse en partie paralysé.\nAnecdote : En décembre 1918, il séjourne en France du 14 au 25 décembre avant la conférence de la paix."
+    },
+    {
+     "q": "Warren G. Harding",
+     "a": "29e président des États-Unis\n\nNaissance : 2 novembre 1865, Blooming Grove (Ohio)\nMort : 2 août 1923, San Francisco (Californie)\nMandat : 1921-1923 (4 mars 1921 - 2 août 1923)\nParti : Républicain\nVice-président : Calvin Coolidge\n\nÀ retenir :\n• Il convoque la conférence navale de Washington de 1921-1922 qui limite les flottes.\n• Le scandale du Teapot Dome conduit Albert Fall, secrétaire à l'Intérieur, en prison pour corruption.\n• Son administration réduit fortement l'immigration venue d'Europe du Sud et de l'Est.\n• Le directeur du Bureau des vétérans, Charles Forbes, est condamné pour malversations.\n• Il meurt en cours de mandat et Coolidge lui succède.\nAnecdote : Il meurt le soir du 2 août 1923 à l'hôtel Palace de San Francisco pendant que sa femme lui lit un article de magazine."
+    },
+    {
+     "q": "Calvin Coolidge",
+     "a": "30e président des États-Unis\n\nNaissance : 4 juillet 1872, Plymouth Notch (Vermont)\nMort : 5 janvier 1933, Northampton (Massachusetts)\nMandat : 1923-1929 (2 août 1923 - 4 mars 1929). Convention retenue : Harding meurt le soir du 2 août, Coolidge prête serment à 2 h 47 dans la nuit du 3 août, puis une seconde fois le 21 août à Washington.\nParti : Républicain\nVice-président : Charles G. Dawes (1925-1929)\n\nÀ retenir :\n• Sa gestion de la grève de la police de Boston en 1919 le rend célèbre.\n• Il devient président à la mort de Harding en 1923 et est élu en 1924.\n• Il soutient les baisses d'impôts voulues par Andrew Mellon, en 1924 et 1926.\n• Il signe en 1928 le pacte Briand-Kellogg.\n• Il annonce en 1927 qu'il ne se représentera pas.\nAnecdote : Il prête serment à la lampe à pétrole, dans la maison familiale du Vermont, devant son père notaire."
+    },
+    {
+     "q": "Herbert Hoover",
+     "a": "31e président des États-Unis\n\nNaissance : 10 août 1874, West Branch (Iowa)\nMort : 20 octobre 1964, New York\nMandat : 1929-1933 (4 mars 1929 - 4 mars 1933)\nParti : Républicain\nVice-président : Charles Curtis\n\nÀ retenir :\n• Le krach boursier d'octobre 1929 marque le début de la Grande Dépression.\n• Il signe en 1930 la loi Hawley-Smoot, protectionniste, qui aggrave la crise.\n• Début 1932, le chômage approche 25 % de la population active.\n• Il perd en 1932 face à Franklin D. Roosevelt, 59 grands électeurs contre 472.\n• Charles Curtis est son vice-président de 1929 à 1933.\nAnecdote : Il demande Lou Henry en mariage par télégramme depuis l'Australie avant leur mariage en février 1899."
+    },
+    {
+     "q": "Franklin D. Roosevelt",
+     "a": "32e président des États-Unis\n\nNaissance : 30 janvier 1882, Hyde Park (New York)\nMort : 12 avril 1945, Warm Springs (Géorgie)\nMandat : 1933-1945 (4 mars 1933 - 12 avril 1945)\nParti : Démocrate\nVice-présidents : John Nance Garner (1933-1941), Henry A. Wallace (1941-1945), Harry S. Truman (20 janvier - 12 avril 1945)\n\nÀ retenir :\n• Il est le seul président élu quatre fois (1932, 1936, 1940 et 1944).\n• Son New Deal combat la Grande Dépression et crée la Sécurité sociale.\n• Après Pearl Harbor, il engage les États-Unis dans la guerre.\n• Le 22e amendement, adopté après sa mort, limite à deux les mandats.\n• Il meurt en cours de quatrième mandat.\nAnecdote : Le 15 février 1933 à Miami, alors président élu, il échappe à un attentat et le maire de Chicago Anton Cermak est mortellement blessé."
+    },
+    {
+     "q": "Harry S. Truman",
+     "a": "33e président des États-Unis\n\nNaissance : 8 mai 1884, Lamar (Missouri)\nMort : 26 décembre 1972, Kansas City (Missouri)\nMandat : 1945-1953 (12 avril 1945 - 20 janvier 1953)\nParti : Démocrate\nVice-président : Alben W. Barkley (1949-1953)\n\nÀ retenir :\n• Il devient président à la mort de Roosevelt le 12 avril 1945.\n• Hiroshima (6 août 1945) et Nagasaki (9 août 1945) sont bombardées sous sa présidence.\n• Il prononce le 12 mars 1947 le discours qui fonde la doctrine Truman.\n• Le plan Marshall est voté par le Congrès en avril 1948.\n• Le traité de l'Atlantique Nord (OTAN) est signé le 4 avril 1949.\n• Il renvoie le général MacArthur le 11 avril 1951.\nAnecdote : Le S de son nom n'abrège aucun prénom. C'est un compromis entre les noms de ses deux grands-pères."
+    },
+    {
+     "q": "Dwight D. Eisenhower",
+     "a": "34e président des États-Unis\n\nNaissance : 14 octobre 1890, Denison (Texas)\nMort : 28 mars 1969, Washington (district de Columbia)\nMandat : 1953-1961\nParti : Républicain\nVice-président : Richard Nixon\n\nÀ retenir :\n• Il est réélu le 6 novembre 1956.\n• Il annonce l'armistice de Corée le 26 juillet 1953.\n• Après le lancement de Spoutnik (4 octobre 1957), il propose en avril 1958 une agence civile pour l'espace.\n• La loi du 29 juin 1956 finance le réseau d'autoroutes inter-États.\n• Il envoie des troupes fédérales à Little Rock en septembre 1957.\n• Dans son discours d'adieu du 17 janvier 1961, il met en garde contre le complexe militaro-industriel.\nAnecdote : Son slogan de campagne « I like Ike » est resté célèbre."
+    },
+    {
+     "q": "John F. Kennedy",
+     "a": "35e président des États-Unis\n\nNaissance : 29 mai 1917, Brookline (Massachusetts)\nMort : 22 novembre 1963, Dallas (Texas)\nMandat : 1961-1963 (20 janvier 1961 - 22 novembre 1963)\nParti : Démocrate\nVice-président : Lyndon B. Johnson\n\nÀ retenir :\n• Il est assassiné à Dallas le 22 novembre 1963.\n• Le débarquement de la baie des Cochons échoue le 17 avril 1961.\n• La crise des missiles de Cuba éclate en octobre 1962.\n• Le 25 mai 1961, il demande au Congrès de viser la Lune.\n• Il signe le traité d'interdiction partielle des essais nucléaires en 1963.\nAnecdote : Pendant la Seconde Guerre mondiale, son patrouilleur PT-109 est coulé par un destroyer japonais."
+    },
+    {
+     "q": "Lyndon B. Johnson",
+     "a": "36e président des États-Unis\n\nNaissance : 27 août 1908, Stonewall (Texas)\nMort : 22 janvier 1973, San Antonio (Texas), après un malaise à son ranch\nMandat : 1963-1969 (22 novembre 1963 - 20 janvier 1969)\nParti : Démocrate\nVice-président : Hubert Humphrey (1965-1969)\n\nÀ retenir :\n• Il est élu vice-président en 1960 et succède à Kennedy le 22 novembre 1963.\n• Il signe le Civil Rights Act le 2 juillet 1964.\n• Il quitte le pouvoir le 20 janvier 1969 avec une très faible popularité.\nAnecdote : Il prête serment à bord d'Air Force One à Dallas devant la juge Sarah T. Hughes."
+    },
+    {
+     "q": "Richard Nixon",
+     "a": "37e président des États-Unis\n\nNaissance : 9 janvier 1913, Yorba Linda (Californie)\nMort : 22 avril 1994, New York (État de New York)\nMandat : 1969-1974 (20 janvier 1969 - 9 août 1974)\nParti : Républicain\nVice-présidents : Spiro Agnew, Gerald Ford\n\nÀ retenir :\n• Il arrive en Chine le 21 février 1972.\n• Il se rend à Moscou pour un sommet avec les Soviétiques en mai 1972.\n• Les accords de paix de Paris sont signés le 27 janvier 1973.\n• Il lance en 1970 la création de l'agence de protection de l'environnement (EPA).\n• Agnew démissionne en octobre 1973 et Ford le remplace.\n• Il démissionne à cause du Watergate et Ford lui succède le 9 août 1974.\nAnecdote : Il est le premier président américain à démissionner."
+    },
+    {
+     "q": "Gerald Ford",
+     "a": "38e président des États-Unis\n\nNaissance : 14 juillet 1913, Omaha (Nebraska)\nMort : 26 décembre 2006, Rancho Mirage (Californie)\nMandat : 1974-1977 (9 août 1974 - 20 janvier 1977)\nParti : Républicain\nVice-président : Nelson Rockefeller\n\nÀ retenir :\n• Il devient vice-président en décembre 1973 après la démission d'Agnew.\n• Il succède à Nixon le 9 août 1974.\n• Il gracie Nixon le 8 septembre 1974.\n• Il perd l'élection de 1976 face à Jimmy Carter par 297 grands électeurs contre 240.\nAnecdote : Il n'a jamais été élu ni président ni vice-président par le collège électoral."
+    },
+    {
+     "q": "Jimmy Carter",
+     "a": "39e président des États-Unis\n\nNaissance : 1er octobre 1924, Plains (Géorgie)\nMort : 29 décembre 2024, Plains (Géorgie)\nMandat : 1977-1981\nParti : Démocrate\nVice-président : Walter Mondale\n\nÀ retenir :\n• Il bat Gerald Ford à l'élection de 1976.\n• Les accords de Camp David sont négociés en septembre 1978.\n• Les traités sur le canal de Panama figurent parmi ses réussites.\n• La crise des otages en Iran commence le 4 novembre 1979.\n• L'opération de sauvetage de Desert One échoue le 25 avril 1980.\n• Le comité olympique américain vote le boycott des Jeux de Moscou en avril 1980.\nAnecdote : Le jour de son investiture, il a remonté Pennsylvania Avenue à pied avec sa famille."
+    },
+    {
+     "q": "Ronald Reagan",
+     "a": "40e président des États-Unis\n\nNaissance : 6 février 1911, Tampico (Illinois)\nMort : 5 juin 2004, Los Angeles (Californie)\nMandat : 1981-1989\nParti : Républicain\nVice-président : George H. W. Bush\n\nÀ retenir :\n• Il est blessé par balle lors d'un attentat le 30 mars 1981.\n• Il licencie les contrôleurs aériens grévistes le 5 août 1981.\n• Sa politique de baisses d'impôts et de déréglementation est surnommée « Reaganomics ».\n• Il signe le traité INF avec Gorbatchev le 7 décembre 1987.\n• Il était démocrate avant de rejoindre les républicains en 1962.\nAnecdote : Son surnom « The Gipper » vient de son rôle dans le film Knute Rockne, All American (1940)."
+    },
+    {
+     "q": "George H. W. Bush",
+     "a": "41e président des États-Unis\n\nNaissance : 12 juin 1924, Milton (Massachusetts)\nMort : 30 novembre 2018, Houston (Texas)\nMandat : 1989-1993\nParti : Républicain\nVice-président : Dan Quayle\n\nÀ retenir :\n• Il lance la campagne aérienne contre l'Irak le 17 janvier 1991 (guerre du Golfe).\n• L'invasion du Panama en décembre 1989 mène à la reddition de Noriega en janvier 1990.\n• Il négocie l'ALENA avec le Canada et le Mexique.\n• La réunification allemande a lieu le 3 octobre 1990 pendant sa présidence.\n• Il perd l'élection du 3 novembre 1992 face à Bill Clinton après avoir rompu sa promesse « no new taxes ».\nAnecdote : Pilote pendant la guerre, il est abattu le 2 septembre 1944 et perd ses deux équipiers."
+    },
+    {
+     "q": "Bill Clinton",
+     "a": "42e président des États-Unis\n\nNaissance : 19 août 1946, Hope (Arkansas)\nMandat : 1993-2001\nParti : Démocrate\nVice-président : Al Gore\n\nÀ retenir :\n• Il succède à George H. W. Bush en 1993.\n• Il signe l'ALENA le 8 décembre 1993.\n• Il préside la signature de la déclaration de principes d'Oslo le 13 septembre 1993.\n• Son mandat voit la plus longue expansion économique en temps de paix du pays.\n• La Chambre le met en accusation le 19 décembre 1998 et le Sénat l'acquitte le 12 février 1999.\nAnecdote : Il a serré la main de John F. Kennedy en juillet 1963."
+    },
+    {
+     "q": "George W. Bush",
+     "a": "43e président des États-Unis\n\nNaissance : 6 juillet 1946, New Haven (Connecticut)\nMandat : 2001-2009\nParti : Républicain\nVice-président : Dick Cheney\n\nÀ retenir :\n• Il est élu en 2000 et la Cour suprême arrête le recomptage en Floride le 12 décembre 2000.\n• Après les attentats du 11 septembre 2001, il lance la guerre en Afghanistan le 7 octobre 2001.\n• Il déclare la guerre à l'Irak le 19 mars 2003.\n• Il confie à Tom Ridge un bureau de la sécurité intérieure dès septembre 2001.\n• Il signe en octobre 2008 un plan de sauvetage bancaire de 700 milliards de dollars.\nAnecdote : Refusé à la faculté de droit de l'université du Texas en 1970, il obtient un MBA à Harvard en 1975."
+    },
+    {
+     "q": "Barack Obama",
+     "a": "44e président des États-Unis\n\nNaissance : 4 août 1961, Honolulu (Hawaï)\nMandat : 2009-2017\nParti : Démocrate\nVice-président : Joe Biden\n\nÀ retenir :\n• Il est le premier président afro-américain.\n• Il signe le plan de relance le 17 février 2009 face à la crise économique.\n• Sa réforme de l'assurance maladie est promulguée le 23 mars 2010.\n• Les républicains reprennent la Chambre aux élections du 2 novembre 2010.\n• La Cour suprême valide le mariage homosexuel dans tout le pays le 26 juin 2015.\nAnecdote : Il reçoit le prix Nobel de la paix en 2009."
+    },
+    {
+     "q": "Donald Trump",
+     "a": "45e et 47e président des États-Unis (deux mandats non consécutifs)\n\nNaissance : 14 juin 1946, Queens (New York)\n45e président : mandat 2017-2021 · VP : Mike Pence · Parti : Républicain\n47e président : mandat 2025- (depuis le 20 janvier 2025) · VP : J. D. Vance · Parti : Républicain\n\nÀ retenir :\n• Il bat Hillary Clinton en 2016 avec 304 grands électeurs contre 227.\n• Il signe le 22 décembre 2017 une loi fiscale qui baisse les impôts sur les sociétés et les hauts revenus.\n• Il annonce le 1er juin 2017 le retrait des États-Unis de l'accord de Paris sur le climat.\n• Il nomme trois juges à la Cour suprême : Gorsuch, Kavanaugh et Barrett.\n• Il est mis en accusation le 18 décembre 2019 et le 13 janvier 2021, puis acquitté par le Sénat.\n• Il bat Kamala Harris à l'élection de 2024.\n• Il est investi le 20 janvier 2025 avec J. D. Vance comme vice-président.\n• Il annonce en février 2025 des droits de douane de 25 % sur le Canada et le Mexique.\n• Il crée le 20 janvier 2025 le département de l'Efficacité gouvernementale (DOGE).\n• Il retire de nouveau les États-Unis de l'accord de Paris le 20 janvier 2025.\nAnecdote : Mike Pence a départagé un vote au Sénat pour Betsy DeVos en 2017, une première pour une nomination de ministre."
+    },
+    {
+     "q": "Joe Biden",
+     "a": "46e président des États-Unis\n\nNaissance : 20 novembre 1942, Scranton (Pennsylvanie)\nMandat : 2021-2025 (20 janvier 2021 - 20 janvier 2025)\nParti : Démocrate\nVice-président : Kamala Harris\n\nÀ retenir :\n• Il est sénateur du Delaware de 1973 à 2009.\n• Il est vice-président d'Obama de 2009 à 2017.\n• Il prend ses fonctions le 20 janvier 2021, deux semaines après l'assaut du Capitole.\n• Il renonce à un second mandat le 21 juillet 2024 et soutient Kamala Harris.\n• Il quitte la Maison-Blanche le 20 janvier 2025 le jour de l'investiture de Trump.\nAnecdote : En 1972, un mois après son élection au Sénat, sa femme et sa fille meurent dans un accident de la route."
+    }
+   ]
+  },
+  {
+   "id": "prep-presidents-us-anecdotes",
+   "name": "Présidents des États-Unis : anecdotes",
+   "folder": "Decks préparés",
+   "questions": [
+    {
+     "q": "Quel président des États-Unis ? Il n'a jamais habité la Maison-Blanche, qui n'existait pas encore, et il est mort en 1799, un an avant le transfert de la capitale dans la ville qui porte son nom",
+     "a": "George Washington (1er président, 1789-1797)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Ses dentiers n'étaient pas en bois mais en ivoire, or et plomb",
+     "a": "George Washington (1er président, 1789-1797)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est mort le 4 juillet 1826, le même jour que Jefferson, cinquante ans après la Déclaration d'indépendance",
+     "a": "John Adams (2e président, 1797-1801)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a défendu neuf soldats britanniques après le massacre de Boston en 1770 et obtenu l'acquittement de sept d'entre eux",
+     "a": "John Adams (2e président, 1797-1801)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est mort le 4 juillet 1826, cinquante ans jour pour jour après l'adoption de la Déclaration d'indépendance",
+     "a": "Thomas Jefferson (3e président, 1801-1809)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a vendu au Congrès en 1815 sa bibliothèque d'environ 6500 livres, après l'incendie de celle du Congrès par les Britanniques",
+     "a": "Thomas Jefferson (3e président, 1801-1809)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il mesurait environ 1,63 m et est considéré comme le plus petit des présidents",
+     "a": "James Madison (4e président, 1809-1817)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son épouse Dolley a supervisé le sauvetage du grand portrait de Washington par Gilbert Stuart en août 1814",
+     "a": "James Madison (4e président, 1809-1817)"
+    },
+    {
+     "q": "Quel président des États-Unis ? La capitale du Liberia, Monrovia, porte son nom",
+     "a": "James Monroe (5e président, 1817-1825)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est mort un 4 juillet, cinq ans après Adams et Jefferson",
+     "a": "James Monroe (5e président, 1817-1825)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a défendu en 1841 devant la Cour suprême les Africains de l'Amistad, qui ont été libérés",
+     "a": "John Quincy Adams (6e président, 1825-1829)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Frappé d'un malaise à la Chambre des représentants le 21 février 1848, il est mort deux jours plus tard au Capitole",
+     "a": "John Quincy Adams (6e président, 1825-1829)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 30 janvier 1835, un déséquilibré tire sur lui au Capitole et ses deux pistolets font long feu",
+     "a": "Andrew Jackson (7e président, 1829-1837)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Lors de son investiture en 1829, une foule énorme a envahi la Maison-Blanche",
+     "a": "Andrew Jackson (7e président, 1829-1837)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Sa langue maternelle était le néerlandais, il est le seul président dont l'anglais n'était pas la langue première",
+     "a": "Martin Van Buren (8e président, 1837-1841)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son vice-président Richard Johnson a été élu par le Sénat en 1837, ce qui est arrivé une seule fois dans l'histoire",
+     "a": "Martin Van Buren (8e président, 1837-1841)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son discours d'investiture, le plus long de l'histoire (près de deux heures), a été prononcé par temps froid et humide sans manteau ni chapeau",
+     "a": "William Henry Harrison (9e président, 1841 (4 mars - 4 avril))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a eu quinze enfants, un record pour un président, le dernier alors qu'il avait 70 ans",
+     "a": "John Tyler (10e président, 1841-1845 (4 avril 1841 - 4 mars 1845))"
+    },
+    {
+     "q": "Quel président des États-Unis ? À sa mort, obsèques solennelles à Richmond mais aucun deuil officiel à Washington",
+     "a": "John Tyler (10e président, 1841-1845 (4 avril 1841 - 4 mars 1845))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est mort trois mois après son départ de la Maison-Blanche",
+     "a": "James K. Polk (11e président, 1845-1849)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il s'était fixé quatre objectifs (trésor indépendant, baisse des tarifs, Oregon, Californie) et les a atteints",
+     "a": "James K. Polk (11e président, 1845-1849)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il n'avait jamais voté avant 1848",
+     "a": "Zachary Taylor (12e président, 1849-1850 (4 mars 1849 - 9 juillet 1850))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son corps a été exhumé le 17 juin 1991 pour une recherche d'arsenic, sans preuve d'empoisonnement",
+     "a": "Zachary Taylor (12e président, 1849-1850 (4 mars 1849 - 9 juillet 1850))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a grandi dans une famille de fermiers très pauvres et a été mis en apprentissage chez un fabricant de tissu",
+     "a": "Millard Fillmore (13e président, 1850-1853 (9 juillet 1850 - 4 mars 1853))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a contribué à fonder l'université de Buffalo en 1846 et en a été le premier chancelier",
+     "a": "Millard Fillmore (13e président, 1850-1853 (9 juillet 1850 - 4 mars 1853))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son fils Benjamin, 11 ans, est mort le 6 janvier 1853 dans un accident de train, avant son investiture",
+     "a": "Franklin Pierce (14e président, 1853-1857)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a prêté serment sur un livre de lois et a affirmé son serment plutôt que de le jurer",
+     "a": "Franklin Pierce (14e président, 1853-1857)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son vice-président Breckinridge est le plus jeune de l'histoire (36 ans à son entrée en fonction)",
+     "a": "James Buchanan (15e président, 1857-1861)"
+    },
+    {
+     "q": "Quel président des États-Unis ? De nombreuses études d'historiens le classent parmi les pires présidents",
+     "a": "James Buchanan (15e président, 1857-1861)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est le seul président à avoir obtenu un brevet (n° 6469 en 1849, pour soulever les bateaux au-dessus des bas-fonds)",
+     "a": "Abraham Lincoln (16e président, 1861-1865 (4 mars 1861 - 15 avril 1865))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a appris le droit en autodidacte et réussi l'examen du barreau en 1836",
+     "a": "Abraham Lincoln (16e président, 1861-1865 (4 mars 1861 - 15 avril 1865))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Apprenti tailleur, il s'enfuit en 1824 et son employeur publie un avis de récompense.",
+     "a": "Andrew Johnson (17e président, 1865-1869 (15 avril 1865 - 4 mars 1869))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 4 mars 1865, lors de son investiture comme vice-président, il fait un discours décousu après avoir bu du whisky.",
+     "a": "Andrew Johnson (17e président, 1865-1869 (15 avril 1865 - 4 mars 1869))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Ses camarades de West Point l'appelaient « Sam » et ses initiales U. S. évoquaient Uncle Sam.",
+     "a": "Ulysses S. Grant (18e président, 1869-1877 (4 mars 1869 - 4 mars 1877))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 14 avril 1865, il décline l'invitation de Lincoln au théâtre Ford car il part voir ses enfants dans le New Jersey.",
+     "a": "Ulysses S. Grant (18e président, 1869-1877 (4 mars 1869 - 4 mars 1877))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il prête serment en secret le 3 mars 1877 dans le Red Room de la Maison-Blanche.",
+     "a": "Rutherford B. Hayes (19e président, 1877-1881 (4 mars 1877 - 4 mars 1881). Le 4 mars 1877 tombant un dimanche, il prête serment en privé le samedi 3 mars à la Maison-Blanche puis en public le 5 mars.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Élu au Congrès en 1864 alors qu'il est encore à l'armée, il refuse de faire campagne et ne siège qu'après la guerre.",
+     "a": "Rutherford B. Hayes (19e président, 1877-1881 (4 mars 1877 - 4 mars 1881). Le 4 mars 1877 tombant un dimanche, il prête serment en privé le samedi 3 mars à la Maison-Blanche puis en public le 5 mars.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il interdit l'alcool à la Maison-Blanche, et son épouse Lucy a été surnommée plus tard « Lemonade Lucy ».",
+     "a": "Rutherford B. Hayes (19e président, 1877-1881 (4 mars 1877 - 4 mars 1881). Le 4 mars 1877 tombant un dimanche, il prête serment en privé le samedi 3 mars à la Maison-Blanche puis en public le 5 mars.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Alexander Graham Bell a mis au point une balance d'induction pour localiser la balle mais l'appareil n'a rien donné de concluant.",
+     "a": "James A. Garfield (20e président, 1881 (4 mars - 19 septembre))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Des ingénieurs de la marine ont bricolé une climatisation avec de la glace et un ventilateur, qui ramène la chambre à environ 80 degrés Fahrenheit.",
+     "a": "James A. Garfield (20e président, 1881 (4 mars - 19 septembre))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1854, jeune avocat, il défend Elizabeth Jennings, expulsée d'un tramway new-yorkais parce qu'elle était noire, et elle obtient 250 dollars en 1855.",
+     "a": "Chester A. Arthur (21e président, 1881-1885 (19 septembre 1881 - 4 mars 1885). Convention retenue : Garfield meurt le soir du 19 septembre, Arthur prête un premier serment à New York à 2 h 15 le 20 septembre, puis un serment public à Washington le 22 septembre.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son premier serment est prêté à son domicile du 123 Lexington Avenue devant un juge de l'État de New York.",
+     "a": "Chester A. Arthur (21e président, 1881-1885 (19 septembre 1881 - 4 mars 1885). Convention retenue : Garfield meurt le soir du 19 septembre, Arthur prête un premier serment à New York à 2 h 15 le 20 septembre, puis un serment public à Washington le 22 septembre.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Les démocrates répondent après sa victoire « Gone to the White House, ha ha ha ! ».",
+     "a": "Grover Cleveland (22e président, 1885-1889 (4 mars 1885 - 4 mars 1889))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1888, il gagne avec environ 90 000 voix populaires de moins que Cleveland, par 233 voix contre 168 au Collège électoral.",
+     "a": "Benjamin Harrison (23e président, 1889-1893 (4 mars 1889 - 4 mars 1893))"
+    },
+    {
+     "q": "Quel président des États-Unis ? La Maison-Blanche reçoit l'électricité sous son mandat mais le couple n'ose pas toucher les interrupteurs.",
+     "a": "Benjamin Harrison (23e président, 1889-1893 (4 mars 1889 - 4 mars 1893))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1893, il subit en secret une opération d'une tumeur à bord du yacht Oneida pour ne pas affoler Wall Street.",
+     "a": "Grover Cleveland (24e président, 1893-1897 (4 mars 1893 - 4 mars 1897))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le public est informé qu'il souffre seulement d'un mal de dents.",
+     "a": "Grover Cleveland (24e président, 1893-1897 (4 mars 1893 - 4 mars 1897))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1896, il mène une campagne depuis le porche de sa maison de Canton au lieu de parcourir le pays.",
+     "a": "William McKinley (25e président, 1897-1901 (4 mars 1897 - 14 septembre 1901))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Environ trois quarts de million de personnes viennent l'écouter à Canton pendant cette campagne.",
+     "a": "William McKinley (25e président, 1897-1901 (4 mars 1897 - 14 septembre 1901))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il n'était vice-président que depuis 194 jours quand McKinley est mort.",
+     "a": "Theodore Roosevelt (26e président, 1901-1909 (14 septembre 1901 - 4 mars 1909). McKinley meurt à 2 h 15 le 14 septembre et Roosevelt prête serment l'après-midi même à Buffalo.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est sur le mont Marcy quand un messager lui annonce que McKinley est mourant, puis il fait 35 miles en voiture de nuit.",
+     "a": "Theodore Roosevelt (26e président, 1901-1909 (14 septembre 1901 - 4 mars 1909). McKinley meurt à 2 h 15 le 14 septembre et Roosevelt prête serment l'après-midi même à Buffalo.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est le seul homme à avoir été président et juge en chef des États-Unis.",
+     "a": "William Howard Taft (27e président, 1909-1913 (4 mars 1909 - 4 mars 1913))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 14 avril 1910, il est le premier président en exercice à lancer la première balle d'une saison de baseball.",
+     "a": "William Howard Taft (27e président, 1909-1913 (4 mars 1909 - 4 mars 1913))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Un sénateur raconte qu'il s'endormait souvent après les repas et parfois à l'opéra ou à l'église.",
+     "a": "William Howard Taft (27e président, 1909-1913 (4 mars 1909 - 4 mars 1913))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En décembre 1918, il séjourne en France du 14 au 25 décembre avant la conférence de la paix.",
+     "a": "Woodrow Wilson (28e président, 1913-1921 (4 mars 1913 - 4 mars 1921))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son vice-président Marshall est connu pour la phrase « ce pays a besoin d'un bon cigare à cinq cents ».",
+     "a": "Woodrow Wilson (28e président, 1913-1921 (4 mars 1913 - 4 mars 1921))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il meurt le soir du 2 août 1923 à l'hôtel Palace de San Francisco pendant que sa femme lui lit un article de magazine.",
+     "a": "Warren G. Harding (29e président, 1921-1923 (4 mars 1921 - 2 août 1923))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il prête serment à la lampe à pétrole, dans la maison familiale du Vermont, devant son père notaire.",
+     "a": "Calvin Coolidge (30e président, 1923-1929 (2 août 1923 - 4 mars 1929). Convention retenue : Harding meurt le soir du 2 août, Coolidge prête serment à 2 h 47 dans la nuit du 3 août, puis une seconde fois le 21 août à Washington.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Surnommé « Silent Cal », il tient pourtant 520 conférences de presse en 67 mois.",
+     "a": "Calvin Coolidge (30e président, 1923-1929 (2 août 1923 - 4 mars 1929). Convention retenue : Harding meurt le soir du 2 août, Coolidge prête serment à 2 h 47 dans la nuit du 3 août, puis une seconde fois le 21 août à Washington.)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il demande Lou Henry en mariage par télégramme depuis l'Australie avant leur mariage en février 1899.",
+     "a": "Herbert Hoover (31e président, 1929-1933 (4 mars 1929 - 4 mars 1933))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 15 février 1933 à Miami, alors président élu, il échappe à un attentat et le maire de Chicago Anton Cermak est mortellement blessé.",
+     "a": "Franklin D. Roosevelt (32e président, 1933-1945 (4 mars 1933 - 12 avril 1945))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le S de son nom n'abrège aucun prénom. C'est un compromis entre les noms de ses deux grands-pères.",
+     "a": "Harry S. Truman (33e président, 1945-1953 (12 avril 1945 - 20 janvier 1953))"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1948, il remporte l'élection contre les pronostics des sondeurs.",
+     "a": "Harry S. Truman (33e président, 1945-1953 (12 avril 1945 - 20 janvier 1953))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son slogan de campagne « I like Ike » est resté célèbre.",
+     "a": "Dwight D. Eisenhower (34e président, 1953-1961)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Un dessin animé de sa campagne de 1952 a été réalisé par les studios Disney.",
+     "a": "Dwight D. Eisenhower (34e président, 1953-1961)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Pendant la Seconde Guerre mondiale, son patrouilleur PT-109 est coulé par un destroyer japonais.",
+     "a": "John F. Kennedy (35e président, 1961-1963 (20 janvier 1961 - 22 novembre 1963))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il prononce son discours à Berlin-Ouest le 26 juin 1963 (« Ich bin ein Berliner »).",
+     "a": "John F. Kennedy (35e président, 1961-1963 (20 janvier 1961 - 22 novembre 1963))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il prête serment à bord d'Air Force One à Dallas devant la juge Sarah T. Hughes.",
+     "a": "Lyndon B. Johnson (36e président, 1963-1969 (22 novembre 1963 - 20 janvier 1969))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est le premier président américain à démissionner.",
+     "a": "Richard Nixon (37e président, 1969-1974 (20 janvier 1969 - 9 août 1974))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il n'a jamais été élu ni président ni vice-président par le collège électoral.",
+     "a": "Gerald Ford (38e président, 1974-1977 (9 août 1974 - 20 janvier 1977))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est le seul président américain à avoir atteint le grade d'Eagle Scout.",
+     "a": "Gerald Ford (38e président, 1974-1977 (9 août 1974 - 20 janvier 1977))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il est né Leslie Lynch King Jr. et a pris le nom de son beau-père adoptif.",
+     "a": "Gerald Ford (38e président, 1974-1977 (9 août 1974 - 20 janvier 1977))"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le jour de son investiture, il a remonté Pennsylvania Avenue à pied avec sa famille.",
+     "a": "Jimmy Carter (39e président, 1977-1981)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a reçu le prix Nobel de la paix en 2002.",
+     "a": "Jimmy Carter (39e président, 1977-1981)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Son surnom « The Gipper » vient de son rôle dans le film Knute Rockne, All American (1940).",
+     "a": "Ronald Reagan (40e président, 1981-1989)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a été acteur à Hollywood avant d'entrer en politique.",
+     "a": "Ronald Reagan (40e président, 1981-1989)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Pilote pendant la guerre, il est abattu le 2 septembre 1944 et perd ses deux équipiers.",
+     "a": "George H. W. Bush (41e président, 1989-1993)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Un sous-marin américain le repêche en mer.",
+     "a": "George H. W. Bush (41e président, 1989-1993)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il a serré la main de John F. Kennedy en juillet 1963.",
+     "a": "Bill Clinton (42e président, 1993-2001)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Le 3 juin 1992, il joue du saxophone à la télévision dans l'émission d'Arsenio Hall.",
+     "a": "Bill Clinton (42e président, 1993-2001)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Refusé à la faculté de droit de l'université du Texas en 1970, il obtient un MBA à Harvard en 1975.",
+     "a": "George W. Bush (43e président, 2001-2009)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il reçoit le prix Nobel de la paix en 2009.",
+     "a": "Barack Obama (44e président, 2009-2017)"
+    },
+    {
+     "q": "Quel président des États-Unis ? Il signe le 22 janvier 2009 un décret ordonnant la fermeture de Guantanamo.",
+     "a": "Barack Obama (44e président, 2009-2017)"
+    },
+    {
+     "q": "Quel président des États-Unis ? En 1972, un mois après son élection au Sénat, sa femme et sa fille meurent dans un accident de la route.",
+     "a": "Joe Biden (46e président, 2021-2025 (20 janvier 2021 - 20 janvier 2025))"
+    }
+   ]
+  }
+ ]
+}
