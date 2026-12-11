@@ -2822,6 +2822,25 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   /* ---------- Vues ---------- */
   function top(extra) { return '<div class="top"><div class="brand">Entraînement <span>QPUC</span></div>' + (extra || "") + "</div>"; }
 
+  // espace du navigateur : liste des plus gros éléments, et nettoyage de ce qui n'est plus utilisé
+  function lsUsage() {
+    var rows = [], tot = 0;
+    try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i), n = (localStorage.getItem(k) || "").length + k.length; tot += n; rows.push([k, n]); } } catch (e) {}
+    rows.sort(function (a, b) { return b[1] - a[1]; });
+    return { rows: rows, tot: tot };
+  }
+  function lsFree() {
+    var ids = {}; S.decks.forEach(function (d) { ids[d.id] = 1; ids[d.id + "~az"] = 1; });
+    var freed = 0, u = lsUsage();
+    u.rows.forEach(function (r) {
+      var k = r[0], m = /^qpuc-v3-(dcs|rt|d|img)-(.+)$/.exec(k);
+      if (!m) return;
+      var gone = (m[1] === "img") ? false : !ids[m[2]];
+      if (gone) { lsDel(k); freed += r[1]; }
+    });
+    var u2 = lsUsage();
+    return { before: u.tot, after: u2.tot, top: u2.rows.slice(0, 6).map(function (r) { return r[0].replace("qpuc-v3-", "") + " : " + Math.round(r[1] / 1000) + " Ko"; }) };
+  }
   function syncBar() {
     var s = S.sync, t;
     if (s.state === "pending") t = "Synchronisation en cours…";
@@ -2830,7 +2849,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else t = s.note;
     if (S.localFull) t += " Attention : le stockage de cet appareil est plein, une série ne sera pas gardée ici.";
     return '<div class="sync ' + s.state + '" role="status"><span class="dot" aria-hidden="true"></span><span class="st">' + esc(t) + "</span>" +
-      (s.state === "error" ? '<button class="small quiet" data-act="retry">Réessayer</button>' : "") + "</div>";
+      (s.state === "error" ? '<button class="small quiet" data-act="retry">Réessayer</button>' : "") +
+      (S.localFull ? '<button class="small quiet" data-act="ls-free">Libérer de la place</button>' : "") + "</div>" +
+      (S.lsRep ? '<div class="msg" role="status"><p>' + esc(S.lsRep) + "</p></div>" : "");
   }
   function resumeCard(s, title) {
     var d = findDeck(s.deck);
@@ -3809,6 +3830,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
     else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
+    else if (act === "ls-free") { var rr = lsFree(); S.lsRep = "Espace du navigateur : " + Math.round(rr.before / 1000) + " Ko → " + Math.round(rr.after / 1000) + " Ko (limite ≈ 5000 Ko). Plus gros éléments : " + rr.top.join(" ; ") + "."; S.localFull = false; persist(); render(); }
     else if (act === "qe-cut") { splitAt(+b.getAttribute("data-i")); }
     else if (act === "qe-add") { S.qe.pairs.push({ q: "", a: "" }); S.qe.err = ""; render(); }
     else if (act === "qe-drop") { S.qe.pairs.splice(+b.getAttribute("data-i"), 1); S.qe.cur = null; S.qe.err = ""; render(); }
