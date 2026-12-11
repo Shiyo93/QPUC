@@ -967,5 +967,20 @@
     "reine Victoria"
    ]
   }
+ },
+ {
+  "id": "mxjdj2p2",
+  "at": "2026-12-11T19:23:29.510Z",
+  "q": "Que suis-je ? Un sport collectif.",
+  "a": "Hockey sur glace",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Hockey sur glace"
+   ]
+  }
  }
 ]
