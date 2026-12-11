@@ -1486,7 +1486,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       }).then(null, function (e) {
         if (stop) return;
         if (e && (e.code === "gh_auth" || e.code === "gh_gone")) { if (onErr) onErr(e); return; }
-        schedule(15000);
+        schedule(e && e.code === "resource_exhausted" ? Math.max(300000, e.wait || 0) : 15000);   // limite atteinte : on arrête de solliciter GitHub pendant ~5 min
       });
     }
     // GitHub n'aime pas les écritures en rafale : au moins ~1 s entre deux envois, et on réessaie après une pause s'il dit « trop vite »
@@ -3830,7 +3830,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
     else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
-    else if (act === "ls-free") { var rr = lsFree(); S.lsRep = "Espace du navigateur : " + Math.round(rr.before / 1000) + " Ko → " + Math.round(rr.after / 1000) + " Ko (limite ≈ 5000 Ko). Plus gros éléments : " + rr.top.join(" ; ") + "."; S.localFull = false; persist(); render(); }
+    else if (act === "ls-free") { var rr = lsFree(); var nst = S.decks.filter(function (d) { return !d.builtin && !d._stored; }).map(function (d) { return d.name + " (" + d.questions.length + " q.)"; });
+      dkDb().then(function (db) { S.lsRep += " Base du navigateur : " + (db ? "disponible" : "INDISPONIBLE") + ". Séries non gardées ici : " + (nst.length ? nst.join(" ; ") : "aucune") + "."; render(); }); S.lsRep = "Espace du navigateur : " + Math.round(rr.before / 1000) + " Ko → " + Math.round(rr.after / 1000) + " Ko (limite ≈ 5000 Ko). Plus gros éléments : " + rr.top.join(" ; ") + "."; S.localFull = false; persist(); render(); }
     else if (act === "qe-cut") { splitAt(+b.getAttribute("data-i")); }
     else if (act === "qe-add") { S.qe.pairs.push({ q: "", a: "" }); S.qe.err = ""; render(); }
     else if (act === "qe-drop") { S.qe.pairs.splice(+b.getAttribute("data-i"), 1); S.qe.cur = null; S.qe.err = ""; render(); }
