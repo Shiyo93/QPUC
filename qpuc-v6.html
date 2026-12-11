@@ -3096,6 +3096,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   app.addEventListener("focusout", function (e) {
     var t = e.target; if (t && t.classList && t.classList.contains("cbi")) setTimeout(function () { cbHide(t); if (document.activeElement !== t && t.isConnected) t.dispatchEvent(new Event("change", { bubbles: true })); }, 500);
   });
+  app.addEventListener("mousedown", function (e) { if (e.target && e.target.closest && e.target.closest(".cbl")) e.preventDefault(); });   // garde le focus : le clavier ne se ferme pas et le toucher n'est pas perdu
   app.addEventListener("click", function (e) {
     var o = e.target && e.target.closest ? e.target.closest(".cbo") : null; if (!o) return;
     e.stopPropagation();
@@ -4041,6 +4042,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
+    else if (t.id === "gs-scope" && S.gs) { var gd2 = deckByText(t.value, true); S.gs.scope = gd2 ? gd2.id : ""; S.gs.page = 0; var go2 = document.getElementById("gs-out"); if (go2) go2.innerHTML = gsOut(); }
     else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("gs-out"); if (o && S.view === "search") o.innerHTML = gsOut(); else render(); }, 300); }
     else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("br-out"); if (o && S.deck && S.view === "browse") o.innerHTML = brOut(S.deck); else render(); }, 300); }
     else if (t.getAttribute && t.getAttribute("data-qi") != null && S.qe) {
