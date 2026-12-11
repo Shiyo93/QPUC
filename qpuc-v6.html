@@ -2596,6 +2596,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var base = { s: "libre", p: 0, t: "", o: "" };
       pairs.forEach(function (p) { d.questions.push(mk(base, p)); });
       commitQuestions(d, true);
+      if (qe.from === "home") { S.lastAdd = d.id; S.qe = { id: d.id, idx: -1, from: "home", pairs: [{ q: "", a: "", qi: "", ai: "" }], cur: null, err: "", del: false, busy: false, ok: plural(pairs.length, "carte ajoutée", "cartes ajoutées") + " dans « " + d.name + " ». Tu peux en ajouter une autre." }; render(); window.scrollTo(0, 0); return; }
       S.notice = plural(pairs.length, "question ajoutée", "questions ajoutées") + ". La partie en cours sur cette série a été remise à zéro, car la liste des questions a changé.";
       leaveQEdit(qe, true); return;
     }
@@ -2667,6 +2668,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function leaveQEdit(qe, structural) {
     var d = findDeck(qe.id);
     S.qe = null;
+    if (qe.from === "search") { S.view = "search"; render(); window.scrollTo(0, 0); return; }
+    if (qe.from === "home") { S.view = "home"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "one" && S.one) { if (!S.one.q || !d || d.questions.indexOf(S.one.q) < 0) oneNext(); S.view = S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play" && !structural && S.queue.length) { S.view = "play"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play") { S.view = "setup"; S.deck = d; S.picked = {}; SECTIONS.forEach(function (sec) { S.picked[sec.key] = countOf(d, sec.key) > 0; }); render(); window.scrollTo(0, 0); return; }
@@ -2942,6 +2945,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       h += "</div>";
     }
     if (S.decks.some(function (d) { return d.questions.length; })) { var rn = Object.keys(retryMap()).length; h += '<div class="stack"><button data-act="one-start">🎲 Une question à la fois, au hasard dans tous les decks</button>' + (rn ? '<button class="quiet" data-act="one-retry">↻ Reprendre mes questions à retenter (' + rn + ")</button>" : "") + retryToggleHtml() + originToggleHtml() + revToggleHtml() + '<p class="lead" style="margin:4px 0 0">' + playedLine() + "</p></div>"; }
+    h += toolsHtml();
     h += "<h2>Séries disponibles</h2>";
     var cwd = S.cwd || ""; if (cwd && folderNames().indexOf(cwd) < 0) cwd = S.cwd = "";
     h += '<div class="crumbs"><button class="crumb" data-act="cd" data-f="" data-fdrop="">📁 Séries</button>';
@@ -2999,6 +3003,49 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return h;
   }
 
+
+  /* ---------- Outils d'accueil : recherche globale, ajout rapide, étude d'un deck au choix ---------- */
+  function deckLabel(d) { return (d.folder ? d.folder.split(FSEP).join(" › ") + " › " : "") + d.name; }
+  function deckOpts(sel, all, extraFirst) {
+    var ds = orderDecks(S.decks.filter(function (d) { return all || !d.builtin; }));
+    return (extraFirst || "") + ds.map(function (d) { return '<option value="' + esc(d.id) + '"' + (d.id === sel ? " selected" : "") + ">" + esc(deckLabel(d)) + " (" + d.questions.length + ")</option>"; }).join("");
+  }
+  function toolsHtml() {
+    if (!S.decks.length) return "";
+    return '<div class="card tools2"><div class="kind">Outils</div><div class="stack">' +
+      '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button></div>' +
+      '<label class="fld"><span>Étudier un deck</span><select id="study-sel">' + deckOpts(S.lastStudy || "", true, '<option value="">Choisis un deck…</option>') + '</select></label>' +
+      '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
+  }
+  function gsRun() {
+    var g = S.gs, words = norm(g.q).trim().split(/\s+/).filter(Boolean), out = [];
+    if (!words.length) return out;
+    S.decks.forEach(function (d) {
+      if (g.scope && d.id !== g.scope) return;
+      d.questions.forEach(function (x, i) {
+        var t = norm((x.q || "") + " " + (x.a || ""));
+        for (var k = 0; k < words.length; k++) if (t.indexOf(words[k]) < 0) return;
+        out.push({ d: d, i: i, x: x });
+      });
+    });
+    return out;
+  }
+  function viewSearch() {
+    var g = S.gs, res = gsRun(), PER = 30, pages = Math.max(1, Math.ceil(res.length / PER));
+    if (g.page >= pages) g.page = pages - 1;
+    var slice = res.slice(g.page * PER, g.page * PER + PER);
+    var h = top('<button class="small quiet" data-act="home">Retour</button>') + "<h1>Rechercher des cartes</h1>" +
+      '<div class="stack"><label class="fld"><span>Mots-clés (questions et réponses)</span><input type="text" id="gs-q" value="' + esc(g.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex. héron"></label>' +
+      '<label class="fld"><span>Où chercher</span><select id="gs-scope"><option value=""' + (g.scope ? "" : " selected") + ">Tous les decks</option>" + deckOpts(g.scope, true) + "</select></label></div>";
+    h += '<p class="lead">' + (g.q.trim() ? plural(res.length, "résultat", "résultats") : "Tape un ou plusieurs mots : toutes les cartes qui les contiennent s’affichent.") + "</p>";
+    h += '<div class="list">' + slice.map(function (r) {
+      return '<div class="qrow"><div class="qm"><span>' + esc(deckLabel(r.d)) + " · n° " + (r.i + 1) + '</span></div><div class="qt">' + esc(r.x.q || "") + '</div><div class="qa">' + esc(r.x.a || "") + '</div>' +
+        '<div class="qm"><button class="small quiet" data-act="gs-edit" data-d="' + esc(r.d.id) + '" data-k="' + r.i + '">Modifier</button>' + (inRevision(r.x) ? '<button class="small quiet" disabled>✓ Dans Révision</button>' : '<button class="small quiet" data-act="gs-rev" data-d="' + esc(r.d.id) + '" data-k="' + r.i + '">＋ Révision</button>') + '<button class="small quiet" data-act="gs-deck" data-d="' + esc(r.d.id) + '">Ouvrir le deck</button></div></div>';
+    }).join("") + "</div>";
+    if (pages > 1) h += '<div class="pager"><button class="small quiet" data-act="gs-prev"' + (g.page ? "" : " disabled") + '>Précédent</button><span>' + (g.page + 1) + " / " + pages + '</span><button class="small quiet" data-act="gs-next"' + (g.page < pages - 1 ? "" : " disabled") + '>Suivant</button></div>';
+    return h;
+  }
+
   function viewBrowse() {
     var d = S.deck;
     if (!d) { S.view = "home"; return viewHome(); }
@@ -3032,6 +3079,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var isNew = qe.idx < 0;
     var h = top('<button class="small quiet" data-act="qe-cancel">Annuler</button>') + "<h1>" + (isNew ? "Nouvelle question" : "Modifier la question") + "</h1>" +
       '<p class="lead">' + (isNew ? "Elle sera ajoutée à la fin de la série (" + plural(d.questions.length, "question", "questions") + "). " : "Question n° " + (qe.idx + 1) + " sur " + d.questions.length + ". ") + "Une question ou une réponse peut être un texte, une image, ou les deux. Pour diviser : touche dans le texte à l'endroit où la 2<sup>e</sup> question commence, puis « Couper ici ».</p><div class=\"stack\">";
+    if (isNew) h += '<label class="fld"><span>Ajouter dans le deck</span><select id="qe-deck">' + deckOpts(qe.id, false) + "</select></label>";
+    if (qe.ok) h += '<div class="msg" role="status"><p>' + esc(qe.ok) + "</p></div>";
     qe.pairs.forEach(function (p, i) {
       h += '<div class="pair">' + (multi ? '<div class="pk">Question ' + (i + 1) + "</div>" : "") +
         '<label class="fld"><span>Question</span><textarea rows="4" data-qi="' + i + '" data-qf="q">' + esc(p.q) + "</textarea></label>" +
@@ -3599,12 +3648,12 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     // le texte collé et les volets ouverts survivent à un nouveau rendu (ex. mise à jour de la synchronisation)
     var ta = document.getElementById("paste"), keep = ta ? { v: ta.value, f: document.activeElement === ta, s: ta.selectionStart, e: ta.selectionEnd } : null;
     var gt0 = document.getElementById("gh-tok"), keepTok = gt0 ? { v: gt0.value, f: document.activeElement === gt0 } : null;
-    var ae = document.activeElement, keepF = ae && ae.id === "br-q" ? { id: "br-q", s: ae.selectionStart, e: ae.selectionEnd } : null;
+    var ae = document.activeElement, keepF = ae && (ae.id === "br-q" || ae.id === "gs-q") ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
     // le sélecteur de fichiers reste le même élément : une mise à jour de la synchronisation ne doit pas annuler un choix en cours
     var keepInputs = ["file", "file-add"].map(function (id) { return document.getElementById(id); }).filter(Boolean);
     var open = {};
     Array.prototype.forEach.call(app.querySelectorAll("details[id]"), function (d) { open[d.id] = d.open; });
-    app.innerHTML = (S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "one" ? viewOne() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
+    app.innerHTML = (S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "one" ? viewOne() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "search" ? viewSearch() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
     Object.keys(open).forEach(function (id) { var d = document.getElementById(id); if (d) d.open = open[id]; });
     var nta = document.getElementById("paste");
     if (nta && keep) { nta.value = keep.v; if (keep.f) { nta.focus(); try { nta.setSelectionRange(keep.s, keep.e); } catch (e) {} } }
@@ -3700,6 +3749,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "gh-off") { ghDisconnect(); }
     else if (act === "edit") { var de = findDeck(id); if (de) openEdit(de); }
     else if (act === "browse") { openBrowse(S.deck, false); S.notice = ""; render(); }
+    else if (act === "gs-open") { S.gs = S.gs || { q: "", scope: "", page: 0 }; S.view = "search"; render(); window.scrollTo(0, 0); var gq = document.getElementById("gs-q"); if (gq) gq.focus(); }
+    else if (act === "gs-prev") { S.gs.page = Math.max(0, S.gs.page - 1); render(); window.scrollTo(0, 0); }
+    else if (act === "gs-next") { S.gs.page++; render(); window.scrollTo(0, 0); }
+    else if (act === "gs-edit") { var gd = findDeck(b.getAttribute("data-d")); if (gd) { S.deck = gd; openQEdit(gd, +b.getAttribute("data-k"), "search"); } }
+    else if (act === "gs-rev") { var gd2 = findDeck(b.getAttribute("data-d")); if (gd2 && gd2.questions[+b.getAttribute("data-k")] && addToRevision(gd2.questions[+b.getAttribute("data-k")])) render(); }
+    else if (act === "gs-deck") { var gd3 = findDeck(b.getAttribute("data-d")); if (gd3) openBrowse(gd3, false); }
+    else if (act === "qa-open") { var ad = findDeck(S.lastAdd) || S.decks.filter(function (x) { return !x.builtin; })[0]; if (ad) { S.deck = ad; S.qe = { id: ad.id, idx: -1, from: "home", pairs: [{ q: "", a: "", qi: "", ai: "" }], cur: null, err: "", del: false, busy: false }; S.view = "qedit"; render(); window.scrollTo(0, 0); } }
+    else if (act === "study-go") { var sv = document.getElementById("study-sel"), sd = sv && findDeck(sv.value); if (sd) { S.lastStudy = sd.id; openSetup(sd); } }
     else if (act === "qe-new") { S.notice = ""; openNewQuestion(S.deck); }
     else if (act === "addp") { var ap = document.getElementById("addp"); if (ap && ap.value.trim()) addFromText(ap.value); }
     else if (act === "qe-imgdel") { var qq = S.qe; qq.pairs[+b.getAttribute("data-i")][b.getAttribute("data-f") + "i"] = ""; qq.err = ""; render(); }
@@ -3712,7 +3769,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }
     else if (act === "pg-prev") { S.br.page = Math.max(0, S.br.page - 1); render(); window.scrollTo(0, 0); }
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
-    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
+    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
     else if (act === "qe-cut") { splitAt(+b.getAttribute("data-i")); }
     else if (act === "qe-add") { S.qe.pairs.push({ q: "", a: "" }); S.qe.err = ""; render(); }
@@ -3838,6 +3895,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "au-a") { lsSet(K3 + "aa", String(+t.value || 5)); render(); }
     else if (t.id === "dc-pts") { S.dcPts = !!t.checked; render(); }
     else if (t.id === "dc-n") { S.dcTh = t.value === "t"; if (!S.dcTh) S.dcN = +t.value || 10; if (S.dc) { S.dc.keep = false; dcOpen(S.dc.from); } }
+    else if (t.id === "gs-scope" && S.gs) { S.gs.scope = t.value; S.gs.page = 0; render(); }
+    else if (t.id === "qe-deck" && S.qe) { S.qe.id = t.value; S.lastAdd = t.value; S.qe.ok = ""; render(); }
+    else if (t.id === "study-sel") { S.lastStudy = t.value; }
     else if (t.id === "nf-sel") { S.nf = t.value; render(); }
     else if (t.id === "multi-n") { S.multi = +t.value || 1; lsSet(K3 + "multi", String(S.multi)); }
     else if (t.id === "ed-folder" && S.ed) {
@@ -3853,6 +3913,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
+    else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.getAttribute && t.getAttribute("data-qi") != null && S.qe) {
       var qi = +t.getAttribute("data-qi"), qf = t.getAttribute("data-qf");
