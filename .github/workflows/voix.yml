@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0]
+        shard: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +40,7 @@ jobs:
           FORCE: ${{ github.event.inputs.refaire == 'oui' && '1' || '' }}
           PAUSE: "75"
           BACK: ${{ github.event.inputs.avant }}
-          NSHARDS: "1"
+          NSHARDS: "3"
           SHARD: ${{ matrix.shard }}
         run: python tools/voix_fatal.py
       - name: Enregistrer
