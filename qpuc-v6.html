@@ -1406,13 +1406,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var code = status === 401 ? "gh_auth" : status === 404 ? "gh_gone" : status === 403 || status === 429 ? "resource_exhausted" : status === 413 || status === 422 ? "quota_exceeded" : "unavailable";
     var e = new Error(msg || ("GitHub " + status)); e.code = code; e.wait = wait || 0; return e;
   }
+  var ETAGS = {};   // lectures conditionnelles : une réponse « 304 inchangé » ne compte pas dans la limite de GitHub
   function ghReq(tok, method, path, body) {
     var opts = { method: method, cache: "no-cache", headers: { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json" } };
+    if (method === "GET" && ETAGS[path]) opts.headers["If-None-Match"] = ETAGS[path].e;
     if (body) { opts.body = JSON.stringify(body); opts.headers["Content-Type"] = "application/json"; }
     var ac = typeof AbortController === "function" ? new AbortController() : null, to = null;
     if (ac) { opts.signal = ac.signal; to = setTimeout(function () { ac.abort(); }, 30000); }   // une requête qui ne répond pas ne bloque plus tout
     return fetch("https://api.github.com" + path, opts).then(function (r) {
       clearTimeout(to);
+      if (r.status === 304 && ETAGS[path]) return ETAGS[path].j;
       if (!r.ok) {
         var ra = parseInt(r.headers.get("retry-after"), 10), rs = parseInt(r.headers.get("x-ratelimit-reset"), 10), w = 0;
         if (ra > 0) w = ra * 1000; else if (r.headers.get("x-ratelimit-remaining") === "0" && rs > 0) w = Math.max(0, rs * 1000 - Date.now());
@@ -1421,7 +1424,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
           var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 220); throw er;
         });
       }
-      return r.status === 204 ? null : r.json();
+      if (r.status === 204) return null;
+      var et = r.headers.get("etag");
+      return r.json().then(function (j) { if (method === "GET" && et) ETAGS[path] = { e: et, j: j }; return j; });
     }, function () { clearTimeout(to); var e = new Error("réseau ou délai dépassé"); e.code = "unavailable"; throw e; });
   }
   function ghFindGist(tok, page) {
@@ -1470,13 +1475,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }   // lecture dépassée par une écriture en cours
         var fs = g.files || {};
         var sig = (g.history && g.history[0] ? g.history[0].version : "") + g.updated_at + "|" + Object.keys(fs).map(function (n) { return n + ":" + fs[n].size; }).join(",");
-        if (sig === sigLast) { schedule(8000); return; }
+        if (sig === sigLast) { schedule(20000); return; }
         return load(g).then(function (docs) {
           if (stop) return;
           if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }
           sigLast = sig;
           onNext({ docs: docs, size: docs.length, empty: !docs.length, metadata: { fromCache: false }, docChanges: function () { return []; } });
-          schedule(8000);
+          schedule(20000);
         });
       }).then(null, function (e) {
         if (stop) return;
