@@ -991,5 +991,23 @@
   "note": "",
   "frise": true,
   "etat": "a_traiter"
+ },
+ {
+  "id": "mxjdrjv4",
+  "at": "2026-12-11T19:30:05.008Z",
+  "q": "Que suis-je ? Archipel autrefois appelé îles Lucayes. Je regroupe environ 700 îles vivant essentiellement du tourisme. État insulaire dont la capitale est Nassau, je suis situé entre les côtes de Floride et celle d'Haïti.",
+  "a": "Les Bahamas",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Archipel",
+    "îles Lucayes"
+   ],
+   "a": [
+    "Bahamas"
+   ]
+  }
  }
 ]
