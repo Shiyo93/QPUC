@@ -3096,12 +3096,22 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   app.addEventListener("focusout", function (e) {
     var t = e.target; if (t && t.classList && t.classList.contains("cbi")) setTimeout(function () { cbHide(t); if (document.activeElement !== t && t.isConnected) t.dispatchEvent(new Event("change", { bubbles: true })); }, 500);
   });
-  app.addEventListener("mousedown", function (e) { if (e.target && e.target.closest && e.target.closest(".cbl")) e.preventDefault(); });   // garde le focus : le clavier ne se ferme pas et le toucher n'est pas perdu
+  app.addEventListener("mousedown", function (e) { if (e.target && e.target.closest && e.target.closest(".cbl")) e.preventDefault(); });
+  // sur téléphone : un toucher court sur un nom le choisit (sans attendre le « clic », qui peut se perdre quand le clavier bouge) ; un glissement fait défiler
+  var cbT = null;
+  function cbPick(o) {
+    var box = o.parentNode, inp = document.getElementById(box.id.replace(/^cbl-/, ""));
+    if (inp) { inp.value = o.getAttribute("data-v"); box.hidden = true; inp.dispatchEvent(new Event("change", { bubbles: true })); }
+  }
+  app.addEventListener("touchstart", function (e) { var o = e.target && e.target.closest ? e.target.closest(".cbo") : null; var t = e.touches && e.touches[0]; cbT = o && t ? { o: o, y: t.clientY, x: t.clientX } : null; }, { passive: true });
+  app.addEventListener("touchend", function (e) {
+    if (!cbT) return; var c = cbT; cbT = null; var t = e.changedTouches && e.changedTouches[0];
+    if (t && Math.abs(t.clientY - c.y) < 10 && Math.abs(t.clientX - c.x) < 10 && c.o.isConnected) { e.preventDefault(); cbPick(c.o); }
+  });   // garde le focus : le clavier ne se ferme pas et le toucher n'est pas perdu
   app.addEventListener("click", function (e) {
     var o = e.target && e.target.closest ? e.target.closest(".cbo") : null; if (!o) return;
     e.stopPropagation();
-    var box = o.parentNode, inp = document.getElementById(box.id.replace(/^cbl-/, ""));
-    if (inp) { inp.value = o.getAttribute("data-v"); box.hidden = true; inp.dispatchEvent(new Event("change", { bubbles: true })); }
+    cbPick(o);
   }, true);
   // la liste prend la place visible au-dessus du clavier et se fait défiler avec le doigt
   function cbFit(inp) {
@@ -3117,7 +3127,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 23</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
