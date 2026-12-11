@@ -3446,7 +3446,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var th = q.s === "quatre" && q.t && (k === 0 || dc.list[k - 1].t !== q.t) ? '<div class="lead" style="margin:10px 0 2px"><b>' + esc(q.t) + "</b></div>" : "";
       if (dc.ed && dc.ed.k === k) return th + '<div class="qrow dc"><label class="fld"><span>Question</span><textarea id="dce-q" rows="3">' + esc(dc.ed.q) + '</textarea></label><label class="fld"><span>Réponse</span><textarea id="dce-a" rows="2">' + esc(dc.ed.a) + '</textarea></label>' + (dc.ed.err ? '<p class="lead">' + esc(dc.ed.err) + "</p>" : "") + '<div class="qm"><button class="small primary" data-act="dc-edit-ok">Enregistrer</button><button class="small quiet" data-act="dc-edit-no">Annuler</button></div></div>';
       var ownD = dcDeck(q);
-      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button>' + (ownD ? '<button class="small quiet" data-act="dc-edit" data-k="' + k + '">Modifier</button>' : "") + '' + revBtn(q, "dc-revision", k) + '<button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
+      return th + '<div class="qrow dc' + (dcIsDone(q, k) ? " done" : "") + '"><div class="qt">' + (dc.full && !dc.blocks ? dc.page * dc.n + k + 1 : k + 1) + ". " + dcShow(q, k) + '</div><div class="qm"><span>' + (dcIsDone(q, k) ? "Copiée ✓" : "") + '</span><button class="small ' + (dc.res && dc.res[k] === 1 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="1" aria-label="Trouvée">✅</button><button class="small ' + (dc.res && dc.res[k] === 0 ? "primary" : "quiet") + '" data-act="dc-res" data-k="' + k + '" data-v="0" aria-label="Ratée">❌</button><button class="small quiet swap" data-act="dc-swap" data-k="' + k + '" aria-label="Changer cette question" title="Changer cette question">' + SWAP_ICON + '</button>' + (ownD ? '<button class="small quiet" data-act="dc-edit" data-k="' + k + '">Modifier</button>' : "") + '<button class="small quiet" data-act="dc-carte" data-k="' + k + '">＋ Carte</button>' + revBtn(q, "dc-revision", k) + '<button class="small quiet" data-act="dc-one" data-k="' + k + '">' + (dc.done[k] ? "Copier de nouveau" : "Copier") + "</button></div></div>";
     }).join("") + "</div>" + (chunks.length === 1 ? '<div class="stack"><button class="primary" data-act="dc-all" data-c="0">' + (dc.all ? "Copié ✓ · " : "") + (dc.blocks ? "Copier tout le thème d’un coup" : "Tout copier en un seul message") + "</button></div>" : "") + dcNav(dc);
     return h;
   }
@@ -3913,6 +3913,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "dc-rev") { S.dc.rev = S.dc.rev || {}; S.dc.rev[+b.getAttribute("data-k")] = true; render(); }
     else if (act === "dc-revall") { S.dc.revAll = true; render(); }
     else if (act === "dc-res") { var rk = +b.getAttribute("data-k"), rv = +b.getAttribute("data-v"); S.dc.res = S.dc.res || {}; if (S.dc.res[rk] === rv) delete S.dc.res[rk]; else { S.dc.res[rk] = rv; if (rv === 0) revAuto(S.dc.list[rk]); } S.dc.all = false; render(); }
+    else if (act === "dc-carte") { var cq3 = S.dc.list[+b.getAttribute("data-k")]; if (cq3 && window.carteOpen) window.carteOpen(cq3.q || "", cq3.a || ""); }
     else if (act === "dc-edit") { var ek = +b.getAttribute("data-k"), eq = S.dc.list[ek]; if (eq) { S.dc.ed = { k: ek, q: eq.q || "", a: eq.a || "" }; render(); } }
     else if (act === "dc-edit-ok") { dcEditSave(); }
     else if (act === "dc-edit-no") { S.dc.ed = null; render(); }
@@ -4173,11 +4174,23 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     REVQ.push(rec);clearTimeout(REVT);REVT=setTimeout(revFlush,5000);
   };
   window.addEventListener('pagehide',function(){if(REVQ.length)revFlush()});
+  function cnorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
+  function carteHas(a){
+    var key=cnorm(String(a||'').replace(/\|\|/g,'')); if(key.length<4)return '';
+    try{var c=JSON.parse(localStorage.getItem('carte-savoirs-v1')||'null');if(!c||!c.boxes)return '';
+      var fo={};(c.folders||[]).forEach(function(f){fo[f.id]=f.t});
+      for(var i=0;i<c.boxes.length;i++){var b=c.boxes[i];
+        if(cnorm(b.t)===key)return '« '+b.t+' »'+(fo[b.f]?' ('+fo[b.f]+')':'');
+        var its=b.items||[];for(var j=0;j<its.length;j++){var t=cnorm(String(its[j].t||'').replace(/\s*\([^()]*\)\s*$/,''));if(t&&t===key)return '« '+b.t+' » : '+its[j].t+(fo[b.f]?' ('+fo[b.f]+')':'')}}
+    }catch(e){}
+    return '';
+  }
   window.carteOpen=function(q,a){
     close();
     var ov=document.createElement('div');ov.id='cm-ov';
     ov.innerHTML='<div id="cm-sh" role="dialog" aria-label="Ajouter à la carte des savoirs"><h2>Ajouter à la carte des savoirs</h2>'
      +'<div class="cm-q">'+words(q,'q')+'<br><b>→ </b>'+words(a,'a')+'</div>'
+     +(carteHas(a)?'<p class="cm-h cm-e">⚠ Cette réponse est déjà dans la carte : '+esc(carteHas(a))+'. Tu peux quand même envoyer : je fusionnerai avec la fiche existante au lieu de créer un doublon.</p>':'')
      +'<p class="cm-h">Touche les mots (ou groupes de mots) à retenir : la fiche sera rédigée à partir de ta sélection. Sans sélection, la réponse sert de base.</p><div class="cm-s" id="cm-s"></div>'
      +'<label for="cm-n">Précision (facultatif)</label><textarea id="cm-n" placeholder="ex. mettre dans Histoire / Politique, ou « c’est une figure de style »"></textarea>'
      +'<div class="cm-m" id="cm-m"></div>'
