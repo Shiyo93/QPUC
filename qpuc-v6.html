@@ -1,4 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.pgn{width:5.5em;font:inherit;font-weight:700;text-align:center;padding:2px 4px;border:1px solid #c4c8dc;border-radius:6px;background:#fff;color:inherit}
+.sidecard{margin-top:18px;padding:14px 16px;border:1px dashed #b9bfd8;border-radius:12px;background:#fafbff}.sidecard .kind{font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-bottom:6px}.sidecard .q{font-size:1.05em;margin:8px 0 10px}.sidecard .answer{margin:6px 0 10px}@media(min-width:1100px){.sidecard{position:fixed;top:90px;right:24px;width:320px;margin:0;max-height:80vh;overflow:auto}}
 </style></head><body>
 <title>Entraînement QPUC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3505,6 +3506,21 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (pool.length > 1 && o.q) pool = pool.filter(function (q) { return q !== o.q; });
     o.q = pool[Math.floor(Math.random() * pool.length)]; o.seen.add(o.q); o.n = all.length; o.shown = false;
   }
+  function sidePool() { var o = []; S.decks.forEach(function (d) { if (!d.builtin && String(d.id).indexOf("carte-") === 0) d.questions.forEach(function (q) { if (q.q) o.push(q); }); }); return o; }
+  function sidePick(o) {
+    var pl = sidePool(); if (!pl.length) { o.side = null; return; }
+    if (pl.length > 1 && o.side) pl = pl.filter(function (q) { return q !== o.side; });
+    o.side = pl[Math.floor(Math.random() * pl.length)]; o.sshown = false; o.sideFor = o.q;
+  }
+  function sideHtml(o) {
+    if (o.sideFor !== o.q) sidePick(o);
+    var q = o.side; if (!q) return "";
+    var dk = ownerDeck(q);
+    return '<aside class="sidecard"><div class="kind">À lire en parallèle · Carte des savoirs</div>' + (dk ? '<div class="theme"><b>Série</b>' + esc(dk.name) + "</div>" : "") +
+      '<div class="q">' + esc(q.q) + "</div>" +
+      (o.sshown ? '<div class="answer"><span class="tag">Réponse</span><span class="a">' + esc(q.a || "") + "</span></div>" : '<button class="quiet small" data-act="one-side-reveal">Voir la réponse</button>') +
+      '<button class="quiet small" data-act="one-side-next">↻ Autre fiche</button></aside>';
+  }
   function viewOne() {
     var o = S.one; if (!o || !o.q) { S.view = "home"; return viewHome(); }
     var q = o.q;
@@ -3521,6 +3537,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
     h += retryToggleHtml() + originToggleHtml() + revToggleHtml();
     h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + revBtn(q, "one-rev") + '' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
+    h += sideHtml(o);
     return h;
   }
   function viewPlay() {
@@ -3760,6 +3777,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "resume") { resume(id); }
     else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry", deck: b.getAttribute("data-d") || "" }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
     else if (act === "one-reveal") { S.one.shown = true; render(); }
+    else if (act === "one-side-reveal") { S.one.sshown = true; render(); }
+    else if (act === "one-side-next") { sidePick(S.one); render(); }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
