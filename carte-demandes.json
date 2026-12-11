@@ -937,5 +937,20 @@
     "Arthur Conan Doyle"
    ]
   }
+ },
+ {
+  "id": "mxjc2r73",
+  "at": "2026-12-11T18:42:48.496Z",
+  "q": "Qui suis-je ? Je suis une femme chef d’État ayant dirigé un empire et de nombreux lieux portent mon nom. Mon règne est le deuxième plus long du Royaume-Uni.",
+  "a": "la reine Victoria",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "reine Victoria"
+   ]
+  }
  }
 ]
