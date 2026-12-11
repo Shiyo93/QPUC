@@ -922,5 +922,20 @@
     "Cyril Féraud"
    ]
   }
+ },
+ {
+  "id": "mxjbzbn0",
+  "at": "2026-12-11T18:40:08.364Z",
+  "q": "Qui suis-je ? Je suis un médecin né à Edimbourg mais surtout un écrivain célèbre. J’ai introduit une innovation majeure du roman policier grâce à mon détective Sherlock Holmes.",
+  "a": "Arthur Conan Doyle",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Arthur Conan Doyle"
+   ]
+  }
  }
 ]
