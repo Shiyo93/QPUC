@@ -2613,6 +2613,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (!pairs[i].q && !pairs[i].qi) { qe.err = "La question " + (i + 1) + " n'a ni texte ni image."; render(); return; }
       if (!pairs[i].a && !pairs[i].ai) { qe.err = "La question " + (i + 1) + " n'a pas de réponse (texte ou image). Complète-la, ou retire cette question."; render(); return; }
     }
+    if (qe.nd) {
+      var nn = String(qe.ndName || "").replace(/\s+/g, " ").trim();
+      if (!nn) { qe.err = "Donne un nom au nouveau deck."; render(); return; }
+      var nd = addDeck(nn, []).deck; qe.id = nd.id; S.lastAdd = nd.id; qe.nd = false; qe.ndName = ""; d = nd;
+    }
     function mk(base, p) {
       var o = { s: base.s, p: base.p, t: base.t, q: p.q, a: p.a, o: base.o || "" };
       if (p.qi) o.qi = p.qi;
@@ -3106,7 +3111,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var isNew = qe.idx < 0;
     var h = top('<button class="small quiet" data-act="qe-cancel">Annuler</button>') + "<h1>" + (isNew ? "Nouvelle question" : "Modifier la question") + "</h1>" +
       '<p class="lead">' + (isNew ? "Elle sera ajoutée à la fin de la série (" + plural(d.questions.length, "question", "questions") + "). " : "Question n° " + (qe.idx + 1) + " sur " + d.questions.length + ". ") + "Une question ou une réponse peut être un texte, une image, ou les deux. Pour diviser : touche dans le texte à l'endroit où la 2<sup>e</sup> question commence, puis « Couper ici ».</p><div class=\"stack\">";
-    if (isNew) h += '<label class="fld"><span>Ajouter dans le deck</span><select id="qe-deck">' + deckOpts(qe.id, false) + "</select></label>";
+    if (isNew) h += '<label class="fld"><span>Ajouter dans le deck</span><select id="qe-deck">' + deckOpts(qe.nd ? "__new__" : qe.id, false, '<option value="__new__"' + (qe.nd ? " selected" : "") + '>＋ Nouveau deck…</option>') + "</select></label>" +
+      (qe.nd ? '<label class="fld"><span>Nom du nouveau deck</span><input id="qe-ndname" type="text" value="' + esc(qe.ndName || "") + '" placeholder="Ex. : Cinéma"></label>' : "");
     if (qe.ok) h += '<div class="msg" role="status"><p>' + esc(qe.ok) + "</p></div>";
     qe.pairs.forEach(function (p, i) {
       h += '<div class="pair">' + (multi ? '<div class="pk">Question ' + (i + 1) + "</div>" : "") +
@@ -3929,7 +3935,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "dc-pts") { S.dcPts = !!t.checked; render(); }
     else if (t.id === "dc-n") { S.dcTh = t.value === "t"; if (!S.dcTh) S.dcN = +t.value || 10; if (S.dc) { S.dc.keep = false; dcOpen(S.dc.from); } }
     else if (t.id === "gs-scope" && S.gs) { S.gs.scope = t.value; S.gs.page = 0; render(); }
-    else if (t.id === "qe-deck" && S.qe) { S.qe.id = t.value; S.lastAdd = t.value; S.qe.ok = ""; render(); }
+    else if (t.id === "qe-deck" && S.qe && t.value === "__new__") { S.qe.nd = true; S.qe.ok = ""; render(); }
+    else if (t.id === "qe-deck" && S.qe) { S.qe.nd = false; S.qe.id = t.value; S.lastAdd = t.value; S.qe.ok = ""; render(); }
     else if (t.id === "study-sel") { S.lastStudy = t.value; }
     else if (t.id === "nf-sel") { S.nf = t.value; render(); }
     else if (t.id === "multi-n") { S.multi = +t.value || 1; lsSet(K3 + "multi", String(S.multi)); }
@@ -3946,6 +3953,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
+    else if (t.id === "qe-ndname" && S.qe) S.qe.ndName = t.value;
     else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.id === "br-q" && S.br) { S.br.q = t.value; S.br.page = 0; clearTimeout(brT); brT = setTimeout(render, 250); }
     else if (t.getAttribute && t.getAttribute("data-qi") != null && S.qe) {
