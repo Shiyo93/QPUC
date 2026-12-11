@@ -1,4 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.pgn{width:5.5em;font:inherit;font-weight:700;text-align:center;padding:2px 4px;border:1px solid #c4c8dc;border-radius:6px;background:#fff;color:inherit}
+.cbl{border:1.5px solid #cbd3e3;border-radius:10px;background:#fff;max-height:42vh;overflow:auto;margin-top:4px;box-shadow:0 4px 14px rgba(8,12,28,.15)}.cbo{padding:12px 12px;border-bottom:1px solid #e3e7f1;cursor:pointer;font-size:1rem;color:#101a33}.cbo:active{background:#e6ebfa}.cbm{padding:10px 12px;font-size:.85rem;color:#5b6783}
 .sidecard{margin-top:18px;padding:14px 16px;border:1px dashed #b9bfd8;border-radius:12px;background:#fafbff}.sidecard .kind{font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-bottom:6px}.sidecard .q{font-size:1.05em;margin:8px 0 10px}.sidecard .answer{margin:6px 0 10px}@media(min-width:1100px){.sidecard{position:fixed;top:90px;right:24px;width:320px;margin:0;max-height:80vh;overflow:auto}}
 </style></head><body>
 <title>Entraînement QPUC</title>
@@ -3073,14 +3074,34 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return part.length === 1 ? part[0] : null;
   }
   function deckCombo(id, selId, all, ph) {
-    var d = selId && findDeck(selId), ds = orderDecks(S.decks.filter(function (x) { return all || !x.builtin; }));
-    return '<input id="' + id + '" type="text" list="dl-' + id + '" autocomplete="off" autocapitalize="none" placeholder="' + esc(ph) + '" value="' + esc(d ? deckLabel(d) : "") + '">' +
-      '<datalist id="dl-' + id + '">' + ds.map(function (x) { return '<option value="' + esc(deckLabel(x)) + '"></option>'; }).join("") + "</datalist>";
+    var d = selId && findDeck(selId);
+    return '<input id="' + id + '" class="cbi" data-all="' + (all ? 1 : 0) + '" type="text" autocomplete="off" autocapitalize="none" placeholder="' + esc(ph) + '" value="' + esc(d ? deckLabel(d) : "") + '"><div class="cbl" id="cbl-' + id + '" hidden></div>';
   }
   function deckComboText(id, val) {
-    return '<input id="' + id + '" type="text" list="dl-' + id + '" autocomplete="off" value="' + esc(val) + '"><datalist id="dl-' + id + '">' +
-      orderDecks(S.decks.filter(function (x) { return !x.builtin; })).map(function (x) { return '<option value="' + esc(deckLabel(x)) + '"></option>'; }).join("") + "</datalist>";
+    return '<input id="' + id + '" class="cbi" data-all="0" type="text" autocomplete="off" value="' + esc(val) + '"><div class="cbl" id="cbl-' + id + '" hidden></div>';
   }
+  // liste de suggestions sous le champ (touche pour choisir, ou écris pour filtrer)
+  function cbShow(inp, filt) {
+    var box = document.getElementById("cbl-" + inp.id); if (!box) return;
+    var all = inp.getAttribute("data-all") === "1", q = filt ? nrm(inp.value) : "";
+    var ds = orderDecks(S.decks.filter(function (x) { return all || !x.builtin; }));
+    if (q) ds = ds.filter(function (x) { return nrm(deckLabel(x)).indexOf(q) >= 0; });
+    var more = ds.length > 40; ds = ds.slice(0, 40);
+    box.innerHTML = ds.map(function (x) { return '<div class="cbo" data-v="' + esc(deckLabel(x)) + '">' + esc(deckLabel(x)) + "</div>"; }).join("") + (more ? '<div class="cbm">… écris pour filtrer</div>' : "") + (!ds.length ? '<div class="cbm">Aucun deck : ce nom créera un nouveau deck (ajout de carte)</div>' : "");
+    box.hidden = false;
+  }
+  function cbHide(inp) { var b = inp && document.getElementById("cbl-" + inp.id); if (b) b.hidden = true; }
+  app.addEventListener("focusin", function (e) { var t = e.target; if (t && t.classList && t.classList.contains("cbi")) cbShow(t, false); });
+  app.addEventListener("input", function (e) { var t = e.target; if (t && t.classList && t.classList.contains("cbi")) cbShow(t, true); });
+  app.addEventListener("focusout", function (e) {
+    var t = e.target; if (t && t.classList && t.classList.contains("cbi")) setTimeout(function () { cbHide(t); if (document.activeElement !== t && t.isConnected) t.dispatchEvent(new Event("change", { bubbles: true })); }, 250);
+  });
+  app.addEventListener("pointerdown", function (e) {
+    var o = e.target && e.target.closest ? e.target.closest(".cbo") : null; if (!o) return;
+    e.preventDefault();
+    var box = o.parentNode, inp = document.getElementById(box.id.replace(/^cbl-/, ""));
+    if (inp) { inp.value = o.getAttribute("data-v"); box.hidden = true; inp.dispatchEvent(new Event("change", { bubbles: true })); }
+  });
   function toolsHtml() {
     if (!S.decks.length) return "";
     return '<div class="card tools2"><div class="kind">Outils</div><div class="stack">' +
