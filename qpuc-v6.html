@@ -1467,13 +1467,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var seq0 = wseq;
       ghReq(tok, "GET", "/gists/" + gid).then(function (g) {
         if (stop) return;
-        if (winflight > 0 || wseq !== seq0) { schedule(1000); return; }   // lecture dépassée par une écriture en cours
+        if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }   // lecture dépassée par une écriture en cours
         var fs = g.files || {};
         var sig = (g.history && g.history[0] ? g.history[0].version : "") + g.updated_at + "|" + Object.keys(fs).map(function (n) { return n + ":" + fs[n].size; }).join(",");
         if (sig === sigLast) { schedule(8000); return; }
         return load(g).then(function (docs) {
           if (stop) return;
-          if (winflight > 0 || wseq !== seq0) { schedule(1000); return; }
+          if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }
           sigLast = sig;
           onNext({ docs: docs, size: docs.length, empty: !docs.length, metadata: { fromCache: false }, docChanges: function () { return []; } });
           schedule(8000);
@@ -1512,6 +1512,27 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       }
       return attempt(0).then(function () { done(); }, function (e) { done(); throw e; });
     }
+    // les écritures sont regroupées : un seul envoi toutes les ~15 s au lieu d'un par réponse (GitHub limite les envois en rafale)
+    var pend = {}, pendT = null, FLUSH = window.__ghGap != null ? 50 : 15000;
+    function pendN() { return Object.keys(pend).length; }
+    function flushPend() {
+      clearTimeout(pendT); pendT = null;
+      var names = Object.keys(pend); if (!names.length) return;
+      var files = {}, waits = [];
+      names.forEach(function (n) { files[n] = { content: pend[n].c }; waits = waits.concat(pend[n].w); });
+      pend = {};
+      patch(files).then(function () { waits.forEach(function (w) { w.res(); }); }, function (e) { waits.forEach(function (w) { w.rej(e); }); });
+    }
+    function queueSet(name, content) {
+      return new Promise(function (res, rej) {
+        var e = pend[name]; if (!e) e = pend[name] = { c: content, w: [] };
+        e.c = content; e.w.push({ res: res, rej: rej });
+        wseq++;
+        if (!pendT) pendT = setTimeout(flushPend, FLUSH);
+      });
+    }
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") flushPend(); });
+    window.addEventListener("pagehide", flushPend);
     function write(name, content) {
       var files = {}; files[name] = content === null ? null : { content: content };
       return patch(files);
@@ -1521,13 +1542,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       doc: function (id) {
         var name = id + ".json";
         return {
-          set: function (data) { return write(name, JSON.stringify(data)); },
-          delete: function () { return write(name, null).then(null, function (e) { if (e && (e.code === "gh_gone" || e.status === 422)) return null; throw e; }); }   // 422 : le fichier n'existe déjà plus
+          set: function (data) { return queueSet(name, JSON.stringify(data)); },
+          delete: function () { if (pend[name]) { var pw = pend[name].w; delete pend[name]; pw.forEach(function (w) { w.res(); }); } return write(name, null).then(null, function (e) { if (e && (e.code === "gh_gone" || e.status === 422)) return null; throw e; }); }   // 422 : le fichier n'existe déjà plus
         };
       },
       // plusieurs documents en un seul envoi : items = [{ id, data }]
       batch: function (items) {
-        var files = {}; items.forEach(function (it) { files[it.id + ".json"] = { content: JSON.stringify(it.data) }; });
+        var files = {}; items.forEach(function (it) { var nm = it.id + ".json"; files[nm] = { content: JSON.stringify(it.data) }; if (pend[nm]) { var pw = pend[nm].w; delete pend[nm]; pw.forEach(function (w) { w.res(); }); } });
+        flushPend();
         return patch(files);
       },
       onSnapshot: function (next, err) { onNext = next; onErr = err; schedule(0); return function () { stop = true; clearTimeout(timer); }; }
