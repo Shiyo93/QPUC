@@ -269,7 +269,12 @@ for url, label in todo:
                 video = cut
                 print("durée %d min : on garde les %d dernières minutes (depuis %s)" % (dur // 60, TAIL, fmt(off)), flush=True)
         wav = os.path.join(tmp, "a.wav")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vn", "-ac", "1", "-ar", "16000", wav])
+        if r.returncode != 0 and video != video0:   # l'extrait coupé n'a pas de piste audio exploitable : on extrait le son depuis la vidéo entière
+            print("extrait sans audio : extraction du son depuis la vidéo entière", flush=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(off), "-i", video0, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
+        elif r.returncode != 0:
+            raise RuntimeError("ffmpeg : pas de piste audio")
         segs, _ = model.transcribe(wav, language="fr", vad_filter=True, beam_size=1)
         speech = [{"t": round(s.start) + off, "text": s.text.strip()} for s in segs]
         print("voix:", len(speech), "segments", flush=True)
@@ -318,6 +323,9 @@ for url, label in todo:
         done_n += 1
         index[vid] = {"date_diag": diag, "url": url, "label": label, "titre": title, "date_emission": edate, "mise_en_ligne": mdate, "fichier": vid + ".txt"}
         if "facebook" in url: time.sleep(random.randint(60, 120))   # pause entre deux vidéos, pour ne pas ressembler à un robot
+    except Exception as ex:   # une vidéo qui plante ne doit pas arrêter tout le lot
+        import traceback; traceback.print_exc()
+        index[vid] = {"url": url, "label": label, "erreur": ("%s : %s" % (type(ex).__name__, ex))[:200]}
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
         if NSHARDS > 1:
