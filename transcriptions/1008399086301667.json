@@ -1,0 +1,1857 @@
+{
+ "coup_fatal": [
+  {
+   "t": 2002,
+   "q": "En 1e EL. Selon l'expression, que trouve-t-on \"à son pied\" lorsque l'on rencontre la bonne personne?"
+  },
+  {
+   "t": 2032,
+   "q": "Quel ministre des Affaires culturelles a lancé CI la restauration du Grand Trianon Versailles en 1962 ?"
+  },
+  {
+   "t": 2050,
+   "q": "Dans \"Dora l'Exploratrice\", quel animal est Véra?"
+  },
+  {
+   "t": 2194,
+   "q": "De quel pays le cheesécake est-il originaire?"
+  },
+  {
+   "t": 2228,
+   "q": "Lequel de ses films DavidLynch n'aifne-t-il pas au point d'avoir voulu retirémson nom du générique.2?"
+  },
+  {
+   "t": 2424,
+   "q": "Un gendarme quand NEOME ur un \"BEC\" ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/100013947555166/videos/1008399086301667/?idorvanity=1544969725524010",
+ "label": "16/09/2020",
+ "titre": "Facebook",
+ "date_emission": "2020-09-16",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1405,
+   "text": "Aïe, aïe, aïe, la raison qu'on est-il ?"
+  },
+  {
+   "t": 1408,
+   "text": "Oui, en accès, le fidèle ami d'Alix."
+  },
+  {
+   "t": 1410,
+   "text": "Par contre, Emilia, c'est dans Yoko Tsuno, c'est pas dans le kortomathétique."
+  },
+  {
+   "t": 1414,
+   "text": "Désolé, c'est masque grenier le tarné garante qui commence à passer à l'orange."
+  },
+  {
+   "t": 1418,
+   "text": "Vous êtes né où, en fait ?"
+  },
+  {
+   "t": 1420,
+   "text": "À Toulouse."
+  },
+  {
+   "t": 1420,
+   "text": "À Toulouse, Toulouse."
+  },
+  {
+   "t": 1421,
+   "text": "Et Ébric, il est né où ?"
+  },
+  {
+   "t": 1423,
+   "text": "À Albi."
+  },
+  {
+   "t": 1424,
+   "text": "Ah oui, alors carrément."
+  },
+  {
+   "t": 1425,
+   "text": "À très loin."
+  },
+  {
+   "t": 1426,
+   "text": "Le tarn, le tarn."
+  },
+  {
+   "t": 1427,
+   "text": "Oui, voilà."
+  },
+  {
+   "t": 1427,
+   "text": "Attention, le sud-ouest, maintenant on va voyager vers le nord."
+  },
+  {
+   "t": 1433,
+   "text": "Quel ville se trouve au pay-bam ?"
+  },
+  {
+   "t": 1437,
+   "text": "Tu irais bien me faire tourner"
+  },
+  {
+   "t": 1440,
+   "text": "Tes neches sont pas les mains"
+  },
+  {
+   "t": 1442,
+   "text": "Butresque"
+  },
+  {
+   "t": 1443,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1444,
+   "text": "Bois le ducle"
+  },
+  {
+   "t": 1445,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1446,
+   "text": "Delft"
+  },
+  {
+   "t": 1447,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1448,
+   "text": "Amsterdam"
+  },
+  {
+   "t": 1449,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1450,
+   "text": "Maastricht"
+  },
+  {
+   "t": 1451,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1452,
+   "text": "Postes d'armes"
+  },
+  {
+   "t": 1453,
+   "text": "Tu es un petit amour"
+  },
+  {
+   "t": 1454,
+   "text": "Je ne voudrais pas le faire"
+  },
+  {
+   "t": 1456,
+   "text": "Je ne vais pas me faire"
+  },
+  {
+   "t": 1459,
+   "text": "Tu pourrais vivre en seur"
+  },
+  {
+   "t": 1464,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 1465,
+   "text": "Alors je dirais Amsterdam"
+  },
+  {
+   "t": 1467,
+   "text": "Amsterdam"
+  },
+  {
+   "t": 1469,
+   "text": "Le bord de Amsterdam"
+  },
+  {
+   "t": 1471,
+   "text": "Oui"
+  },
+  {
+   "t": 1473,
+   "text": "Leo"
+  },
+  {
+   "t": 1474,
+   "text": "Rotterdam"
+  },
+  {
+   "t": 1476,
+   "text": "In the port of Rotterdam"
+  },
+  {
+   "t": 1479,
+   "text": "Oui"
+  },
+  {
+   "t": 1480,
+   "text": "Le plus grand port de Europe"
+  },
+  {
+   "t": 1481,
+   "text": "Le plus grand port de Europe"
+  },
+  {
+   "t": 1483,
+   "text": "Et c'est Antoine"
+  },
+  {
+   "t": 1485,
+   "text": "Postes d'armes"
+  },
+  {
+   "t": 1486,
+   "text": "Après Amsterdam"
+  },
+  {
+   "t": 1488,
+   "text": "Rotterdam"
+  },
+  {
+   "t": 1489,
+   "text": "Postes d'armes"
+  },
+  {
+   "t": 1490,
+   "text": "Président"
+  },
+  {
+   "t": 1491,
+   "text": "C'est un Allemagne, je crois"
+  },
+  {
+   "t": 1493,
+   "text": "C'est une mauvaise réponse"
+  },
+  {
+   "t": 1497,
+   "text": "En effet c'est en Allemagne"
+  },
+  {
+   "t": 1499,
+   "text": "Amsterdam, Picapique et Collègram"
+  },
+  {
+   "t": 1502,
+   "text": "Maastricht"
+  },
+  {
+   "t": 1503,
+   "text": "Maastricht c'est le chef de Limburg"
+  },
+  {
+   "t": 1505,
+   "text": "C'est là que c'est passé le traité européen 92"
+  },
+  {
+   "t": 1508,
+   "text": "Delft"
+  },
+  {
+   "t": 1509,
+   "text": "Delft, la ville d'Art"
+  },
+  {
+   "t": 1511,
+   "text": "C'est à côté d'Horie"
+  },
+  {
+   "t": 1513,
+   "text": "Delft, Horie on s'appelle"
+  },
+  {
+   "t": 1514,
+   "text": "Utrecht"
+  },
+  {
+   "t": 1516,
+   "text": "Utrecht, c'est une ville du centre du pays"
+  },
+  {
+   "t": 1519,
+   "text": "Oui"
+  },
+  {
+   "t": 1520,
+   "text": "Et Bois le ducle"
+  },
+  {
+   "t": 1521,
+   "text": "Elle a été élu trois fois"
+  },
+  {
+   "t": 1522,
+   "text": "Ville la plus chaleureuse du pays"
+  },
+  {
+   "t": 1524,
+   "text": "Et ben là c'est dans le bois le ducle"
+  },
+  {
+   "t": 1526,
+   "text": "Parce que vous passez à l'orange"
+  },
+  {
+   "t": 1528,
+   "text": "Antonin"
+  },
+  {
+   "t": 1529,
+   "text": "Et bien maintenant"
+  },
+  {
+   "t": 1531,
+   "text": "Dans quelle œuvre"
+  },
+  {
+   "t": 1533,
+   "text": "Un louf est-il parti des personnages"
+  },
+  {
+   "t": 1538,
+   "text": "Une nouvelle d'Alphonse Daudet"
+  },
+  {
+   "t": 1540,
+   "text": "Un film de"
+  },
+  {
+   "t": 1542,
+   "text": "Et avec Kevin Costner"
+  },
+  {
+   "t": 1545,
+   "text": "Une série avec Kit Arrington"
+  },
+  {
+   "t": 1547,
+   "text": "Un compte de Perot"
+  },
+  {
+   "t": 1550,
+   "text": "Un livre de Rudiard Keepley"
+  },
+  {
+   "t": 1552,
+   "text": "Une partition de Prokofiev"
+  },
+  {
+   "t": 1555,
+   "text": "Un roman d'Alain Fournier"
+  },
+  {
+   "t": 1558,
+   "text": "Antonin"
+  },
+  {
+   "t": 1560,
+   "text": "Une nouvelle d'Aude"
+  },
+  {
+   "t": 1562,
+   "text": "D'Alphonse Daudet"
+  },
+  {
+   "t": 1565,
+   "text": "Oui bien sûr"
+  },
+  {
+   "t": 1567,
+   "text": "C'est dans la chèvre de Monsieur Soudien"
+  },
+  {
+   "t": 1569,
+   "text": "Ah oui"
+  },
+  {
+   "t": 1570,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 1571,
+   "text": "Je dirais un film de"
+  },
+  {
+   "t": 1573,
+   "text": "Et avec Kevin Costner"
+  },
+  {
+   "t": 1575,
+   "text": "Vous l'avez ?"
+  },
+  {
+   "t": 1576,
+   "text": "Robeland"
+  },
+  {
+   "t": 1577,
+   "text": "Robeland, oui que c'est allé haut ?"
+  },
+  {
+   "t": 1580,
+   "text": "Je pensais à Danse avec les loups mais..."
+  },
+  {
+   "t": 1581,
+   "text": "Ah oui dans Stéphanie"
+  },
+  {
+   "t": 1582,
+   "text": "Bien sûr"
+  },
+  {
+   "t": 1583,
+   "text": "Leo"
+  },
+  {
+   "t": 1585,
+   "text": "Un livre de Rudiard Keepley"
+  },
+  {
+   "t": 1587,
+   "text": "Vous l'avez ?"
+  },
+  {
+   "t": 1588,
+   "text": "Le livre de la gagne"
+  },
+  {
+   "t": 1589,
+   "text": "Eh ben oui"
+  },
+  {
+   "t": 1590,
+   "text": "Il a été élevé"
+  },
+  {
+   "t": 1592,
+   "text": "Oui par les loups"
+  },
+  {
+   "t": 1593,
+   "text": "Bien sûr"
+  },
+  {
+   "t": 1593,
+   "text": "Il a été élevé de loups"
+  },
+  {
+   "t": 1594,
+   "text": "Eh oui"
+  },
+  {
+   "t": 1595,
+   "text": "Antonin"
+  },
+  {
+   "t": 1596,
+   "text": "Un roman d'Alain Fournier"
+  },
+  {
+   "t": 1598,
+   "text": "Le roman d'Alain Fournier"
+  },
+  {
+   "t": 1601,
+   "text": "Eh non, eh non"
+  },
+  {
+   "t": 1603,
+   "text": "Est-ce que vous aviez d'autres un peu là, Leo ?"
+  },
+  {
+   "t": 1606,
+   "text": "Une série Kit Arrington, j'imagine que c'est Game of Thrones"
+  },
+  {
+   "t": 1609,
+   "text": "Z"
+  },
+  {
+   "t": 1610,
+   "text": "Ben oui"
+  },
+  {
+   "t": 1611,
+   "text": "Un conte de Charles Perron"
+  },
+  {
+   "t": 1612,
+   "text": "C'est le petit chapitre en rouge ?"
+  },
+  {
+   "t": 1613,
+   "text": "Et la partition de Prokofiev"
+  },
+  {
+   "t": 1615,
+   "text": "Qui arrêt le loup"
+  },
+  {
+   "t": 1616,
+   "text": "Oui"
+  },
+  {
+   "t": 1616,
+   "text": "Et ça fait pas du tout les affaires d'Antonin qui passent aux rouges"
+  },
+  {
+   "t": 1620,
+   "text": "Malheureusement du côté de Fessenheim"
+  },
+  {
+   "t": 1622,
+   "text": "Qui déroule !"
+  },
+  {
+   "t": 1625,
+   "text": "Vous avez attendu 18 ans"
+  },
+  {
+   "t": 1627,
+   "text": "Et vous êtes aux rouges"
+  },
+  {
+   "t": 1629,
+   "text": "Pour venir jouer à nos côtés au 12 coups de midi"
+  },
+  {
+   "t": 1634,
+   "text": "Une femme qui a gagné son premier duel"
+  },
+  {
+   "t": 1639,
+   "text": "Et qui vient de masqueronier dans le Tarnégarone"
+  },
+  {
+   "t": 1642,
+   "text": "Ou alors de l'autre côté de la France"
+  },
+  {
+   "t": 1644,
+   "text": "Tout là-haut il y a Saint-Lô"
+  },
+  {
+   "t": 1646,
+   "text": "Notre grand héros de Saint-Lô s'appelle"
+  },
+  {
+   "t": 1649,
+   "text": "Le mini-président Leo"
+  },
+  {
+   "t": 1651,
+   "text": "Qui choisissez-vous ?"
+  },
+  {
+   "t": 1652,
+   "text": "J'aimerais bien continuer avec Leo"
+  },
+  {
+   "t": 1654,
+   "text": "Donc je vais prendre un..."
+  },
+  {
+   "t": 1656,
+   "text": "Je vais provoquer un duel Stéphanie"
+  },
+  {
+   "t": 1661,
+   "text": "Stéphanie, tout à l'heure, nous avions, comme vous le savez"
+  },
+  {
+   "t": 1664,
+   "text": "Le siècle des potes disparus"
+  },
+  {
+   "t": 1668,
+   "text": "Les potes ont disparu"
+  },
+  {
+   "t": 1670,
+   "text": "Maintenant les siècles sont restés"
+  },
+  {
+   "t": 1672,
+   "text": "Alors en fait c'est un siècle"
+  },
+  {
+   "t": 1675,
+   "text": "C'est le siècle"
+  },
+  {
+   "t": 1677,
+   "text": "années 1900"
+  },
+  {
+   "t": 1679,
+   "text": "années 1930"
+  },
+  {
+   "t": 1681,
+   "text": "années 1960"
+  },
+  {
+   "t": 1684,
+   "text": "années 1990"
+  },
+  {
+   "t": 1687,
+   "text": "Durant quelles décennies"
+  },
+  {
+   "t": 1690,
+   "text": "Les Beatles"
+  },
+  {
+   "t": 1692,
+   "text": "ont-ils sorti la grande majorité de leurs albums studios ?"
+  },
+  {
+   "t": 1700,
+   "text": "Je dirais les années 1960"
+  },
+  {
+   "t": 1702,
+   "text": "1960"
+  },
+  {
+   "t": 1704,
+   "text": "1960"
+  },
+  {
+   "t": 1706,
+   "text": "Mais évidemment"
+  },
+  {
+   "t": 1710,
+   "text": "Et bien sur un air des Beatles"
+  },
+  {
+   "t": 1712,
+   "text": "elles gagnent son second duel"
+  },
+  {
+   "t": 1714,
+   "text": "Et en plus elles ont de la culture"
+  },
+  {
+   "t": 1722,
+   "text": "Bravo Stéphanie, masqueronier et fier de vous"
+  },
+  {
+   "t": 1725,
+   "text": "Et désolé pour Antonin sur cette heure"
+  },
+  {
+   "t": 1728,
+   "text": "des Beatles, il leur repart et sera à l'heure"
+  },
+  {
+   "t": 1732,
+   "text": "Antonin pour rester à l'heure"
+  },
+  {
+   "t": 1734,
+   "text": "des 12 comités voici pour vous"
+  },
+  {
+   "t": 1736,
+   "text": "Elle est hybride et elle est connectée"
+  },
+  {
+   "t": 1738,
+   "text": "Il y a aussi le mode ultra collector"
+  },
+  {
+   "t": 1740,
+   "text": "Eh bien goûtez, hybride est connectée"
+  },
+  {
+   "t": 1743,
+   "text": "C'est le terme qui désigne totalement"
+  },
+  {
+   "t": 1746,
+   "text": "l'instant Mabouille, donc le professeur Mabouille qui arrive"
+  },
+  {
+   "t": 1756,
+   "text": "Regardez, il est hybride et connecté"
+  },
+  {
+   "t": 1760,
+   "text": "Il aime bien"
+  },
+  {
+   "t": 1762,
+   "text": "flinguer toutes les bactéries"
+  },
+  {
+   "t": 1765,
+   "text": "On l'appelle le flingueur du microbar"
+  },
+  {
+   "t": 1769,
+   "text": "Il puvisse, il vantille façon puse là"
+  },
+  {
+   "t": 1773,
+   "text": "Venez vous frotter à Mabouille"
+  },
+  {
+   "t": 1777,
+   "text": "Sélection maison, visio, égal maître de midi, étoile, Mabouille"
+  },
+  {
+   "t": 1783,
+   "text": "Venez succomber au charmain condescend de Mabouille"
+  },
+  {
+   "t": 1786,
+   "text": "N'hésitez pas, inscrivez-vous au 014345020"
+  },
+  {
+   "t": 1790,
+   "text": "Où est-ce sur MyTelef"
+  },
+  {
+   "t": 1792,
+   "text": "Et tu veux que je te dise, Z, et bien Mabouille"
+  },
+  {
+   "t": 1795,
+   "text": "il a tout pour le dernier mot"
+  },
+  {
+   "t": 1798,
+   "text": "Mais dis-donc on est quand même pas venu pour beurrer le sandwich"
+  },
+  {
+   "t": 1802,
+   "text": "Effectivement, on va beurrer le sandwich pendant la pub"
+  },
+  {
+   "t": 1806,
+   "text": "Merci, merci, merci de votre accueil"
+  },
+  {
+   "t": 1823,
+   "text": "On est très très heureux, voilà"
+  },
+  {
+   "t": 1825,
+   "text": "Nous sommes ici en compagnie de belle personne"
+  },
+  {
+   "t": 1828,
+   "text": "Regardez, il y a toute la famille d'Hydrice qui est là-bas"
+  },
+  {
+   "t": 1831,
+   "text": "Bonjour à Maman Dalida, bonjour à votre sœur Louisa"
+  },
+  {
+   "t": 1835,
+   "text": "Ils sont superbe toutes les deux"
+  },
+  {
+   "t": 1837,
+   "text": "Et puis entre mère et fille"
+  },
+  {
+   "t": 1840,
+   "text": "Il y a la maman bien sûr"
+  },
+  {
+   "t": 1842,
+   "text": "Et sa fille derrière Antonin"
+  },
+  {
+   "t": 1845,
+   "text": "Alors on est à Fessona M"
+  },
+  {
+   "t": 1846,
+   "text": "Bonjour, bonjour, bonjour"
+  },
+  {
+   "t": 1848,
+   "text": "La maman et sa fille derrière Léo"
+  },
+  {
+   "t": 1852,
+   "text": "Et Stéphanie, eh ben écoutez elle est venue avec son mari"
+  },
+  {
+   "t": 1855,
+   "text": "Et ça se passe super bien"
+  },
+  {
+   "t": 1857,
+   "text": "Il était du tard négarone"
+  },
+  {
+   "t": 1859,
+   "text": "Bravo pour cette belle performance Stéphanie"
+  },
+  {
+   "t": 1861,
+   "text": "Merci"
+  },
+  {
+   "t": 1862,
+   "text": "Vous avez gagné vos deux douelles, félicitations"
+  },
+  {
+   "t": 1864,
+   "text": "Merci"
+  },
+  {
+   "t": 1865,
+   "text": "Alors maintenant, mini-président"
+  },
+  {
+   "t": 1867,
+   "text": "Vous jouez pour une 18ème participation"
+  },
+  {
+   "t": 1870,
+   "text": "Est-ce que vous êtes prêts ?"
+  },
+  {
+   "t": 1872,
+   "text": "Je suis prêt"
+  },
+  {
+   "t": 1873,
+   "text": "Top, quel est le vrai nom de Mohammed Ali ?"
+  },
+  {
+   "t": 1876,
+   "text": "Cassus Clé"
+  },
+  {
+   "t": 1878,
+   "text": "Ibox ses adversaires, hein, notre mini-président"
+  },
+  {
+   "t": 1881,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 1883,
+   "text": "Top, comment s'appelle la moitié du diamètre d'un cercle ?"
+  },
+  {
+   "t": 1886,
+   "text": "Le rayon"
+  },
+  {
+   "t": 1888,
+   "text": "Vous rayonnez Stéphanie"
+  },
+  {
+   "t": 1890,
+   "text": "Léo"
+  },
+  {
+   "t": 1892,
+   "text": "Top, de quel pays un danois est-il originaire ?"
+  },
+  {
+   "t": 1895,
+   "text": "Le Marc"
+  },
+  {
+   "t": 1896,
+   "text": "Oui, on laisse bien la fin de l'intituler par soucis d'équité"
+  },
+  {
+   "t": 1900,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 1902,
+   "text": "Top, quelle quartier de la capitale était surnommée le ventre de Paris ?"
+  },
+  {
+   "t": 1907,
+   "text": "Passes"
+  },
+  {
+   "t": 1908,
+   "text": "Les Halles, quel mot Français désigne l'art de la Corrida ?"
+  },
+  {
+   "t": 1913,
+   "text": "Passes"
+  },
+  {
+   "t": 1914,
+   "text": "La Toro Machi, sur un téléviseur, que signifie le sigle HD ?"
+  },
+  {
+   "t": 1919,
+   "text": "Aux définitions"
+  },
+  {
+   "t": 1921,
+   "text": "Oui, on aurait pu avoir la Toro Machi"
+  },
+  {
+   "t": 1924,
+   "text": "Léo"
+  },
+  {
+   "t": 1926,
+   "text": "Top, qui a écrit l'étrange cas du docteur Jackie Lamiseur-Hyde ?"
+  },
+  {
+   "t": 1930,
+   "text": "Robert Louis Stevenson"
+  },
+  {
+   "t": 1932,
+   "text": "Ah non, oui"
+  },
+  {
+   "t": 1933,
+   "text": "Robert Louis Stevenson, c'est une bonne réponse"
+  },
+  {
+   "t": 1936,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 1938,
+   "text": "Top, quelle profession de Gilbert Collard ?"
+  },
+  {
+   "t": 1941,
+   "text": "Passes"
+  },
+  {
+   "t": 1942,
+   "text": "Avocat"
+  },
+  {
+   "t": 1943,
+   "text": "Dans le Hobbit, la désolation de Smaug, quel type de créature est Smaug ?"
+  },
+  {
+   "t": 1948,
+   "text": "Passes"
+  },
+  {
+   "t": 1949,
+   "text": "Un dragon"
+  },
+  {
+   "t": 1950,
+   "text": "Dans quel département se situe la ville de Calais ?"
+  },
+  {
+   "t": 1953,
+   "text": "Le Nord"
+  },
+  {
+   "t": 1954,
+   "text": "Dans le Pacte Calais"
+  },
+  {
+   "t": 1956,
+   "text": "Dans quel sport Vincent Moskato a-t-il été champion de France à deux reprises ?"
+  },
+  {
+   "t": 1960,
+   "text": "Le rugby"
+  },
+  {
+   "t": 1961,
+   "text": "Si ça vous le sortez pas, le rugby bien sûr"
+  },
+  {
+   "t": 1964,
+   "text": "Le Fissaggio, vous avez vu le Fissaggio ? Magnifique, avec Zéharlan Vain"
+  },
+  {
+   "t": 1969,
+   "text": "Merveilleux Léo"
+  },
+  {
+   "t": 1972,
+   "text": "Top, de quelle fleuve le roi Crézu se tirait-il sa richesse ?"
+  },
+  {
+   "t": 1976,
+   "text": "Je passe"
+  },
+  {
+   "t": 1978,
+   "text": "Le Pacteul, comment appelle-t-on l'aiguillon de la guêpe ?"
+  },
+  {
+   "t": 1982,
+   "text": "Le dard"
+  },
+  {
+   "t": 1983,
+   "text": "Je suis hyper déçu par le Pacteul"
+  },
+  {
+   "t": 1986,
+   "text": "Je le savais mais ça m'en revenait pas"
+  },
+  {
+   "t": 1989,
+   "text": "Ah mais parce que vous êtes pas con ?"
+  },
+  {
+   "t": 1990,
+   "text": "Je ne suis pas Crézus tout de suite"
+  },
+  {
+   "t": 1992,
+   "text": "Et le Pacteul vous l'aviez ?"
+  },
+  {
+   "t": 1994,
+   "text": "Oui, le Fluff Pacteul, oui"
+  },
+  {
+   "t": 1995,
+   "text": "Attention à Stéphanie"
+  },
+  {
+   "t": 1998,
+   "text": "Top, selon l'expression que trouvent-on à son pied lorsque l'on rencontre la bonne personne ?"
+  },
+  {
+   "t": 2003,
+   "text": "Chau sûr"
+  },
+  {
+   "t": 2004,
+   "text": "Oui, Léo"
+  },
+  {
+   "t": 2008,
+   "text": "Quelle n'ont porté la station spatiale russe lancée en 1986 et détruite en 2001 ?"
+  },
+  {
+   "t": 2014,
+   "text": "Mire"
+  },
+  {
+   "t": 2017,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 2018,
+   "text": "Top, dans quelle ville déambule le ton sur la promenade des Anglais ?"
+  },
+  {
+   "t": 2023,
+   "text": "Anise"
+  },
+  {
+   "t": 2025,
+   "text": "Oui"
+  },
+  {
+   "t": 2026,
+   "text": "Léo"
+  },
+  {
+   "t": 2028,
+   "text": "Top, quel ministre des affaires culturelles a lancé la restauration du Grand Trianois Versailles en 1962 ?"
+  },
+  {
+   "t": 2035,
+   "text": "Je passe"
+  },
+  {
+   "t": 2036,
+   "text": "André Balraud, en quel mois du printemps le premier et le huit sont-ils des jours ferriers ?"
+  },
+  {
+   "t": 2041,
+   "text": "Mais"
+  },
+  {
+   "t": 2042,
+   "text": "Oui"
+  },
+  {
+   "t": 2043,
+   "text": "Stéphanie"
+  },
+  {
+   "t": 2045,
+   "text": "Top, dans Dora l'Exploratrice, quel animal est Vera ?"
+  },
+  {
+   "t": 2049,
+   "text": "Une tortue"
+  },
+  {
+   "t": 2051,
+   "text": "Un varan, dans les années 1980 quel bout peut chanter maîtresse ?"
+  },
+  {
+   "t": 2055,
+   "text": "Ma maîtresse ne touche pas à..."
+  },
+  {
+   "t": 2057,
+   "text": "Mes fesses"
+  },
+  {
+   "t": 2058,
+   "text": "Non pas mes fesses"
+  },
+  {
+   "t": 2059,
+   "text": "Mais ne touche pas à mes fesses mais ça va pas non ?"
+  },
+  {
+   "t": 2062,
+   "text": "Mes tresses pardon"
+  },
+  {
+   "t": 2063,
+   "text": "Mais non mais c'est bizarre en plus vous êtes de Toulouse"
+  },
+  {
+   "t": 2067,
+   "text": "Eh ben oui c'était le groupe image d'Emile et image"
+  },
+  {
+   "t": 2072,
+   "text": "Maîtresse aux mains, maîtresse ne touche pas à mes fesses"
+  },
+  {
+   "t": 2075,
+   "text": "C'est pas bien du tout madame"
+  },
+  {
+   "t": 2076,
+   "text": "Léo reste maître de midi"
+  },
+  {
+   "t": 2083,
+   "text": "Bravo Léo"
+  },
+  {
+   "t": 2084,
+   "text": "Stéphanie vous avez été superbe"
+  },
+  {
+   "t": 2087,
+   "text": "Vous avez superbement bien représenté le Zoo de Wester"
+  },
+  {
+   "t": 2091,
+   "text": "Stéphanie pour faire le plus indien dans cette entrée avec Imryk, votre amour"
+  },
+  {
+   "t": 2095,
+   "text": "3 jours de romance d'évasion vous irez au bord de la mer, Monts-en-Michel, Finister,"
+  },
+  {
+   "t": 2100,
+   "text": "Cité-Faucel choisirais et puis y'a aussi le meuf collecteur des discours."
+  },
+  {
+   "t": 2104,
+   "text": "Vous embrassez vos 4 enfants de la part de Jean-Luc, mais c'était super sympathique."
+  },
+  {
+   "t": 2109,
+   "text": "Et vous aime tous, ils vous regardent tout le temps. Ah ouais ?"
+  },
+  {
+   "t": 2111,
+   "text": "Oui même le petit à 3 ans. Eh ben c'est très bien."
+  },
+  {
+   "t": 2113,
+   "text": "Il fait 3 de 1 étoile tous les jours. Ah d'accord, il s'appelle Tiago c'est ça ?"
+  },
+  {
+   "t": 2117,
+   "text": "Tiago. Eh ben on va faire l'étoile Ariane pour lui tout à l'heure pour l'instant."
+  },
+  {
+   "t": 2120,
+   "text": "Des étoiles brillent dans les yeux de Léo."
+  },
+  {
+   "t": 2130,
+   "text": "Eh ben écoutez notre mini-président prend place et puis je vous rappelle qu'hier"
+  },
+  {
+   "t": 2135,
+   "text": "eh ben un deuxième coup de maître de suite d'affilé a permis à un téléspectateur"
+  },
+  {
+   "t": 2142,
+   "text": "de partager les 10 000 euros. Bravo à vous qui nous regardez."
+  },
+  {
+   "t": 2147,
+   "text": "Et puis inscrivez-vous, il y a encore 10 000 euros, on n'est toujours jamais 203."
+  },
+  {
+   "t": 2151,
+   "text": "36 80, vous envoyez le mot midi au 7 13 13, encore 10 000 euros aujourd'hui en jeu."
+  },
+  {
+   "t": 2158,
+   "text": "5 questions, voici la première."
+  },
+  {
+   "t": 2161,
+   "text": "Quand on en a ras le bol on dit que c'est la goutte d'eau qui fait déborder quoi ?"
+  },
+  {
+   "t": 2165,
+   "text": "Soit c'est la goutte d'eau qui fait déborder le peau."
+  },
+  {
+   "t": 2169,
+   "text": "Ou c'est la goutte d'eau qui fait déborder le saut."
+  },
+  {
+   "t": 2173,
+   "text": "Ou l'autre."
+  },
+  {
+   "t": 2176,
+   "text": "L'autre. Le vase."
+  },
+  {
+   "t": 2179,
+   "text": "Derrière l'autre il y a... le vase."
+  },
+  {
+   "t": 2184,
+   "text": "Bonne réponse. Maman joua guetté. Le vase, ça va."
+  },
+  {
+   "t": 2190,
+   "text": "De quel pays le cheesecake est-il originaire ?"
+  },
+  {
+   "t": 2193,
+   "text": "Colombie."
+  },
+  {
+   "t": 2197,
+   "text": "Un, deux."
+  },
+  {
+   "t": 2198,
+   "text": "L'autre."
+  },
+  {
+   "t": 2200,
+   "text": "Y'a un autre ?"
+  },
+  {
+   "t": 2201,
+   "text": "Il est anglophone, anglo-saxon."
+  },
+  {
+   "t": 2204,
+   "text": "Les États-Unis."
+  },
+  {
+   "t": 2205,
+   "text": "Les États-Unis, très bien."
+  },
+  {
+   "t": 2207,
+   "text": "Ça vous arrange."
+  },
+  {
+   "t": 2208,
+   "text": "Oui ça m'arrange."
+  },
+  {
+   "t": 2209,
+   "text": "Mettez-moi une petite part."
+  },
+  {
+   "t": 2211,
+   "text": "Ah le cheesecake."
+  },
+  {
+   "t": 2214,
+   "text": "Oui regardez ce cheesecake, j'adore."
+  },
+  {
+   "t": 2219,
+   "text": "Lequel de ces films David Lynch n'aime-t-il pas au point d'avoir voulu retirer son nom du générique ?"
+  },
+  {
+   "t": 2227,
+   "text": "Blue Velvet."
+  },
+  {
+   "t": 2229,
+   "text": "D'une."
+  },
+  {
+   "t": 2231,
+   "text": "L'autre."
+  },
+  {
+   "t": 2233,
+   "text": "Je suis pas la référence mais je vais..."
+  },
+  {
+   "t": 2236,
+   "text": "D'une ça m'inspire bien."
+  },
+  {
+   "t": 2238,
+   "text": "Derrière l'autre il y a..."
+  },
+  {
+   "t": 2241,
+   "text": "Elephant Man."
+  },
+  {
+   "t": 2245,
+   "text": "Réponse."
+  },
+  {
+   "t": 2247,
+   "text": "Et c'est la bonne réponse."
+  },
+  {
+   "t": 2250,
+   "text": "Alors en fait il déclarait je suis plutôt fier de tous mes films."
+  },
+  {
+   "t": 2253,
+   "text": "À part d'une parce que la production lui avait pas du tout laissé le contrôle."
+  },
+  {
+   "t": 2257,
+   "text": "Il a dit j'ai pas eu le final cut sur ce film, j'avais pas le contrôle créatif total."
+  },
+  {
+   "t": 2261,
+   "text": "Et il avait même exigé que son nom soit retiré du générique."
+  },
+  {
+   "t": 2265,
+   "text": "Et remplacé par celui d'Allan Smilly."
+  },
+  {
+   "t": 2267,
+   "text": "C'est un pseudo utilisé par les réalisateurs qui ne veulent pas assumer leur travail."
+  },
+  {
+   "t": 2271,
+   "text": "À ce point là il était fâché, fâché, fâché."
+  },
+  {
+   "t": 2274,
+   "text": "Un, un, un."
+  },
+  {
+   "t": 2276,
+   "text": "Ça marche bien encore et encore 10 000 euros, 36,80 le mot midi au 713."
+  },
+  {
+   "t": 2282,
+   "text": "Après la Première Guerre mondiale qui fut le principal messain de la reconstruction du Château de Versailles."
+  },
+  {
+   "t": 2288,
+   "text": "Et de la cathédrale de Rince."
+  },
+  {
+   "t": 2291,
+   "text": "Edmond de Rothschild."
+  },
+  {
+   "t": 2294,
+   "text": "John Davidson."
+  },
+  {
+   "t": 2296,
+   "text": "Rockefeller."
+  },
+  {
+   "t": 2298,
+   "text": "L'autre."
+  },
+  {
+   "t": 2300,
+   "text": "Allez va pour un étranger."
+  },
+  {
+   "t": 2303,
+   "text": "Rockefeller."
+  },
+  {
+   "t": 2308,
+   "text": "Pour l'instant je suis en train de tester votre niveau de chance."
+  },
+  {
+   "t": 2312,
+   "text": "Derrière l'autre il y a Marcel Dassault."
+  },
+  {
+   "t": 2318,
+   "text": "La réponse est c'est pas possible."
+  },
+  {
+   "t": 2327,
+   "text": "Là c'est vraiment pas possible."
+  },
+  {
+   "t": 2329,
+   "text": "La chance va vous tomber dessus à un membre délé, chers téléspectateurs."
+  },
+  {
+   "t": 2333,
+   "text": "Mais êtes tout d'abord nous explique le pourquoi du command."
+  },
+  {
+   "t": 2337,
+   "text": "Le délai de l'affaire américain débloqué la somme d'un million de dollars."
+  },
+  {
+   "t": 2340,
+   "text": "18 millions de francs au cours de 1924."
+  },
+  {
+   "t": 2343,
+   "text": "Pour la réflexion de trois de nos chef d'œuvre architecturaux qui avaient souffert des bombardements"
+  },
+  {
+   "t": 2347,
+   "text": "ou bien tout simplement du manque d'entretien."
+  },
+  {
+   "t": 2350,
+   "text": "En 1924."
+  },
+  {
+   "t": 2352,
+   "text": "Et autre la cathédrale de Rince et le château de Versailles, celui de Fontainebleau,"
+  },
+  {
+   "t": 2355,
+   "text": "a également profité de ses dons."
+  },
+  {
+   "t": 2357,
+   "text": "Mais c'est une histoire de faussée, Rockefeller."
+  },
+  {
+   "t": 2359,
+   "text": "De temps en temps vous dites ça n'a rien à voir du tout."
+  },
+  {
+   "t": 2361,
+   "text": "Là ça n'a rien à voir du tout mais c'est la dernière question pour 10 000 euros."
+  },
+  {
+   "t": 2366,
+   "text": "Les spectateurs sont comme des fous."
+  },
+  {
+   "t": 2368,
+   "text": "Là ils croient en vous."
+  },
+  {
+   "t": 2369,
+   "text": "3680 le mot midi au 71313."
+  },
+  {
+   "t": 2372,
+   "text": "Allez-y, lâchez-t'au cet homme a énormément de chance."
+  },
+  {
+   "t": 2377,
+   "text": "Jamais 203 pour les coups de maître."
+  },
+  {
+   "t": 2380,
+   "text": "Qu'arrivent-ils à un gendarme quand ils tombent sur un bec?"
+  },
+  {
+   "t": 2387,
+   "text": "BEC."
+  },
+  {
+   "t": 2390,
+   "text": "Soit il doit gérer un accident."
+  },
+  {
+   "t": 2394,
+   "text": "Soit il doit arrêter un proche."
+  },
+  {
+   "t": 2398,
+   "text": "Soit l'autre."
+  },
+  {
+   "t": 2400,
+   "text": "J'espère que la chance est encore me sourire."
+  },
+  {
+   "t": 2403,
+   "text": "Je vais dire quand il doit arrêter un proche."
+  },
+  {
+   "t": 2406,
+   "text": "Derrière l'autre il y a, on enquête sur lui."
+  },
+  {
+   "t": 2414,
+   "text": "La réponse."
+  },
+  {
+   "t": 2416,
+   "text": "Et c'est pas ça."
+  },
+  {
+   "t": 2422,
+   "text": "On enquête sur lui le bec Z."
+  },
+  {
+   "t": 2425,
+   "text": "Mais oui comme la police nationale,"
+  },
+  {
+   "t": 2427,
+   "text": "il dispose de ces beufs carottes le bec"
+  },
+  {
+   "t": 2429,
+   "text": "ou bureau des enquêtes et contrôles."
+  },
+  {
+   "t": 2432,
+   "text": "Enclassez-le, il ne fait pas bon tomber sur un bec."
+  },
+  {
+   "t": 2434,
+   "text": "Si ça se séant au lieu, on sera muté à mon beuge."
+  },
+  {
+   "t": 2438,
+   "text": "Elle va en étrombir sur un petit bec."
+  },
+  {
+   "t": 2441,
+   "text": "Mais il y a quand même 1000 euros à partager avec vous."
+  },
+  {
+   "t": 2444,
+   "text": "Et 4 cases en volée sur l'étoile."
+  },
+  {
+   "t": 2447,
+   "text": "Attention, mais qu'est-ce que c'est que ça?"
+  },
+  {
+   "t": 2454,
+   "text": "Mais c'est super mimi."
+  },
+  {
+   "t": 2456,
+   "text": "Le type pas croquignolette, cette petite maison pour les enfants."
+  },
+  {
+   "t": 2459,
+   "text": "Petite vous dites elle est énorme."
+  },
+  {
+   "t": 2461,
+   "text": "Elle a une petite cuisine d'été"
+  },
+  {
+   "t": 2463,
+   "text": "pour qu'il puisse imaginer plein d'histoires."
+  },
+  {
+   "t": 2466,
+   "text": "Et puis une fois le soir tombé,"
+  },
+  {
+   "t": 2468,
+   "text": "vos enfants pourront même fermer les volets de leur maison."
+  },
+  {
+   "t": 2471,
+   "text": "Comme le fonds papa et maman."
+  },
+  {
+   "t": 2473,
+   "text": "Valeur de la vie des grands pour de faux."
+  },
+  {
+   "t": 2475,
+   "text": "279 euros."
+  },
+  {
+   "t": 2477,
+   "text": "La vie des grands pour de faux, mais c'est extraordinaire."
+  },
+  {
+   "t": 2480,
+   "text": "Regardez, c'est super,"
+  },
+  {
+   "t": 2482,
+   "text": "il y a une petite dinette, c'est merveilleux."
+  },
+  {
+   "t": 2485,
+   "text": "Alors sinon dans les toits,"
+  },
+  {
+   "t": 2487,
+   "text": "il y a la presse de repassage."
+  },
+  {
+   "t": 2489,
+   "text": "La presse de repassage."
+  },
+  {
+   "t": 2491,
+   "text": "L'ensemble connecté, le robot tondeuse,"
+  },
+  {
+   "t": 2494,
+   "text": "le ventilateur, purificateur d'air,"
+  },
+  {
+   "t": 2496,
+   "text": "le smartphone, la télé 4K, 290 cm."
+  },
+  {
+   "t": 2499,
+   "text": "Et puis il y a la voiture, qui assure."
+  },
+  {
+   "t": 2501,
+   "text": "C'est une forte fiesta bleue, azule."
+  },
+  {
+   "t": 2503,
+   "text": "Mais vous aussi vous assurez ma zèpe."
+  },
+  {
+   "t": 2505,
+   "text": "Merci."
+  },
+  {
+   "t": 2506,
+   "text": "Valeur de l'étoile."
+  },
+  {
+   "t": 2507,
+   "text": "24805 euros."
+  },
+  {
+   "t": 2508,
+   "text": "Et voici les enfants, les petits, les grands,"
+  },
+  {
+   "t": 2510,
+   "text": "les potes qui sont là."
+  },
+  {
+   "t": 2512,
+   "text": "Les 12 coups d'un..."
+  },
+  {
+   "t": 2513,
+   "text": "Louis."
+  },
+  {
+   "t": 2514,
+   "text": "Oui, c'est ça."
+  },
+  {
+   "t": 2516,
+   "text": "Alors hier vous avez proposé Philippe Quattré."
+  },
+  {
+   "t": 2518,
+   "text": "Vous avez proposé à mentir le skipper"
+  },
+  {
+   "t": 2521,
+   "text": "François Gabbard."
+  },
+  {
+   "t": 2522,
+   "text": "Ce n'est pas François Gabbard,"
+  },
+  {
+   "t": 2523,
+   "text": "ce n'est pas François Gabbard,"
+  },
+  {
+   "t": 2524,
+   "text": "ce n'est pas Lambert Wilson,"
+  },
+  {
+   "t": 2525,
+   "text": "Michel Boujna."
+  },
+  {
+   "t": 2527,
+   "text": "Aujourd'hui, vous nous dites..."
+  },
+  {
+   "t": 2529,
+   "text": "Je vais dire Yannick Norah."
+  },
+  {
+   "t": 2531,
+   "text": "Ah, pourquoi?"
+  },
+  {
+   "t": 2532,
+   "text": "Pour le lion, donc la chanson Lelyon."
+  },
+  {
+   "t": 2534,
+   "text": "Ah oui, on va regarder si c'est Yannick."
+  },
+  {
+   "t": 2537,
+   "text": "Des comptes, les enfants, à..."
+  },
+  {
+   "t": 2541,
+   "text": "5."
+  },
+  {
+   "t": 2542,
+   "text": "Diabo chez toi."
+  },
+  {
+   "t": 2543,
+   "text": "Diabo."
+  },
+  {
+   "t": 2544,
+   "text": "C'est pourquoi c'est Diabo."
+  },
+  {
+   "t": 2546,
+   "text": "C'est pourquoi c'est des comptes Diabo."
+  },
+  {
+   "t": 2548,
+   "text": "Attention, maman et là, papa,"
+  },
+  {
+   "t": 2551,
+   "text": "regarde à la télé."
+  },
+  {
+   "t": 2552,
+   "text": "Saint, saint, saint,"
+  },
+  {
+   "t": 2555,
+   "text": "Stéph..."
+  },
+  {
+   "t": 2556,
+   "text": "Ah bah non, bah non, désolé."
+  },
+  {
+   "t": 2558,
+   "text": "Mais peut-être que demain sera un autre jour"
+  },
+  {
+   "t": 2561,
+   "text": "pour Léo, pour l'heure."
+  },
+  {
+   "t": 2563,
+   "text": "J'ai envie de vous remercier toutes et tous"
+  },
+  {
+   "t": 2565,
+   "text": "et j'ai envie de vous dire bon appétit, sages."
+  },
+  {
+   "t": 2568,
+   "text": "Et votre gagnote, Léo, c'est là,"
+  },
+  {
+   "t": 2570,
+   "text": "il y a 88 731 euros."
+  },
+  {
+   "t": 2573,
+   "text": "4."
+  },
+  {
+   "t": 2574,
+   "text": "28.731 euros."
+  },
+  {
+   "t": 2576,
+   "text": "Oui, tout ça."
+  },
+  {
+   "t": 2577,
+   "text": "Et vous, vous voulez où?"
+  },
+  {
+   "t": 2579,
+   "text": "Au revoir, au revoir, au revoir, au revoir, Dalida."
+  },
+  {
+   "t": 2582,
+   "text": "Au revoir, Dalida."
+  },
+  {
+   "t": 2584,
+   "text": "Au revoir, tout le monde."
+  },
+  {
+   "t": 2585,
+   "text": "Au revoir, Sémen."
+  },
+  {
+   "t": 2587,
+   "text": "Au revoir."
+  },
+  {
+   "t": 2589,
+   "text": "Tchot, tchot, tchot."
+  }
+ ],
+ "ecran": []
+}
