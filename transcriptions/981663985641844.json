@@ -1,0 +1,941 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1775,
+   "q": "Quel club Arsène Wenger a-t-il entraîné durant 22 ans ?"
+  },
+  {
+   "t": 2027,
+   "q": "A Selon le proverbe, qu'est-ce qui passe pendant que les chiens aboient ?"
+  },
+  {
+   "t": 2111,
+   "q": "Le Le: LA ee’) EE 2 Quel nom de planète les Américains ont-ils donné la fusée qui envoya les hommes vers la Lune ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/100013947555166/videos/981663985641844/?idorvanity=1544969725524010",
+ "label": "13/08/2020",
+ "titre": "Facebook",
+ "date_emission": "2020-08-13",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1431,
+   "text": "Voleons-moi."
+  },
+  {
+   "t": 1433,
+   "text": "Every time you go away, you take a piece of me with you."
+  },
+  {
+   "t": 1439,
+   "text": "Bon, on est à l'orge."
+  },
+  {
+   "t": 1441,
+   "text": "Mais là, mesdames et messieurs,"
+  },
+  {
+   "t": 1443,
+   "text": "Apple va pouvoir être un référent"
+  },
+  {
+   "t": 1446,
+   "text": "quel personnage historique et natif de la péninsule italienne."
+  },
+  {
+   "t": 1453,
+   "text": "Jules César, Benito Mussolini, Giuseppe Garibaldi,"
+  },
+  {
+   "t": 1457,
+   "text": "Leonardo da Vinci, Giacomo Casanova, Amerigo Vespucci,"
+  },
+  {
+   "t": 1463,
+   "text": "Galileo Galilei, Olivier Riaz."
+  },
+  {
+   "t": 1467,
+   "text": "Si."
+  },
+  {
+   "t": 1469,
+   "text": "Je vais dire Leonardo da Vinci."
+  },
+  {
+   "t": 1472,
+   "text": "Leonardo da Vinci."
+  },
+  {
+   "t": 1474,
+   "text": "Alors Leonardo da Vinci, boy."
+  },
+  {
+   "t": 1476,
+   "text": "Il est navinci à côté de Piz."
+  },
+  {
+   "t": 1478,
+   "text": "C'est pour ça qu'on l'appelle Leonardo da Vinci."
+  },
+  {
+   "t": 1481,
+   "text": "Oui, il est né en quelle année ?"
+  },
+  {
+   "t": 1483,
+   "text": "1452."
+  },
+  {
+   "t": 1485,
+   "text": "Est-ce qu'il est mort ?"
+  },
+  {
+   "t": 1486,
+   "text": "1519 au Clos Lucé."
+  },
+  {
+   "t": 1488,
+   "text": "Merci."
+  },
+  {
+   "t": 1490,
+   "text": "Je reprends le tricot."
+  },
+  {
+   "t": 1494,
+   "text": "Caro."
+  },
+  {
+   "t": 1495,
+   "text": "Benito Mussolini."
+  },
+  {
+   "t": 1497,
+   "text": "Mussolini, Paul."
+  },
+  {
+   "t": 1499,
+   "text": "Ben, si. Mais je sais pas où."
+  },
+  {
+   "t": 1501,
+   "text": "Mais il est non-italie, c'est sûr."
+  },
+  {
+   "t": 1503,
+   "text": "En quelle année ?"
+  },
+  {
+   "t": 1504,
+   "text": "1883."
+  },
+  {
+   "t": 1506,
+   "text": "Mais je sais pas plus dans quelle ville."
+  },
+  {
+   "t": 1508,
+   "text": "C'est une bonne réponse."
+  },
+  {
+   "t": 1510,
+   "text": "Predapio."
+  },
+  {
+   "t": 1512,
+   "text": "Predapio."
+  },
+  {
+   "t": 1514,
+   "text": "Joanna."
+  },
+  {
+   "t": 1516,
+   "text": "Je vais dire Jules César."
+  },
+  {
+   "t": 1518,
+   "text": "Jules César."
+  },
+  {
+   "t": 1520,
+   "text": "Paul."
+  },
+  {
+   "t": 1521,
+   "text": "Il est nard."
+  },
+  {
+   "t": 1522,
+   "text": "Rome."
+  },
+  {
+   "t": 1524,
+   "text": "Bonne réponse."
+  },
+  {
+   "t": 1525,
+   "text": "Olivier."
+  },
+  {
+   "t": 1527,
+   "text": "Je vais dire Giacomo Casanova."
+  },
+  {
+   "t": 1529,
+   "text": "Casanova."
+  },
+  {
+   "t": 1530,
+   "text": "Venille."
+  },
+  {
+   "t": 1532,
+   "text": "Casanova."
+  },
+  {
+   "t": 1534,
+   "text": "Il est né à Venise."
+  },
+  {
+   "t": 1537,
+   "text": "Pas de problème."
+  },
+  {
+   "t": 1539,
+   "text": "Caroline."
+  },
+  {
+   "t": 1540,
+   "text": "Je vais dire Galilé."
+  },
+  {
+   "t": 1543,
+   "text": "Galilé."
+  },
+  {
+   "t": 1545,
+   "text": "Il est né à Pise."
+  },
+  {
+   "t": 1547,
+   "text": "Oui, bravo."
+  },
+  {
+   "t": 1549,
+   "text": "Il est né à Pise."
+  },
+  {
+   "t": 1551,
+   "text": "Donc, en Italie."
+  },
+  {
+   "t": 1553,
+   "text": "On termine ce tour d'étoiles avec Joanna."
+  },
+  {
+   "t": 1555,
+   "text": "Je vais dire Josépe Garibaldi."
+  },
+  {
+   "t": 1557,
+   "text": "Paul."
+  },
+  {
+   "t": 1559,
+   "text": "Il est né à Nice."
+  },
+  {
+   "t": 1561,
+   "text": "Non."
+  },
+  {
+   "t": 1562,
+   "text": "Ah, c'est Balon."
+  },
+  {
+   "t": 1564,
+   "text": "Il est né à Nice en 1807."
+  },
+  {
+   "t": 1566,
+   "text": "Et Américo Vespucci."
+  },
+  {
+   "t": 1568,
+   "text": "Il est né au sud de la France."
+  },
+  {
+   "t": 1570,
+   "text": "Il est né à Paris."
+  },
+  {
+   "t": 1572,
+   "text": "Je suis plus au sud de l'Italie."
+  },
+  {
+   "t": 1574,
+   "text": "Il est né à Florence."
+  },
+  {
+   "t": 1576,
+   "text": "Désolé."
+  },
+  {
+   "t": 1578,
+   "text": "On passe à l'Orange."
+  },
+  {
+   "t": 1580,
+   "text": "Mais on y croit encore."
+  },
+  {
+   "t": 1582,
+   "text": "Et nous allons passer à table."
+  },
+  {
+   "t": 1584,
+   "text": "Mais on passe directement au fromage."
+  },
+  {
+   "t": 1586,
+   "text": "Quelle proposition."
+  },
+  {
+   "t": 1588,
+   "text": "Désigne."
+  },
+  {
+   "t": 1590,
+   "text": "Un fromage au vernis."
+  },
+  {
+   "t": 1592,
+   "text": "On a le cantal."
+  },
+  {
+   "t": 1594,
+   "text": "Là, le gabarron."
+  },
+  {
+   "t": 1596,
+   "text": "Un hectaire."
+  },
+  {
+   "t": 1598,
+   "text": "La pomme."
+  },
+  {
+   "t": 1600,
+   "text": "Le ron."
+  },
+  {
+   "t": 1602,
+   "text": "Le sainectaire."
+  },
+  {
+   "t": 1604,
+   "text": "Le fourbeux d'envers."
+  },
+  {
+   "t": 1606,
+   "text": "Le salaire."
+  },
+  {
+   "t": 1608,
+   "text": "Le bleu d'eau vert."
+  },
+  {
+   "t": 1610,
+   "text": "Le bouton de culotte."
+  },
+  {
+   "t": 1612,
+   "text": "Joanna."
+  },
+  {
+   "t": 1614,
+   "text": "Le sainectaire."
+  },
+  {
+   "t": 1616,
+   "text": "Le sainectaire."
+  },
+  {
+   "t": 1618,
+   "text": "Zet le sainectaire."
+  },
+  {
+   "t": 1620,
+   "text": "C'est le but de d'eau."
+  },
+  {
+   "t": 1622,
+   "text": "Le but de d'eau."
+  },
+  {
+   "t": 1624,
+   "text": "Olivier."
+  },
+  {
+   "t": 1627,
+   "text": "Le cantal."
+  },
+  {
+   "t": 1629,
+   "text": "T'as amené le cantal !"
+  },
+  {
+   "t": 1631,
+   "text": "T'as amené le cantal, chantal !"
+  },
+  {
+   "t": 1633,
+   "text": "Non elle préfère le comte."
+  },
+  {
+   "t": 1635,
+   "text": "Le comte, chantal."
+  },
+  {
+   "t": 1637,
+   "text": "Elle est massive centrale, chantal."
+  },
+  {
+   "t": 1639,
+   "text": "Comment va, Olivier ?"
+  },
+  {
+   "t": 1641,
+   "text": "J'ai pas le droit de me tromper."
+  },
+  {
+   "t": 1643,
+   "text": "Mon grand-père est non seulement au vernis."
+  },
+  {
+   "t": 1645,
+   "text": "Mais aussi un immense"
+  },
+  {
+   "t": 1647,
+   "text": "fan de fromage."
+  },
+  {
+   "t": 1649,
+   "text": "Donc je vais dire le salaire."
+  },
+  {
+   "t": 1651,
+   "text": "Le salaire."
+  },
+  {
+   "t": 1653,
+   "text": "Et oui, il y a"
+  },
+  {
+   "t": 1655,
+   "text": "la vache de salaire."
+  },
+  {
+   "t": 1657,
+   "text": "de salaire c'est la vache c'est une crue c'est l'entier c'est le pantal c'est à"
+  },
+  {
+   "t": 1663,
+   "text": "joanna de jouer le gaperon le gaperon oui bravo c'est du fromage tiré du"
+  },
+  {
+   "t": 1674,
+   "text": "babbeur le fameux babbeur"
+  },
+  {
+   "t": 1676,
+   "text": "bap bap bap olivier je vais dire le bouton de culotte"
+  },
+  {
+   "t": 1681,
+   "text": "le bouton de culotte qu'est ce que c'est bon le bouton de culotte c'est une mavaise"
+  },
+  {
+   "t": 1689,
+   "text": "le bleu d'auvergne il est au vernis depuis d'hommes la balleur la fourme d'en"
+  },
+  {
+   "t": 1698,
+   "text": "berre la patarcie et là encore celle puis d'hommes la fourme et il est au bouton de culotte c'est"
+  },
+  {
+   "t": 1703,
+   "text": "c'est bourguignon c'est un petit chèvre un peu jaune entre bah c'est vraiment bon"
+  },
+  {
+   "t": 1707,
+   "text": "désolé olivier sur un bouton de culotte vous passez aux rouges et qu'il est rouge"
+  },
+  {
+   "t": 1713,
+   "text": "dit merci public en folie de femmes peut-être votre choix"
+  },
+  {
+   "t": 1723,
+   "text": "je choisis c'est je vais prendre joanna je vais y attendez ah oui je vais y attendez bien bien"
+  },
+  {
+   "t": 1733,
+   "text": "alors chère joanna on a fait venir paul pour vous là il faut être à la hauteur"
+  },
+  {
+   "t": 1739,
+   "text": "tout à l'heure nous avions les thèmes équipe équipe équipe les collègues rames les collègues"
+  },
+  {
+   "t": 1747,
+   "text": "sont rammés voici des équipes un c'est du football l'arsenal fc atlétique bill bow"
+  },
+  {
+   "t": 1759,
+   "text": "l'inter Milan le baillard mnick joanna quel club à votre avis parmi ces quatre"
+  },
+  {
+   "t": 1768,
+   "text": "arsène vingueur atl entrenait durant 22 ans je dirais arsenal paul à 96 à 2018 il me semble qu'il"
+  },
+  {
+   "t": 1783,
+   "text": "entraîneur sonal et joanna bravo car et ben vous êtes en finale en coup fatal face à caroline"
+  },
+  {
+   "t": 1793,
+   "text": "et très très heureux d'avoir rencontré une belle personne comme olivier bim bam boom s'est plié mais"
+  },
+  {
+   "t": 1801,
+   "text": "c'est super cadeau c'est le coup de coeur de l'été olivier nous offrons cette radio de plage"
+  },
+  {
+   "t": 1806,
+   "text": "étant totalement grave sans oublier la casquette brodée le kit de plage des 12 coups"
+  },
+  {
+   "t": 1811,
+   "text": "et ben c'est super bim bam boom voici le coup fatal pour retour de ma boule mesdames et messieurs"
+  },
+  {
+   "t": 1828,
+   "text": "super ma boule on l'appelle ma boule car il n'a rien sur sa boule effectivement le grand ma boule"
+  },
+  {
+   "t": 1839,
+   "text": "l'usre tout du sol au plafond le grand lustreur maboul il a joué dans mon nom et personne et maintenant"
+  },
+  {
+   "t": 1848,
+   "text": "il y a un remix qui s'appelle mon nom est maboul à la télévision il lui a piqué sa guitare et il est"
+  },
+  {
+   "t": 1855,
+   "text": "parti pour aller voir les étoiles finantes c'est en mieux parce que je ferais pas ça tous les jours"
+  },
+  {
+   "t": 1861,
+   "text": "venez avec nous participe aux sélectionnages jamais est aussi simple canapé or divisio et hop"
+  },
+  {
+   "t": 1868,
+   "text": "passeport bon humeur brousse au ferrie gollade avec accès gratuit à ma boule aujourd'hui pour vous"
+  },
+  {
+   "t": 1873,
+   "text": "inscrire 0 à 49 34 50 20 ou bien aussi tfa ouais je tiens à vous préciser que nous sommes sur le point"
+  },
+  {
+   "t": 1879,
+   "text": "de découvrir l'étoile mystérieuse plus de 60 10 000 euros de cadeau 36 80 vous téléphonez maintenant"
+  },
+  {
+   "t": 1888,
+   "text": "vous envoyer le mot midi au 7 13 13 attention on revient après ceci ça va être extraordinaire merci"
+  },
+  {
+   "t": 1911,
+   "text": "d'être là merci à tous merci à tous une excellente surprise celle tout d'abord d'avoir"
+  },
+  {
+   "t": 1916,
+   "text": "joanna aujourd'hui à nos côtés et puis la surprise d'avoir monsieur paul également très très"
+  },
+  {
+   "t": 1924,
+   "text": "content devant un public en délire mais c'est très honnête là et si vous voulez nous rejoindre"
+  },
+  {
+   "t": 1930,
+   "text": "et bien c'est sa 26e participation elle court elle court après l'étoile mystérieuse ça"
+  },
+  {
+   "t": 1936,
+   "text": "la rend dingue le jour la nuit tout le temps avec ses popo polines sisters derrière la colloque"
+  },
+  {
+   "t": 1943,
+   "text": "est là et cherche aussi vous parlez à plusieurs personnes pour chercher l'étoile mystérieuse"
+  },
+  {
+   "t": 1947,
+   "text": "ou pas on réfléchit toujours sans un travail d'équipe ah oui c'est ça ça ça va être super"
+  },
+  {
+   "t": 1953,
+   "text": "intéressant mais pour l'instant on se tient bien mesdames vous avez 60 secondes chacune à"
+  },
+  {
+   "t": 1958,
+   "text": "vos chronomètres êtes vous prêtes caroline de quelle couleur il est charpe que christophe"
+  },
+  {
+   "t": 1965,
+   "text": "barbier de l'express se porte en permanence rouge bien joué et jeannas pop quel humoriste"
+  },
+  {
+   "t": 1972,
+   "text": "belge interprète le sketch la liste des courses je passe virginie hock quel héros de bande"
+  },
+  {
+   "t": 1978,
+   "text": "dessinée a pour ambition de devenir calife à la place du calife yes caroline quelle"
+  },
+  {
+   "t": 1987,
+   "text": "ouvrage est ambulant et dans le ciel dans le titre des films d'animation d'aïe au miasaki"
+  },
+  {
+   "t": 1993,
+   "text": "le cirque ambulant le château quel mot composé anglais désigne le fait de révéler"
+  },
+  {
+   "t": 1999,
+   "text": "son homosexualité un coming out yes jeannas top de quel département les alto sécanais sont-ils"
+  },
+  {
+   "t": 2010,
+   "text": "les habitants les hauts de scène quel objet peut être volante ou sous les peaux de fleurs"
+  },
+  {
+   "t": 2016,
+   "text": "les sous-coupes en 1995 qui était la voix française du dessin animé pocahontas matilde"
+  },
+  {
+   "t": 2025,
+   "text": "dame selon le proverbe qu'est ce qui passe pendant que les chiens à bois la caravane oui caroline dans"
+  },
+  {
+   "t": 2035,
+   "text": "quelle école de théâtre travaillent on suivant la méthode de liste rasberg à new york je passe"
+  },
+  {
+   "t": 2040,
+   "text": "l'acteur studio quelle le saga d'animation raconte les aventures de cide diego et manille"
+  },
+  {
+   "t": 2046,
+   "text": "le mammouth lâche de glace oui et joanna comme on appelle-t-on la profondeur à laquelle un navire"
+  },
+  {
+   "t": 2054,
+   "text": "s'enfonce dans l'eau le tirant d'eau quelle est la couleur du citron utilisé dans la préparation"
+  },
+  {
+   "t": 2061,
+   "text": "d'un morito classique ver caroline au fronton du panthéon on peut lire aux grands hommes la"
+  },
+  {
+   "t": 2070,
+   "text": "patrie reconnaissante bravo et joanna dans Alice au pays des merveilles de disney quelle est la couleur"
+  },
+  {
+   "t": 2080,
+   "text": "de la robe de l'héroïne bien joué caroline de quel pays fut le gêne sur baptista a-t-il été"
+  },
+  {
+   "t": 2091,
+   "text": "le dictateur le chili cuba qu'est ce qui entoure le jaune d'un oeuf au plat le blanc ça c'était"
+  },
+  {
+   "t": 2098,
+   "text": "super du joanna dans quel pays se trouvent les villes de cartages et de cidi boussaïde maroc la"
+  },
+  {
+   "t": 2107,
+   "text": "tunisie quel nom de planète les américains ont-ils donné à la fusée qui envoyait les hommes vers la"
+  },
+  {
+   "t": 2112,
+   "text": "lune c'était sa turn et sa tourne bien pour caroline qui reste maître de mille et bravo voilà"
+  },
+  {
+   "t": 2124,
+   "text": "je voulais juste vous dire joanna c'était un plaisir c'était un cadeau voilà c'est pôle qui vous"
+  },
+  {
+   "t": 2131,
+   "text": "a donné envie de venir ici et pas également avec sa différence c'est exactement la même que la vôtre"
+  },
+  {
+   "t": 2138,
+   "text": "vous a permis d'avoir le sourire pendant toute émission on vous offre une foule d'édites de"
+  },
+  {
+   "t": 2143,
+   "text": "cadeaux joanna nous offrant les fins week-end hors du temps vivant famille ou entre amis"
+  },
+  {
+   "t": 2147,
+   "text": "jusqu'à quatre personnes alors cabane château dont j'en tipis c'est vous qui choisirai votre"
+  },
+  {
+   "t": 2152,
+   "text": "destination et puis évidemment le kit bronzette et la casquette des 12 coups de midi pour leurs voici le"
+  },
+  {
+   "t": 2158,
+   "text": "coup de maître vous savez quoi j'aimerais pas être à votre place parce que ça fait une éternité"
+  },
+  {
+   "t": 2168,
+   "text": "que vous cherchez cette étoile c'est une très grosse étoile estival comme je le disais au préalable"
+  },
+  {
+   "t": 2173,
+   "text": "elle est sur le point d'être découverte l'étoile s'élève à plus de 60 10 000 euros aujourd'hui"
+  },
+  {
+   "t": 2181,
+   "text": "36 80 où vous envoyer le mot midi au 7 13 13 les voitures vont être pour vous tous les cadeaux vont"
+  },
+  {
+   "t": 2190,
+   "text": "être pour vous c'est une très très grosse étoile je vous souhaite tout ce que l'on peut souhaiter"
+  },
+  {
+   "t": 2194,
+   "text": "première question l'expression signifie être prétentieux se laver souvent les mains jeter ses"
+  },
+  {
+   "t": 2206,
+   "text": "mouchoirs l'autre l'autre être prétentieux ça peut être ne pas se moucher du coude les auteurs"
+  },
+  {
+   "t": 2223,
+   "text": "sont partis complètement délé hein c'est une bonne réponse on se bouge pas du coup d'être mais"
+  },
+  {
+   "t": 2229,
+   "text": "oui en fait c'est une expression qui date du 17e siècle à l'époque les saletins banques"
+  },
+  {
+   "t": 2233,
+   "text": "arrivaient à passer leur pied sous le nez comme pour se moucher et cette posture ne se serait"
+  },
+  {
+   "t": 2239,
+   "text": "jamais vue chez les gens de la haute société ça permet donc de différencier les classes donc on se"
+  },
+  {
+   "t": 2244,
+   "text": "bouge pas du coup de merci vous en prie on peut faire plaisir quelle est la forme traditionnelle des"
+  },
+  {
+   "t": 2252,
+   "text": "loucoume cubique sphérique l'autre je crois que c'est cubique derrière l'autre il y a pyramido c'est"
+  },
+  {
+   "t": 2272,
+   "text": "cubique oui oui en réfléchissant moi je suis grâce comme à loucoume je vais m'absonner"
+  },
+  {
+   "t": 2278,
+   "text": "pourquoi les koalas aiment-ils enlacé les arbres soit pour se rafraîchir soit pour se gratter soit"
+  },
+  {
+   "t": 2294,
+   "text": "l'autre derrière l'autre il y a pour se rassurer qu'est ce qu'il aurait dit paul j'aurais dit pour se"
+  },
+  {
+   "t": 2305,
+   "text": "rafraîchir ah ouais ouais moi j'ai déjà serré un arbre c'est pour ça mais c'est toi francis lalane"
+  },
+  {
+   "t": 2310,
+   "text": "assez moi francis et c'est ay ay ay il avait raison paul ay ay ay il choisit des acacia la"
+  },
+  {
+   "t": 2321,
+   "text": "cassia noire qui est en moyenne de 5 à 7 degrés plus frais que l'air ambiant dans quel univers se"
+  },
+  {
+   "t": 2327,
+   "text": "déroule la série résident diffusé sur tf un campus un hôpital l'autre je crois que c'est un hôpital"
+  },
+  {
+   "t": 2341,
+   "text": "derrière l'autre il y a une caserne résidence à puissant milieux hospitalier et c'est une toute nouvelle"
+  },
+  {
+   "t": 2350,
+   "text": "série qui vient de sortir c'est effectivement sa cartonne sa cartonne d'ailleurs sa sortie dernière"
+  },
+  {
+   "t": 2359,
+   "text": "question pour une nouvelle gaze ce serait quand même chaque indice est super précieux oui ce serait"
+  },
+  {
+   "t": 2365,
+   "text": "quand même très très bien qui est victoria la scénariste de la famille bélier pour gui beu d'os"
+  },
+  {
+   "t": 2372,
+   "text": "sa fille sa femme l'autre l'autre c'est sa soeur derrière l'autre il y a sa soeur"
+  },
+  {
+   "t": 2388,
+   "text": "je connais une victoria qui était aussi sa fille je crois la fille de gui beu d'os c'est elle est assez"
+  },
+  {
+   "t": 2397,
+   "text": "jeune c'était nicola vous avez pas dit nicola non gui ah non j'ai dit gui c'est sa fille dans ma"
+  },
+  {
+   "t": 2402,
+   "text": "tête j'étais avec nicola victoria de vodos c'est comme qu'elle est née en 84 donc c'est sa fille"
+  },
+  {
+   "t": 2407,
+   "text": "bah oui non mais c'est la demi-sœur de nicola ou sa sœur je ne sais pas et c'est sa sœur c'est sa"
+  },
+  {
+   "t": 2413,
+   "text": "sœur je suis désolé mais on a tout le monde a entendu gui je suis désolé là c'est dans votre"
+  },
+  {
+   "t": 2418,
+   "text": "tête c'est la fille donc la sœur voilà du prestigieux gui beu d'os de l'excellent"
+  },
+  {
+   "t": 2426,
+   "text": "gui beu d'os qui nous a quitté et là attention il faut être concentré en plus c'est à votre mot"
+  },
+  {
+   "t": 2431,
+   "text": "clé la concentration on a perdu un peu de concentration et on a vu s'envoler quand même"
+  },
+  {
+   "t": 2436,
+   "text": "trois cases de l'étoile mystérieuse je dois vous avouer que dans l'intimité j'appelle zet ma"
+  },
+  {
+   "t": 2449,
+   "text": "trancheuse alors chifonade de jambon tranche de pain de fromage voici une trancheuse qui fera"
+  },
+  {
+   "t": 2459,
+   "text": "le régal des gourmets pour la perro en chipère régulière le jambon ceci flair le fromage le"
+  },
+  {
+   "t": 2464,
+   "text": "pain les fruits le chariot étant assis inoxidable les pesseurs de coupe et réglable les lames en"
+  },
+  {
+   "t": 2470,
+   "text": "inox et les piantis des rapons valeurs de la céréale des coupeuses 180 une tranche de chorizo"
+  },
+  {
+   "t": 2478,
+   "text": "alors le télescope le traducteur instantané l'ensemble snorkeling le smartphone et de"
+  },
+  {
+   "t": 2487,
+   "text": "consommer les jeux l'électeur des vd portables la barbe qui vous la frites le drone l'aurebo"
+  },
+  {
+   "t": 2492,
+   "text": "aspirateur et appareil photo le casque de gamer l'ordi l'aurebo cuiseur les transat le casse"
+  },
+  {
+   "t": 2496,
+   "text": "aouti la vidéo projectaire la télé quatre recats la mi copain avec ouvrant et la fort de moustan que"
+  },
+  {
+   "t": 2501,
+   "text": "des capotapes de 1960 heureusement que pas les tés pas la hier s'il avait vu cette longue vue pour"
+  },
+  {
+   "t": 2506,
+   "text": "la nuit des étoiles filantes il aurait été dingue dingue dingue le pôle je le connais bien"
+  },
+  {
+   "t": 2511,
+   "text": "mon pôle et je l'ai vu à ouais c'est ça et je les ai bien valeur de l'étoile à 60 et 158 euros"
+  },
+  {
+   "t": 2518,
+   "text": "c'est la tête dans les étoiles en ce moment les étoiles sont filantes comme notre étoile est"
+  },
+  {
+   "t": 2523,
+   "text": "mystérieuse à la la la il y a plus beaucoup de casse un drapeau américain la théière le côté"
+  },
+  {
+   "t": 2533,
+   "text": "japon il y a le vase qui peut être un vas mign le french cancan le gros oiseau que vous avez"
+  },
+  {
+   "t": 2541,
+   "text": "déterminé hier comme étant un condor et il ya un canard je viens de voir en bas il ya un petit canard"
+  },
+  {
+   "t": 2546,
+   "text": "en bas alors elle condor passe un et moi je vous pose la question rituelle à qui pensez-vous à l'anacondor"
+  },
+  {
+   "t": 2556,
+   "text": "qu'une danseuse américaine d'origine asiatique qui a condor dans son nom l'anacondor des contes et"
+  },
+  {
+   "t": 2573,
+   "text": "l'anacondor à l'anacondor à il ya il ya il ya il ya il ya il ya il ya il ya il ya il ya il ya il a"
+  },
+  {
+   "t": 2579,
+   "text": "l'étrisque quand elle n'est pas concentrée ça les nerfs hoca les nerfs c'est une performeuse que"
+  },
+  {
+   "t": 2585,
+   "text": "nous retrouveront demain qui a une énorme cagnotte quatre vingt quatre mille neuf cent"
+  },
+  {
+   "t": 2589,
+   "text": "euros de cagnotte pour leur aide la pandies son dernier mot moi j'étais très très très heureux"
+  },
+  {
+   "t": 2594,
+   "text": "d'avoir joanna aujourd'hui un bel été encore avant merci à la mi pole n'oubliez pas c'est notre"
+  },
+  {
+   "t": 2600,
+   "text": "votre ami et plus que ça mon ami pour la vie ne l'oublie pas"
+  },
+  {
+   "t": 2605,
+   "text": "oui pour la vie merci à tous merci à tous merci messieurs et surtout le"
+  },
+  {
+   "t": 2610,
+   "text": "bonjour chez vous soyez prudents et profitez de la vie"
+  }
+ ],
+ "ecran": []
+}
