@@ -1009,5 +1009,20 @@
     "Bahamas"
    ]
   }
+ },
+ {
+  "id": "mxl1ihtu",
+  "at": "2026-12-12T23:22:39.426Z",
+  "q": "En 1635, quel prélat et homme détat fonde lAcadémie Française ?",
+  "a": "le cardinal Richelieu",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "cardinal Richelieu"
+   ]
+  }
  }
 ]
