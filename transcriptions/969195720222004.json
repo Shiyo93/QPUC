@@ -1,0 +1,1945 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1878,
+   "q": "A qui est consacré \"The Last Dance\", le documentaire évènement diffusé sur Netflix au printemps dernier ?"
+  },
+  {
+   "t": 2158,
+   "q": "Quel mot commençant par un \"B\" désigne les camions-poubelles 4 sims ?"
+  },
+  {
+   "t": 2244,
+   "q": "Avec quoi joue-t-on quand on fait une partie de bataille ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/100013947555166/videos/969195720222004/?idorvanity=1544969725524010",
+ "label": "27/07/2020",
+ "titre": "Facebook",
+ "date_emission": "2020-07-27",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1399,
+   "text": "Au 31 du mois d'août, Rock Collection, La Madrague, Vacances Oblitou, C. Sexton, Hélène, Une belle histoire, Steve !"
+  },
+  {
+   "t": 1409,
+   "text": "Je veux dire C. Sexton."
+  },
+  {
+   "t": 1411,
+   "text": "Ah bah tiens, tous dons ton rêve."
+  },
+  {
+   "t": 1414,
+   "text": "Mais oui !"
+  },
+  {
+   "t": 1418,
+   "text": "Choreographie en Alsace, attention il faut que ça danse, ça va !"
+  },
+  {
+   "t": 1425,
+   "text": "Ils sont extraordinaires."
+  },
+  {
+   "t": 1427,
+   "text": "Caroline."
+  },
+  {
+   "t": 1429,
+   "text": "Euh, Vacances Oblitou."
+  },
+  {
+   "t": 1431,
+   "text": "Élegance. Oui."
+  },
+  {
+   "t": 1439,
+   "text": "Voyez Z."
+  },
+  {
+   "t": 1441,
+   "text": "Vous prenez le petit van."
+  },
+  {
+   "t": 1448,
+   "text": "Mais c'est ça. C'est trop beau."
+  },
+  {
+   "t": 1450,
+   "text": "C'est bien non pas."
+  },
+  {
+   "t": 1452,
+   "text": "Ah bah oui, mais moi aussi j'adore tout."
+  },
+  {
+   "t": 1454,
+   "text": "Au bout de la terre, au pays des merveilles."
+  },
+  {
+   "t": 1458,
+   "text": "Ah oui surtout."
+  },
+  {
+   "t": 1460,
+   "text": "C'est d'un cantin de jouer."
+  },
+  {
+   "t": 1462,
+   "text": "Au 31 du mois d'août ?"
+  },
+  {
+   "t": 1465,
+   "text": "Au 31 du mois d'août est une..."
+  },
+  {
+   "t": 1469,
+   "text": "Ah, mauvaise réponse."
+  },
+  {
+   "t": 1471,
+   "text": "C'est un champ militaire."
+  },
+  {
+   "t": 1473,
+   "text": "Oh, l'honneur de surcouffe."
+  },
+  {
+   "t": 1475,
+   "text": "Tu peux pas avancer toi par hasard."
+  },
+  {
+   "t": 1477,
+   "text": "T'as saut la pousse."
+  },
+  {
+   "t": 1479,
+   "text": "Ah oui pardon excusez-moi."
+  },
+  {
+   "t": 1481,
+   "text": "Pardon. Alors bon, donc champ militaire, écoutons."
+  },
+  {
+   "t": 1485,
+   "text": "Le 31 du mois d'août."
+  },
+  {
+   "t": 1487,
+   "text": "Ah ouais."
+  },
+  {
+   "t": 1495,
+   "text": "Alors, vous vous rappelez pas de recollection, cantin, écoutez."
+  },
+  {
+   "t": 1514,
+   "text": "Quentin, y avez-vous la madra?"
+  },
+  {
+   "t": 1517,
+   "text": "Rappelez-vous bébé Brigitte Bardot"
+  },
+  {
+   "t": 1519,
+   "text": "from Saint-Chopé."
+  },
+  {
+   "t": 1521,
+   "text": "On arrange et les vacances."
+  },
+  {
+   "t": 1523,
+   "text": "On arrange et les vacances."
+  },
+  {
+   "t": 1525,
+   "text": "Dans des vallices en carton."
+  },
+  {
+   "t": 1527,
+   "text": "Vallices en carton."
+  },
+  {
+   "t": 1529,
+   "text": "Et si tristes quand on pense à la saison"
+  },
+  {
+   "t": 1532,
+   "text": "du soleil et des chansons."
+  },
+  {
+   "t": 1534,
+   "text": "Vous vous rappelez pas de Hélène ?"
+  },
+  {
+   "t": 1537,
+   "text": "Ah, écoutez."
+  },
+  {
+   "t": 1539,
+   "text": "Et puis alors je suis sûr que Stéphanie se rappelle."
+  },
+  {
+   "t": 1542,
+   "text": "Stéphanie vous vous rappelez de la belle histoire"
+  },
+  {
+   "t": 1544,
+   "text": "ou pas Stéphanie?"
+  },
+  {
+   "t": 1545,
+   "text": "Oui."
+  },
+  {
+   "t": 1546,
+   "text": "Eh bah attendez, ça c'était l'autoroute des vacances."
+  },
+  {
+   "t": 1550,
+   "text": "Bien sûr."
+  },
+  {
+   "t": 1551,
+   "text": "Rappelez-vous."
+  },
+  {
+   "t": 1552,
+   "text": "C'est un beau roman."
+  },
+  {
+   "t": 1554,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1556,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1558,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1560,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1562,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1564,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1566,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1568,
+   "text": "C'est une belle histoire."
+  },
+  {
+   "t": 1571,
+   "text": "C'est une romance de Jody."
+  },
+  {
+   "t": 1575,
+   "text": "Il rentrait chez lui là-haut vers le brouillard."
+  },
+  {
+   "t": 1582,
+   "text": "Elle descendait dans le millier."
+  },
+  {
+   "t": 1587,
+   "text": "Ils se sont trouvés au bord du chemin."
+  },
+  {
+   "t": 1593,
+   "text": "Sur l'autoroute des vacances."
+  },
+  {
+   "t": 1597,
+   "text": "C'était sans doute un jour de chance."
+  },
+  {
+   "t": 1600,
+   "text": "Ils avaient le ciel à porté demain."
+  },
+  {
+   "t": 1605,
+   "text": "Un cadeau."
+  },
+  {
+   "t": 1606,
+   "text": "Un cadeau de la providence."
+  },
+  {
+   "t": 1608,
+   "text": "Malheureusement vous passez à l'orange, canton."
+  },
+  {
+   "t": 1611,
+   "text": "Mais attention à la prochaine question."
+  },
+  {
+   "t": 1614,
+   "text": "Alors, à votre avis, qu'est-ce qui est en forme de tube?"
+  },
+  {
+   "t": 1619,
+   "text": "Une paille, un fifre, un cathétère, un balancé,"
+  },
+  {
+   "t": 1625,
+   "text": "une canule, un mandrin en carton, un rigaton."
+  },
+  {
+   "t": 1630,
+   "text": "C'est à vous, canton."
+  },
+  {
+   "t": 1632,
+   "text": "On s'amuse, mais là, on s'amuse plus."
+  },
+  {
+   "t": 1634,
+   "text": "Une paille."
+  },
+  {
+   "t": 1635,
+   "text": "Une paille, oui."
+  },
+  {
+   "t": 1638,
+   "text": "Alors, Steve, c'est pour vous ça."
+  },
+  {
+   "t": 1640,
+   "text": "Un mandrin en carton."
+  },
+  {
+   "t": 1642,
+   "text": "Le mandrin, qu'est-ce que le mandrin?"
+  },
+  {
+   "t": 1644,
+   "text": "Qu'est-ce qu'il y a au milieu d'une bobine qu'on enlève?"
+  },
+  {
+   "t": 1647,
+   "text": "Eh, c'est avec une bobine."
+  },
+  {
+   "t": 1650,
+   "text": "Il est dans le papier vaisseau."
+  },
+  {
+   "t": 1652,
+   "text": "Regardez le paquet de mandrin."
+  },
+  {
+   "t": 1654,
+   "text": "Je remercie toute l'équipe."
+  },
+  {
+   "t": 1655,
+   "text": "Caroline!"
+  },
+  {
+   "t": 1657,
+   "text": "Mais non, mais..."
+  },
+  {
+   "t": 1661,
+   "text": "L'équipe se décarcasse pour illustrer les questions."
+  },
+  {
+   "t": 1668,
+   "text": "Là, ils en ont..."
+  },
+  {
+   "t": 1670,
+   "text": "C'est plus joli de dire un mandrin en carton"
+  },
+  {
+   "t": 1672,
+   "text": "qu'un rouleau de papier toilette."
+  },
+  {
+   "t": 1673,
+   "text": "Ben voilà, merci des mandrins."
+  },
+  {
+   "t": 1675,
+   "text": "C'est au bout du rouleau, là."
+  },
+  {
+   "t": 1678,
+   "text": "Caroline!"
+  },
+  {
+   "t": 1680,
+   "text": "Un cathétère."
+  },
+  {
+   "t": 1682,
+   "text": "Un cathétère et son forme de tube."
+  },
+  {
+   "t": 1684,
+   "text": "Oui, le cathétère."
+  },
+  {
+   "t": 1686,
+   "text": "Elle, là, ça rappelle pas mon souvenir."
+  },
+  {
+   "t": 1688,
+   "text": "Le cathétère."
+  },
+  {
+   "t": 1690,
+   "text": "Un rigatoni."
+  },
+  {
+   "t": 1692,
+   "text": "Rigatoni, c'est la pâte italienne."
+  },
+  {
+   "t": 1694,
+   "text": "Le rigatoni."
+  },
+  {
+   "t": 1696,
+   "text": "Elle est là."
+  },
+  {
+   "t": 1698,
+   "text": "Ah oui."
+  },
+  {
+   "t": 1700,
+   "text": "Steve, Steve."
+  },
+  {
+   "t": 1702,
+   "text": "Une canule."
+  },
+  {
+   "t": 1704,
+   "text": "Une canule."
+  },
+  {
+   "t": 1706,
+   "text": "C'est Slamer."
+  },
+  {
+   "t": 1708,
+   "text": "Un petit tube médical."
+  },
+  {
+   "t": 1710,
+   "text": "Un balancé."
+  },
+  {
+   "t": 1712,
+   "text": "Le balancé."
+  },
+  {
+   "t": 1714,
+   "text": "Un hommage."
+  },
+  {
+   "t": 1716,
+   "text": "Donc, regarde, c'est un fromage."
+  },
+  {
+   "t": 1718,
+   "text": "C'est plus une pyramide."
+  },
+  {
+   "t": 1720,
+   "text": "Oui, c'est un fromage pyramidal."
+  },
+  {
+   "t": 1722,
+   "text": "Et là, zut de flûte."
+  },
+  {
+   "t": 1724,
+   "text": "Alors que le fiffre, oui, c'est une sorte de flûte."
+  },
+  {
+   "t": 1726,
+   "text": "Le fiffre, là, le fiffre."
+  },
+  {
+   "t": 1728,
+   "text": "Et voilà."
+  },
+  {
+   "t": 1730,
+   "text": "La, la, la, la, la, la, la, la, la, la, la, la."
+  },
+  {
+   "t": 1732,
+   "text": "Il faut passer aussi à l'orange."
+  },
+  {
+   "t": 1734,
+   "text": "Caroline, on s'amuse."
+  },
+  {
+   "t": 1736,
+   "text": "Et là, on va attendre d'être un temps tîné sérieux."
+  },
+  {
+   "t": 1738,
+   "text": "Comment un point petit-lètre."
+  },
+  {
+   "t": 1740,
+   "text": "Final dans une phrase."
+  },
+  {
+   "t": 1742,
+   "text": "Tonne à l'an musique."
+  },
+  {
+   "t": 1744,
+   "text": "Noir sur le nez."
+  },
+  {
+   "t": 1746,
+   "text": "De suture en chirurgie."
+  },
+  {
+   "t": 1748,
+   "text": "Vélique en voile."
+  },
+  {
+   "t": 1750,
+   "text": "D'impact en ballistique."
+  },
+  {
+   "t": 1752,
+   "text": "Mord en voiture."
+  },
+  {
+   "t": 1754,
+   "text": "Caroline."
+  },
+  {
+   "t": 1756,
+   "text": "Un point final dans une phrase."
+  },
+  {
+   "t": 1758,
+   "text": "Oui."
+  },
+  {
+   "t": 1760,
+   "text": "Quentin."
+  },
+  {
+   "t": 1762,
+   "text": "Un point noir sur le nez."
+  },
+  {
+   "t": 1764,
+   "text": "Oui."
+  },
+  {
+   "t": 1766,
+   "text": "Steve."
+  },
+  {
+   "t": 1768,
+   "text": "Un point de suture en chirurgie."
+  },
+  {
+   "t": 1770,
+   "text": "Oui."
+  },
+  {
+   "t": 1772,
+   "text": "Caroline."
+  },
+  {
+   "t": 1774,
+   "text": "Euh..."
+  },
+  {
+   "t": 1776,
+   "text": "Un point d'impact en ballistique."
+  },
+  {
+   "t": 1778,
+   "text": "Oui."
+  },
+  {
+   "t": 1780,
+   "text": "Oui, c'est là où la balle est en fait percute."
+  },
+  {
+   "t": 1782,
+   "text": "Eh oui."
+  },
+  {
+   "t": 1784,
+   "text": "Le point d'impact. Quentin."
+  },
+  {
+   "t": 1786,
+   "text": "Le point mort en voiture."
+  },
+  {
+   "t": 1788,
+   "text": "Oui. Ah ouais. Le point mort en voiture."
+  },
+  {
+   "t": 1790,
+   "text": "Steve."
+  },
+  {
+   "t": 1792,
+   "text": "Un tonal en musique."
+  },
+  {
+   "t": 1794,
+   "text": "Le point tonal en musique."
+  },
+  {
+   "t": 1796,
+   "text": "Ah mauvaise."
+  },
+  {
+   "t": 1798,
+   "text": "Vous n'avez pas le pot Steve."
+  },
+  {
+   "t": 1800,
+   "text": "Ah là là Steve."
+  },
+  {
+   "t": 1802,
+   "text": "Non le point vélique."
+  },
+  {
+   "t": 1804,
+   "text": "Oui c'est un terme technique qui implique le vent et la voile."
+  },
+  {
+   "t": 1806,
+   "text": "Tonal par voire"
+  },
+  {
+   "t": 1808,
+   "text": "avec la tonalité."
+  },
+  {
+   "t": 1810,
+   "text": "Ahiaiai Steve."
+  },
+  {
+   "t": 1812,
+   "text": "L'Alsace est encore au rouge."
+  },
+  {
+   "t": 1814,
+   "text": "Robert Sassheim."
+  },
+  {
+   "t": 1816,
+   "text": "Robert Sassheim tout ça."
+  },
+  {
+   "t": 1818,
+   "text": "Qui déroule je dis."
+  },
+  {
+   "t": 1820,
+   "text": "Ahiaiai."
+  },
+  {
+   "t": 1822,
+   "text": "Il y a"
+  },
+  {
+   "t": 1824,
+   "text": "Quentin d'un côté."
+  },
+  {
+   "t": 1826,
+   "text": "Caroline de l'autre."
+  },
+  {
+   "t": 1828,
+   "text": "Qui choisissez vous?"
+  },
+  {
+   "t": 1830,
+   "text": "J'ai choisi mon voisin de droite Quentin."
+  },
+  {
+   "t": 1832,
+   "text": "Quentin."
+  },
+  {
+   "t": 1836,
+   "text": "Les thèmes proposés tout à l'heure étaient"
+  },
+  {
+   "t": 1838,
+   "text": "Dépasito."
+  },
+  {
+   "t": 1840,
+   "text": "Dépasito."
+  },
+  {
+   "t": 1842,
+   "text": "Nous allons voir"
+  },
+  {
+   "t": 1844,
+   "text": "ce qui se passe du côté de Dépa"
+  },
+  {
+   "t": 1846,
+   "text": "puisque les sitos"
+  },
+  {
+   "t": 1848,
+   "text": "ont réussi à Steve."
+  },
+  {
+   "t": 1850,
+   "text": "Ah bah ils en ont fait des pas."
+  },
+  {
+   "t": 1852,
+   "text": "Michael Jordan."
+  },
+  {
+   "t": 1854,
+   "text": "Mickey Hulk."
+  },
+  {
+   "t": 1856,
+   "text": "Michael Jackson."
+  },
+  {
+   "t": 1858,
+   "text": "Mirael Barichnikov."
+  },
+  {
+   "t": 1860,
+   "text": "A qui est consacré The Last Dance?"
+  },
+  {
+   "t": 1862,
+   "text": "Le documentaire événement"
+  },
+  {
+   "t": 1864,
+   "text": "diffusé sur Netflix"
+  },
+  {
+   "t": 1866,
+   "text": "au printemps dernier."
+  },
+  {
+   "t": 1868,
+   "text": "Je suis désolé pour Steve."
+  },
+  {
+   "t": 1870,
+   "text": "J'ai regardé la série."
+  },
+  {
+   "t": 1872,
+   "text": "C'est sur les Chicago Bulls."
+  },
+  {
+   "t": 1874,
+   "text": "Et donc du coup Michael Jordan."
+  },
+  {
+   "t": 1876,
+   "text": "Je suis désolé pour Steve."
+  },
+  {
+   "t": 1878,
+   "text": "Et donc du coup Michael Jordan."
+  },
+  {
+   "t": 1880,
+   "text": "Et là c'est la"
+  },
+  {
+   "t": 1882,
+   "text": "réponse."
+  },
+  {
+   "t": 1884,
+   "text": "Michael Jordan"
+  },
+  {
+   "t": 1886,
+   "text": "qui permet à Quentin d'aller"
+  },
+  {
+   "t": 1888,
+   "text": "en coup fatal."
+  },
+  {
+   "t": 1890,
+   "text": "Bravo Quentin."
+  },
+  {
+   "t": 1892,
+   "text": "Quentin je suis sûr que papa plombier"
+  },
+  {
+   "t": 1894,
+   "text": "est super fier de vous."
+  },
+  {
+   "t": 1896,
+   "text": "J'espère."
+  },
+  {
+   "t": 1898,
+   "text": "Ah mais j'en suis persuadé."
+  },
+  {
+   "t": 1900,
+   "text": "Steve je suis désolé."
+  },
+  {
+   "t": 1902,
+   "text": "Mais votre famille je l'adore."
+  },
+  {
+   "t": 1904,
+   "text": "Merci L'Alsace. Voici des cadeaux."
+  },
+  {
+   "t": 1906,
+   "text": "La caisse de plage."
+  },
+  {
+   "t": 1908,
+   "text": "Elle est tanche."
+  },
+  {
+   "t": 1910,
+   "text": "Elle est très craconnette, très mignonne."
+  },
+  {
+   "t": 1912,
+   "text": "Et on n'oublie pas évidemment la casquette brodée."
+  },
+  {
+   "t": 1914,
+   "text": "Et quitte de plage dès 12h30."
+  },
+  {
+   "t": 1916,
+   "text": "C'est super agréable."
+  },
+  {
+   "t": 1918,
+   "text": "Merci à vous Steve."
+  },
+  {
+   "t": 1920,
+   "text": "Et Quentin va tenter de détremer"
+  },
+  {
+   "t": 1926,
+   "text": "notre maître Caroline."
+  },
+  {
+   "t": 1928,
+   "text": "Venez, tentez votre chance"
+  },
+  {
+   "t": 1930,
+   "text": "en Visio-Conférence."
+  },
+  {
+   "t": 1932,
+   "text": "C'est facile vous rester chez vous."
+  },
+  {
+   "t": 1934,
+   "text": "C'est hyper simple pour jouer avec nous."
+  },
+  {
+   "t": 1936,
+   "text": "Il suffit de rester chez vous."
+  },
+  {
+   "t": 1938,
+   "text": "Allez, c'est curieux."
+  },
+  {
+   "t": 1940,
+   "text": "C'est la première."
+  },
+  {
+   "t": 1942,
+   "text": "C'est le site."
+  },
+  {
+   "t": 1944,
+   "text": "Attention, attention"
+  },
+  {
+   "t": 1946,
+   "text": "en sept sainte Nathalie."
+  },
+  {
+   "t": 1948,
+   "text": "Bonne fête à toutes."
+  },
+  {
+   "t": 1950,
+   "text": "Est-ce que vous êtes prêts Quentin?"
+  },
+  {
+   "t": 1952,
+   "text": "Est-ce que vous êtes prêts Caroline?"
+  },
+  {
+   "t": 1954,
+   "text": "Prête."
+  },
+  {
+   "t": 1956,
+   "text": "Nous sommes tous prêts pour la pub."
+  },
+  {
+   "t": 1973,
+   "text": "Merci les enfants"
+  },
+  {
+   "t": 1975,
+   "text": "pour tout mon dessin."
+  },
+  {
+   "t": 1977,
+   "text": "Merci à tous ceux qui m'envoient."
+  },
+  {
+   "t": 1979,
+   "text": "A Jean-Luc, à te 12goodemidi.fr"
+  },
+  {
+   "t": 1981,
+   "text": "et faire des très très beaux dessins. Les enfants ils sont là, ils sont à vous."
+  },
+  {
+   "t": 1986,
+   "text": "C'est votre émission tout l'été. On vous dédid des questions, on vous dédid des moments"
+  },
+  {
+   "t": 1991,
+   "text": "avec quelqu'un qui est grème, Kulitos. D'ailleurs je vais l'appeler le grand Kulitos à partir de ma chemin."
+  },
+  {
+   "t": 1998,
+   "text": "C'est l'ami Quentin, tout sourire. Et puis Carolinitos, elle est là avec son frère Itos."
+  },
+  {
+   "t": 2005,
+   "text": "Il est en train de danser. Tu connais de l'Isère dans un petit village."
+  },
+  {
+   "t": 2009,
+   "text": "Le tout fait, c'est ça, hein ? Oui. C'est ça. Alors Carolin, est-ce que vous êtes prête ? Prête, joli cul."
+  },
+  {
+   "t": 2016,
+   "text": "Eh bien, nous sommes partis."
+  },
+  {
+   "t": 2018,
+   "text": "Quel animal est Jean-Marc, la marionnette du ventryloch Jeff Van Aklok ? Un singe."
+  },
+  {
+   "t": 2024,
+   "text": "Bien joué. Concentré Quentin."
+  },
+  {
+   "t": 2028,
+   "text": "Quel chanteur de son vrai nom, Philippe Blanchard, a choisi comme pseudonyme un prénom féminin."
+  },
+  {
+   "t": 2034,
+   "text": "Pass. Philippe Catherine."
+  },
+  {
+   "t": 2036,
+   "text": "Quel boeuvage se dit milk en anglais."
+  },
+  {
+   "t": 2038,
+   "text": "Leap."
+  },
+  {
+   "t": 2039,
+   "text": "Wow."
+  },
+  {
+   "t": 2040,
+   "text": "Carolin."
+  },
+  {
+   "t": 2042,
+   "text": "Top."
+  },
+  {
+   "t": 2043,
+   "text": "Quel ville de Louisiane fut dévastée par l'ouragan Catherine à en 2005 ? La Nouvelle-Orléans."
+  },
+  {
+   "t": 2049,
+   "text": "Bien joué."
+  },
+  {
+   "t": 2050,
+   "text": "Quentin."
+  },
+  {
+   "t": 2051,
+   "text": "Top."
+  },
+  {
+   "t": 2052,
+   "text": "A quel boysband, Nael Oran, appartient-il ? One Direction."
+  },
+  {
+   "t": 2057,
+   "text": "Joli coup, Quentin."
+  },
+  {
+   "t": 2059,
+   "text": "Carolin."
+  },
+  {
+   "t": 2060,
+   "text": "Top."
+  },
+  {
+   "t": 2061,
+   "text": "A quel sens, l'adjectif palpable fait-il référence ? Le toucher."
+  },
+  {
+   "t": 2066,
+   "text": "Couler."
+  },
+  {
+   "t": 2067,
+   "text": "Bravo."
+  },
+  {
+   "t": 2068,
+   "text": "Quentin."
+  },
+  {
+   "t": 2069,
+   "text": "Top."
+  },
+  {
+   "t": 2070,
+   "text": "De quel pays, Doha, est-elle la capitale ? Le Qatar."
+  },
+  {
+   "t": 2076,
+   "text": "Carolin."
+  },
+  {
+   "t": 2077,
+   "text": "Top."
+  },
+  {
+   "t": 2078,
+   "text": "Quel pays d'Asie, appelé-t-on anciennement le Siam ? Le Vietnam."
+  },
+  {
+   "t": 2083,
+   "text": "La Thaïlande."
+  },
+  {
+   "t": 2084,
+   "text": "Selon la célèbre formule, quels envahisseurs."
+  },
+  {
+   "t": 2087,
+   "text": "Jeanne d'arc, que vous l'étiez-le, bouté hors de France ? Les Anglais."
+  },
+  {
+   "t": 2090,
+   "text": "Bien joué."
+  },
+  {
+   "t": 2091,
+   "text": "Quentin."
+  },
+  {
+   "t": 2092,
+   "text": "Top."
+  },
+  {
+   "t": 2093,
+   "text": "Quelle est la nationalité de l'écrivain José Saramago ? Allemond."
+  },
+  {
+   "t": 2098,
+   "text": "Portugaises."
+  },
+  {
+   "t": 2099,
+   "text": "En 2001, quelle chanteuse américaine a fait un carton mondial avec l'album intitulé J.Lo ?"
+  },
+  {
+   "t": 2105,
+   "text": "Madonna."
+  },
+  {
+   "t": 2106,
+   "text": "Jennifer Lopez."
+  },
+  {
+   "t": 2107,
+   "text": "Quel groupe a dans son répertoire les chansons Elf et Let It Be ?"
+  },
+  {
+   "t": 2112,
+   "text": "Les Beatles."
+  },
+  {
+   "t": 2113,
+   "text": "Qui a réalisé Titanic en 1997 ? Gilbert."
+  },
+  {
+   "t": 2118,
+   "text": "James Cameron."
+  },
+  {
+   "t": 2119,
+   "text": "De quel fruit extrait-on une chère appelé copra ? La noix de coco."
+  },
+  {
+   "t": 2124,
+   "text": "En quelle matière sont généralement faites les semelles des scaffandriers ? En plastique."
+  },
+  {
+   "t": 2129,
+   "text": "En plomb ! Sur quelle avenue parisienne ? A lieu de le définir du 14 juillet."
+  },
+  {
+   "t": 2134,
+   "text": "Des Champs-Élysées."
+  },
+  {
+   "t": 2135,
+   "text": "C'est en plomb pour aller au fond."
+  },
+  {
+   "t": 2137,
+   "text": "Mais avoir les mauvaises réponses, ça m'a perturbé là."
+  },
+  {
+   "t": 2140,
+   "text": "Ai, ai, ai, ai, ai."
+  },
+  {
+   "t": 2142,
+   "text": "Caroline."
+  },
+  {
+   "t": 2143,
+   "text": "Qui siffle sur la colline avec un petit bouquet des cantines ?"
+  },
+  {
+   "t": 2147,
+   "text": "Jeudassin."
+  },
+  {
+   "t": 2148,
+   "text": "Jeunico."
+  },
+  {
+   "t": 2149,
+   "text": "Voir vous, parce que c'est pas du tout votre génération."
+  },
+  {
+   "t": 2151,
+   "text": "Ah non."
+  },
+  {
+   "t": 2152,
+   "text": "Quentin."
+  },
+  {
+   "t": 2153,
+   "text": "Top."
+  },
+  {
+   "t": 2154,
+   "text": "Quel mot commençant par un B, désigne les camions poubelles."
+  },
+  {
+   "t": 2157,
+   "text": "Ben ordre."
+  },
+  {
+   "t": 2158,
+   "text": "Ai, ai, ai, juste après le gonde."
+  },
+  {
+   "t": 2160,
+   "text": "Mais vous aviez la bonne réponse."
+  },
+  {
+   "t": 2162,
+   "text": "Mais Caroline reste notre maître de mini."
+  },
+  {
+   "t": 2166,
+   "text": "C'est comme ça."
+  },
+  {
+   "t": 2168,
+   "text": "Heureux essor petit frère."
+  },
+  {
+   "t": 2170,
+   "text": "Un attend de 20 ans qui est à Sciences Po."
+  },
+  {
+   "t": 2172,
+   "text": "C'est classant en Isère."
+  },
+  {
+   "t": 2174,
+   "text": "Regardez, il est dans la cabane au fond du jardin."
+  },
+  {
+   "t": 2176,
+   "text": "J'armez."
+  },
+  {
+   "t": 2177,
+   "text": "Quentin des cadeaux pour 4 personnes."
+  },
+  {
+   "t": 2180,
+   "text": "Vous partez en semaine fin appelé Weekend."
+  },
+  {
+   "t": 2184,
+   "text": "Nous vous offrons Quentin en effet un week-end hors du temps"
+  },
+  {
+   "t": 2187,
+   "text": "à vivre en famille ou entre amis."
+  },
+  {
+   "t": 2189,
+   "text": "Cabane perchée, château classée, donjon typie."
+  },
+  {
+   "t": 2191,
+   "text": "C'est vous qui choisirez votre destination."
+  },
+  {
+   "t": 2193,
+   "text": "Et on n'oublie pas le kit bronze avec la cascade de douche."
+  },
+  {
+   "t": 2196,
+   "text": "Mais lui, non mais."
+  },
+  {
+   "t": 2197,
+   "text": "Parce que avec ça, vous avez les arcoulis danses."
+  },
+  {
+   "t": 2199,
+   "text": "Merci beaucoup à vous."
+  },
+  {
+   "t": 2201,
+   "text": "Et voici les coups de maître Roche."
+  },
+  {
+   "t": 2205,
+   "text": "Attention, attention pour vous et rien que pour vous."
+  },
+  {
+   "t": 2213,
+   "text": "La cagnotte de l'été s'élève à..."
+  },
+  {
+   "t": 2215,
+   "text": "54 700 euros."
+  },
+  {
+   "t": 2217,
+   "text": "Et c'est rien que pour vous."
+  },
+  {
+   "t": 2219,
+   "text": "Allez, un petit coup de fil, 30 80."
+  },
+  {
+   "t": 2221,
+   "text": "Un petit SMS le mot midi au 7 estresses."
+  },
+  {
+   "t": 2223,
+   "text": "Elle ne cesse de s'incrémenter."
+  },
+  {
+   "t": 2225,
+   "text": "De grimper, de grimper."
+  },
+  {
+   "t": 2227,
+   "text": "Comme ça, en fin d'été, vous serez ravis."
+  },
+  {
+   "t": 2230,
+   "text": "Vous allez pouvoir commencer une rentrée au petit oignon."
+  },
+  {
+   "t": 2235,
+   "text": "Oh la la la la la."
+  },
+  {
+   "t": 2237,
+   "text": "Première question."
+  },
+  {
+   "t": 2239,
+   "text": "À quoi jouetons quand on fait une partie de bataille?"
+  },
+  {
+   "t": 2243,
+   "text": "On joue à Dédé."
+  },
+  {
+   "t": 2246,
+   "text": "On joue à Dépion."
+  },
+  {
+   "t": 2248,
+   "text": "Enfin, avec Dédé, avec Dépion ou avec l'autre."
+  },
+  {
+   "t": 2252,
+   "text": "On peut jouer avec l'autre, avec Descartes."
+  },
+  {
+   "t": 2254,
+   "text": "On peut jouer peut-être avec René."
+  },
+  {
+   "t": 2256,
+   "text": "Descartes."
+  },
+  {
+   "t": 2258,
+   "text": "Descartes."
+  },
+  {
+   "t": 2259,
+   "text": "C'est la bonne réponse."
+  },
+  {
+   "t": 2262,
+   "text": "Quel saventurier est maintenant voyagé en drakaar?"
+  },
+  {
+   "t": 2266,
+   "text": "Les viking."
+  },
+  {
+   "t": 2268,
+   "text": "Les goulois."
+  },
+  {
+   "t": 2270,
+   "text": "L'autre."
+  },
+  {
+   "t": 2272,
+   "text": "Les viking?"
+  },
+  {
+   "t": 2274,
+   "text": "Il y a les ostrogos."
+  },
+  {
+   "t": 2276,
+   "text": "Et c'est la bonne réponse."
+  },
+  {
+   "t": 2279,
+   "text": "Quand on prépare maintenant une tarte,"
+  },
+  {
+   "t": 2284,
+   "text": "que fait-on quand on fraise la pâte?"
+  },
+  {
+   "t": 2288,
+   "text": "On la pique de petit trou."
+  },
+  {
+   "t": 2290,
+   "text": "On la met..."
+  },
+  {
+   "t": 2292,
+   "text": "dans le moule."
+  },
+  {
+   "t": 2295,
+   "text": "Ou l'autre."
+  },
+  {
+   "t": 2297,
+   "text": "Dans ce temps, j'aurais dit on la pique avec des petits trous."
+  },
+  {
+   "t": 2300,
+   "text": "Quand on fraise la pâte, peut-être que..."
+  },
+  {
+   "t": 2304,
+   "text": "On la malaxe."
+  },
+  {
+   "t": 2307,
+   "text": "Et..."
+  },
+  {
+   "t": 2309,
+   "text": "On la malaxe."
+  },
+  {
+   "t": 2311,
+   "text": "Exactement, on la malaxe."
+  },
+  {
+   "t": 2313,
+   "text": "C'est fraisé ou fraisé."
+  },
+  {
+   "t": 2315,
+   "text": "On la malaxe, on l'écrasant avec la paume de la main."
+  },
+  {
+   "t": 2318,
+   "text": "D'accord."
+  },
+  {
+   "t": 2319,
+   "text": "Comment symbolise-t-on, à l'écrit, le degré?"
+  },
+  {
+   "t": 2323,
+   "text": "Il s'agit de la température ou d'un angle."
+  },
+  {
+   "t": 2326,
+   "text": "Par un petit rond."
+  },
+  {
+   "t": 2328,
+   "text": "Par un petit carré."
+  },
+  {
+   "t": 2330,
+   "text": "Par l'autre."
+  },
+  {
+   "t": 2332,
+   "text": "Par un petit rond."
+  },
+  {
+   "t": 2334,
+   "text": "Derrière l'autre."
+  },
+  {
+   "t": 2336,
+   "text": "Il y a, par un petit triangle."
+  },
+  {
+   "t": 2339,
+   "text": "Je vais regarder votre frère."
+  },
+  {
+   "t": 2342,
+   "text": "Nathan, qui est en isère."
+  },
+  {
+   "t": 2344,
+   "text": "Qu'est-ce que vous en faites?"
+  },
+  {
+   "t": 2346,
+   "text": "Je pense que la féline Sadeu-Roy,"
+  },
+  {
+   "t": 2348,
+   "text": "à l'école d'ingénieur."
+  },
+  {
+   "t": 2350,
+   "text": "J'ai eu de moi quelques trucs à jouer."
+  },
+  {
+   "t": 2352,
+   "text": "Au moins, ça, sur la réponse."
+  },
+  {
+   "t": 2354,
+   "text": "Et..."
+  },
+  {
+   "t": 2356,
+   "text": "J'aime bien, il est vraiment taquin, le frangère."
+  },
+  {
+   "t": 2358,
+   "text": "Oh oui."
+  },
+  {
+   "t": 2360,
+   "text": "Dernière question."
+  },
+  {
+   "t": 2362,
+   "text": "Avec quoi, le YouTuber,"
+  },
+  {
+   "t": 2364,
+   "text": "Scoot2Street,"
+  },
+  {
+   "t": 2366,
+   "text": "impressionne-t-il ses fans"
+  },
+  {
+   "t": 2368,
+   "text": "sur sa chaîne YouTube?"
+  },
+  {
+   "t": 2370,
+   "text": "Avec son scooter."
+  },
+  {
+   "t": 2372,
+   "text": "Avec sa trottinette."
+  },
+  {
+   "t": 2374,
+   "text": "Avec autre chose."
+  },
+  {
+   "t": 2376,
+   "text": "Avec son scooter?"
+  },
+  {
+   "t": 2380,
+   "text": "Derrière l'autre,"
+  },
+  {
+   "t": 2382,
+   "text": "il y a..."
+  },
+  {
+   "t": 2384,
+   "text": "son gyropode."
+  },
+  {
+   "t": 2386,
+   "text": "Nathan..."
+  },
+  {
+   "t": 2388,
+   "text": "J'aurais dit la trottinette."
+  },
+  {
+   "t": 2390,
+   "text": "Ça me paraît plus rigolo, mais..."
+  },
+  {
+   "t": 2392,
+   "text": "Peut-être, ouais."
+  },
+  {
+   "t": 2394,
+   "text": "Ouais, c'est possible."
+  },
+  {
+   "t": 2396,
+   "text": "La réponse."
+  },
+  {
+   "t": 2398,
+   "text": "Ah, c'est beau te faire, qui avait raison."
+  },
+  {
+   "t": 2400,
+   "text": "Il va falloir venir jouer aussi, la famille."
+  },
+  {
+   "t": 2402,
+   "text": "Parce que c'était sa trottinette, Zed."
+  },
+  {
+   "t": 2404,
+   "text": "Oui, c'est ça, sa trottinette."
+  },
+  {
+   "t": 2406,
+   "text": "Freestyle."
+  },
+  {
+   "t": 2408,
+   "text": "D'accord."
+  },
+  {
+   "t": 2410,
+   "text": "Et bien, écoutez, en freestyle, quand même,"
+  },
+  {
+   "t": 2412,
+   "text": "je regarde, il y a"
+  },
+  {
+   "t": 2414,
+   "text": "une, deux, trois bonnes réponses,"
+  },
+  {
+   "t": 2416,
+   "text": "donc trois cases envolées"
+  },
+  {
+   "t": 2418,
+   "text": "de l'étoile mystérieuse"
+  },
+  {
+   "t": 2420,
+   "text": "vers laquelle nous nous dirigeons."
+  },
+  {
+   "t": 2422,
+   "text": "Qu'est-ce que c'est que ça?"
+  },
+  {
+   "t": 2429,
+   "text": "Aujourd'hui, à Dieu ménage et bonjour à Spirobo."
+  },
+  {
+   "t": 2431,
+   "text": "Le robot magique qui enlève"
+  },
+  {
+   "t": 2433,
+   "text": "efficacement le salt et débris,"
+  },
+  {
+   "t": 2435,
+   "text": "poils d'animaux, poussières allergènes."
+  },
+  {
+   "t": 2437,
+   "text": "Que ce soit sur Moquette ou sur Soldure."
+  },
+  {
+   "t": 2439,
+   "text": "En plus, il se glisse très facilement"
+  },
+  {
+   "t": 2441,
+   "text": "et tout faim."
+  },
+  {
+   "t": 2443,
+   "text": "Et il peut nettoyer partout là où vous ne pouvez pas aller."
+  },
+  {
+   "t": 2445,
+   "text": "Et enfin, quand le nettoyage est terminé"
+  },
+  {
+   "t": 2447,
+   "text": "ou que la batterie est un petit peu faible, il retourne"
+  },
+  {
+   "t": 2449,
+   "text": "automatiquement à sa base de chargement."
+  },
+  {
+   "t": 2451,
+   "text": "Ça, c'est génial."
+  },
+  {
+   "t": 2453,
+   "text": "Valheur du robot, Aspien,"
+  },
+  {
+   "t": 2455,
+   "text": "Déligeant 570,9€."
+  },
+  {
+   "t": 2457,
+   "text": "Eh ben, c'est un très beau cadeau."
+  },
+  {
+   "t": 2459,
+   "text": "Alors, il y a deux petites peluches"
+  },
+  {
+   "t": 2461,
+   "text": "qui sont mises sur un capot. Elles sont magnifiques."
+  },
+  {
+   "t": 2463,
+   "text": "Les peluches sont à gagner,"
+  },
+  {
+   "t": 2465,
+   "text": "la voiture est à gagner"
+  },
+  {
+   "t": 2467,
+   "text": "et également, tout ça, tout ça."
+  },
+  {
+   "t": 2469,
+   "text": "Le téléphone, le smartphone, le ventilateur,"
+  },
+  {
+   "t": 2471,
+   "text": "la lampée en sainte-glacière, le e-bow-ex-xl pour les enfants,"
+  },
+  {
+   "t": 2473,
+   "text": "le go-frier, le jeu d'échec,"
+  },
+  {
+   "t": 2475,
+   "text": "le casque pour gamer, l'ordinateur portable"
+  },
+  {
+   "t": 2477,
+   "text": "et valise les rackettes,"
+  },
+  {
+   "t": 2479,
+   "text": "l'attroti, les transattes à sorbetière,"
+  },
+  {
+   "t": 2481,
+   "text": "la caissonne au petit, le videoprojecteur, le carte à pédale,"
+  },
+  {
+   "t": 2483,
+   "text": "il y a aussi la tablette tactile,"
+  },
+  {
+   "t": 2485,
+   "text": "la télé 4K, les lunettes connectées,"
+  },
+  {
+   "t": 2487,
+   "text": "le GPS à mini-coupeurs avec cento-aubrand"
+  },
+  {
+   "t": 2489,
+   "text": "et puis la Ford Mustang,"
+  },
+  {
+   "t": 2491,
+   "text": "Décabotab de 1965."
+  },
+  {
+   "t": 2493,
+   "text": "Valheur de l'étoile,"
+  },
+  {
+   "t": 2495,
+   "text": "63.853€."
+  },
+  {
+   "t": 2497,
+   "text": "La voiture, enfin, bon, moi, je dis rien,"
+  },
+  {
+   "t": 2499,
+   "text": "je dis rien. Pour l'instant, je vous laisse"
+  },
+  {
+   "t": 2501,
+   "text": "vous concentrer pour les 12 coups"
+  },
+  {
+   "t": 2503,
+   "text": "qui représentent 12 secondes de réflexion."
+  },
+  {
+   "t": 2505,
+   "text": "Alors, hier,"
+  },
+  {
+   "t": 2509,
+   "text": "on a proposé Patricia Kass,"
+  },
+  {
+   "t": 2511,
+   "text": "pourquoi pas, parce qu'elle était très connue."
+  },
+  {
+   "t": 2513,
+   "text": "Là-bas, vous nous avez dit,"
+  },
+  {
+   "t": 2515,
+   "text": "ce n'est pas Pascal Janti,"
+  },
+  {
+   "t": 2517,
+   "text": "ce n'est pas Denis Bronniard, Barbara,"
+  },
+  {
+   "t": 2519,
+   "text": "ce n'est pas Myazaki, David Douillet,"
+  },
+  {
+   "t": 2521,
+   "text": "ce n'est pas Christian Bale."
+  },
+  {
+   "t": 2523,
+   "text": "Ce n'est pas évident, ces indices."
+  },
+  {
+   "t": 2525,
+   "text": "Non, ce n'est pas facile."
+  },
+  {
+   "t": 2527,
+   "text": "Les pauses de John Lennon."
+  },
+  {
+   "t": 2529,
+   "text": "Est-ce la bonne réponse ?"
+  },
+  {
+   "t": 2533,
+   "text": "En France, en Alsace, en Isère,"
+  },
+  {
+   "t": 2535,
+   "text": "partout, on décompte"
+  },
+  {
+   "t": 2537,
+   "text": "à 5."
+  },
+  {
+   "t": 2539,
+   "text": "Est-ce Yoko ?"
+  },
+  {
+   "t": 2549,
+   "text": "Je me suis dit, elle va s'allumer,"
+  },
+  {
+   "t": 2551,
+   "text": "elle va s'allumer."
+  },
+  {
+   "t": 2553,
+   "text": "En tous les cas, vous vous illuminez notre plateau au quotidien"
+  },
+  {
+   "t": 2555,
+   "text": "en ce moment. Vous reviendrez demain pour une"
+  },
+  {
+   "t": 2557,
+   "text": "10e participation."
+  },
+  {
+   "t": 2559,
+   "text": "Soit vraiment remercier votre frère"
+  },
+  {
+   "t": 2561,
+   "text": "en Isère, dans la cabane au fond du jardin."
+  },
+  {
+   "t": 2563,
+   "text": "Merci à tous les Alsaciens qui étaient là."
+  },
+  {
+   "t": 2565,
+   "text": "Merci évidemment"
+  },
+  {
+   "t": 2567,
+   "text": "à mon nouveau meilleur ami,"
+  },
+  {
+   "t": 2569,
+   "text": "Kentin. Vous avez été top,"
+  },
+  {
+   "t": 2571,
+   "text": "si bon, mais alors vous avez été extraordinaire."
+  },
+  {
+   "t": 2573,
+   "text": "Et merci à Stéphanie."
+  },
+  {
+   "t": 2575,
+   "text": "Merci à tous. Merci à"
+  },
+  {
+   "t": 2577,
+   "text": "la France."
+  },
+  {
+   "t": 2579,
+   "text": "Et votre canyote carross, elle va"
+  },
+  {
+   "t": 2581,
+   "text": "31 600 euros."
+  },
+  {
+   "t": 2583,
+   "text": "À demain, mon petit bon appétit."
+  }
+ ],
+ "ecran": []
+}
