@@ -2385,6 +2385,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       S.msg = { err: true, t: "Aucune question reconnue dans ce texte. Écris une question et sa réponse par ligne, séparées par une tabulation, un point-virgule ou un point d'interrogation.", d: g.diag.lines };
       render(); return;
     }
+    var dtEl = document.getElementById("paste-deck"), dt = dtEl ? dtEl.value.replace(/\s+/g, " ").trim() : "";
+    if (dt) {
+      var qsT = toQs(g.questions), tgt = S.decks.filter(function (x) { return !x.builtin && (nrm(deckLabel(x)) === nrm(dt) || nrm(x.name) === nrm(dt)); })[0], nw = false;
+      if (!tgt) { tgt = addDeck(dt, []).deck; tgt.folder = S.cwd || ""; tgt.mt = Date.now(); tgt.metaDirty = true; nw = true; }
+      var rT = appendQuestions(tgt, qsT);
+      S.lastPasteDeck = tgt.id; flushPersist(); pushPending();
+      var tb2 = document.getElementById("paste"); if (tb2) tb2.value = ""; window.__sqn = "";
+      S.msg = { t: plural(rT.n, "question ajoutée", "questions ajoutées") + " dans " + (nw ? "le nouveau deck « " : "le deck « ") + tgt.name + " »" + (rT.dup ? " (" + plural(rT.dup, "doublon ignoré", "doublons ignorés") + ")" : "") + "." };
+      render(); return;
+    }
     if (g.squiz && !g.level) { S.msg = { err: true, t: "Choisis d'abord le niveau (Initié, Confirmé ou Expert) dans la liste au-dessus du texte, puis recolle." }; render(); return; }
     if (g.squiz) {
       var dn = "sQuiz – " + g.level, ex = null;
@@ -3005,6 +3015,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var h = top() +
       '<h1>Charge ton questionnaire</h1>' +
       '<p class="lead">Dépose un PDF, un document Word ou un fichier texte contenant des questions et leurs réponses. Les questions sont lues sur ton appareil, mélangées, puis posées une par une avec leurs points et leur thème.</p>';
+    h += '<details id="d-paste" open><summary>Coller du texte (plusieurs questions d\'un coup)</summary><div class="stack"><p class="lead">Colle un bloc : chaque question + réponse devient une carte (ligne par ligne, « Question/Réponse », blocs Discord « ||…|| » comme 4ALS, ou sQuiz).</p>' +
+      '<label class="fld"><span>Ajouter dans le deck (écris un nom pour en créer un ; vide = nouveau deck « Texte collé du … »)</span>' + deckCombo("paste-deck", S.lastPasteDeck || "", false, "Écris ou choisis un deck…") + '</label>' +
+      '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
     var ls = latestSession();
     if (ls) h += resumeCard(ls, "Partie en cours");
     h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx ou ancien .doc), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
@@ -3043,8 +3056,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         (n > 1 ? '<button class="small" data-act="rand" data-f="' + esc(f) + '">Au hasard</button>' : "") + '<button class="small primary" data-act="cd" data-f="' + esc(f) + '">Ouvrir</button></div>';
     }
     h += '<div class="list" data-fdrop="' + esc(cwd) + '">' + subs.map(folderRow).join("") + here.map(deckRow).join("") + (!subs.length && !here.length ? '<p class="lead">Dossier vide : glisse des séries ici (poignée ⠿) depuis le chemin en haut de la liste.</p>' : "") + "</div>";
-    h += '<details id="d-paste"><summary>Coller du texte</summary><div class="stack"><p class="lead">Une question et sa réponse par ligne (séparées par une tabulation, un point-virgule ou un point d\'interrogation), ou « Question : … » suivie de « Réponse : … ». Tu peux aussi coller directement une partie de sQuiz : tout est nettoyé, la catégorie est gardée, et les questions vont dans la série « sQuiz – (niveau choisi) ».</p>' +
-      '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
+
     h += orgPanel();
     h += cartePanel();
     h += ghPanel();
@@ -3146,7 +3158,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 26</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 27</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
