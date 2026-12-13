@@ -3046,6 +3046,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (cwd) {
         h += '<button class="small quiet" data-act="fren" data-f="' + esc(cwd) + '">Renommer</button>';
         if (decksUnder(cwd).length > 1) h += '<button class="small quiet" data-act="rand" data-f="' + esc(cwd) + '">Au hasard</button>';
+        if (decksUnder(cwd).some(function (d) { return d.questions.length; })) h += '<button class="small primary" data-act="one-start" data-fo="' + esc(cwd) + '">🎲 Questions au hasard du dossier</button>';
         if (!subs.length && !here.length) h += '<button class="small quiet" data-act="fdel" data-f="' + esc(cwd) + '">Supprimer ce dossier</button>';
       }
     }
@@ -3053,7 +3054,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     function folderRow(f) {
       var n = decksUnder(f).length, sub = childFolders(f).length;
       return '<div class="deck frow" data-fpath="' + esc(f) + '" data-fdrop="' + esc(f) + '"><div class="info"><div class="name"><span class="grip" data-drag="folder" data-f="' + esc(f) + '" role="img" aria-label="Glisser pour déplacer le dossier" title="Glisser pour déplacer le dossier">⠿</span>📁 ' + esc(folderBase(f)) + '</div><div class="meta">' + plural(n, "série", "séries") + (sub ? " · " + plural(sub, "dossier", "dossiers") : "") + "</div></div>" +
-        (n > 1 ? '<button class="small" data-act="rand" data-f="' + esc(f) + '">Au hasard</button>' : "") + '<button class="small primary" data-act="cd" data-f="' + esc(f) + '">Ouvrir</button></div>';
+        (n > 1 ? '<button class="small" data-act="rand" data-f="' + esc(f) + '">Au hasard</button>' : "") + (n ? '<button class="small" data-act="one-start" data-fo="' + esc(f) + '">🎲 Questions</button>' : "") + '<button class="small primary" data-act="cd" data-f="' + esc(f) + '">Ouvrir</button></div>';
     }
     h += '<div class="list" data-fdrop="' + esc(cwd) + '">' + subs.map(folderRow).join("") + here.map(deckRow).join("") + (!subs.length && !here.length ? '<p class="lead">Dossier vide : glisse des séries ici (poignée ⠿) depuis le chemin en haut de la liste.</p>' : "") + "</div>";
 
@@ -3158,7 +3159,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 28</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 29</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3698,9 +3699,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
 
   /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
-  function oneAll() { var o = []; S.decks.forEach(function (d) { if (!d.builtin && d.name === REVNAME) return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
+  function oneAll(f) { var o = []; (typeof f === "string" ? decksUnder(f) : S.decks).forEach(function (d) { if (!d.builtin && d.name === REVNAME && typeof f !== "string") return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
-    var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll();
+    var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll(o.folder);
     if (o.q) { o.hist = o.hist || []; if (o.hist[o.hist.length - 1] !== o.q) o.hist.push(o.q); if (o.hist.length > 300) o.hist.shift(); }
     if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
     var dueI = -1;
@@ -4009,7 +4010,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "setup") { openSetup(S.deck); }
     else if (act === "go") { startFromSetup(); }
     else if (act === "resume") { resume(id); }
-    else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry", deck: b.getAttribute("data-d") || "" }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
+    else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry", deck: b.getAttribute("data-d") || "", folder: b.hasAttribute("data-fo") ? b.getAttribute("data-fo") : undefined }; oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
     else if (act === "one-reveal") { S.one.shown = true; render(); }
     else if (act === "one-side-reveal") { S.one.sshown = true; render(); }
     else if (act === "one-side-next") { sidePick(S.one); render(); }
