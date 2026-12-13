@@ -45,7 +45,9 @@ def main():
         files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith((".json", ".part"))]
         if not files: print("téléchargement impossible", r.stderr[-300:]); continue
         wav = os.path.join(tmp, "a.wav")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
+        rr = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vn", "-ac", "1", "-ar", "16000", wav])
+        if rr.returncode != 0 or not os.path.exists(wav):
+            print("extraction audio impossible", vid, flush=True); subprocess.run(["rm", "-rf", tmp]); continue
         segs, _ = model.transcribe(wav, language="fr", beam_size=5, vad_filter=True, condition_on_previous_text=False,
             initial_prompt="Les 12 coups de midi, le coup fatal. Top ! Jean-Luc Reichmann pose des questions rapides : Quel, Quelle, Qui, Dans quel film, En quelle année.")
         with open(dst, "w", encoding="utf-8") as f:
