@@ -3159,7 +3159,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 30</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 31</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3660,7 +3660,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   var REVNAME = "Révision";
   function revDeck() { for (var i = 0; i < S.decks.length; i++) if (!S.decks[i].builtin && S.decks[i].name === REVNAME) return S.decks[i]; return null; }
   function revAutoOn() { return lsGet("qpuc_rev_auto", true) !== false; }
-  function revToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="rev-auto"' + (revAutoOn() ? " checked" : "") + '> Ajouter automatiquement mes questions ratées au deck « Révision »</label>'; }
+  function revToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="rev-auto"' + (revAutoOn() ? " checked" : "") + '> Ajouter automatiquement mes questions ratées au deck « Révision » et à la file d\'attente du Google Doc « Revision Flo »</label>'; }
   function revKey(q) { return norm(q.q) + "|" + norm(q.a) + "|" + (q.qi || "") + "|" + (q.ai || ""); }
   function inRevision(q) {
     var r = revDeck(); if (!r) return false;
