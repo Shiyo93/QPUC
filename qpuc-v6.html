@@ -3159,7 +3159,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 31</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 32</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3278,6 +3278,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var h = top('<button class="small quiet" data-act="home">Changer</button>') +
       '<h1>' + esc(d.name) + '</h1>';
     if (s && s.tot) h += resumeCard(s, "Partie en cours");
+    else { var lk = lsGet("qpuc_last_" + d.id, ""); if (lk && d.questions.some(function (x) { return qKey(x) === lk; })) h += '<div class="resume"><div class="rk">Dernière question ouverte</div><div class="rm">Tu peux la rouvrir, puis continuer au hasard dans ce deck.</div><button class="primary" data-act="one-last" data-id="' + esc(d.id) + '">Rouvrir la dernière question</button></div>'; }
     h += '<p class="lead">' + plural(d.questions.length, "question lue", "questions lues") + '. Coche les manches à travailler. L\'ordre des questions est tiré au sort, toutes manches confondues.' + (s && s.tot ? " Lancer une nouvelle partie remplace la partie en cours." : "") + '</p><div class="chips">';
     SECTIONS.forEach(function (sec) {
       var n = countOf(d, sec.key); if (!n) return;
@@ -3699,9 +3700,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
 
   /* ---------- Question au hasard (tous les decks, sans notes) ---------- */
-  function oneAll(f) { var o = []; (typeof f === "string" ? decksUnder(f) : S.decks).forEach(function (d) { if (!d.builtin && d.name === REVNAME && typeof f !== "string") return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
+  function oneAll(f, did) { var o = []; (did ? S.decks.filter(function (x) { return x.id === did; }) : typeof f === "string" ? decksUnder(f) : S.decks).forEach(function (d) { if (!d.builtin && d.name === REVNAME && typeof f !== "string") return; d.questions.forEach(function (q) { if (q.q || q.qi) o.push(q); }); }); return o; }
   function oneNext() {
-    var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll(o.folder);
+    var o = S.one, all = o.retry ? retryPool(o.deck) : oneAll(o.folder, o.only);
     if (o.q) { o.hist = o.hist || []; if (o.hist[o.hist.length - 1] !== o.q) o.hist.push(o.q); if (o.hist.length > 300) o.hist.shift(); }
     if (o.retry && !all.length) { S.view = "home"; S.one = null; return; }
     var dueI = -1;
@@ -3767,9 +3768,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
     if (o.shown) h += '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" + (q.o ? '<div class="src">' + esc(q.o) + "</div>" : "");
     h += "</div>";
-    if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button><button class="quiet" data-act="one-skip">Autre question</button>';
+    if (!o.shown) h += '<button class="primary" data-act="one-reveal">Voir la réponse</button>';
     else h += '<div class="row"><button class="bad" data-act="one-miss">Raté</button><button class="good" data-act="one-hit">Trouvé</button></div>';
-    if (oback) h += '<button class="quiet" data-act="one-back">← Question précédente</button>';
+    h += '<div class="row">' + (oback ? '<button class="quiet" data-act="one-back">← Question précédente</button>' : "") + '<button class="quiet" data-act="one-skip">Question suivante →</button></div>';
+    var odk = ownerDeck(q); if (odk && !odk.builtin) lsSet("qpuc_last_" + odk.id, qKey(q));
     h += retryToggleHtml() + originToggleHtml() + revToggleHtml();
     h += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + revBtn(q, "one-rev") + '' + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
     h += ncHtml(q) + infoBtnsHtml();
@@ -3799,7 +3801,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (S.shown) h += rateHtml(q, 0);
     if (!S.shown) h += '<button class="primary" data-act="reveal">Voir la réponse</button>';
     else h += '<div class="row"><button class="bad" data-act="miss">Raté</button><button class="good" data-act="hit">Trouvé</button></div>';
-    if (pback) h += '<button class="quiet" data-act="back">← Question précédente</button>';
+    h += '<div class="row">' + (pback ? '<button class="quiet" data-act="back">← Question précédente</button>' : "") + '<button class="quiet" data-act="play-next">Question suivante →</button></div>';
     h += '<div class="tools"><button class="quiet small" data-act="dc-play">Copier pour Discord</button><button class="quiet small" data-act="carte" data-k="0">＋ Carte</button>' + revBtn(q, "play-rev") + '<button class="quiet small" data-act="copy" data-s="p" data-w="q" data-k="0">Copier la question</button>' + (S.shown ? '<button class="quiet small" data-act="copy" data-s="p" data-w="a" data-k="0">Copier la réponse</button>' : "") + (S.hist.length ? '<button class="quiet small" data-act="back">← Question précédente</button>' : "") +
       (findDeck(S.sess ? S.sess.deck : S.deck.id).builtin ? "" : '<button class="quiet small" data-act="play-edit">Corriger cette question</button>') + "</div>";
     h += ncHtml(q) + infoBtnsHtml();
@@ -4042,6 +4044,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-reveal") { S.one.shown = true; render(); }
     else if (act === "one-side-reveal") { S.one.sshown = true; render(); }
     else if (act === "one-side-next") { sidePick(S.one); render(); }
+    else if (act === "one-last") {
+      var dl = findDeck(b.getAttribute("data-id")), lk2 = dl ? lsGet("qpuc_last_" + dl.id, "") : "", ql = dl && dl.questions.filter(function (x) { return qKey(x) === lk2; })[0];
+      if (ql) { S.one = { q: ql, seen: new Set([ql]), cnt: 1, ok: 0, lap: 0, again: [], retry: false, deck: "", only: dl.id, n: dl.questions.length, shown: false }; S.view = "one"; render(); window.scrollTo(0, 0); }
+    }
     else if (act === "one-skip") { oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-back") { var ob = S.one; while (ob && ob.hist && ob.hist.length) { var pq = ob.hist.pop(); if (ownerDeck(pq)) { ob.q = pq; ob.shown = false; break; } } render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
@@ -4078,6 +4084,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
     else if (act === "reveal") { S.shown = true; render(); }
     else if (act === "skip") { skipPage(); }
+    else if (act === "play-next") {
+      if (S.sess && S.i < S.queue.length) { applySkip(); S.shown = false; if (S.i >= S.queue.length) { S.view = "end"; clearSession(S.sess.deck); } else saveSession(); render(); window.scrollTo(0, 0); }
+    }
     else if (act === "hit") { answer(true); }
     else if (act === "miss") { answer(false); }
     else if (act === "redo") { start(S.missOrder.slice(), "list"); }
