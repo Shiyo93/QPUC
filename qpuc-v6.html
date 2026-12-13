@@ -989,6 +989,7 @@ function parseTlm(text) {
     var a = tlmClean(m[1]), before = l.slice(0, m.index);
     // guillemet isolé (le « " » de fin d'un mot cité, ex. pourpoint") : retiré
     if ((a.match(/"/g) || []).length % 2) a = a.replace(/^"|"$/, "").trim();
+    else if (/^"[^"]+"$/.test(a) || /^«[^«»]+»$/.test(a)) a = a.slice(1, -1).trim();
     // la fin de la ligne avant la réponse : type de question et résultat, en émojis
     var tail = /((?:[\s\u{1F000}-\u{1FAFF}\u{2190}-\u{2BFF}\u{FE0F}\u{200D}\u{20E3}0-9]|✅|❌)*)$/u.exec(before);
     var emos = tail ? tail[1] : "";
@@ -3025,9 +3026,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var subs = childFolders(cwd), here = orderDecks(S.decks.filter(function (d) { return cwd ? (!d.builtin && d.folder === cwd) : (d.builtin || !d.folder); }));
     h += '<div class="row" style="flex-wrap:wrap">';
     if (S.fren && S.fren.from === cwd) h += '<input type="text" class="fin" id="fren" value="' + esc(S.fren.v) + '" maxlength="60" aria-label="Nouveau nom du dossier"><button class="small primary" data-act="fren-ok">OK</button><button class="small quiet" data-act="fren-no">Annuler</button>';
+    else if (S.mkd) h += '<input type="text" class="fin" id="mkd" value="' + esc(S.mkd.v) + '" maxlength="120" placeholder="Nom du nouveau deck" aria-label="Nom du nouveau deck"><button class="small primary" data-act="mkd-ok">Créer</button><button class="small quiet" data-act="mkd-no">Annuler</button>';
     else if (S.mkf) h += '<input type="text" class="fin" id="mkf" value="' + esc(S.mkf.v) + '" maxlength="60" placeholder="Nom du nouveau dossier" aria-label="Nom du nouveau dossier"><button class="small primary" data-act="mkf-ok">Créer</button><button class="small quiet" data-act="mkf-no">Annuler</button>';
     else {
-      h += '<button class="small" data-act="mkf">＋ Nouveau dossier</button>';
+      h += '<button class="small primary" data-act="mkd">＋ Nouveau deck</button><button class="small" data-act="mkf">＋ Nouveau dossier</button>';
       if (cwd) {
         h += '<button class="small quiet" data-act="fren" data-f="' + esc(cwd) + '">Renommer</button>';
         if (decksUnder(cwd).length > 1) h += '<button class="small quiet" data-act="rand" data-f="' + esc(cwd) + '">Au hasard</button>';
@@ -3144,7 +3146,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 25</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 26</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3968,6 +3970,18 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "cd") { S.cwd = b.getAttribute("data-f") || ""; S.mkf = null; S.fren = null; S.msg = null; render(); }
     else if (act === "mkf") { S.mkf = { v: "" }; S.fren = null; render(); var mi = document.getElementById("mkf"); if (mi) mi.focus(); }
     else if (act === "mkf-no") { S.mkf = null; render(); }
+    else if (act === "mkd") { S.mkd = { v: "" }; S.mkf = null; S.fren = null; render(); var di = document.getElementById("mkd"); if (di) di.focus(); }
+    else if (act === "mkd-no") { S.mkd = null; render(); }
+    else if (act === "mkd-ok") {
+      var dv2 = (document.getElementById("mkd") ? document.getElementById("mkd").value : "").replace(/\s+/g, " ").trim();
+      if (!dv2) { render(); }
+      else {
+        var ex2 = S.decks.filter(function (x) { return !x.builtin && x.name === dv2 && (x.folder || "") === (S.cwd || ""); })[0];
+        if (ex2) S.msg = { t: "Un deck « " + dv2 + " » existe déjà ici.", err: true };
+        else { var nd2 = addDeck(dv2, []).deck; nd2.folder = S.cwd || ""; nd2.mt = Date.now(); nd2.metaDirty = true; flushPersist(); S.msg = { t: "Deck « " + dv2 + " » créé (vide). Tu peux y ajouter des cartes avec « Ajouter une carte » ou y importer du texte." }; S.mkd = null; }
+        S.mkd = null; render();
+      }
+    }
     else if (act === "mkf-ok") {
       var mv = leafName(document.getElementById("mkf") ? document.getElementById("mkf").value : ""), cw = S.cwd || "";
       if (!mv) { render(); }
@@ -4069,6 +4083,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "ed-nf" && S.ed) { S.ed.nf = t.value; S.ed.st = null; }
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
+    else if (t.id === "mkd" && S.mkd) S.mkd.v = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
     else if (t.id === "gs-scope" && S.gs) { var gd2 = deckByText(t.value, true); S.gs.scope = gd2 ? gd2.id : ""; S.gs.page = 0; var go2 = document.getElementById("gs-out"); if (go2) go2.innerHTML = gsOut(); }
     else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("gs-out"); if (o && S.view === "search") o.innerHTML = gsOut(); else render(); }, 300); }
@@ -4086,6 +4101,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   ["click", "keyup", "select", "focusout", "touchend"].forEach(function (ev) { app.addEventListener(ev, trackCursor, true); });
   app.addEventListener("keydown", function (e) {
     if (e.key !== "Enter") return;
+    if (e.target.id === "mkd") { e.preventDefault(); var b3 = app.querySelector('[data-act="mkd-ok"]'); if (b3) b3.click(); }
     if (e.target.id === "mkf") { e.preventDefault(); var b2 = app.querySelector('[data-act="mkf-ok"]'); if (b2) b2.click(); }
     else if (e.target.id === "pgn") { e.preventDefault(); goPage(e.target.value); }
     else if (e.target.id === "fren") { e.preventDefault(); var b = app.querySelector('[data-act="fren-ok"]'); if (b) b.click(); }
