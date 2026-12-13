@@ -2390,7 +2390,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var qsT = toQs(g.questions), tgt = S.decks.filter(function (x) { return !x.builtin && (nrm(deckLabel(x)) === nrm(dt) || nrm(x.name) === nrm(dt)); })[0], nw = false;
       if (!tgt) { tgt = addDeck(dt, []).deck; tgt.folder = S.cwd || ""; tgt.mt = Date.now(); tgt.metaDirty = true; nw = true; }
       var rT = appendQuestions(tgt, qsT);
-      S.lastPasteDeck = tgt.id; flushPersist(); pushPending();
+      S.lastPasteDeck = tgt.id; S.pasteDeck = tgt.name; flushPersist(); pushPending();
       var tb2 = document.getElementById("paste"); if (tb2) tb2.value = ""; window.__sqn = "";
       S.msg = { t: plural(rT.n, "question ajoutée", "questions ajoutées") + " dans " + (nw ? "le nouveau deck « " : "le deck « ") + tgt.name + " »" + (rT.dup ? " (" + plural(rT.dup, "doublon ignoré", "doublons ignorés") + ")" : "") + "." };
       render(); return;
@@ -3016,7 +3016,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<h1>Charge ton questionnaire</h1>' +
       '<p class="lead">Dépose un PDF, un document Word ou un fichier texte contenant des questions et leurs réponses. Les questions sont lues sur ton appareil, mélangées, puis posées une par une avec leurs points et leur thème.</p>';
     h += '<details id="d-paste" open><summary>Coller du texte (plusieurs questions d\'un coup)</summary><div class="stack"><p class="lead">Colle un bloc : chaque question + réponse devient une carte (ligne par ligne, « Question/Réponse », blocs Discord « ||…|| » comme 4ALS, ou sQuiz).</p>' +
-      '<label class="fld"><span>Ajouter dans le deck (écris un nom pour en créer un ; vide = nouveau deck « Texte collé du … »)</span>' + deckCombo("paste-deck", S.lastPasteDeck || "", false, "Écris ou choisis un deck…") + '</label>' +
+      '<label class="fld"><span>Ajouter dans le deck (écris un nom pour en créer un ; vide = nouveau deck « Texte collé du … »)</span>' + deckComboText("paste-deck", S.pasteDeck || "") + '</label>' +
       '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
     var ls = latestSession();
     if (ls) h += resumeCard(ls, "Partie en cours");
@@ -3158,7 +3158,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 27</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 28</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -4080,6 +4080,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       else if (String(t.value).trim()) { S.qe.nd = true; S.qe.ndName = String(t.value).trim(); }
       S.qe.ok = ""; render();
     }
+    else if (t.id === "paste-deck") { S.pasteDeck = t.value; }
     else if (t.id === "study-sel") { var sdd = deckByText(t.value, true); S.lastStudy = sdd ? sdd.id : ""; S.studyMsg = ""; }
     else if (t.id === "nf-sel") { S.nf = t.value; render(); }
     else if (t.id === "multi-n") { S.multi = +t.value || 1; lsSet(K3 + "multi", String(S.multi)); }
@@ -4096,6 +4097,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
     else if (t.id === "mkd" && S.mkd) S.mkd.v = t.value;
+    else if (t.id === "paste-deck") S.pasteDeck = t.value;
     else if (t.id === "addp" && S.br) S.br.paste = t.value;
     else if (t.id === "gs-scope" && S.gs) { var gd2 = deckByText(t.value, true); S.gs.scope = gd2 ? gd2.id : ""; S.gs.page = 0; var go2 = document.getElementById("gs-out"); if (go2) go2.innerHTML = gsOut(); }
     else if (t.id === "gs-q" && S.gs) { S.gs.q = t.value; S.gs.page = 0; clearTimeout(brT); brT = setTimeout(function () { var o = document.getElementById("gs-out"); if (o && S.view === "search") o.innerHTML = gsOut(); else render(); }, 300); }
