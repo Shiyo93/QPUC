@@ -974,9 +974,10 @@ function parseTlm(text) {
   var body = lines.filter(function (l) { return !/^#/.test(l); });
   var hits = body.filter(function (l) { return TLM_ANS.test(l); }).length;
   if (!hits || hits < 0.6 * body.length) return null;
-  var out = [], theme = "", defi = "", skipped = 0;
+  var out = [], theme = "", defi = "", skipped = 0, als = false, alsN = 0;
   lines.forEach(function (l) {
     if (/^#/.test(l)) {
+      als = /^#+\s*4\s*A\.?\s*L\.?\s*S\b/i.test(l); alsN = 0;
       var parts = l.replace(/^#+\s*/, "").split("|").map(function (x) { return x.trim(); });
       var last = parts[parts.length - 1] || "";
       theme = last.replace(TLM_EMO, "").replace(/\(\s*\d+\s*points?\s*\)/i, "").replace(/\s+/g, " ").trim();
@@ -999,6 +1000,7 @@ function parseTlm(text) {
     var types = symbols.filter(function (x) { return x !== "✅" && x !== "❌"; });
     var ok = symbols.indexOf("✅") >= 0 ? "✅" : symbols.indexOf("❌") >= 0 ? "❌" : "";
     if (!q || !a) { skipped++; return; }
+    if (als) { out.push({ s: "quatre", p: (alsN++ % 4) + 1, t: theme, q: q, a: a, o: "" }); return; }
     out.push({ s: tlmSection(types[0] || ""), p: 0, t: theme, q: q, a: a, o: (defi ? defi : "") + (ok ? (defi ? " · " : "") + "défi : " + ok : "") });
   });
   return { questions: out, diag: { lines: lines.slice(0, 14).map(function (x) { return x.length > 90 ? x.slice(0, 90) + "…" : x; }), count: lines.length, skipped: skipped } };
@@ -2393,7 +2395,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var rT = appendQuestions(tgt, qsT);
       S.lastPasteDeck = tgt.id; S.pasteDeck = tgt.name; flushPersist(); pushPending();
       var tb2 = document.getElementById("paste"); if (tb2) tb2.value = ""; window.__sqn = "";
-      S.msg = { t: plural(rT.n, "question ajoutée", "questions ajoutées") + " dans " + (nw ? "le nouveau deck « " : "le deck « ") + tgt.name + " »" + (rT.dup ? " (" + plural(rT.dup, "doublon ignoré", "doublons ignorés") + ")" : "") + "." };
+      S.msg = { t: plural(rT.n, "question ajoutée", "questions ajoutées") + " dans " + (nw ? "le nouveau deck « " : "le deck « ") + tgt.name + " »" + (rT.upd ? " ; " + plural(rT.upd, "carte existante mise au format « 4 à la suite »", "cartes existantes mises au format « 4 à la suite »") : "") + (rT.dup - rT.upd > 0 ? " (" + plural(rT.dup - rT.upd, "doublon ignoré", "doublons ignorés") + ")" : "") + "." };
       render(); return;
     }
     if (g.squiz && !g.level) { S.msg = { err: true, t: "Choisis d'abord le niveau (Initié, Confirmé ou Expert) dans la liste au-dessus du texte, puis recolle." }; render(); return; }
@@ -2663,16 +2665,21 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
   // ajoute à une série des questions lues dans un fichier ou un texte collé (les doublons sont ignorés)
   function appendQuestions(d, qs) {
-    var have = {};
-    d.questions.forEach(function (x) { have[norm(x.q) + "|" + norm(x.a)] = 1; });
+    var have = {}, upd = 0;
+    d.questions.forEach(function (x) { have[norm(x.q) + "|" + norm(x.a)] = x; });
     var add = [], dup = 0;
     qs.forEach(function (x) {
-      var k = norm(x.q) + "|" + norm(x.a);
-      if (have[k]) { dup++; return; }
-      have[k] = 1; add.push(x);
+      var k = norm(x.q) + "|" + norm(x.a), e = have[k];
+      if (e) {
+        dup++;
+        if (x.s && x.s !== "libre" && (!e.s || e.s === "libre")) { e.s = x.s; e.p = x.p || 0; e.t = x.t || e.t || ""; upd++; }
+        return;
+      }
+      have[k] = x; add.push(x);
     });
-    if (add.length) { Array.prototype.push.apply(d.questions, add); commitQuestions(d, true); }
-    return { n: add.length, dup: dup };
+    if (add.length) Array.prototype.push.apply(d.questions, add);
+    if (add.length || upd) commitQuestions(d, true);
+    return { n: add.length, dup: dup, upd: upd };
   }
   function addFromFiles(files) {
     files = Array.prototype.slice.call(files || []);
@@ -3162,7 +3169,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 33</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 34</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
