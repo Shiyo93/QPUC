@@ -2025,6 +2025,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function applyAnswer(ok, off, minOff) {
     var q = S.queue[S.i], first = !S.seen.has(q), e = { q: q, ok: ok, first: first, ins: -1, off: -1 };
     if (first) { S.seen.add(q); S.firstOk.set(q, ok); }
+    try { masterNote(q, ok); } catch (er) {}
     if (!ok) {
       var c = S.missCount.get(q) || 0;
       S.missCount.set(q, c + 1);
@@ -2892,6 +2893,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var lbtn = !(s && s.tot) && !d.builtin && lastQ(d) ? '<button class="small quiet" data-act="one-last" data-id="' + esc(d.id) + '">↩ Dernière question</button>' : "";
     var rbtn = rtn ? '<button class="small quiet" data-act="one-retry" data-d="' + esc(d.id) + '">↻ Retenter (' + rtn + ")</button>" : "";
     if (rs0.rated) where += " · note moyenne " + fmtAvg(rs0.avg);
+    if (!d.builtin && d.name === REVNAME) where += " · ★ " + mastStats(d) + (mastStats(d) > 1 ? " maîtrisées" : " maîtrisée") + " sur " + d.questions.length;
     return '<div class="deck" data-deck="' + esc(d.id) + '"><div class="info"><div class="name">' + (d.builtin ? "" : '<span class="grip" data-drag="deck" data-id="' + esc(d.id) + '" role="img" aria-label="Glisser pour déplacer" title="Glisser pour déplacer">⠿</span>') + esc(d.name) + '</div><div class="meta">' + d.questions.length + " questions" + where + '</div></div>' +
       (s && s.tot ? '<button class="small primary" data-act="resume" data-id="' + esc(d.id) + '">Reprendre</button><button class="small quiet" data-act="open" data-id="' + esc(d.id) + '">Options</button>' : '<button class="small primary" data-act="open" data-id="' + esc(d.id) + '">Jouer</button>') +
       lbtn + rbtn + (d.builtin ? "" : '<button class="small quiet" data-act="edit" data-id="' + esc(d.id) + '" aria-label="Modifier la série ' + esc(d.name) + '">Modifier</button>') + "</div>";
@@ -3172,7 +3174,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 41</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 42</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3652,7 +3654,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     stTimer = setTimeout(function () {
       if (!DB.coll || !DB.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
       var data = { k: "state", t: Date.now(), dev: devId(), played: lsGet("qpuc_played", { total: 0, days: {} }), playedRem: lsGet("qpuc_played_rem", {}), retry: lsGet("qpuc_retry_ts", {}),
-        last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}) };
+        last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}), mast: lsGet("qpuc_mast", {}) };
       DB.chain = DB.chain.then(function () { return retry(function () { return DB.coll.doc("state").set(data); }); }).then(function () { stDiag.sent = Date.now(); stDiag.err = ""; }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "échec"; statePush(30000); });
     }, delay == null ? 5000 : delay);
   }
@@ -3678,6 +3680,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     Object.keys(R).forEach(function (k) { if (!ts[k] || !ts[k][0]) delete R[k]; });
     lsSet("qpuc_retry_ts", ts); lsSet("qpuc_retry", R);
     Object.keys(ts).forEach(function (k) { if (!rr[k] || rr[k][1] < ts[k][1]) push = true; });
+    var mm = lsGet("qpuc_mast", {}), rmm = r.mast || {};
+    Object.keys(rmm).forEach(function (k) { if (!mm[k] || rmm[k][1] > mm[k][1]) { mm[k] = rmm[k]; changed = true; } });
+    Object.keys(mm).forEach(function (k) { if (!rmm[k] || rmm[k][1] < mm[k][1]) push = true; });
+    lsSet("qpuc_mast", mm);
     // dernières questions ouvertes
     [["last", "qpuc_last_", "qpuc_last_ts", "qpuc_last_any"], ["lastr", "qpuc_lastr_", "qpuc_lastr_ts", "qpuc_lastr_any"]].forEach(function (c) {
       var lt = lsGet(c[2], {}), rt = r[c[0]] || {};
@@ -3765,6 +3771,25 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return "ajoutée";
   }
   var revLast = "";
+  /* ---------- Cartes « maîtrisées » du deck Révision : 3 réussites de suite ---------- */
+  var MAST_N = 3;
+  function mastMap() { return lsGet("qpuc_mast", {}); }
+  function masterNote(q, ok) {
+    if (!q || !(q.q || q.qi) || !inRevision(q)) return;
+    var M = mastMap(), k = revKey(q), e = M[k] || [0, 0, 0], was = e[2] === 1;
+    if (ok) { e[0]++; if (e[0] >= MAST_N) e[2] = 1; } else { e[0] = 0; e[2] = 0; }
+    e[1] = Date.now(); M[k] = e; lsSet("qpuc_mast", M); statePush();
+    if (ok && e[2] === 1 && !was) revToast("★ Maîtrisée : " + MAST_N + " réussites de suite dans Révision");
+    else if (ok && e[2] !== 1) revToast("Trouvé ✓ · Révision : " + e[0] + "/" + MAST_N + " pour la maîtriser");
+    else if (!ok && was) revToast("Ratée : elle n'est plus maîtrisée, à retravailler");
+  }
+  function mastBadge(q) {
+    if (!q || !inRevision(q)) return "";
+    var e = mastMap()[revKey(q)];
+    return e && e[2] === 1 ? '<div class="badge-again" style="background:#e3f4e8;color:#14683a;border-color:#14683a" role="status">★ Maîtrisée</div>'
+      : '<div class="badge-again" style="background:#eef0fb;color:#2340c4;border-color:#2340c4" role="status">Révision · ' + (e ? e[0] : 0) + "/" + MAST_N + "</div>";
+  }
+  function mastStats(d) { var M = mastMap(), n = 0; d.questions.forEach(function (q) { var e = M[revKey(q)]; if (e && e[2] === 1) n++; }); return n; }
   function revAuto(q) {
     if (!revAutoOn()) { revToast("Ratée : à retenter (case Révision décochée, non ajoutée)"); return; }
     var res = addToRevision(q, true);
@@ -3882,7 +3907,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var h = top(oback + '<button class="small quiet" data-act="one-quit">Quitter</button>') +
       '<div class="bar"><div class="stats"><span>Question <b>' + o.cnt + '</b> · ' + (o.retry ? "à retenter" : "au hasard") + ' parmi <b>' + o.n + '</b></span><span>Trouvées <b>' + o.ok + "</b></span></div>" +
       '<div class="stats"><span>' + playedLine() + "</span></div></div>" +
-      '<div class="card' + (rc ? " retry" : "") + '"><div class="head"><div>' + (rc ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</div>' : "") + '<div class="kind">' + secLabel(q.s) + "</div>" + (originOn() && ownerDeck(q) ? '<div class="theme"><b>Série</b>' + esc((ownerDeck(q).folder ? ownerDeck(q).folder.split(FSEP).join(" › ") + " › " : "") + ownerDeck(q).name) + "</div>" : "") + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
+      '<div class="card' + (rc ? " retry" : "") + '"><div class="head"><div>' + (rc ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</div>' : "") + mastBadge(q) + '<div class="kind">' + secLabel(q.s) + "</div>" + (originOn() && ownerDeck(q) ? '<div class="theme"><b>Série</b>' + esc((ownerDeck(q).folder ? ownerDeck(q).folder.split(FSEP).join(" › ") + " › " : "") + ownerDeck(q).name) + "</div>" : "") + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
       (q.p ? '<div class="pts"><span class="v">' + q.p + '</span><span class="u">pt' + (q.p > 1 ? "s" : "") + "</span></div>" : "") + "</div>" +
       (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
     if (o.shown) h += '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" + (q.o ? '<div class="src">' + esc(q.o) + "</div>" : "");
@@ -3910,7 +3935,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<div class="track"><div class="fill" style="width:' + (S.i / S.queue.length * 100) + '%"></div></div></div>' +
       '<div class="card' + (missed ? " retry" : "") + '"><div class="head"><div>' +
       (missed ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> ' + (missed > 1 ? "Déjà ratée " + missed + " fois" : "Déjà ratée") + "</div>" : "") +
-      '<div class="kind">' + secLabel(q.s) + "</div>" +
+      mastBadge(q) + '<div class="kind">' + secLabel(q.s) + "</div>" +
       (theme || tlmRank(q) ? '<div class="theme">' + (theme ? "<b>" + (q.s === "quatre" ? "Thème" : "Sujet") + "</b>" + esc(theme) + " " : "") + rankHtml(q) + "</div>" : "") + "</div>" +
       (q.p ? '<div class="pts" aria-label="' + q.p + ' point' + (q.p > 1 ? "s" : "") + '"><span class="v">' + q.p + '</span><span class="u">pt' + (q.p > 1 ? "s" : "") + "</span></div>" : "") + "</div>" +
       (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
@@ -4171,7 +4196,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-back") { var ob = S.one; while (ob && ob.hist && ob.hist.length) { var pq = ob.hist.pop(); if (ownerDeck(pq)) { ob.q = pq; ob.shown = false; break; } } render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
-      if (ok3) { S.one.ok++; revToast(R3[key3] ? "Trouvé ✓ : retirée des questions à retenter" : "Trouvé ✓"); delete R3[key3]; }
+      masterNote(oq3, ok3);
+      if (ok3) { S.one.ok++; if (!inRevision(oq3)) revToast(R3[key3] ? "Trouvé ✓ : retirée des questions à retenter" : "Trouvé ✓"); delete R3[key3]; }
       else { revAuto(oq3); if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
       lsSet("qpuc_retry", R3);
       var rts = lsGet("qpuc_retry_ts", {}); rts[key3] = [R3[key3] || "", Date.now()]; lsSet("qpuc_retry_ts", rts); statePush();
