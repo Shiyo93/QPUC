@@ -3197,7 +3197,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 46</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 47</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3669,7 +3669,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function syncDiagHtml() {
     var rem = lsGet("qpuc_played_rem", {}), ks = Object.keys(rem);
     return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (ST.coll && ST.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
-      " · autres appareils vus : " + ks.length + (stDiag.err ? " · erreur : " + esc(stDiag.err) : "") + "</p>";
+      " · autres appareils vus : " + ks.length + " · à retenter : " + Object.keys(lsGet("qpuc_retry", {})).length + " reçues, " + S.decks.reduce(function (n, d) { return n + retryCount(d.id); }, 0) + " visibles (decks présents) · " + S.decks.filter(function (d) { return !d.builtin; }).length + " decks" + (stDiag.err ? " · erreur : " + esc(stDiag.err) : "") + "</p>";
   }
   var stTimer = null; window.__stateMerge = function (r) { return stateMerge(r); };
   function statePush(delay) {
