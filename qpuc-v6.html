@@ -3172,7 +3172,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 40</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 41</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3639,6 +3639,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function dayKey(t) { var d = new Date(t || Date.now()); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   /* ---------- Synchronisation entre appareils : compteurs, questions à retenter, dernières questions ---------- */
   function devId() { var d = lsGet("qpuc_dev", ""); if (!d) { d = "d" + Math.random().toString(36).slice(2, 8) + Date.now().toString(36).slice(-4); lsSet("qpuc_dev", d); } return d; }
+  var stDiag = { sent: 0, recv: 0, err: "", n: 0 };
+  function ago(t) { if (!t) return "jamais"; var m = Math.round((Date.now() - t) / 1000); return m < 90 ? "il y a " + m + " s" : "il y a " + Math.round(m / 60) + " min"; }
+  function syncDiagHtml() {
+    var rem = lsGet("qpuc_played_rem", {}), ks = Object.keys(rem);
+    return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (DB.coll && DB.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
+      " · autres appareils vus : " + ks.length + (stDiag.err ? " · erreur : " + esc(stDiag.err) : "") + "</p>";
+  }
   var stTimer = null; window.__stateMerge = function (r) { return stateMerge(r); };
   function statePush(delay) {
     clearTimeout(stTimer);
@@ -3646,10 +3653,11 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (!DB.coll || !DB.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
       var data = { k: "state", t: Date.now(), dev: devId(), played: lsGet("qpuc_played", { total: 0, days: {} }), playedRem: lsGet("qpuc_played_rem", {}), retry: lsGet("qpuc_retry_ts", {}),
         last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}) };
-      DB.chain = DB.chain.then(function () { return retry(function () { return DB.coll.doc("state").set(data); }); }).then(null, function () { statePush(30000); });
+      DB.chain = DB.chain.then(function () { return retry(function () { return DB.coll.doc("state").set(data); }); }).then(function () { stDiag.sent = Date.now(); stDiag.err = ""; }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "échec"; statePush(30000); });
     }, delay == null ? 5000 : delay);
   }
   function stateMerge(r) {
+    stDiag.recv = Date.now();
     if (!r) { statePush(2000); return; }
     var changed = false, me = devId();
     // compteurs : chaque appareil écrit les siens ; on additionne ceux des autres
