@@ -1,0 +1,2805 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1746,
+   "q": "A quelle gourmandise -\"compare-t-on des abdos bien.:musclés?"
+  },
+  {
+   "t": 1774,
+   "q": "À 4 SE, 5 SE s) SE le T7 Jen Quelle-partie-deajournée éstcomprise.entrele-midi-etle-soir?"
+  },
+  {
+   "t": 1784,
+   "q": "Le <a8 nr Quel mot désigne.une-gare-dekmétro et une chaîne-deradio?"
+  },
+  {
+   "t": 1792,
+   "q": "A EEE 36:65 pe NE Apbelée aujourdihui.AntakVa;dans quel pays actuel. 4 Le se situe lawille.d'Antioche?"
+  },
+  {
+   "t": 1794,
+   "q": "En DUT ESA CS F4 Appelée aujourd'hui Antakya, dans quel pays actuel 1 4 se situe la ville d'Antioche ?"
+  },
+  {
+   "t": 1800,
+   "q": "Quelle boisson alcoolisée-arfaitla-renommée delawille de Saint-Emilion?"
+  },
+  {
+   "t": 1824,
+   "q": "De. 2 Le 4 }e Quel: nom'ont en-communMe.Congres-américain etl'HôtelkdeWille.de Toulouse?"
+  },
+  {
+   "t": 1830,
+   "q": "Dans un parc pour enfants,-quelljeu-consiste se 1 balancersurunksiège.suspendu?"
+  },
+  {
+   "t": 1834,
+   "q": "A\\\\ US DURS TU A el Là \"141 A LI 4 SPRRRERE 2 \"SE 27 Dansun.parc'pourenfants queljeu.consiste à.se sm balancer surnunsiège-suspendur?"
+  },
+  {
+   "t": 1846,
+   "q": "En En 2\" 1 Quelle sorte de grande avenue est associée au théâtre comique?"
+  },
+  {
+   "t": 1864,
+   "q": "Selon l'expression,-quelle-couleur dit-on broyer. quandon.est déprimé»?"
+  },
+  {
+   "t": 1876,
+   "q": "Quel ancien grandrugbyman-de-Dax*est surnommé Monsieur. Drop?"
+  },
+  {
+   "t": 1884,
+   "q": "A Le k: EUCE LS 7 FR Selon l'expression,-combien.de jeudis y.a=t-il dansa semaine quikn'arrive jamais?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/pascal.aubert.3388/videos/4053629331360577/?idorvanity=1544969725524010",
+ "label": "18/04/2021",
+ "titre": "Facebook",
+ "date_emission": "2021-04-18",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1210,
+   "text": "Quel personnage de Disney est un chat?"
+  },
+  {
+   "t": 1214,
+   "text": "Lucifer, Le Fayette, Figaro, Dina, Oliver, Thomas O'Malley, Mittenz."
+  },
+  {
+   "t": 1227,
+   "text": "Quel personnage de Disney est un chat? C'est pour Charline."
+  },
+  {
+   "t": 1230,
+   "text": "Je vais dire Lucifer."
+  },
+  {
+   "t": 1232,
+   "text": "Vous l'avez?"
+  },
+  {
+   "t": 1233,
+   "text": "Vous l'avez pas?"
+  },
+  {
+   "t": 1236,
+   "text": "Non."
+  },
+  {
+   "t": 1237,
+   "text": "Mais c'est une bonne réponse."
+  },
+  {
+   "t": 1238,
+   "text": "Oui, c'est la fraîche à dans Sandrillon."
+  },
+  {
+   "t": 1240,
+   "text": "Regardez-le!"
+  },
+  {
+   "t": 1242,
+   "text": "Lucifer est un star. C'est vrai."
+  },
+  {
+   "t": 1245,
+   "text": "Zador."
+  },
+  {
+   "t": 1247,
+   "text": "Plii."
+  },
+  {
+   "t": 1249,
+   "text": "J'ai envie de dire La Fayette."
+  },
+  {
+   "t": 1251,
+   "text": "Après Pégui."
+  },
+  {
+   "t": 1253,
+   "text": "La Fayette Bruno."
+  },
+  {
+   "t": 1255,
+   "text": "Je pense que c'est le chien des Aristochats."
+  },
+  {
+   "t": 1258,
+   "text": "Oui."
+  },
+  {
+   "t": 1259,
+   "text": "Jean-Pierre, qu'est-ce qu'il y a Jean-Pierre?"
+  },
+  {
+   "t": 1262,
+   "text": "Oh non!"
+  },
+  {
+   "t": 1264,
+   "text": "C'était O'Malley."
+  },
+  {
+   "t": 1265,
+   "text": "Eh ben oui."
+  },
+  {
+   "t": 1267,
+   "text": "Thomas O'Malley."
+  },
+  {
+   "t": 1269,
+   "text": "Oui, c'est le cat des Aristochats."
+  },
+  {
+   "t": 1271,
+   "text": "Rappelez-vous."
+  },
+  {
+   "t": 1275,
+   "text": "C'est Thomas O'Malley."
+  },
+  {
+   "t": 1277,
+   "text": "Des sas et les Aristochats."
+  },
+  {
+   "t": 1279,
+   "text": "Je suis sûr que Jean-Pierre, il avait Figaro aussi."
+  },
+  {
+   "t": 1283,
+   "text": "C'est le chat de Gepetto dans Pinocchio."
+  },
+  {
+   "t": 1285,
+   "text": "Dina."
+  },
+  {
+   "t": 1287,
+   "text": "D'Alice au pays de laver."
+  },
+  {
+   "t": 1288,
+   "text": "Exactement."
+  },
+  {
+   "t": 1289,
+   "text": "Bruno Laver, le chien d'Alice au pays de laver."
+  },
+  {
+   "t": 1292,
+   "text": "Félicitations."
+  },
+  {
+   "t": 1293,
+   "text": "Oliver."
+  },
+  {
+   "t": 1295,
+   "text": "Oliver est compagnie."
+  },
+  {
+   "t": 1297,
+   "text": "Je suis avec toute sa bande de chiens."
+  },
+  {
+   "t": 1299,
+   "text": "Mithans."
+  },
+  {
+   "t": 1300,
+   "text": "Oui, je l'avais pas."
+  },
+  {
+   "t": 1301,
+   "text": "C'est la châteounette dans Vault et Rostar malgré lui."
+  },
+  {
+   "t": 1304,
+   "text": "Tous les chiens sont hyper adorés."
+  },
+  {
+   "t": 1306,
+   "text": "Le chat se prend toujours des triple vestes."
+  },
+  {
+   "t": 1308,
+   "text": "Des calmandis pour avoir à manger."
+  },
+  {
+   "t": 1310,
+   "text": "Oh, quel bon chien."
+  },
+  {
+   "t": 1312,
+   "text": "Pégui, c'est une grosse déception pour votre beau-père."
+  },
+  {
+   "t": 1315,
+   "text": "La Fayette."
+  },
+  {
+   "t": 1316,
+   "text": "C'était le chien dans les Aristochats."
+  },
+  {
+   "t": 1319,
+   "text": "Vous passez à Laurent."
+  },
+  {
+   "t": 1321,
+   "text": "Bon, alors maintenant."
+  },
+  {
+   "t": 1323,
+   "text": "Ah, ça faisait un moment qu'elle n'avait pas été révisée."
+  },
+  {
+   "t": 1326,
+   "text": "Nous allons réviser Madonna."
+  },
+  {
+   "t": 1329,
+   "text": "Madonna avec qui a-t-elle déjà formé un duo ?"
+  },
+  {
+   "t": 1334,
+   "text": "Kanye West, Prince Britney Spears,"
+  },
+  {
+   "t": 1337,
+   "text": "Massive Attack, Justin Timberlake, Jay-Z,"
+  },
+  {
+   "t": 1340,
+   "text": "Nicki Minaj, Pégui."
+  },
+  {
+   "t": 1342,
+   "text": "C'est vous qui commencez à répondre."
+  },
+  {
+   "t": 1344,
+   "text": "Je vais dire Justin Timberlake."
+  },
+  {
+   "t": 1346,
+   "text": "Justin Timberlake."
+  },
+  {
+   "t": 1349,
+   "text": "Oui."
+  },
+  {
+   "t": 1350,
+   "text": "Jusqu'à là, Pégui, ça va super bien."
+  },
+  {
+   "t": 1360,
+   "text": "Jusqu'à là, ça va marrune."
+  },
+  {
+   "t": 1362,
+   "text": "Britney Spears."
+  },
+  {
+   "t": 1364,
+   "text": "Me Against the Music."
+  },
+  {
+   "t": 1366,
+   "text": "Oui."
+  },
+  {
+   "t": 1368,
+   "text": "Britney Spears."
+  },
+  {
+   "t": 1373,
+   "text": "Charline."
+  },
+  {
+   "t": 1375,
+   "text": "Jay-Z."
+  },
+  {
+   "t": 1377,
+   "text": "Jay-Z, le duo avec Madonna."
+  },
+  {
+   "t": 1379,
+   "text": "C'est une mauvaise..."
+  },
+  {
+   "t": 1381,
+   "text": "Alors, mais alors vous ?"
+  },
+  {
+   "t": 1383,
+   "text": "Alors là, la famille en Loire-Atlantique"
+  },
+  {
+   "t": 1385,
+   "text": "qui est dans tous ces états."
+  },
+  {
+   "t": 1387,
+   "text": "Jay-Z, non."
+  },
+  {
+   "t": 1388,
+   "text": "Kanye West, vous aviez Sabrunon ?"
+  },
+  {
+   "t": 1390,
+   "text": "Ça ne revient pas."
+  },
+  {
+   "t": 1391,
+   "text": "Écoutons."
+  },
+  {
+   "t": 1394,
+   "text": "Ça s'appelle comment ?"
+  },
+  {
+   "t": 1396,
+   "text": "Ça s'appelle Beat Goza."
+  },
+  {
+   "t": 1398,
+   "text": "Le duo avec Prince, c'est..."
+  },
+  {
+   "t": 1401,
+   "text": "Love Song."
+  },
+  {
+   "t": 1409,
+   "text": "Le duo avec Massive Attack, c'était..."
+  },
+  {
+   "t": 1412,
+   "text": "C'était I Want You."
+  },
+  {
+   "t": 1417,
+   "text": "Quelle carrière, Madonna."
+  },
+  {
+   "t": 1419,
+   "text": "Et le duo avec Nicki Minaj."
+  },
+  {
+   "t": 1421,
+   "text": "C'était Give Me All Your Lovin."
+  },
+  {
+   "t": 1423,
+   "text": "Je suis désolé, Charline."
+  },
+  {
+   "t": 1427,
+   "text": "C'est le rouge qui guette."
+  },
+  {
+   "t": 1429,
+   "text": "Et qui est le rouge ?"
+  },
+  {
+   "t": 1430,
+   "text": "Jadis !"
+  },
+  {
+   "t": 1431,
+   "text": "On est bien sortis avec un boucheron"
+  },
+  {
+   "t": 1433,
+   "text": "sur la première manche,"
+  },
+  {
+   "t": 1435,
+   "text": "effectivement, où vous étiez également en duel."
+  },
+  {
+   "t": 1438,
+   "text": "Maintenant, qui choisir en adversaire ?"
+  },
+  {
+   "t": 1441,
+   "text": "La jolie Peggy ou le sympathique Bruno ?"
+  },
+  {
+   "t": 1444,
+   "text": "C'est la question."
+  },
+  {
+   "t": 1445,
+   "text": "Je vais choisir Bruno."
+  },
+  {
+   "t": 1448,
+   "text": "Ça réveille, tiens."
+  },
+  {
+   "t": 1449,
+   "text": "Ça m'a réveillé, si fou d'un gond."
+  },
+  {
+   "t": 1452,
+   "text": "Bruno, les thèmes tout à l'heure"
+  },
+  {
+   "t": 1454,
+   "text": "étaient..."
+  },
+  {
+   "t": 1456,
+   "text": "Nos Hommes"
+  },
+  {
+   "t": 1458,
+   "text": "In Job."
+  },
+  {
+   "t": 1459,
+   "text": "Le fameux Nos Hommes In Job."
+  },
+  {
+   "t": 1461,
+   "text": "Le fait est que..."
+  },
+  {
+   "t": 1463,
+   "text": "Tout à l'heure, les jobs ont bien réussi à Charline."
+  },
+  {
+   "t": 1467,
+   "text": "Et maintenant, de quel type d'homme s'agit-il ?"
+  },
+  {
+   "t": 1471,
+   "text": "On est dans le monde, apparemment, du cinéma."
+  },
+  {
+   "t": 1474,
+   "text": "Avec un homme, Sylvester Stallone."
+  },
+  {
+   "t": 1477,
+   "text": "Nous avons Dustin Hoffman."
+  },
+  {
+   "t": 1480,
+   "text": "Bradley Cooper."
+  },
+  {
+   "t": 1482,
+   "text": "Jack Nicholson."
+  },
+  {
+   "t": 1485,
+   "text": "Bruno."
+  },
+  {
+   "t": 1486,
+   "text": "Rester avec nous ou partir à tout jamais,"
+  },
+  {
+   "t": 1488,
+   "text": "quel acteur tient le rôle du terrifiant Jack Torrance"
+  },
+  {
+   "t": 1492,
+   "text": "dans Shining de Stanley Kubrick ?"
+  },
+  {
+   "t": 1497,
+   "text": "Bien, je vais dire Jack Nicholson."
+  },
+  {
+   "t": 1500,
+   "text": "Je le vois prendre sa hache, taper la porte."
+  },
+  {
+   "t": 1506,
+   "text": "La réponse pour rester avec nous."
+  },
+  {
+   "t": 1510,
+   "text": "Eh !"
+  },
+  {
+   "t": 1511,
+   "text": "Jack Nicholson est une bonne réponse."
+  },
+  {
+   "t": 1515,
+   "text": "C'est bien tenté, quand même, Charline."
+  },
+  {
+   "t": 1517,
+   "text": "Je vous dis bravo, merci de ce joli sourire."
+  },
+  {
+   "t": 1520,
+   "text": "Un jour, vous trouverez un brun."
+  },
+  {
+   "t": 1522,
+   "text": "Oui, j'espère."
+  },
+  {
+   "t": 1523,
+   "text": "En tout cas, merci de vous occuper,"
+  },
+  {
+   "t": 1526,
+   "text": "de personnes qui en ont besoin, de personnes en situation de handicap."
+  },
+  {
+   "t": 1529,
+   "text": "Voilà, je voulais juste vous remercier,"
+  },
+  {
+   "t": 1531,
+   "text": "parce que toutes ces personnes ont besoin de nous."
+  },
+  {
+   "t": 1534,
+   "text": "Et on essaie de leur apporter un réconfort au quotidien."
+  },
+  {
+   "t": 1537,
+   "text": "Et je suis sûr que vous y arrivez très bien."
+  },
+  {
+   "t": 1539,
+   "text": "Merci, Charline."
+  },
+  {
+   "t": 1540,
+   "text": "Et voici des cadeaux pour vous."
+  },
+  {
+   "t": 1542,
+   "text": "Vous allez voir, elle est super stylée, Charline."
+  },
+  {
+   "t": 1545,
+   "text": "Elle est totalement pour vous, et totalement révolutionnaire."
+  },
+  {
+   "t": 1547,
+   "text": "Une montre écologique qui se recharge avec l'énergie solaire."
+  },
+  {
+   "t": 1551,
+   "text": "Et puis, il y a aussi deuxième cadeau,"
+  },
+  {
+   "t": 1553,
+   "text": "la bougie collector, et le reste des 12 coups atmédis."
+  },
+  {
+   "t": 1556,
+   "text": "Regardez cette montre !"
+  },
+  {
+   "t": 1558,
+   "text": "Elle n'est pas belle, Charline."
+  },
+  {
+   "t": 1559,
+   "text": "Elle est belle."
+  },
+  {
+   "t": 1560,
+   "text": "Elle est belle et mignonne."
+  },
+  {
+   "t": 1561,
+   "text": "Elle est solaire, elle est écolo et tout."
+  },
+  {
+   "t": 1563,
+   "text": "Moi, je la trouve super stylée."
+  },
+  {
+   "t": 1565,
+   "text": "On vous l'offre."
+  },
+  {
+   "t": 1566,
+   "text": "Merci."
+  },
+  {
+   "t": 1567,
+   "text": "Super agréable de vous avoir."
+  },
+  {
+   "t": 1568,
+   "text": "Et maintenant, le coup fatal."
+  },
+  {
+   "t": 1570,
+   "text": "Regardez comme ils sont fiers à la grande mode là-bas."
+  },
+  {
+   "t": 1573,
+   "text": "Va vous poser la grande mode à fond de billes."
+  },
+  {
+   "t": 1577,
+   "text": "Nous vous attendons sur le plateau."
+  },
+  {
+   "t": 1584,
+   "text": "Nous restons ouvert."
+  },
+  {
+   "t": 1585,
+   "text": "Z jour sur Z."
+  },
+  {
+   "t": 1587,
+   "text": "Sélection, sélection à la maison sur Tienapé et en Visio."
+  },
+  {
+   "t": 1590,
+   "text": "Venez jouer avec nous."
+  },
+  {
+   "t": 1591,
+   "text": "C'est trop rigolo."
+  },
+  {
+   "t": 1592,
+   "text": "On peut voir ma boule et ça peut rapporter rudement gros."
+  },
+  {
+   "t": 1595,
+   "text": "Inscription 0149 34 50 20."
+  },
+  {
+   "t": 1598,
+   "text": "Ou bien sûr, myTF1."
+  },
+  {
+   "t": 1600,
+   "text": "Peggy, ça fait plaisir ce sourire que vous avez."
+  },
+  {
+   "t": 1603,
+   "text": "Je suis très heureuse d'être là."
+  },
+  {
+   "t": 1604,
+   "text": "Et très heureuse d'être contre Bruno avec Bruno."
+  },
+  {
+   "t": 1608,
+   "text": "C'est une finale du Sud."
+  },
+  {
+   "t": 1610,
+   "text": "Je crois."
+  },
+  {
+   "t": 1611,
+   "text": "C'est super."
+  },
+  {
+   "t": 1612,
+   "text": "Vous le suivez de temps en temps."
+  },
+  {
+   "t": 1614,
+   "text": "Il est insensé quand même."
+  },
+  {
+   "t": 1616,
+   "text": "Incroyable."
+  },
+  {
+   "t": 1617,
+   "text": "C'est vrai."
+  },
+  {
+   "t": 1618,
+   "text": "Et on va voir si ça marche encore aujourd'hui."
+  },
+  {
+   "t": 1620,
+   "text": "Que de compliments aujourd'hui."
+  },
+  {
+   "t": 1621,
+   "text": "Ça va, c'est dimanche."
+  },
+  {
+   "t": 1622,
+   "text": "Ben oui."
+  },
+  {
+   "t": 1623,
+   "text": "Ça change la semaine que j'ai passée."
+  },
+  {
+   "t": 1625,
+   "text": "Que du positif."
+  },
+  {
+   "t": 1627,
+   "text": "Merci Peggy."
+  },
+  {
+   "t": 1628,
+   "text": "Attention Bruno, c'est à vous."
+  },
+  {
+   "t": 1632,
+   "text": "Lors d'un grand bruit de formule 1,"
+  },
+  {
+   "t": 1634,
+   "text": "à quel moment agitent-on le drapeau à Damié ?"
+  },
+  {
+   "t": 1637,
+   "text": "Au dernier tour."
+  },
+  {
+   "t": 1638,
+   "text": "Stop."
+  },
+  {
+   "t": 1639,
+   "text": "Z."
+  },
+  {
+   "t": 1641,
+   "text": "Le dernier tour, est-ce que l'on accepte ?"
+  },
+  {
+   "t": 1645,
+   "text": "Parce que normalement c'est à l'arrivée."
+  },
+  {
+   "t": 1647,
+   "text": "Le dernier tour il en reste un."
+  },
+  {
+   "t": 1649,
+   "text": "Eh ben oui."
+  },
+  {
+   "t": 1650,
+   "text": "Je pensais pour signaler que c'était le dernier tour."
+  },
+  {
+   "t": 1653,
+   "text": "Donc si c'est l'arrivée, c'est parce que je voulais dire."
+  },
+  {
+   "t": 1655,
+   "text": "C'est vraiment à l'arrivée."
+  },
+  {
+   "t": 1656,
+   "text": "Alors je me permets de dire que vous êtes très honnête."
+  },
+  {
+   "t": 1659,
+   "text": "Oui, c'est parce que je pensais que c'était pour dire."
+  },
+  {
+   "t": 1661,
+   "text": "Attention, il en reste plus qu'un."
+  },
+  {
+   "t": 1662,
+   "text": "Donc c'est pas ce que je voulais dire."
+  },
+  {
+   "t": 1664,
+   "text": "En tous les cas, bravo."
+  },
+  {
+   "t": 1665,
+   "text": "C'est très fair play de votre repas."
+  },
+  {
+   "t": 1667,
+   "text": "On continue avec vous."
+  },
+  {
+   "t": 1669,
+   "text": "Top."
+  },
+  {
+   "t": 1670,
+   "text": "Dans quelle série de films,"
+  },
+  {
+   "t": 1671,
+   "text": "Kenyall Reeves est à la fois dans la réalité"
+  },
+  {
+   "t": 1673,
+   "text": "et dans un monde virtuel ?"
+  },
+  {
+   "t": 1675,
+   "text": "Tricks."
+  },
+  {
+   "t": 1676,
+   "text": "Est-ce que vous êtes sûrs que vous venez dire Matrix ?"
+  },
+  {
+   "t": 1679,
+   "text": "Je pensais aux Tusses, mais tant pis."
+  },
+  {
+   "t": 1681,
+   "text": "Là, j'allais dire Pubix."
+  },
+  {
+   "t": 1683,
+   "text": "Mais Pubix, ça marche pas du tout."
+  },
+  {
+   "t": 1685,
+   "text": "Ah, si on klaxonne."
+  },
+  {
+   "t": 1686,
+   "text": "Y a quelqu'un qui a klaxonné."
+  },
+  {
+   "t": 1687,
+   "text": "Ah, OK."
+  },
+  {
+   "t": 1688,
+   "text": "Pubix."
+  },
+  {
+   "t": 1689,
+   "text": "Mais quand je dis Pubix,"
+  },
+  {
+   "t": 1690,
+   "text": "parce qu'il y a Matrix."
+  },
+  {
+   "t": 1692,
+   "text": "Bon dimanche à tous."
+  },
+  {
+   "t": 1706,
+   "text": "Bon dimanche à tous."
+  },
+  {
+   "t": 1707,
+   "text": "Merci d'être parmi nous."
+  },
+  {
+   "t": 1709,
+   "text": "Avec toujours, et encore Bruno,"
+  },
+  {
+   "t": 1711,
+   "text": "très honnête dans sa réflexion."
+  },
+  {
+   "t": 1713,
+   "text": "Si, si, par rapport au drapeau à Damier,"
+  },
+  {
+   "t": 1715,
+   "text": "je vous ai trouvé excellent."
+  },
+  {
+   "t": 1717,
+   "text": "Bravo à vous."
+  },
+  {
+   "t": 1718,
+   "text": "Et puis face à lui,"
+  },
+  {
+   "t": 1719,
+   "text": "Mies Pégui de Léros."
+  },
+  {
+   "t": 1721,
+   "text": "Clapiez."
+  },
+  {
+   "t": 1722,
+   "text": "Clapiez."
+  },
+  {
+   "t": 1723,
+   "text": "Pas loin de La Grande Mote,"
+  },
+  {
+   "t": 1724,
+   "text": "pas loin de chez Maman."
+  },
+  {
+   "t": 1725,
+   "text": "C'est un bon bélier."
+  },
+  {
+   "t": 1727,
+   "text": "Évidemment, il est dans la place."
+  },
+  {
+   "t": 1728,
+   "text": "L'Occitanie,"
+  },
+  {
+   "t": 1729,
+   "text": "Le Grand Sud,"
+  },
+  {
+   "t": 1730,
+   "text": "et là avec Bruno."
+  },
+  {
+   "t": 1731,
+   "text": "Pégui, c'était à vous."
+  },
+  {
+   "t": 1733,
+   "text": "Est-ce que vous êtes prêtes, Pégui?"
+  },
+  {
+   "t": 1735,
+   "text": "Oui."
+  },
+  {
+   "t": 1736,
+   "text": "Bon, une chance à vous."
+  },
+  {
+   "t": 1737,
+   "text": "Voici maintenant vos questions."
+  },
+  {
+   "t": 1739,
+   "text": "Top."
+  },
+  {
+   "t": 1740,
+   "text": "A quel auteur doit-on 2001"
+  },
+  {
+   "t": 1741,
+   "text": "l'Odyssée de l'espace?"
+  },
+  {
+   "t": 1743,
+   "text": "Ça n'est qu'Ubric."
+  },
+  {
+   "t": 1745,
+   "text": "Arthur C. Clarke."
+  },
+  {
+   "t": 1746,
+   "text": "A quel gourmandise"
+  },
+  {
+   "t": 1747,
+   "text": "compartons des abdos bien musclés?"
+  },
+  {
+   "t": 1750,
+   "text": "Des plaquettes de chocolat."
+  },
+  {
+   "t": 1752,
+   "text": "C'est ça."
+  },
+  {
+   "t": 1753,
+   "text": "C'est bon, le chocolat."
+  },
+  {
+   "t": 1754,
+   "text": "Ouais, c'est ça."
+  },
+  {
+   "t": 1755,
+   "text": "C'est exactement ça."
+  },
+  {
+   "t": 1756,
+   "text": "Plaquettes de chocolat."
+  },
+  {
+   "t": 1757,
+   "text": "Ça nous ressemble, Bruno,"
+  },
+  {
+   "t": 1758,
+   "text": "d'un côté ou de l'autre."
+  },
+  {
+   "t": 1759,
+   "text": "Tout à fait."
+  },
+  {
+   "t": 1760,
+   "text": "Bruno."
+  },
+  {
+   "t": 1761,
+   "text": "Top."
+  },
+  {
+   "t": 1762,
+   "text": "En quelle année"
+  },
+  {
+   "t": 1763,
+   "text": "Jeanne d'Arc a-t-elle délivré Orléans?"
+  },
+  {
+   "t": 1766,
+   "text": "Euh... 1450."
+  },
+  {
+   "t": 1769,
+   "text": "1429."
+  },
+  {
+   "t": 1770,
+   "text": "Quelle partie de la journée"
+  },
+  {
+   "t": 1771,
+   "text": "est comprise entre le midi et le soir?"
+  },
+  {
+   "t": 1774,
+   "text": "Après-midi."
+  },
+  {
+   "t": 1775,
+   "text": "Pégui."
+  },
+  {
+   "t": 1777,
+   "text": "Top."
+  },
+  {
+   "t": 1778,
+   "text": "Qui est l'auteur du roman"
+  },
+  {
+   "t": 1779,
+   "text": "de Guerre-L'As paru en 1985?"
+  },
+  {
+   "t": 1782,
+   "text": "Passe."
+  },
+  {
+   "t": 1783,
+   "text": "François Zagant."
+  },
+  {
+   "t": 1784,
+   "text": "Quel mot désigne"
+  },
+  {
+   "t": 1785,
+   "text": "une gare de métro"
+  },
+  {
+   "t": 1787,
+   "text": "et une chaîne de radio?"
+  },
+  {
+   "t": 1789,
+   "text": "Passe."
+  },
+  {
+   "t": 1790,
+   "text": "Une station."
+  },
+  {
+   "t": 1791,
+   "text": "Appelé aujourd'hui"
+  },
+  {
+   "t": 1792,
+   "text": "Antachia,"
+  },
+  {
+   "t": 1793,
+   "text": "dans quel pays actuel"
+  },
+  {
+   "t": 1794,
+   "text": "se situe la ville d'Antioch?"
+  },
+  {
+   "t": 1796,
+   "text": "Passe."
+  },
+  {
+   "t": 1797,
+   "text": "En Turquie."
+  },
+  {
+   "t": 1798,
+   "text": "Quelle boisson alcoolisée"
+  },
+  {
+   "t": 1799,
+   "text": "a fait la redommée"
+  },
+  {
+   "t": 1800,
+   "text": "de la ville de Saint-Émilion?"
+  },
+  {
+   "t": 1802,
+   "text": "Le vin."
+  },
+  {
+   "t": 1803,
+   "text": "Oh... Bruno."
+  },
+  {
+   "t": 1805,
+   "text": "Top."
+  },
+  {
+   "t": 1806,
+   "text": "Quelle moment de la journée"
+  },
+  {
+   "t": 1809,
+   "text": "est associée à la promesse"
+  },
+  {
+   "t": 1810,
+   "text": "dans le roman"
+  },
+  {
+   "t": 1811,
+   "text": "autobiographique"
+  },
+  {
+   "t": 1812,
+   "text": "de Romain Garry?"
+  },
+  {
+   "t": 1813,
+   "text": "Le vin."
+  },
+  {
+   "t": 1814,
+   "text": "Oh... Bruno."
+  },
+  {
+   "t": 1815,
+   "text": "Top."
+  },
+  {
+   "t": 1816,
+   "text": "Le vin."
+  },
+  {
+   "t": 1817,
+   "text": "Paris."
+  },
+  {
+   "t": 1818,
+   "text": "Laub."
+  },
+  {
+   "t": 1819,
+   "text": "Bien joué sur Laub."
+  },
+  {
+   "t": 1820,
+   "text": "Pégui."
+  },
+  {
+   "t": 1821,
+   "text": "Top."
+  },
+  {
+   "t": 1822,
+   "text": "Quelles noms ont en commun"
+  },
+  {
+   "t": 1823,
+   "text": "le congrès américain"
+  },
+  {
+   "t": 1824,
+   "text": "et l'hôtel de ville"
+  },
+  {
+   "t": 1825,
+   "text": "de Toulouse?"
+  },
+  {
+   "t": 1826,
+   "text": "Passe."
+  },
+  {
+   "t": 1827,
+   "text": "Le capital"
+  },
+  {
+   "t": 1828,
+   "text": "dans un parc"
+  },
+  {
+   "t": 1829,
+   "text": "pour enfants"
+  },
+  {
+   "t": 1830,
+   "text": "qu'elle consiste"
+  },
+  {
+   "t": 1831,
+   "text": "à se balancer"
+  },
+  {
+   "t": 1832,
+   "text": "sur un siège suspendu?"
+  },
+  {
+   "t": 1833,
+   "text": "D'abord en soie."
+  },
+  {
+   "t": 1834,
+   "text": "Oh... Bruno."
+  },
+  {
+   "t": 1835,
+   "text": "Top."
+  },
+  {
+   "t": 1836,
+   "text": "Quelle sorte de grand avenu"
+  },
+  {
+   "t": 1837,
+   "text": "est associée au théâtre"
+  },
+  {
+   "t": 1838,
+   "text": "comique?"
+  },
+  {
+   "t": 1839,
+   "text": "Bouvard."
+  },
+  {
+   "t": 1840,
+   "text": "Top."
+  },
+  {
+   "t": 1841,
+   "text": "Boulevard."
+  },
+  {
+   "t": 1842,
+   "text": "Je suis le premier."
+  },
+  {
+   "t": 1843,
+   "text": "C'est le premier."
+  },
+  {
+   "t": 1845,
+   "text": "Boulevard."
+  },
+  {
+   "t": 1846,
+   "text": "J'ai un peu prononcé bouvard."
+  },
+  {
+   "t": 1847,
+   "text": "On est d'accord."
+  },
+  {
+   "t": 1848,
+   "text": "C'est dit bouvard."
+  },
+  {
+   "t": 1849,
+   "text": "Dépenser à Philippe."
+  },
+  {
+   "t": 1850,
+   "text": "Donc je vais continuer"
+  },
+  {
+   "t": 1851,
+   "text": "parce que Philippe Bouvard"
+  },
+  {
+   "t": 1852,
+   "text": "n'a rien à voir à l'attent."
+  },
+  {
+   "t": 1853,
+   "text": "C'est pas cool."
+  },
+  {
+   "t": 1854,
+   "text": "Je vais mélanger les deux mots."
+  },
+  {
+   "t": 1856,
+   "text": "Bruno."
+  },
+  {
+   "t": 1857,
+   "text": "Top."
+  },
+  {
+   "t": 1858,
+   "text": "Sous quel autre nom"
+  },
+  {
+   "t": 1859,
+   "text": "connait-on?"
+  },
+  {
+   "t": 1860,
+   "text": "La malaria."
+  },
+  {
+   "t": 1861,
+   "text": "Je passe."
+  },
+  {
+   "t": 1862,
+   "text": "Le paludisme."
+  },
+  {
+   "t": 1863,
+   "text": "Selon l'expression"
+  },
+  {
+   "t": 1864,
+   "text": "quelle couleur dit-on"
+  },
+  {
+   "t": 1865,
+   "text": "broyer quand on est"
+  },
+  {
+   "t": 1866,
+   "text": "déprimé?"
+  },
+  {
+   "t": 1867,
+   "text": "Du noir."
+  },
+  {
+   "t": 1868,
+   "text": "T'as mal, hein?"
+  },
+  {
+   "t": 1869,
+   "text": "T'as mal."
+  },
+  {
+   "t": 1870,
+   "text": "T'as mal."
+  },
+  {
+   "t": 1871,
+   "text": "Très bien."
+  },
+  {
+   "t": 1872,
+   "text": "Pégui."
+  },
+  {
+   "t": 1873,
+   "text": "Top."
+  },
+  {
+   "t": 1874,
+   "text": "Quelle ancienne grande rupture"
+  },
+  {
+   "t": 1875,
+   "text": "de Dax"
+  },
+  {
+   "t": 1876,
+   "text": "et surnommée"
+  },
+  {
+   "t": 1877,
+   "text": "Monsieur Drop."
+  },
+  {
+   "t": 1878,
+   "text": "Je passe."
+  },
+  {
+   "t": 1879,
+   "text": "Pierre Albaladejo."
+  },
+  {
+   "t": 1880,
+   "text": "Selon l'expression"
+  },
+  {
+   "t": 1881,
+   "text": "combien de jeudi"
+  },
+  {
+   "t": 1882,
+   "text": "y a-t-il"
+  },
+  {
+   "t": 1883,
+   "text": "dans la semaine"
+  },
+  {
+   "t": 1884,
+   "text": "qui n'arrive jamais?"
+  },
+  {
+   "t": 1885,
+   "text": "C'était 4 jeudi."
+  },
+  {
+   "t": 1887,
+   "text": "Bruno."
+  },
+  {
+   "t": 1888,
+   "text": "Ça va."
+  },
+  {
+   "t": 1889,
+   "text": "Il y a eu un petit peu"
+  },
+  {
+   "t": 1890,
+   "text": "de retard"
+  },
+  {
+   "t": 1891,
+   "text": "de temps en temps à l'allumage"
+  },
+  {
+   "t": 1892,
+   "text": "à l'arrivée."
+  },
+  {
+   "t": 1893,
+   "text": "Le drapevoir d'Amié."
+  },
+  {
+   "t": 1894,
+   "text": "Le bouvard."
+  },
+  {
+   "t": 1895,
+   "text": "Le bouvard."
+  },
+  {
+   "t": 1896,
+   "text": "Mais il reste"
+  },
+  {
+   "t": 1897,
+   "text": "maître de midi"
+  },
+  {
+   "t": 1898,
+   "text": "et il reviendra demain."
+  },
+  {
+   "t": 1899,
+   "text": "Écoutez bien"
+  },
+  {
+   "t": 1900,
+   "text": "pour une"
+  },
+  {
+   "t": 1901,
+   "text": "4-20-dixième"
+  },
+  {
+   "t": 1902,
+   "text": "participation."
+  },
+  {
+   "t": 1903,
+   "text": "3 mois de mains."
+  },
+  {
+   "t": 1904,
+   "text": "3 mois."
+  },
+  {
+   "t": 1907,
+   "text": "3 x 30-90."
+  },
+  {
+   "t": 1908,
+   "text": "C'est exactement cela."
+  },
+  {
+   "t": 1909,
+   "text": "Pégui."
+  },
+  {
+   "t": 1910,
+   "text": "Merci de votre sourire."
+  },
+  {
+   "t": 1911,
+   "text": "De votre joie."
+  },
+  {
+   "t": 1912,
+   "text": "De votre partage"
+  },
+  {
+   "t": 1913,
+   "text": "avec maman"
+  },
+  {
+   "t": 1914,
+   "text": "et jolie papa Jean-Pierre."
+  },
+  {
+   "t": 1915,
+   "text": "Que du bonheur"
+  },
+  {
+   "t": 1916,
+   "text": "de vous avoir à nos côtés."
+  },
+  {
+   "t": 1917,
+   "text": "Merci."
+  },
+  {
+   "t": 1918,
+   "text": "Ça vous fait"
+  },
+  {
+   "t": 1919,
+   "text": "pégui"
+  },
+  {
+   "t": 1920,
+   "text": "pour me zarder"
+  },
+  {
+   "t": 1921,
+   "text": "sur les plages"
+  },
+  {
+   "t": 1922,
+   "text": "ou folatrer dans les alpages."
+  },
+  {
+   "t": 1923,
+   "text": "Nous vous offrons"
+  },
+  {
+   "t": 1924,
+   "text": "3 jours d'évasion"
+  },
+  {
+   "t": 1925,
+   "text": "sur mesure."
+  },
+  {
+   "t": 1926,
+   "text": "Ils sont à vivre"
+  },
+  {
+   "t": 1927,
+   "text": "à deux en amoureux."
+  },
+  {
+   "t": 1928,
+   "text": "Donc avec Créda"
+  },
+  {
+   "t": 1929,
+   "text": "si vous voulez."
+  },
+  {
+   "t": 1930,
+   "text": "Et puis aussi"
+  },
+  {
+   "t": 1931,
+   "text": "la bougie de la bouche"
+  },
+  {
+   "t": 1932,
+   "text": "et le masque"
+  },
+  {
+   "t": 1933,
+   "text": "des 12 Colombie-Dies."
+  },
+  {
+   "t": 1934,
+   "text": "C'était super sympa."
+  },
+  {
+   "t": 1935,
+   "text": "Vous allez choisir"
+  },
+  {
+   "t": 1936,
+   "text": "de partir"
+  },
+  {
+   "t": 1937,
+   "text": "où vous voulez"
+  },
+  {
+   "t": 1938,
+   "text": "avec qui vous voulez."
+  },
+  {
+   "t": 1939,
+   "text": "C'est plutôt sympa."
+  },
+  {
+   "t": 1940,
+   "text": "Voilà."
+  },
+  {
+   "t": 1941,
+   "text": "Pas en scelli-voyage."
+  },
+  {
+   "t": 1942,
+   "text": "Voilà."
+  },
+  {
+   "t": 1943,
+   "text": "Non."
+  },
+  {
+   "t": 1944,
+   "text": "À deux."
+  },
+  {
+   "t": 1945,
+   "text": "Simplement."
+  },
+  {
+   "t": 1946,
+   "text": "Pour se faire plaisir."
+  },
+  {
+   "t": 1947,
+   "text": "Et voici"
+  },
+  {
+   "t": 1948,
+   "text": "un homme"
+  },
+  {
+   "t": 1949,
+   "text": "qui va tenter aujourd'hui"
+  },
+  {
+   "t": 1950,
+   "text": "30 000 euros."
+  },
+  {
+   "t": 1951,
+   "text": "Ça tendra bien"
+  },
+  {
+   "t": 1952,
+   "text": "également pour vous."
+  },
+  {
+   "t": 1953,
+   "text": "On fait"
+  },
+  {
+   "t": 1954,
+   "text": "grimper"
+  },
+  {
+   "t": 1960,
+   "text": "une canotte"
+  },
+  {
+   "t": 1961,
+   "text": "jusqu'au mois de mai"
+  },
+  {
+   "t": 1962,
+   "text": "en mai."
+  },
+  {
+   "t": 1963,
+   "text": "Fait ce qu'il te plaît."
+  },
+  {
+   "t": 1964,
+   "text": "Et si vous n'étiez pas"
+  },
+  {
+   "t": 1965,
+   "text": "tout à l'heure"
+  },
+  {
+   "t": 1966,
+   "text": "pour fêter le mois de mai."
+  },
+  {
+   "t": 1967,
+   "text": "Et bien nous allons"
+  },
+  {
+   "t": 1968,
+   "text": "mettre en jeu"
+  },
+  {
+   "t": 1969,
+   "text": "non seulement"
+  },
+  {
+   "t": 1970,
+   "text": "une canotte"
+  },
+  {
+   "t": 1971,
+   "text": "grandissante au quotidien"
+  },
+  {
+   "t": 1972,
+   "text": "mais également"
+  },
+  {
+   "t": 1973,
+   "text": "6000 euros"
+  },
+  {
+   "t": 1974,
+   "text": "pour vous."
+  },
+  {
+   "t": 1975,
+   "text": "Nett d'impôts"
+  },
+  {
+   "t": 1976,
+   "text": "chaque mois"
+  },
+  {
+   "t": 1977,
+   "text": "jusqu'au 31 décembre"
+  },
+  {
+   "t": 1978,
+   "text": "de cette année."
+  },
+  {
+   "t": 1979,
+   "text": "Alors je suis"
+  },
+  {
+   "t": 1980,
+   "text": "très très très heureux"
+  },
+  {
+   "t": 1981,
+   "text": "pour nos téléspectateurs."
+  },
+  {
+   "t": 1982,
+   "text": "L'opération commence"
+  },
+  {
+   "t": 1983,
+   "text": "dès aujourd'hui."
+  },
+  {
+   "t": 1984,
+   "text": "36 80."
+  },
+  {
+   "t": 1985,
+   "text": "Vous envoyez"
+  },
+  {
+   "t": 1986,
+   "text": "le mot midi"
+  },
+  {
+   "t": 1987,
+   "text": "au 7 13 13."
+  },
+  {
+   "t": 1988,
+   "text": "Mais juillet"
+  },
+  {
+   "t": 1989,
+   "text": "ou septembre"
+  },
+  {
+   "t": 1990,
+   "text": "octobre"
+  },
+  {
+   "t": 1991,
+   "text": "novembre"
+  },
+  {
+   "t": 1992,
+   "text": "décembre"
+  },
+  {
+   "t": 1993,
+   "text": "8 fruites 48000."
+  },
+  {
+   "t": 1994,
+   "text": "48000."
+  },
+  {
+   "t": 1995,
+   "text": "48000 euros."
+  },
+  {
+   "t": 1996,
+   "text": "6000 euros"
+  },
+  {
+   "t": 1997,
+   "text": "chaque mois."
+  },
+  {
+   "t": 1998,
+   "text": "Sur votre compte"
+  },
+  {
+   "t": 1999,
+   "text": "directement"
+  },
+  {
+   "t": 2000,
+   "text": "ça commence"
+  },
+  {
+   "t": 2001,
+   "text": "juste aujourd'hui."
+  },
+  {
+   "t": 2002,
+   "text": "36 80."
+  },
+  {
+   "t": 2003,
+   "text": "Vous appelez"
+  },
+  {
+   "t": 2004,
+   "text": "ou vous envoyez le mot midi"
+  },
+  {
+   "t": 2005,
+   "text": "au 7 13 13."
+  },
+  {
+   "t": 2006,
+   "text": "Première question"
+  },
+  {
+   "t": 2007,
+   "text": "pour vous Bruno."
+  },
+  {
+   "t": 2008,
+   "text": "Quel adjectif"
+  },
+  {
+   "t": 2009,
+   "text": "qualifie en général"
+  },
+  {
+   "t": 2010,
+   "text": "un dadais?"
+  },
+  {
+   "t": 2011,
+   "text": "Le dadais"
+  },
+  {
+   "t": 2012,
+   "text": "il est"
+  },
+  {
+   "t": 2014,
+   "text": "gros."
+  },
+  {
+   "t": 2015,
+   "text": "Le dadais"
+  },
+  {
+   "t": 2016,
+   "text": "il est"
+  },
+  {
+   "t": 2017,
+   "text": "grand"
+  },
+  {
+   "t": 2018,
+   "text": "ou le dadais"
+  },
+  {
+   "t": 2019,
+   "text": "il est"
+  },
+  {
+   "t": 2020,
+   "text": "l'autre."
+  },
+  {
+   "t": 2021,
+   "text": "Grand?"
+  },
+  {
+   "t": 2022,
+   "text": "Grand?"
+  },
+  {
+   "t": 2023,
+   "text": "Grand?"
+  },
+  {
+   "t": 2024,
+   "text": "Grand?"
+  },
+  {
+   "t": 2025,
+   "text": "Grand?"
+  },
+  {
+   "t": 2026,
+   "text": "Grand dadais."
+  },
+  {
+   "t": 2027,
+   "text": "Ceux de grand dadais"
+  },
+  {
+   "t": 2028,
+   "text": "un grand dadais"
+  },
+  {
+   "t": 2029,
+   "text": "derrière l'autre"
+  },
+  {
+   "t": 2031,
+   "text": "un petit dadais"
+  },
+  {
+   "t": 2033,
+   "text": "et"
+  },
+  {
+   "t": 2034,
+   "text": "une grand dadais"
+  },
+  {
+   "t": 2036,
+   "text": "marche bien"
+  },
+  {
+   "t": 2037,
+   "text": "il est grand dadais"
+  },
+  {
+   "t": 2038,
+   "text": "Oui c'est un jeune homme un peunière"
+  },
+  {
+   "t": 2040,
+   "text": "un nigo malheureuse"
+  },
+  {
+   "t": 2041,
+   "text": "ou à quel grand dadais"
+  },
+  {
+   "t": 2042,
+   "text": "Le grand dadais"
+  },
+  {
+   "t": 2043,
+   "text": "Oh"
+  },
+  {
+   "t": 2044,
+   "text": "Quel art est à l'honneur"
+  },
+  {
+   "t": 2045,
+   "text": "lors de la nuit"
+  },
+  {
+   "t": 2046,
+   "text": "des Molières?"
+  },
+  {
+   "t": 2049,
+   "text": "Le cinéma"
+  },
+  {
+   "t": 2050,
+   "text": "la danse"
+  },
+  {
+   "t": 2052,
+   "text": "ou"
+  },
+  {
+   "t": 2053,
+   "text": "l'autre?"
+  },
+  {
+   "t": 2054,
+   "text": "Le théâtre?"
+  },
+  {
+   "t": 2055,
+   "text": "Bien à l'autre"
+  },
+  {
+   "t": 2057,
+   "text": "Le théâtre"
+  },
+  {
+   "t": 2058,
+   "text": "est une bonne réponse"
+  },
+  {
+   "t": 2060,
+   "text": "ça continue en vrai"
+  },
+  {
+   "t": 2062,
+   "text": "il y a quand même 30 000 euros"
+  },
+  {
+   "t": 2064,
+   "text": "on essaie de ne pas vous louper"
+  },
+  {
+   "t": 2065,
+   "text": "pour nos téléspectateurs"
+  },
+  {
+   "t": 2066,
+   "text": "et pour la cagnote"
+  },
+  {
+   "t": 2067,
+   "text": "pour la recherche d'un crédit"
+  },
+  {
+   "t": 2069,
+   "text": "qu'elle intermédiaire"
+  },
+  {
+   "t": 2070,
+   "text": "peut s'assurer"
+  },
+  {
+   "t": 2071,
+   "text": "d'obtenir les meilleures conditions"
+  },
+  {
+   "t": 2073,
+   "text": "de prêt"
+  },
+  {
+   "t": 2075,
+   "text": "Le courcier"
+  },
+  {
+   "t": 2078,
+   "text": "Le courtié"
+  },
+  {
+   "t": 2081,
+   "text": "L'autre"
+  },
+  {
+   "t": 2082,
+   "text": "Le courtié"
+  },
+  {
+   "t": 2083,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2085,
+   "text": "Le boursier"
+  },
+  {
+   "t": 2089,
+   "text": "et"
+  },
+  {
+   "t": 2095,
+   "text": "ça marche bien"
+  },
+  {
+   "t": 2097,
+   "text": "voire même très bien"
+  },
+  {
+   "t": 2098,
+   "text": "il y a 30 000 euros"
+  },
+  {
+   "t": 2101,
+   "text": "pour une quatrième case"
+  },
+  {
+   "t": 2102,
+   "text": "également sur l'étoile"
+  },
+  {
+   "t": 2103,
+   "text": "donc à quelle région"
+  },
+  {
+   "t": 2104,
+   "text": "peut-on visiter les départements"
+  },
+  {
+   "t": 2105,
+   "text": "portant les numéros"
+  },
+  {
+   "t": 2107,
+   "text": "04,05 et 06"
+  },
+  {
+   "t": 2111,
+   "text": "Nouvelle Aquitaine"
+  },
+  {
+   "t": 2113,
+   "text": "Occitanie"
+  },
+  {
+   "t": 2114,
+   "text": "L'autre"
+  },
+  {
+   "t": 2116,
+   "text": "Je vais dire l'autre"
+  },
+  {
+   "t": 2117,
+   "text": "Packa"
+  },
+  {
+   "t": 2119,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2121,
+   "text": "Provence Alpes"
+  },
+  {
+   "t": 2123,
+   "text": "Côte d'Azur"
+  },
+  {
+   "t": 2124,
+   "text": "Packa"
+  },
+  {
+   "t": 2126,
+   "text": "C'est très gros pour les téléspectateurs"
+  },
+  {
+   "t": 2129,
+   "text": "6 000 euros par mois"
+  },
+  {
+   "t": 2131,
+   "text": "ça commence aujourd'hui"
+  },
+  {
+   "t": 2133,
+   "text": "6 000 euros par mois"
+  },
+  {
+   "t": 2134,
+   "text": "jusqu'à la fin du mois de décembre"
+  },
+  {
+   "t": 2136,
+   "text": "et peut-être"
+  },
+  {
+   "t": 2137,
+   "text": "déjà 15 000 euros"
+  },
+  {
+   "t": 2138,
+   "text": "grâce à vous"
+  },
+  {
+   "t": 2139,
+   "text": "il faut que vous répondiez bien"
+  },
+  {
+   "t": 2141,
+   "text": "à la question"
+  },
+  {
+   "t": 2142,
+   "text": "quel pays a le même drapeau"
+  },
+  {
+   "t": 2143,
+   "text": "que le Canada"
+  },
+  {
+   "t": 2145,
+   "text": "la feuille d'érable en moins"
+  },
+  {
+   "t": 2149,
+   "text": "Première possibilité"
+  },
+  {
+   "t": 2151,
+   "text": "la Chine"
+  },
+  {
+   "t": 2153,
+   "text": "Deuxième possibilité"
+  },
+  {
+   "t": 2155,
+   "text": "la Grèce"
+  },
+  {
+   "t": 2157,
+   "text": "ou une possibilité masquée"
+  },
+  {
+   "t": 2161,
+   "text": "Je vais dire"
+  },
+  {
+   "t": 2162,
+   "text": "l'autre"
+  },
+  {
+   "t": 2163,
+   "text": "parce qu'il est rouge"
+  },
+  {
+   "t": 2164,
+   "text": "peut-être l'Indonésie"
+  },
+  {
+   "t": 2166,
+   "text": "Derrière l'autre"
+  },
+  {
+   "t": 2168,
+   "text": "c'est un peu plus grand"
+  },
+  {
+   "t": 2169,
+   "text": "mais c'est un peu plus grand"
+  },
+  {
+   "t": 2170,
+   "text": "mais il y a l'autre"
+  },
+  {
+   "t": 2172,
+   "text": "il y a le Pérou"
+  },
+  {
+   "t": 2174,
+   "text": "Ah oui c'est vrai"
+  },
+  {
+   "t": 2176,
+   "text": "oui"
+  },
+  {
+   "t": 2177,
+   "text": "rouge blanc rouge c'est le Pérou"
+  },
+  {
+   "t": 2181,
+   "text": "Pour 30 000 euros"
+  },
+  {
+   "t": 2184,
+   "text": "et pour vraiment ravir nos téléspectateurs"
+  },
+  {
+   "t": 2188,
+   "text": "le premier mai"
+  },
+  {
+   "t": 2190,
+   "text": "c'est"
+  },
+  {
+   "t": 2191,
+   "text": "Eh bien c'est la bonne réponse"
+  },
+  {
+   "t": 2195,
+   "text": "Super"
+  },
+  {
+   "t": 2196,
+   "text": "Super"
+  },
+  {
+   "t": 2197,
+   "text": "vraiment"
+  },
+  {
+   "t": 2198,
+   "text": "Super"
+  },
+  {
+   "t": 2199,
+   "text": "Très très très très très heureux"
+  },
+  {
+   "t": 2201,
+   "text": "pour vous"
+  },
+  {
+   "t": 2203,
+   "text": "Il y a 15 000 euros"
+  },
+  {
+   "t": 2205,
+   "text": "pour un téléspectateur"
+  },
+  {
+   "t": 2207,
+   "text": "il va y avoir un tirage au sort"
+  },
+  {
+   "t": 2208,
+   "text": "comme vous le savez"
+  },
+  {
+   "t": 2210,
+   "text": "dès le premier mai"
+  },
+  {
+   "t": 2211,
+   "text": "il va y avoir ces 6000 euros par mois"
+  },
+  {
+   "t": 2214,
+   "text": "il y a 5 cases envolées sur les toits"
+  },
+  {
+   "t": 2216,
+   "text": "qui sont hyper précieuses"
+  },
+  {
+   "t": 2218,
+   "text": "ces cases"
+  },
+  {
+   "t": 2219,
+   "text": "ce moment"
+  },
+  {
+   "t": 2220,
+   "text": "36 80"
+  },
+  {
+   "t": 2221,
+   "text": "c'est aujourd'hui que commence"
+  },
+  {
+   "t": 2222,
+   "text": "cette grande opération"
+  },
+  {
+   "t": 2223,
+   "text": "du mois de mai"
+  },
+  {
+   "t": 2225,
+   "text": "Fais ce qui te plaît"
+  },
+  {
+   "t": 2226,
+   "text": "ou le mot midi au 7 13 13"
+  },
+  {
+   "t": 2228,
+   "text": "tenter votre chance"
+  },
+  {
+   "t": 2230,
+   "text": "5 et bonne réponse"
+  },
+  {
+   "t": 2236,
+   "text": "5 cases en moins"
+  },
+  {
+   "t": 2237,
+   "text": "mais toujours un cadeau"
+  },
+  {
+   "t": 2239,
+   "text": "en plus"
+  },
+  {
+   "t": 2240,
+   "text": "et quel cadeau"
+  },
+  {
+   "t": 2241,
+   "text": "aujourd'hui une tablette tactile"
+  },
+  {
+   "t": 2243,
+   "text": "qui se glissera facilement dans votre sac"
+  },
+  {
+   "t": 2244,
+   "text": "et vous suivra dans tous vos déplacements"
+  },
+  {
+   "t": 2246,
+   "text": "grâce à son poids plume de 492 grammes"
+  },
+  {
+   "t": 2249,
+   "text": "elle est autonome 12 heures"
+  },
+  {
+   "t": 2251,
+   "text": "son écran est de 27 cm et ni 128 G de stockage"
+  },
+  {
+   "t": 2254,
+   "text": "elle se charge sans fil"
+  },
+  {
+   "t": 2256,
+   "text": "valeur de la fidèle compagne Techno"
+  },
+  {
+   "t": 2258,
+   "text": "550 euros"
+  },
+  {
+   "t": 2259,
+   "text": "Très très très très bien"
+  },
+  {
+   "t": 2260,
+   "text": "il y a le vélo électrique"
+  },
+  {
+   "t": 2262,
+   "text": "que vous émettons la chaine"
+  },
+  {
+   "t": 2263,
+   "text": "et le padier des spécialités de France"
+  },
+  {
+   "t": 2265,
+   "text": "le flipper électronique"
+  },
+  {
+   "t": 2266,
+   "text": "GPS la centrifugeuse"
+  },
+  {
+   "t": 2268,
+   "text": "le téléviseur"
+  },
+  {
+   "t": 2269,
+   "text": "le lot de 3 valises"
+  },
+  {
+   "t": 2270,
+   "text": "le joyeux d'icornaroulette"
+  },
+  {
+   "t": 2271,
+   "text": "et le SUV hybride au design"
+  },
+  {
+   "t": 2273,
+   "text": "ergonomique"
+  },
+  {
+   "t": 2275,
+   "text": "écoutez bien la valeur de l'étoile"
+  },
+  {
+   "t": 2277,
+   "text": "c'est l'est d'aujourd'hui dimanche"
+  },
+  {
+   "t": 2278,
+   "text": "31 565 euros"
+  },
+  {
+   "t": 2281,
+   "text": "alors vous voyez moi tous les jeunis soir"
+  },
+  {
+   "t": 2283,
+   "text": "j'ai des énigmes à résoudre"
+  },
+  {
+   "t": 2285,
+   "text": "dans les hauts matéries"
+  },
+  {
+   "t": 2286,
+   "text": "vous allez voir jeudi prochain"
+  },
+  {
+   "t": 2288,
+   "text": "la fin de la saison"
+  },
+  {
+   "t": 2290,
+   "text": "magnifique alors jeudi parce qu'il y aura"
+  },
+  {
+   "t": 2292,
+   "text": "ivraigné il y aura lougeant"
+  },
+  {
+   "t": 2294,
+   "text": "il y aura toujours Véronique Janot"
+  },
+  {
+   "t": 2296,
+   "text": "il y aura Ocean Lichard"
+  },
+  {
+   "t": 2297,
+   "text": "que j'embrasse très très très fort"
+  },
+  {
+   "t": 2299,
+   "text": "et vous tels le commandant en matéries"
+  },
+  {
+   "t": 2301,
+   "text": "ou pourquoi pas ivraigné le commissaire moulin"
+  },
+  {
+   "t": 2304,
+   "text": "eh bien il va falloir que vous cherchez"
+  },
+  {
+   "t": 2307,
+   "text": "voici les 12 coups"
+  },
+  {
+   "t": 2310,
+   "text": "ah ben justement parlé de pendule"
+  },
+  {
+   "t": 2315,
+   "text": "alors on est parti sur cette semaine"
+  },
+  {
+   "t": 2317,
+   "text": "Teddy Reiner, Tony Parker"
+  },
+  {
+   "t": 2319,
+   "text": "Adriana Carambu-Faniard"
+  },
+  {
+   "t": 2321,
+   "text": "Jean-Helbeard, Jennifer Aniston, Matt Pogorra"
+  },
+  {
+   "t": 2323,
+   "text": "à l'un de l'ombastial Obispo"
+  },
+  {
+   "t": 2325,
+   "text": "il n'en est rien pour l'heure"
+  },
+  {
+   "t": 2327,
+   "text": "est-ce que vous avez eu le temps de cogiter ?"
+  },
+  {
+   "t": 2330,
+   "text": "je vais faire Christian Clavier"
+  },
+  {
+   "t": 2333,
+   "text": "pour le même logique que j'ai le plus début"
+  },
+  {
+   "t": 2335,
+   "text": "il a joué dans Astérix au Jeux Olympique"
+  },
+  {
+   "t": 2337,
+   "text": "oui"
+  },
+  {
+   "t": 2338,
+   "text": "le tonneau parce qu'il a été aussi président"
+  },
+  {
+   "t": 2340,
+   "text": "pour être hospice de bonne ou il vende du vin"
+  },
+  {
+   "t": 2342,
+   "text": "et l'horloge le temps pour les visiteurs du temps"
+  },
+  {
+   "t": 2346,
+   "text": "ah oui c'est vrai que ce sont les visiteurs du temps"
+  },
+  {
+   "t": 2348,
+   "text": "donc pourquoi pas"
+  },
+  {
+   "t": 2350,
+   "text": "Christian Clavier est la bonne réponse"
+  },
+  {
+   "t": 2354,
+   "text": "attention les enfants ont des comptes chez vous chez nous partout à"
+  },
+  {
+   "t": 2358,
+   "text": "5"
+  },
+  {
+   "t": 2360,
+   "text": "tous les yeux de Jean-Pierre"
+  },
+  {
+   "t": 2366,
+   "text": "et son épouse à la grande mote"
+  },
+  {
+   "t": 2368,
+   "text": "Annie est-ce que l'étoile"
+  },
+  {
+   "t": 2371,
+   "text": "sera l'une à l'autre ?"
+  },
+  {
+   "t": 2373,
+   "text": "non elle ne sera n'une pas"
+  },
+  {
+   "t": 2375,
+   "text": "en tous les cas bravo merci à toutes, merci à tous"
+  },
+  {
+   "t": 2377,
+   "text": "c'est un grand plaisir"
+  },
+  {
+   "t": 2379,
+   "text": "de vous dire pour dimanche à tous"
+  },
+  {
+   "t": 2382,
+   "text": "demain il revient pour la"
+  },
+  {
+   "t": 2384,
+   "text": "420 10ème fois à nos côtés"
+  },
+  {
+   "t": 2386,
+   "text": "et votre cagnate Bruno s'élève à"
+  },
+  {
+   "t": 2388,
+   "text": "452 254 euros"
+  },
+  {
+   "t": 2391,
+   "text": "profitez de la vie mais restez brudant"
+  },
+  {
+   "t": 2393,
+   "text": "salut pour dimanche"
+  },
+  {
+   "t": 2394,
+   "text": "bon appétit à demain"
+  },
+  {
+   "t": 2395,
+   "text": "merci"
+  }
+ ],
+ "ecran": []
+}
