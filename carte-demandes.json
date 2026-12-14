@@ -1024,5 +1024,20 @@
     "cardinal Richelieu"
    ]
   }
+ },
+ {
+  "id": "mxmks4jj",
+  "at": "2026-12-14T01:09:47.647Z",
+  "q": "Quelle pâte alimentaire donne son nom au style artistique de l'Art Nouveau ?",
+  "a": "LA NOUILLE",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "l'Art Nouveau"
+   ],
+   "a": []
+  }
  }
 ]
