@@ -1,0 +1,997 @@
+{
+ "coup_fatal": [
+  {
+   "t": 1991,
+   "q": "En 1988, quel-opéra rock a-révélé Maurane-au-grandkpublic?"
+  },
+  {
+   "t": 2001,
+   "q": "De\" EE nn 9 ne Quel.est le prénom dufils de Meghanket Harry ?"
+  },
+  {
+   "t": 2009,
+   "q": "Quel nom de famille est abrégé par la lettre \"H\" dans le nom d'Arthur ?"
+  },
+  {
+   "t": 2037,
+   "q": "A pe 1e) fi 1 Fi sa 4 LA e] En Coupé 4 ee. Pine Comment appelle-t-onlemplacement-en-gradin duquel\" les spectateurs assistent a.unkspectacle?"
+  },
+  {
+   "t": 2051,
+   "q": "Le 4 Me! Lo] EN 7 ve we 4 Quelle-civilisation-est'au-coeur.del'oeuvre de l'écrivain.Christian Jacq-?"
+  },
+  {
+   "t": 2053,
+   "q": "Le\" F. ES TFI #À 1 A FR AVS dr 4 17 CUS pur 4 JA Ld a os TE 2 Quelletcivilisationsestauscoeuridelloeuvre de l'écrivain Christian Jacq?"
+  },
+  {
+   "t": 2055,
+   "q": "Quelle civilisation-estau-coeur.deloeuvre de l'écrivain-ChristianHJacq?"
+  },
+  {
+   "t": 2167,
+   "q": "A a. 7 EAU SE Lo (MP Een) Le En quelle matière sont-faitsles tabliers des-cuisiniers professionnels?"
+  },
+  {
+   "t": 2177,
+   "q": "En enr )c 000€ \"ua Quel mot anglais-désignela-boisson cousine du milk=shake préparée atbase de fruits mixés ?"
+  },
+  {
+   "t": 2191,
+   "q": "A Er AE AN CR a XML Chezles catholiques,-dans-queldieu es âmes expient-elles leurs péchés?"
+  },
+  {
+   "t": 2205,
+   "q": "A 4 2 pe) és pi OX e* 4 2 Quelle commune de Suisse.est une station de sports d'hiver quiraccueille chaque année un forum économique-mondial.?"
+  },
+  {
+   "t": 2211,
+   "q": "Quelle actricesouele-rôle de Sandy: Olsson, l'héroïne durfilm\"Grease\"?"
+  },
+  {
+   "t": 2227,
+   "q": "Quel petit du cheval sert qualifier un débutant l'avenir prometteur ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/pascal.aubert.3388/videos/4108658035857706/?idorvanity=1544969725524010",
+ "label": "07/05/2021",
+ "titre": "Facebook",
+ "date_emission": "2021-05-07",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1443,
+   "text": "J'ai peur qu'il y ait un pâtiment de tomate."
+  },
+  {
+   "t": 1445,
+   "text": "Chica, chica, chica."
+  },
+  {
+   "t": 1447,
+   "text": "Ah, ah, ah, oui."
+  },
+  {
+   "t": 1449,
+   "text": "Camille."
+  },
+  {
+   "t": 1451,
+   "text": "Je vais dire une tomate-cœur de bœuf."
+  },
+  {
+   "t": 1453,
+   "text": "Ah, bah la cuire de bœuf."
+  },
+  {
+   "t": 1455,
+   "text": "Avec des bons oignons."
+  },
+  {
+   "t": 1457,
+   "text": "Tomates, oignons."
+  },
+  {
+   "t": 1459,
+   "text": "Eau, eau, brunot."
+  },
+  {
+   "t": 1461,
+   "text": "La pomme galant."
+  },
+  {
+   "t": 1463,
+   "text": "Gala, gala, gala, gala,"
+  },
+  {
+   "t": 1465,
+   "text": "ma galant."
+  },
+  {
+   "t": 1467,
+   "text": "Oui, un galant."
+  },
+  {
+   "t": 1469,
+   "text": "Ah bien, puis des galants."
+  },
+  {
+   "t": 1471,
+   "text": "J'ai peur qu'il y ait un piège alors je vais tenter le haricot de mer."
+  },
+  {
+   "t": 1474,
+   "text": "Mais c'est bien ça."
+  },
+  {
+   "t": 1476,
+   "text": "Le haricot de mer, il faut tenter."
+  },
+  {
+   "t": 1478,
+   "text": "Ah bah, raté."
+  },
+  {
+   "t": 1480,
+   "text": "Ah bah, j'ai peur qu'il y ait un piège."
+  },
+  {
+   "t": 1482,
+   "text": "C'est une algue verte comme estible."
+  },
+  {
+   "t": 1484,
+   "text": "Oui. La fraise."
+  },
+  {
+   "t": 1486,
+   "text": "Bah oui, effectivement."
+  },
+  {
+   "t": 1488,
+   "text": "Bah oui, la fraise garillette c'était un ratable en fait."
+  },
+  {
+   "t": 1490,
+   "text": "Oui, non, c'est clair."
+  },
+  {
+   "t": 1492,
+   "text": "Et il y a des poires Williams, il y a une variété de poires."
+  },
+  {
+   "t": 1494,
+   "text": "Exactement, voilà, il y a une variété de poires aporouches"
+  },
+  {
+   "t": 1496,
+   "text": "qui s'appelle la Williams Rouge."
+  },
+  {
+   "t": 1498,
+   "text": "En tout en parlant de poires, vous passez à l'orange."
+  },
+  {
+   "t": 1500,
+   "text": "Vous parlez bien sûr des fruits."
+  },
+  {
+   "t": 1502,
+   "text": "En taux."
+  },
+  {
+   "t": 1504,
+   "text": "Attention, vous allez commencer à répondre"
+  },
+  {
+   "t": 1506,
+   "text": "avec une question suivante."
+  },
+  {
+   "t": 1508,
+   "text": "Mais pour l'heure, qu'est-ce que vous écoutez comme musique ?"
+  },
+  {
+   "t": 1510,
+   "text": "En taux."
+  },
+  {
+   "t": 1512,
+   "text": "Je suis assez fan des minemes."
+  },
+  {
+   "t": 1514,
+   "text": "C'est le seul artiste que j'ai vu en concert dans ma vie."
+  },
+  {
+   "t": 1516,
+   "text": "Oui."
+  },
+  {
+   "t": 1518,
+   "text": "Donc j'aime beaucoup."
+  },
+  {
+   "t": 1520,
+   "text": "Ça va vous plaire alors cette question."
+  },
+  {
+   "t": 1522,
+   "text": "Quelle proposition ?"
+  },
+  {
+   "t": 1524,
+   "text": "Et le contraire du titre d'un tube de..."
+  },
+  {
+   "t": 1526,
+   "text": "On tombe bien."
+  },
+  {
+   "t": 1528,
+   "text": "Cette fête, ça peut pas mieux tomber."
+  },
+  {
+   "t": 1530,
+   "text": "C'est pas loin."
+  },
+  {
+   "t": 1532,
+   "text": "Je la déteste à vivre, le monsieur de Charanthes."
+  },
+  {
+   "t": 1534,
+   "text": "Réponse d'instabilité, jamais et jamais."
+  },
+  {
+   "t": 1536,
+   "text": "L'immeuble du poisson, le garçon qui me quitte."
+  },
+  {
+   "t": 1538,
+   "text": "Je déteste les Boeing."
+  },
+  {
+   "t": 1540,
+   "text": "Là, en taux, cette question, elle est pour vous."
+  },
+  {
+   "t": 1542,
+   "text": "C'est fait sur mesure."
+  },
+  {
+   "t": 1544,
+   "text": "Je la déteste à vivre"
+  },
+  {
+   "t": 1546,
+   "text": "pour que je l'aime à mourir."
+  },
+  {
+   "t": 1548,
+   "text": "Vous voyez, je savais que vous l'adoriez,"
+  },
+  {
+   "t": 1550,
+   "text": "à minemes."
+  },
+  {
+   "t": 1552,
+   "text": "Oui."
+  },
+  {
+   "t": 1554,
+   "text": "Je l'aime à mourir."
+  },
+  {
+   "t": 1556,
+   "text": "Elle a dû faire"
+  },
+  {
+   "t": 1558,
+   "text": "toutes les guerres"
+  },
+  {
+   "t": 1560,
+   "text": "pour être si forte"
+  },
+  {
+   "t": 1562,
+   "text": "aujourd'hui."
+  },
+  {
+   "t": 1564,
+   "text": "Elle a dû faire"
+  },
+  {
+   "t": 1566,
+   "text": "toutes les guerres"
+  },
+  {
+   "t": 1568,
+   "text": "de la vie."
+  },
+  {
+   "t": 1570,
+   "text": "Et l'amour."
+  },
+  {
+   "t": 1572,
+   "text": "Après 36 ans, ça allait mieux."
+  },
+  {
+   "t": 1574,
+   "text": "On s'en rappelle au fond du jardin,"
+  },
+  {
+   "t": 1576,
+   "text": "avec les cailloux qui roule de la cabane,"
+  },
+  {
+   "t": 1578,
+   "text": "Camille, c'est amou."
+  },
+  {
+   "t": 1580,
+   "text": "Je déteste les Boeing."
+  },
+  {
+   "t": 1582,
+   "text": "Je déteste les..."
+  },
+  {
+   "t": 1584,
+   "text": "Je n'aurais peut-être pas dû choisir ça."
+  },
+  {
+   "t": 1586,
+   "text": "Les Boeing."
+  },
+  {
+   "t": 1588,
+   "text": "Vous ne voulez pas les Boeing ?"
+  },
+  {
+   "t": 1590,
+   "text": "Ben non."
+  },
+  {
+   "t": 1592,
+   "text": "C'est une mauvaise réponse."
+  },
+  {
+   "t": 1594,
+   "text": "Je déteste les Boeing."
+  },
+  {
+   "t": 1596,
+   "text": "Ça ne marchait pas."
+  },
+  {
+   "t": 1598,
+   "text": "J'ai peur de l'avion."
+  },
+  {
+   "t": 1600,
+   "text": "C'est pas un contraire."
+  },
+  {
+   "t": 1602,
+   "text": "Oui, ça abond dans le même sens."
+  },
+  {
+   "t": 1606,
+   "text": "Le monsieur de Charinthe."
+  },
+  {
+   "t": 1608,
+   "text": "Madame de Haute-Savoie."
+  },
+  {
+   "t": 1610,
+   "text": "Vous connaissez Eminem Parkour."
+  },
+  {
+   "t": 1612,
+   "text": "Vous êtes dingue."
+  },
+  {
+   "t": 1614,
+   "text": "Le monsieur de Charinthe, effectivement, c'était ça."
+  },
+  {
+   "t": 1616,
+   "text": "..."
+  },
+  {
+   "t": 1618,
+   "text": "..."
+  },
+  {
+   "t": 1620,
+   "text": "..."
+  },
+  {
+   "t": 1622,
+   "text": "..."
+  },
+  {
+   "t": 1624,
+   "text": "..."
+  },
+  {
+   "t": 1626,
+   "text": "..."
+  },
+  {
+   "t": 1628,
+   "text": "..."
+  },
+  {
+   "t": 1630,
+   "text": "..."
+  },
+  {
+   "t": 1632,
+   "text": "..."
+  },
+  {
+   "t": 1634,
+   "text": "..."
+  },
+  {
+   "t": 1636,
+   "text": "..."
+  },
+  {
+   "t": 1638,
+   "text": "..."
+  },
+  {
+   "t": 1640,
+   "text": "..."
+  },
+  {
+   "t": 1642,
+   "text": "..."
+  },
+  {
+   "t": 1644,
+   "text": "..."
+  },
+  {
+   "t": 1646,
+   "text": "..."
+  },
+  {
+   "t": 1648,
+   "text": "..."
+  },
+  {
+   "t": 1650,
+   "text": "..."
+  },
+  {
+   "t": 1652,
+   "text": "..."
+  },
+  {
+   "t": 1654,
+   "text": "..."
+  },
+  {
+   "t": 1656,
+   "text": "..."
+  },
+  {
+   "t": 1658,
+   "text": "..."
+  },
+  {
+   "t": 1660,
+   "text": "..."
+  },
+  {
+   "t": 1662,
+   "text": "..."
+  },
+  {
+   "t": 1664,
+   "text": "..."
+  },
+  {
+   "t": 1666,
+   "text": "..."
+  },
+  {
+   "t": 1668,
+   "text": "proposition évoque l'accord"
+  },
+  {
+   "t": 1675,
+   "text": "les calanques de piave la tête de mort le grand bleu"
+  },
+  {
+   "t": 1683,
+   "text": "napoléon bonaparte la botteur la piètre"
+  },
+  {
+   "t": 1691,
+   "text": "le petit nom rose camille c'est à vous et bien napoléon bonaparte la wehr la"
+  },
+  {
+   "t": 1700,
+   "text": "oui ben oui alors mais alors là à ce moment là à jaxio bonjour à jaxio"
+  },
+  {
+   "t": 1706,
+   "text": "brinon la tête de mort tête de mort symbole du drapeau corse"
+  },
+  {
+   "t": 1712,
+   "text": "évidemment oui en tour je vais dire la piètre vous l'avez la piètre la"
+  },
+  {
+   "t": 1720,
+   "text": "piètre la piètre à la châtaigne et oui il ya la piètre blanche maintenant"
+  },
+  {
+   "t": 1726,
+   "text": "c'est la bière oui le grand bleu le grand bleu et ben oui la plage de la piètre"
+  },
+  {
+   "t": 1736,
+   "text": "jacalvi et des scènes du grand bleu qui se sont tournées sur cette plage"
+  },
+  {
+   "t": 1740,
+   "text": "et celle-là elle était un peu pointue un brinot je vais essayer les calanques de"
+  },
+  {
+   "t": 1746,
+   "text": "piano les calanques de piètre dans le golfe de porto et une excellente réponse"
+  },
+  {
+   "t": 1751,
+   "text": "bon la route il faut y aller quoi en tout vous terminez avec je vais terminer avec"
+  },
+  {
+   "t": 1758,
+   "text": "la beau targa ce qui me semble que tino rossi est étitulier non tino rossi non"
+  },
+  {
+   "t": 1765,
+   "text": "mauvaise réponse bah oui mauvaise réponse et non tino rossi c'est à"
+  },
+  {
+   "t": 1771,
+   "text": "jack sio il est le 29 avril 1907 à jack sio tino rossi tino rossi sur les minas"
+  },
+  {
+   "t": 1777,
+   "text": "mais cabrel je peux pas être partout ah ouais mais quand même tino rossi petit papa"
+  },
+  {
+   "t": 1781,
+   "text": "noël dans le monde entier c'est qui est tino rossi tino rossi c'est ça"
+  },
+  {
+   "t": 1792,
+   "text": "et là ça sent le rossi bon vous car vous passez au roue"
+  },
+  {
+   "t": 1797,
+   "text": "c'est qui déroule et quand tu descendras du ciel tu trouveras peut-être la belle camille"
+  },
+  {
+   "t": 1806,
+   "text": "la sympathique camille et puis alors bruno il ya son pote derrière qui choisissez vous entre"
+  },
+  {
+   "t": 1813,
+   "text": "camille et bruno entre le b et le c camille désolé camille attendez camille et bc c'est de camille"
+  },
+  {
+   "t": 1821,
+   "text": "on avait les thèmes dont est fris à la fresque les frises ont réussi à antonie"
+  },
+  {
+   "t": 1827,
+   "text": "maintenant nous l'allons parler de fresque avec à bas ce sont des peintres salvo d'ordali"
+  },
+  {
+   "t": 1838,
+   "text": "Pablo picasse andré breton guillaume abollinaire camille pour rester avec nous à votre avis qui"
+  },
+  {
+   "t": 1849,
+   "text": "a inventé le mot sur réalisme et bien si je ne dis pas de bêtises il me sent que c'est andré breton"
+  },
+  {
+   "t": 1860,
+   "text": "andré breton un lointain souvenir des cours d'histoire des arts en bon temps bruno andré breton a écrit"
+  },
+  {
+   "t": 1871,
+   "text": "le manifeste du surréalisme donc j'imagine que c'est quelqu'un avant qu'inventer le mot pour"
+  },
+  {
+   "t": 1877,
+   "text": "que lui le théorise d'accord avec les dates j'aurais tenté guillaume abollinaire je suis pas sûr"
+  },
+  {
+   "t": 1884,
+   "text": "la réponse c'est pas vrai mais c'est pas vrai c'était guillaume abollinaire quand je vous dis que"
+  },
+  {
+   "t": 1895,
+   "text": "vous êtes maître de midi mais pas du tout par hasard c'est un très très grand maître midi"
+  },
+  {
+   "t": 1901,
+   "text": "que nous avons ici petite explication bien oui le manifeste du surréalisme c'est en 1924"
+  },
+  {
+   "t": 1905,
+   "text": "le substantif surréalisme apparaît pour la première fois en mars 1917 dans une lettre de guillaume"
+  },
+  {
+   "t": 1911,
+   "text": "abollinaire et on peut lire dans la préface de sa pièce les mamelles de tirésias qu'apollinaire"
+  },
+  {
+   "t": 1916,
+   "text": "parle de drames surréalistes donc il est considéré vraiment comme un des précurseurs du"
+  },
+  {
+   "t": 1920,
+   "text": "mouvement même si les morts quelques années avant sa véritable formation d'accord je vous"
+  },
+  {
+   "t": 1923,
+   "text": "ai quand même souligné que camille était sur la bonne piste et je vous réagrange vous"
+  },
+  {
+   "t": 1928,
+   "text": "féliciter aussi camille c'est très très bien mais décidément ils n'aiment pas du tout les"
+  },
+  {
+   "t": 1932,
+   "text": "camille dans la famille puisque antonie vous élimine mais on vous offre pour vous remercier de votre"
+  },
+  {
+   "t": 1938,
+   "text": "venue sur notre plateau de très jolie cadeau et elle est totalement avant-gardiste c'est une montre"
+  },
+  {
+   "t": 1947,
+   "text": "écologique qui se recharge grâce à l'énergie solaire également le kit par le collector avec"
+  },
+  {
+   "t": 1953,
+   "text": "sa billet brodée et le masque homologué des 12 coups de midi super camille c'était super sympa"
+  },
+  {
+   "t": 1959,
+   "text": "voici le coup fatal un seul numéro de téléphone pour la visio conférence et pour tenter votre"
+  },
+  {
+   "t": 1971,
+   "text": "chance 0 à 49 34 50 20 et un seul site le site mite et affin et bien bonne chance à vous deux"
+  },
+  {
+   "t": 1979,
+   "text": "bruno est ce que vous êtes vrai je suis prêt ils sont super cool aujourd'hui oui on s'est vraiment"
+  },
+  {
+   "t": 1984,
+   "text": "marré en plus sympa aujourd'hui bruno en 1988 quel opéra rock a révélé moran au grand public"
+  },
+  {
+   "t": 1992,
+   "text": "star mania il est pensé pour moran qui nous a quitté il y a trois ans précisément aujourd'hui"
+  },
+  {
+   "t": 1999,
+   "text": "antonie top quel est le prénom du fils de mégan et de harry richard archi quel nom de famille est"
+  },
+  {
+   "t": 2008,
+   "text": "abrégé par la lettre h dans le nom d'arturage il vint oui bien joué question pour bruno top sur"
+  },
+  {
+   "t": 2021,
+   "text": "le tournage de quel film elizabeth taylor rencontre à tel son futur mari richard burton"
+  },
+  {
+   "t": 2026,
+   "text": "qui a pas de bien joué excellent antonie top comment appelle-t-on l'emplacement en"
+  },
+  {
+   "t": 2035,
+   "text": "gradin duquel les spectateurs assistent à un spectacle la tribune tout simplement"
+  },
+  {
+   "t": 2042,
+   "text": "d'accord n'allez pas chercher il y a 14 heures la tribune est une bonne réponse bruno top"
+  },
+  {
+   "t": 2050,
+   "text": "quelle civilisation est au coeur de l'oeuvre de l'écrivain christian jack des égyptiens excellent"
+  },
+  {
+   "t": 2058,
+   "text": "et bah écoutez félicitations on va marquer une petite virgule je rappelle qu'à chaque"
+  },
+  {
+   "t": 2064,
+   "text": "fois qu'il y aura un coup de maître vous gagnerez une voiture pour l'instant c'est l'ouverture des"
+  },
+  {
+   "t": 2070,
+   "text": "festivités profitez en pour tenter votre chance au 36 80 ou envoyer le mot midi au 7 13 13"
+  },
+  {
+   "t": 2076,
+   "text": "maintenant vous appelez et on revient merci pour tous les dessins les enfants je vous remercie pour"
+  },
+  {
+   "t": 2096,
+   "text": "tous les dessins il ya des dessins régie que l'on va voir dans un instant pour l'instant on dit bravo à"
+  },
+  {
+   "t": 2102,
+   "text": "monsieur breno qui est toujours présent bravo pour cette pugnacité si si si vous êtes un plus de"
+  },
+  {
+   "t": 2110,
+   "text": "nasse plus de nasse et puis bravo à monsieur antonie parce qu'on a beaucoup rire si on a beaucoup"
+  },
+  {
+   "t": 2116,
+   "text": "partagé ensemble je rappelle que vous avez éliminé une camille que votre frère a éliminé"
+  },
+  {
+   "t": 2121,
+   "text": "camille notre infirmière que nous saluons à gap évidemment et puis je voulais juste faire un"
+  },
+  {
+   "t": 2129,
+   "text": "petit clin d'oeil à tous les enfants qui nous regardent j'ai envie de crier merci victoire j'ai"
+  },
+  {
+   "t": 2135,
+   "text": "envie de crier merci roman merci roman tu es vraiment un amour et enfin dernier dessin"
+  },
+  {
+   "t": 2144,
+   "text": "pour dorian merci beaucoup dorian et attention antonie il n'y a que deux secondes entre vous deux"
+  },
+  {
+   "t": 2154,
+   "text": "d'accord antonie marche est ce que vous êtes prêt je suis prêt dans le titre d'un film de hoard hoax"
+  },
+  {
+   "t": 2162,
+   "text": "qui est impossible qui c'est vrai je sais pas monsieur bébé en quelle matière sont fait"
+  },
+  {
+   "t": 2170,
+   "text": "les tablier des cuisiniers professionnels en coton quel mot anglais désigne la boisson"
+  },
+  {
+   "t": 2177,
+   "text": "cousine du milkshake préparé à base de fruits mixés bien joué brunon prêts très top chez les"
+  },
+  {
+   "t": 2188,
+   "text": "catholiques dans quel lieu les âmes expitaient le leur péché purgatoire ça va toujours aussi"
+  },
+  {
+   "t": 2198,
+   "text": "vite dans sa tête antonie top quel commune de suisse est une station de sport d'hiver qui accueille"
+  },
+  {
+   "t": 2205,
+   "text": "chaque année un forum économique mondial d'avos quelle actrice joue le rôle de sander holson l'héroïne"
+  },
+  {
+   "t": 2213,
+   "text": "du film agrees olivia newton john quel petit du cheval sert à qualifier un débutant à l'avenir"
+  },
+  {
+   "t": 2222,
+   "text": "un premier bonnet le petit du cheval c'était le poulet oui non mais il n'y a pas de problème et c'est"
+  },
+  {
+   "t": 2232,
+   "text": "quand même bruno qui reste maître de midi il est sur la route le bruno et puis antonie merci de"
+  },
+  {
+   "t": 2243,
+   "text": "m'avoir fait le rire et d'avoir partagé ce textel en moment voici des cadeaux pour vous remercier"
+  },
+  {
+   "t": 2248,
+   "text": "de votre venue antonie carnax d'axe ou oillonnac se pour flaner sur les plages gambadé dans les"
+  },
+  {
+   "t": 2254,
+   "text": "alpages nous autres pour trois jours d'évasion sur mesure vous pourrez les vivre à deux avec qui"
+  },
+  {
+   "t": 2258,
+   "text": "vous voulez et puis il y a aussi le kit barbe cul collector avec le tablier brûlé et le masque"
+  },
+  {
+   "t": 2263,
+   "text": "des disques à midi on a vraiment rien encore le sourire au lèvres et maintenant et bien on va"
+  },
+  {
+   "t": 2269,
+   "text": "tenter de trier l'antille avec bruno là vous avez une lourde responsabilité sur les épaules"
+  },
+  {
+   "t": 2281,
+   "text": "car à chaque coup de maître donc aujourd'hui vous faites un coup de maître une téléspectatrice donc"
+  },
+  {
+   "t": 2288,
+   "text": "vous qui appelez maintenant vous qui vous inscrivez maintenant vous gagnerez une voiture sv hybrid"
+  },
+  {
+   "t": 2297,
+   "text": "ultra compact elle est citadine donc n'hésitez pas à vous inscrire qui plus est et bien à chaque"
+  },
+  {
+   "t": 2306,
+   "text": "fois on fait s'incrémenter une cagnotte à partir d'aujourd'hui qui sera attiré au sort le jour de"
+  },
+  {
+   "t": 2312,
+   "text": "la fête des maman on va faire plaisir à toutes les mamans et à toutes les filles qui nous regardent"
+  },
+  {
+   "t": 2319,
+   "text": "est-ce que vous êtes prêt je suis prêt première question quel aliment permet de transformer un"
+  },
+  {
+   "t": 2326,
+   "text": "hamburger en chicken burger du fromage de la salate l'autre le poulet derrière l'autre du"
+  },
+  {
+   "t": 2338,
+   "text": "poulet et dans un célèbre kalambour qu'est l'animal dit cet assais le dauphin la giraf"
+  },
+  {
+   "t": 2353,
+   "text": "l'autre la baleine cet assais dit la baleine il y a toujours la voiture en course pour une"
+  },
+  {
+   "t": 2365,
+   "text": "téléspectatrice mais les hommes peuvent appeler pour faire plaisir à leurs femmes je dis ça je"
+  },
+  {
+   "t": 2371,
+   "text": "dis rien dans l'image rie populaire quelle est la musique préférée des cowboys l'opéra le hip hop"
+  },
+  {
+   "t": 2380,
+   "text": "l'autre l'autre la country derrière l'autre il ya la country c'est le mois de la fête des mères et"
+  },
+  {
+   "t": 2401,
+   "text": "là il y a toujours la voiture en jeu pour un téléspectateur pour une téléspectatrice à quelle"
+  },
+  {
+   "t": 2407,
+   "text": "partie du corps l'adjectif digital fait-il référence aux yeux au bras l'autre l'autre au doigt"
+  },
+  {
+   "t": 2417,
+   "text": "derrière l'autre les doigts et une bonne réponse attention c'est la dernière question pour faire"
+  },
+  {
+   "t": 2432,
+   "text": "gagner une voiture à une téléspectatrice qui s'inscrit maintenant au 36 80 ou qui envoie un"
+  },
+  {
+   "t": 2439,
+   "text": "sms le mot midi au 7 13 qu'elle était la ville principale du peuple gaulois appelé parisie"
+  },
+  {
+   "t": 2449,
+   "text": "l'utess mace il ya logique voudrait que ce soit l'utess ça donner parisien et à l'autre il y a"
+  },
+  {
+   "t": 2463,
+   "text": "l'autre et pour une voiture et un coup de maître pour faire monter la cagnotte de la fête des mères"
+  },
+  {
+   "t": 2475,
+   "text": "c'est une voiture pour vous maintenant la voiture que vous voyez elle est là à plait vous avez quelques"
+  },
+  {
+   "t": 2487,
+   "text": "minutes pour gagner cette voiture elle est neuve elle est hybride elle est ultra compact à lésie"
+  },
+  {
+   "t": 2492,
+   "text": "mesdames jetez vous sur le 36 80 envoyez les vaux midi au 7 13 13 en plus il y a 5000 euros d'or"
+  },
+  {
+   "t": 2499,
+   "text": "et déjà dans la cagnotte de la fête des mères on est heureux de vous rendre heureux au 12 coups de midi"
+  },
+  {
+   "t": 2505,
+   "text": "et voici des super canaux dont celui ci alors pour observer la nature lors de vos promenades"
+  },
+  {
+   "t": 2515,
+   "text": "en amoureux voici deux super paires de jumelles zoom jusqu'à neuf fois étanche en cas de balade"
+  },
+  {
+   "t": 2521,
+   "text": "sous la pluie les uns à deux cadeaux valeurs des jumelles 140 euros de perte de jumelles pour voir"
+  },
+  {
+   "t": 2527,
+   "text": "encore mieux la voiture oui la voiture c'est un sv li brie d'ultra compacte ordi de bord contre l'audio"
+  },
+  {
+   "t": 2533,
+   "text": "volant commande de téléphonie malibre volant une valeur de 14 540 euros valeur de l'étoile 14 680"
+  },
+  {
+   "t": 2542,
+   "text": "après d'avoir découvert marcell amont et bien voici de nouveaux horizons alors alors alors"
+  },
+  {
+   "t": 2552,
+   "text": "nous sommes dans un cas de figure où on voit des arbres et peut-être même une maison et derrière"
+  },
+  {
+   "t": 2560,
+   "text": "les arbres il y a un alli supplémentaire il ya le ciel c'est dingue et qu'est ce que vous nous"
+  },
+  {
+   "t": 2567,
+   "text": "dites après marcell je vais proposer salvatore à dameau parce que j'avais prévu de le dire aujourd'hui"
+  },
+  {
+   "t": 2573,
+   "text": "donc je le dis aujourd'hui salvatore et adamot attention les enfants vous êtes prêts"
+  },
+  {
+   "t": 2578,
+   "text": "et c'est le grand l'unique scorpion de salvatore et adamot qui sera entourné mondial dès que ça"
+  },
+  {
+   "t": 2594,
+   "text": "va rouvrir salvatore non mais en tout les gars et ben je suis très très heureux que grâce à votre"
+  },
+  {
+   "t": 2601,
+   "text": "coup de maître vous fassiez gagner une téléspectatrice n'hésitez pas mesdames à partir de maintenant vous"
+  },
+  {
+   "t": 2606,
+   "text": "avez 12 minutes pour gagner la voiture grâce à monsieur pour les autres et votre canyote bruno"
+  },
+  {
+   "t": 2613,
+   "text": "c'est la la 480 1982 euros au revoir bon appétit on s'est régalé avec vous aujourd'hui merci"
+  },
+  {
+   "t": 2619,
+   "text": "val merci cam merci anto c'était super vous êtes super sympa merci chez vous bonin pas de"
+  },
+  {
+   "t": 2626,
+   "text": "ouai avec l'hélo"
+  }
+ ],
+ "ecran": []
+}
