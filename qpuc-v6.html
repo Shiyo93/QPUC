@@ -1412,7 +1412,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var e = new Error(msg || ("GitHub " + status)); e.code = code; e.wait = wait || 0; return e;
   }
   var ETAGS = {};   // lectures conditionnelles : une réponse « 304 inchangé » ne compte pas dans la limite de GitHub
-  function ghReq(tok, method, path, body) {
+  // pause commune à tous les onglets quand GitHub limite le compte : les gros envois s'arrêtent, seul l'état (compteurs) passe en priorité
+  function ghCoolLeft() { var t = +lsGet("qpuc_gh_cool", 0) || 0; return Math.max(0, t - Date.now()); }
+  function ghReq(tok, method, path, body, prio) {
+    if (!prio && ghCoolLeft() > 0) { var ec = ghErr(429, null, Math.min(ghCoolLeft(), 180000)); ec.status = 429; ec.detail = "pause GitHub (limite atteinte)"; return Promise.reject(ec); }
     var opts = { method: method, cache: "no-cache", headers: { Authorization: "Bearer " + tok, Accept: "application/vnd.github+json" } };
     if (method === "GET" && ETAGS[path]) opts.headers["If-None-Match"] = ETAGS[path].e;
     if (body) { opts.body = JSON.stringify(body); opts.headers["Content-Type"] = "application/json"; }
@@ -1426,7 +1429,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         if (ra > 0) w = ra * 1000; else if (r.headers.get("x-ratelimit-remaining") === "0" && rs > 0) w = Math.max(0, rs * 1000 - Date.now());
         return r.text().then(function (txt) {
           var m = ""; try { var jj = JSON.parse(txt); m = jj.message || ""; if (jj.errors && jj.errors.length) m += " " + jj.errors.map(function (x) { return typeof x === "string" ? x : (x.field || "") + " " + (x.code || "") + " " + (x.message || ""); }).join("; "); } catch (e) {}
-          var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 220); throw er;
+          var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 220);
+          if (er.code === "resource_exhausted" && /rate limit|abuse|secondary/i.test(m) && !prio) lsSet("qpuc_gh_cool", Date.now() + 8 * 60000);
+          throw er;
         });
       }
       if (r.status === 204) return null;
@@ -1434,20 +1439,20 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       return r.json().then(function (j) { if (method === "GET" && et) ETAGS[path] = { e: et, j: j }; return j; });
     }, function () { clearTimeout(to); var e = new Error("réseau ou délai dépassé"); e.code = "unavailable"; throw e; });
   }
-  function ghFindGist(tok, page, desc) {
+  function ghFindGist(tok, page, desc, prio) {
     desc = desc || GH_DESC;
-    return ghReq(tok, "GET", "/gists?per_page=100&page=" + page).then(function (list) {
+    return ghReq(tok, "GET", "/gists?per_page=100&page=" + page, null, prio).then(function (list) {
       for (var i = 0; i < list.length; i++) if (list[i].description === desc) return list[i].id;
-      if (list.length === 100 && page < 5) return ghFindGist(tok, page + 1, desc);
+      if (list.length === 100 && page < 5) return ghFindGist(tok, page + 1, desc, prio);
       return null;
     });
   }
   // second petit gist, réservé aux compteurs / à retenter / maîtrisées : léger, donc jamais bloqué par les gros decks
   var GH_DESC2 = "QPUC-ETAT compteurs (ne pas supprimer)";
   function ghEnsureStateGist(tok) {
-    return ghFindGist(tok, 1, GH_DESC2).then(function (id) {
+    return ghFindGist(tok, 1, GH_DESC2, true).then(function (id) {
       if (id) return id;
-      return ghReq(tok, "POST", "/gists", { description: GH_DESC2, public: false, files: { "LISEZMOI.txt": { content: "État de l'outil Entraînement QPUC (compteurs, questions à retenter, cartes maîtrisées). Ne pas modifier ni supprimer." } } }).then(function (g) { return g.id; });
+      return ghReq(tok, "POST", "/gists", { description: GH_DESC2, public: false, files: { "LISEZMOI.txt": { content: "État de l'outil Entraînement QPUC (compteurs, questions à retenter, cartes maîtrisées). Ne pas modifier ni supprimer." } } }, true).then(function (g) { return g.id; });
     });
   }
   function ghEnsureGist(tok) {
@@ -1458,7 +1463,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     });
   }
   // se comporte comme une collection du compte : doc(id).set / delete, onSnapshot
-  function ghCollection(tok, gid) {
+  function ghCollection(tok, gid, prio) {
     var stop = false, timer = null, sigLast = null, wseq = 0, winflight = 0, onNext = null, onErr = null, big = {};
     function schedule(ms) {
       if (stop) return; clearTimeout(timer);
@@ -1484,7 +1489,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     function poll() {
       if (stop) return;
       var seq0 = wseq;
-      ghReq(tok, "GET", "/gists/" + gid).then(function (g) {
+      ghReq(tok, "GET", "/gists/" + gid, null, prio).then(function (g) {
         if (stop) return;
         if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }   // lecture dépassée par une écriture en cours
         var fs = g.files || {};
@@ -1514,7 +1519,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       winflight++; wseq++;
       function done() { winflight--; wseq++; schedule(1500); }
       function attempt(n) {
-        return paced(function () { return ghReq(tok, "PATCH", "/gists/" + gid, { files: files }); }).then(null, function (e) {
+        return paced(function () { return ghReq(tok, "PATCH", "/gists/" + gid, { files: files }, prio); }).then(null, function (e) {
           if (e && e.code === "unavailable" && n < 2) return new Promise(function (r) { setTimeout(r, 2000); }).then(function () { return attempt(n + 1); });
           if (e && e.code === "resource_exhausted" && n < WAITS.length) {
             var wt = Math.max(WAITS[n], window.__ghGap != null ? 0 : (e.wait || 0) + 2000);
@@ -1588,7 +1593,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function initStateGist(tok) {
     if (ST.coll) return;
     ghEnsureStateGist(tok).then(function (gid) {
-      ST.coll = ghCollection(tok, gid);
+      ST.coll = ghCollection(tok, gid, true);
       ST.unsub = ST.coll.onSnapshot(function (snap) {
         var d = null; snap.docs.forEach(function (ds) { if (ds.id === "state") d = ds.data(); });
         ST.ready = true; try { stateMerge(d); } catch (e) { stDiag.err = "fusion : " + (e && e.message); }
@@ -3197,7 +3202,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 48</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 49</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3668,7 +3673,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function ago(t) { if (!t) return "jamais"; var m = Math.round((Date.now() - t) / 1000); return m < 90 ? "il y a " + m + " s" : "il y a " + Math.round(m / 60) + " min"; }
   function syncDiagHtml() {
     var rem = lsGet("qpuc_played_rem", {}), ks = Object.keys(rem);
-    return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (ST.coll && ST.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
+    return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (ST.coll && ST.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · " + (ghCoolLeft() > 0 ? "PAUSE gros envois " + Math.ceil(ghCoolLeft() / 60000) + " min · " : "") + "envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
       " · autres appareils vus : " + ks.length + " · à retenter : " + Object.keys(lsGet("qpuc_retry", {})).length + " reçues, " + S.decks.reduce(function (n, d) { return n + retryCount(d.id); }, 0) + " visibles (decks présents) · " + S.decks.filter(function (d) { return !d.builtin; }).length + " decks, " + S.decks.filter(function (d) { return !d.builtin && !d.synced; }).length + " pas encore envoyés (" + S.decks.filter(function (d) { return !d.builtin && !d.synced; }).reduce(function (n, d) { return n + d.questions.length; }, 0) + " questions)" + (stDiag.err ? " · erreur : " + esc(stDiag.err) : "") + "</p>";
   }
   var stTimer = null; window.__stateMerge = function (r) { return stateMerge(r); };
