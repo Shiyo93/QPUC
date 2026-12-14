@@ -3029,6 +3029,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<textarea id="paste" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome"></textarea>' + sqSelect() + '<button class="primary" data-act="paste">Importer ce texte</button></div></details>';
     var ls = latestSession();
     if (ls) h += resumeCard(ls, "Partie en cours");
+    h += retryCard();
     h += lastCard();
     h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx ou ancien .doc), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
       '<input type="file" id="file" multiple' + (S.busy ? " disabled" : "") + '></label>';
@@ -3169,7 +3170,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 34</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 35</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3776,6 +3777,18 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var dl = findDeck(did), ql = lastQ(dl); if (!ql) return false;
     S.one = { q: ql, seen: new Set([ql]), cnt: 1, ok: 0, lap: 0, again: [], retry: false, deck: "", only: dl.id, n: dl.questions.length, shown: false };
     S.view = "one"; S.msg = null; render(); window.scrollTo(0, 0); return true;
+  }
+  function retryCard() {
+    var R = retryMap(), tot = 0, rows = [];
+    S.decks.forEach(function (d) { var n = retryCount(d.id); if (n) { tot += n; rows.push({ d: d, n: n }); } });
+    if (!tot) return "";
+    rows.sort(function (a, b) { return b.n - a.n; });
+    return '<div class="resume"><div class="rk">↻ À retenter</div><div class="rn">' + plural(tot, "question", "questions") + " dans " + plural(rows.length, "deck", "decks") + "</div>" +
+      '<button class="primary" data-act="one-retry" data-d="">Tout retenter (' + tot + ")</button>" +
+      '<div class="list">' + rows.map(function (r) {
+        return '<div class="deck"><div class="info"><div class="name">' + esc(deckLabel(r.d)) + '</div><div class="meta">' + plural(r.n, "à retenter", "à retenter") + "</div></div>" +
+          '<button class="small primary" data-act="one-retry" data-d="' + esc(r.d.id) + '">↻ Retenter (' + r.n + ")</button></div>";
+      }).join("") + "</div></div>";
   }
   function lastCard() {
     var a = lsGet("qpuc_last_any", null), d = a && findDeck(a.d); if (!d || !lastQ(d)) return "";
