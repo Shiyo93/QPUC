@@ -1039,5 +1039,22 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxmzqdw5",
+  "at": "2026-12-14T08:08:20.693Z",
+  "q": "Quel champignon en forme de corne d'abondance est également appelé craterelle ?",
+  "a": "TROMPETTE DE LA MORT",
+  "note": "",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "craterelle"
+   ],
+   "a": [
+    "TROMPETTE DE LA MORT"
+   ]
+  }
  }
 ]
