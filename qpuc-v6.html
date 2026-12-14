@@ -3170,7 +3170,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 36</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 37</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3679,6 +3679,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (r.questions.indexOf(q) >= 0) return true;
     var k = revKey(q); return r.questions.some(function (x) { return revKey(x) === k; });
   }
+  window.qpucToast = function (t) { revToast(t); };
   function revToast(t) {
     var e = document.getElementById("revtoast");
     if (!e) { e = document.createElement("div"); e.id = "revtoast"; e.setAttribute("role", "status"); e.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:999px;font-size:15px;z-index:99;max-width:90%;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.35)"; document.body.appendChild(e); }
@@ -4383,7 +4384,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       ['cm-a','cm-b'].forEach(function(i){document.getElementById(i).disabled=true});m('Envoi…');
       var rec={id:Date.now().toString(36),at:new Date().toISOString(),q:q||'',a:a||'',note:document.getElementById('cm-n').value.trim(),frise:!!frise,etat:'a_traiter'};
       var sq=phrases(ov,'q',q),sa=phrases(ov,'a',a);if(sq.length||sa.length)rec.sel={q:sq,a:sa};
-      save(c,rec).then(function(n){m('Demande enregistrée ('+n+' en attente). Dis-moi « traite mes ajouts » pour que la fiche soit rédigée.','cm-o');setTimeout(close,2200)},
+      save(c,rec).then(function(n){var tx='Demande envoyée à la file de la Carte des savoirs ('+n+' en attente). La fiche sera créée quand tu me diras « traite mes ajouts », puis elle apparaîtra dans « À lire en parallèle » après réimport de la carte.';m(tx,'cm-o');if(window.qpucToast)window.qpucToast('Carte des savoirs : demande envoyée ('+n+' en attente)');setTimeout(close,5000)},
         function(e){m('Échec : '+e.message,'cm-e');['cm-a','cm-b'].forEach(function(i){document.getElementById(i).disabled=false})});
     }
     document.getElementById('cm-a').onclick=function(){go(false)};
