@@ -844,5 +844,14 @@
   "id": "mxn0j2wi69b",
   "at": "2026-12-14T08:30:39.474Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quel écrivain, longtemps professeur de lettres, a publié \"La Petite Marchande de prose\" en 1989 ?",
+  "a": "Daniel Pennac",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mxn1wga4wbu",
+  "at": "2026-12-14T09:09:02.956Z",
+  "etat": "a_traiter"
  }
 ]
