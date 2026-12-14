@@ -3036,6 +3036,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (ls) h += resumeCard(ls, "Partie en cours");
     h += retryCard();
     h += lastCard();
+    h += planCard();
     h += '<label class="drop" id="drop" tabindex="0"><strong>' + (S.busy ? "Lecture en cours…" : "Choisir des fichiers") + '</strong><small>PDF, Word (.docx ou ancien .doc), LibreOffice (.odt), texte (.txt, .csv), deck Anki (.apkg), sauvegarde (.json) · ou glisse-les ici</small>' +
       '<input type="file" id="file" multiple' + (S.busy ? " disabled" : "") + '></label>';
     h += syncBar();
@@ -3175,7 +3176,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 42</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 43</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3801,6 +3802,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function favorUnmastered(list) {
     var keep = list.filter(function (q) { return !isMast(q) || Math.random() < 0.2; });
     return keep.length ? keep : list;
+  }
+  function planCard() {
+    return '<details class="card" style="padding:10px 14px"><summary style="cursor:pointer;font-weight:700">📋 Mon plan d\'étude en 4 étapes</summary><div class="lead" style="margin-top:8px">' +
+      "<p><b>1. Jouer et marquer les doutes.</b> En mode « au hasard » ou dans un deck : si tu hésites ou te trompes, touche <b>Raté</b> (elle va dans « À retenter », dans le deck « Révision » et dans la file du Google Doc). Trouvée mais à revoir : <b>＋ Révision</b>.</p>" +
+      "<p><b>2. Retenter les ratées.</b> Sur l'accueil, « ↻ Reprendre mes questions à retenter » (ou le bouton du deck). <b>Trouvé</b> la retire de « À retenter ».</p>" +
+      "<p><b>3. Dire « traite mes ajouts » à Claude.</b> Les fiches courtes « indice - réponse » sont écrites dans le Google Doc « Revision Flo » ; relis-les si besoin. Les demandes ＋ Carte deviennent des fiches de la Carte des savoirs.</p>" +
+      "<p><b>4. Réussir les cartes du deck « Révision ».</b> Après " + MAST_N + " « Trouvé » de suite, la carte devient <b>★ Maîtrisée</b> (un « Raté » remet le compteur à 0). Les cartes maîtrisées restent dans le deck mais retombent rarement : la priorité va aux non maîtrisées.</p></div></details>";
   }
   function mastStats(d) { var M = mastMap(), n = 0; d.questions.forEach(function (q) { var e = M[revKey(q)]; if (e && e[2] === 1) n++; }); return n; }
   function revAuto(q) {
