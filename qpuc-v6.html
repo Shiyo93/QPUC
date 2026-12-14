@@ -2187,7 +2187,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
   function answer(ok) {
     if (!S.shown) return;
-    applyAnswer(ok); countPlayed(1);
+    applyAnswer(ok); countPlayed(1); if (ok) revToast("Trouvé ✓");
     if (S.i >= S.queue.length) {
       S.view = "end";
       if (S.sess) clearSession(S.sess.deck);
@@ -3170,7 +3170,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 35</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 36</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3688,8 +3688,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function addToRevision(q, quiet) {
     if (!q || !(q.q || q.qi)) return "";
     var r = revDeck(), own = ownerDeck(q);
-    if (r && own === r) return "deja";
-    if (inRevision(q)) return "deja";
+    if ((r && own === r) || inRevision(q)) { if (!quiet) revToast("Déjà dans le deck Révision"); return "deja"; }
     var o = String(q.o || "");
     if (own && own.name !== REVNAME && o.indexOf("Série d’origine") < 0) o = (o ? o + " · " : "") + "Série d’origine : " + own.name;
     var c = { s: q.s || "libre", p: q.p || 0, t: q.t || "", q: q.q || "", a: q.a || "", o: o };
@@ -3698,11 +3697,18 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!r) { r = addDeck(REVNAME, [c]).deck; }
     else r.questions.push(c);
     commitQuestions(r, true);
-    try { if (window.revisionPush && (c.q || c.a)) window.revisionPush({ q: c.q, a: c.a, from: own ? own.name : "", s: c.s || "" }); } catch (e) {}
-    if (!quiet) revToast("Ajoutée au deck Révision");
+    var pushed = false;
+    try { if (window.revisionPush && (c.q || c.a)) pushed = window.revisionPush({ q: c.q, a: c.a, from: own ? own.name : "", s: c.s || "" }) === true; } catch (e) {}
+    revLast = pushed ? " et à la file du Google Doc" : " (GitHub non connecté : pas de file Google Doc)";
+    if (!quiet) revToast("Ajoutée au deck Révision" + revLast);
     return "ajoutée";
   }
-  function revAuto(q) { if (revAutoOn()) { var res = addToRevision(q, true); if (res === "ajoutée") revToast("Ratée : ajoutée au deck Révision"); } }
+  var revLast = "";
+  function revAuto(q) {
+    if (!revAutoOn()) { revToast("Ratée : à retenter (case Révision décochée, non ajoutée)"); return; }
+    var res = addToRevision(q, true);
+    revToast(res === "ajoutée" ? "Ratée : ajoutée au deck Révision" + revLast : res === "deja" ? "Ratée : déjà dans le deck Révision" : "Ratée");
+  }
   function revBtn(q, act, k) {
     if (!q || !(q.q || q.qi)) return "";
     var r = revDeck(); if (r && ownerDeck(q) === r) return "";
@@ -4090,7 +4096,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "one-back") { var ob = S.one; while (ob && ob.hist && ob.hist.length) { var pq = ob.hist.pop(); if (ownerDeck(pq)) { ob.q = pq; ob.shown = false; break; } } render(); window.scrollTo(0, 0); }
     else if (act === "one-hit" || act === "one-miss") {
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
-      if (ok3) { S.one.ok++; delete R3[key3]; }
+      if (ok3) { S.one.ok++; revToast(R3[key3] ? "Trouvé ✓ : retirée des questions à retenter" : "Trouvé ✓"); delete R3[key3]; }
       else { revAuto(oq3); if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
       lsSet("qpuc_retry", R3); countPlayed(1);
       S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
@@ -4337,9 +4343,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if(REVQ.length){clearTimeout(REVT);REVT=setTimeout(revFlush,4000)}
   }
   window.revisionPush=function(rec){
-    if(!cfg())return;
+    if(!cfg())return false;
     rec.id=Date.now().toString(36)+Math.random().toString(36).slice(2,5);rec.at=new Date().toISOString();rec.etat='a_traiter';
-    REVQ.push(rec);clearTimeout(REVT);REVT=setTimeout(revFlush,5000);
+    REVQ.push(rec);clearTimeout(REVT);REVT=setTimeout(revFlush,5000);return true;
   };
   window.addEventListener('pagehide',function(){if(REVQ.length)revFlush()});
   function cnorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
