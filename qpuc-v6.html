@@ -1434,11 +1434,20 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       return r.json().then(function (j) { if (method === "GET" && et) ETAGS[path] = { e: et, j: j }; return j; });
     }, function () { clearTimeout(to); var e = new Error("réseau ou délai dépassé"); e.code = "unavailable"; throw e; });
   }
-  function ghFindGist(tok, page) {
+  function ghFindGist(tok, page, desc) {
+    desc = desc || GH_DESC;
     return ghReq(tok, "GET", "/gists?per_page=100&page=" + page).then(function (list) {
-      for (var i = 0; i < list.length; i++) if (list[i].description === GH_DESC) return list[i].id;
-      if (list.length === 100 && page < 5) return ghFindGist(tok, page + 1);
+      for (var i = 0; i < list.length; i++) if (list[i].description === desc) return list[i].id;
+      if (list.length === 100 && page < 5) return ghFindGist(tok, page + 1, desc);
       return null;
+    });
+  }
+  // second petit gist, réservé aux compteurs / à retenter / maîtrisées : léger, donc jamais bloqué par les gros decks
+  var GH_DESC2 = "QPUC-ETAT compteurs (ne pas supprimer)";
+  function ghEnsureStateGist(tok) {
+    return ghFindGist(tok, 1, GH_DESC2).then(function (id) {
+      if (id) return id;
+      return ghReq(tok, "POST", "/gists", { description: GH_DESC2, public: false, files: { "LISEZMOI.txt": { content: "État de l'outil Entraînement QPUC (compteurs, questions à retenter, cartes maîtrisées). Ne pas modifier ni supprimer." } } }).then(function (g) { return g.id; });
     });
   }
   function ghEnsureGist(tok) {
@@ -1568,11 +1577,23 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function initGist(msg) {
     var tok = ghToken();
     if (!tok) { setSync("local", msg); return Promise.resolve(); }
+    initStateGist(tok);
     return ghEnsureGist(tok).then(function (gid) {
       DB.kind = "gh"; DB.uid = "gh"; DB.coll = ghCollection(tok, gid);
       if (DB.unsub) { try { DB.unsub(); } catch (e) {} }
       DB.unsub = DB.coll.onSnapshot(onSnap, function (e) { DB.coll = null; setSync("error", errNote(e)); });
     }, function (e) { DB.coll = null; setSync("error", errNote(e)); });
+  }
+  var ST = { coll: null, unsub: null, chain: Promise.resolve(), ready: false };
+  function initStateGist(tok) {
+    if (ST.coll) return;
+    ghEnsureStateGist(tok).then(function (gid) {
+      ST.coll = ghCollection(tok, gid);
+      ST.unsub = ST.coll.onSnapshot(function (snap) {
+        var d = null; snap.docs.forEach(function (ds) { if (ds.id === "state") d = ds.data(); });
+        ST.ready = true; try { stateMerge(d); } catch (e) { stDiag.err = "fusion : " + (e && e.message); }
+      }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "lecture impossible"; });
+    }, function (e) { stDiag.err = "gist d'état : " + ((e && (e.detail || e.message || e.code)) || "échec"); setTimeout(function () { initStateGist(tok); }, 60000); });
   }
   function ghConnect(tok) {
     tok = String(tok || "").trim();
@@ -1592,6 +1613,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     lsDel(GH_KEY);
     if (DB.unsub) { try { DB.unsub(); } catch (e) {} DB.unsub = null; }
     DB.coll = null; DB.kind = null; DB.ready = false; DB.remoteIds = {}; DB.metaIds = {};
+    if (ST.unsub) { try { ST.unsub(); } catch (e) {} ST.unsub = null; } ST.coll = null; ST.ready = false;
     // les séries redeviennent « locales » : elles seront renvoyées si l'on se reconnecte
     S.decks.forEach(function (d) { if (!d.builtin) { d.synced = false; d.metaDirty = false; } });
     S.tomb = []; Object.keys(SESS).forEach(function (k) { SESS[k].sy = false; });
@@ -1639,7 +1661,6 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         else jobs.push(unpackQs(d.d).then(function (qs) { DB.cache[key] = qs; it.qs = qs; }, function () {}));
       }
     });
-    if (!snap.metadata || !snap.metadata.fromCache) { try { stateMerge(stIn); } catch (e) {} }
     Promise.all(jobs).then(function () { if (seq === DB.seq) applySnap(snap, groups, sess, metas, imgs, rates); });
   }
   function editing(deckId) { return (S.view === "qedit" || S.view === "browse") && S.deck && S.deck.id === deckId && S.view === "qedit" && S.qe && S.qe.id === deckId; }
@@ -3176,7 +3197,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 44</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 45</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3647,17 +3668,17 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function ago(t) { if (!t) return "jamais"; var m = Math.round((Date.now() - t) / 1000); return m < 90 ? "il y a " + m + " s" : "il y a " + Math.round(m / 60) + " min"; }
   function syncDiagHtml() {
     var rem = lsGet("qpuc_played_rem", {}), ks = Object.keys(rem);
-    return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (DB.coll && DB.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
+    return '<p class="lead" style="font-size:12px;margin:0">Synchro compteurs/à retenter · ' + (ST.coll && ST.ready ? "GitHub connecté" : "GitHub NON prêt") + " · appareil " + esc(devId()) + " · envoi " + ago(stDiag.sent) + " · réception " + ago(stDiag.recv) +
       " · autres appareils vus : " + ks.length + (stDiag.err ? " · erreur : " + esc(stDiag.err) : "") + "</p>";
   }
   var stTimer = null; window.__stateMerge = function (r) { return stateMerge(r); };
   function statePush(delay) {
     clearTimeout(stTimer);
     stTimer = setTimeout(function () {
-      if (!DB.coll || !DB.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
+      if (!ST.coll || !ST.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
       var data = { k: "state", t: Date.now(), dev: devId(), played: lsGet("qpuc_played", { total: 0, days: {} }), playedRem: lsGet("qpuc_played_rem", {}), retry: lsGet("qpuc_retry_ts", {}),
         last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}), mast: lsGet("qpuc_mast", {}) };
-      DB.chain = DB.chain.then(function () { return retry(function () { return DB.coll.doc("state").set(data); }); }).then(function () { stDiag.sent = Date.now(); stDiag.err = ""; }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "échec"; statePush(30000); });
+      ST.chain = ST.chain.then(function () { return retry(function () { return ST.coll.doc("state").set(data); }); }).then(function () { stDiag.sent = Date.now(); stDiag.err = ""; }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "échec"; statePush(30000); });
     }, delay == null ? 5000 : delay);
   }
   function stateMerge(r) {
