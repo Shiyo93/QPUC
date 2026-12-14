@@ -1480,13 +1480,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }   // lecture dépassée par une écriture en cours
         var fs = g.files || {};
         var sig = (g.history && g.history[0] ? g.history[0].version : "") + g.updated_at + "|" + Object.keys(fs).map(function (n) { return n + ":" + fs[n].size; }).join(",");
-        if (sig === sigLast) { schedule(20000); return; }
+        if (sig === sigLast) { schedule(45000); return; }
         return load(g).then(function (docs) {
           if (stop) return;
           if (winflight > 0 || wseq !== seq0 || pendN() > 0) { schedule(1000); return; }
           sigLast = sig;
           onNext({ docs: docs, size: docs.length, empty: !docs.length, metadata: { fromCache: false }, docChanges: function () { return []; } });
-          schedule(20000);
+          schedule(45000);
         });
       }).then(null, function (e) {
         if (stop) return;
@@ -3176,7 +3176,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 43</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 44</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
