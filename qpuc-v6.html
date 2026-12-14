@@ -1617,12 +1617,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       n: +r.n || 0, i: +r.i || 0, m: Math.max(1, Math.min(50, +r.m || 1)), bm: typeof r.bm === "string" ? r.bm : "", x: typeof r.x === "string" ? r.x : "", u: r.u != null ? +r.u || 0 : +r.i || 0, pend: +r.pend || 0, r: r.r, t: +r.t || 0, f: +r.f || 0, pt: +r.pt || 0, tot: +r.tot || 0, sy: false };
   }
   function onSnap(snap) {
-    var seq = ++DB.seq, groups = {}, sess = {}, jobs = [], metas = {}, imgs = {}, rates = {};
+    var seq = ++DB.seq, groups = {}, sess = {}, jobs = [], metas = {}, imgs = {}, rates = {}, stIn = null;
     snap.docs.forEach(function (ds) {
       var d = ds.data();
       if (!d) return;
       if (d.k === "img" && d.id && typeof d.d === "string") { imgs[d.id] = { docId: ds.id, d: d.d, t: +d.t || 0 }; return; }
       if (d.k === "meta" && d.deck) { metas[d.deck] = { id: ds.id, t: +d.t || 0, name: typeof d.name === "string" ? d.name.trim() : "", folder: typeof d.folder === "string" ? d.folder.trim() : "" }; return; }
+      if (d.k === "state") { stIn = d; return; }
       if (d.k === "session" && d.deck) { sess[d.deck] = d; return; }
       if (d.k === "rate" && d.deck && typeof d.d === "string") { (rates[d.deck] = rates[d.deck] || {})[d.sh | 0] = { id: ds.id, d: d.d }; return; }
       if (d.k !== "deck" || !d.deck) return;
@@ -1638,6 +1639,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         else jobs.push(unpackQs(d.d).then(function (qs) { DB.cache[key] = qs; it.qs = qs; }, function () {}));
       }
     });
+    if (!snap.metadata || !snap.metadata.fromCache) { try { stateMerge(stIn); } catch (e) {} }
     Promise.all(jobs).then(function () { if (seq === DB.seq) applySnap(snap, groups, sess, metas, imgs, rates); });
   }
   function editing(deckId) { return (S.view === "qedit" || S.view === "browse") && S.deck && S.deck.id === deckId && S.view === "qedit" && S.qe && S.qe.id === deckId; }
@@ -3170,7 +3172,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 39</div><div class="stack">' +
+    return '<div class="card tools2"><div class="kind">Outils · version 40</div><div class="stack">' +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3635,15 +3637,65 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function lsGet(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   function dayKey(t) { var d = new Date(t || Date.now()); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  /* ---------- Synchronisation entre appareils : compteurs, questions à retenter, dernières questions ---------- */
+  function devId() { var d = lsGet("qpuc_dev", ""); if (!d) { d = "d" + Math.random().toString(36).slice(2, 8) + Date.now().toString(36).slice(-4); lsSet("qpuc_dev", d); } return d; }
+  var stTimer = null; window.__stateMerge = function (r) { return stateMerge(r); };
+  function statePush(delay) {
+    clearTimeout(stTimer);
+    stTimer = setTimeout(function () {
+      if (!DB.coll || !DB.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
+      var data = { k: "state", t: Date.now(), dev: devId(), played: lsGet("qpuc_played", { total: 0, days: {} }), playedRem: lsGet("qpuc_played_rem", {}), retry: lsGet("qpuc_retry_ts", {}),
+        last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}) };
+      DB.chain = DB.chain.then(function () { return retry(function () { return DB.coll.doc("state").set(data); }); }).then(null, function () { statePush(30000); });
+    }, delay == null ? 5000 : delay);
+  }
+  function stateMerge(r) {
+    if (!r) { statePush(2000); return; }
+    var changed = false, me = devId();
+    // compteurs : chaque appareil écrit les siens ; on additionne ceux des autres
+    var rem = lsGet("qpuc_played_rem", {}), rm = r.playedRem || {};
+    var all = {}; Object.keys(rm).forEach(function (k) { all[k] = rm[k]; });
+    if (r.dev && r.dev !== me && r.played) all[r.dev] = r.played;
+    Object.keys(all).forEach(function (k) {
+      if (k === me) return;
+      var a = all[k], b = rem[k];
+      if (!b || (a.total || 0) > (b.total || 0)) { rem[k] = a; changed = true; }
+    });
+    lsSet("qpuc_played_rem", rem);
+    // questions à retenter : la modification la plus récente gagne (question par question)
+    var ts = lsGet("qpuc_retry_ts", {}), R = lsGet("qpuc_retry", {}), rr = r.retry || {}, push = false;
+    Object.keys(R).forEach(function (k) { if (!ts[k]) { ts[k] = [R[k], 1]; push = true; } });
+    Object.keys(rr).forEach(function (k) { if (!ts[k] || rr[k][1] > ts[k][1]) { ts[k] = rr[k]; changed = true; } });
+    Object.keys(ts).forEach(function (k) { if (ts[k][0]) R[k] = ts[k][0]; else delete R[k]; });
+    Object.keys(R).forEach(function (k) { if (!ts[k] || !ts[k][0]) delete R[k]; });
+    lsSet("qpuc_retry_ts", ts); lsSet("qpuc_retry", R);
+    Object.keys(ts).forEach(function (k) { if (!rr[k] || rr[k][1] < ts[k][1]) push = true; });
+    // dernières questions ouvertes
+    [["last", "qpuc_last_", "qpuc_last_ts", "qpuc_last_any"], ["lastr", "qpuc_lastr_", "qpuc_lastr_ts", "qpuc_lastr_any"]].forEach(function (c) {
+      var lt = lsGet(c[2], {}), rt = r[c[0]] || {};
+      Object.keys(rt).forEach(function (id) {
+        if (!lt[id] || rt[id][1] > lt[id][1]) { lt[id] = rt[id]; lsSet(c[1] + id, rt[id][0]); changed = true; }
+      });
+      Object.keys(lt).forEach(function (id) { if (!rt[id] || rt[id][1] < lt[id][1]) push = true; });
+      lsSet(c[2], lt);
+      var best = null; Object.keys(lt).forEach(function (id) { if (!best || lt[id][1] > best.t) best = { d: id, k: lt[id][0], t: lt[id][1] }; });
+      var cur = lsGet(c[3], null); if (best && (!cur || best.t > cur.t)) lsSet(c[3], best);
+    });
+    if (push) statePush(3000);
+    if (changed && (S.view === "home" || !S.view)) { try { render(); } catch (e) {} }
+  }
   function countPlayed(n) {
     if (!(n > 0)) return;
     var P = lsGet("qpuc_played", { total: 0, days: {} }), k = dayKey();
     P.total = (P.total || 0) + n; P.days = P.days || {}; P.days[k] = (P.days[k] || 0) + n;
     var ks = Object.keys(P.days).sort(); while (ks.length > 400) delete P.days[ks.shift()];
-    lsSet("qpuc_played", P);
+    lsSet("qpuc_played", P); statePush();
   }
   function playedStats() {
-    var P = lsGet("qpuc_played", { total: 0, days: {} }), days = P.days || {}, now = Date.now(), wk = 0, streak = 0, i;
+    var P0 = lsGet("qpuc_played", { total: 0, days: {} }), P = { total: P0.total || 0, days: {} }, rem = lsGet("qpuc_played_rem", {}), days, now = Date.now(), wk = 0, streak = 0, i;
+    Object.keys(P0.days || {}).forEach(function (k) { P.days[k] = P0.days[k]; });
+    Object.keys(rem).forEach(function (dv) { var x = rem[dv] || {}; P.total += x.total || 0; Object.keys(x.days || {}).forEach(function (k) { P.days[k] = (P.days[k] || 0) + x.days[k]; }); });
+    days = P.days;
     for (i = 0; i < 7; i++) wk += days[dayKey(now - i * 86400000)] || 0;
     i = days[dayKey(now)] ? 0 : 1;
     for (; i < 400; i++) { if (days[dayKey(now - i * 86400000)]) streak++; else break; }
@@ -3777,14 +3829,16 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function noteOpen(q) {
     var d = q && ownerDeck(q); if (!d || d.builtin) return;
     var k = qKey(q); if (lsGet("qpuc_last_" + d.id, "") === k) return;
-    lsSet("qpuc_last_" + d.id, k); lsSet("qpuc_last_any", { d: d.id, k: k, t: Date.now() });
+    var tn = Date.now(); lsSet("qpuc_last_" + d.id, k); lsSet("qpuc_last_any", { d: d.id, k: k, t: tn });
+    var lt = lsGet("qpuc_last_ts", {}); lt[d.id] = [k, tn]; lsSet("qpuc_last_ts", lt); statePush(12000);
   }
   /* Mode « au hasard » : mémorisé à part, sans écraser la dernière question de chaque deck */
   function oneScope(o) { return (o.retry ? "r" + (o.deck || "") : "a") + "|" + (o.folder === undefined ? "" : o.folder) + "|" + (o.only || ""); }
   function noteRand(q) {
     var d = q && ownerDeck(q); if (!d || d.builtin) return;
     var k = qKey(q), a = lsGet("qpuc_lastr_any", null); if (a && a.d === d.id && a.k === k) return;
-    lsSet("qpuc_lastr_" + d.id, k); lsSet("qpuc_lastr_any", { d: d.id, k: k, t: Date.now() });
+    var tn = Date.now(); lsSet("qpuc_lastr_" + d.id, k); lsSet("qpuc_lastr_any", { d: d.id, k: k, t: tn });
+    var lt = lsGet("qpuc_lastr_ts", {}); lt[d.id] = [k, tn]; lsSet("qpuc_lastr_ts", lt); statePush(12000);
   }
   function lastR(d) { var k = d && lsGet("qpuc_lastr_" + d.id, ""); return k ? d.questions.filter(function (x) { return qKey(x) === k; })[0] || null : null; }
   function lastQ(d) { var k = d && lsGet("qpuc_last_" + d.id, ""); return k ? d.questions.filter(function (x) { return qKey(x) === k; })[0] || null : null; }
@@ -4111,7 +4165,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       var oq3 = S.one.q, ok3 = act === "one-hit", dk = (function () { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(oq3) >= 0) return S.decks[i].id; return ""; })(), R3 = retryMap(), key3 = qKey(oq3);
       if (ok3) { S.one.ok++; revToast(R3[key3] ? "Trouvé ✓ : retirée des questions à retenter" : "Trouvé ✓"); delete R3[key3]; }
       else { revAuto(oq3); if (dk) R3[key3] = dk; if (retryOn()) S.one.again.push({ q: oq3, due: S.one.cnt + 3 + Math.floor(Math.random() * 5) }); }
-      lsSet("qpuc_retry", R3); countPlayed(1);
+      lsSet("qpuc_retry", R3);
+      var rts = lsGet("qpuc_retry_ts", {}); rts[key3] = [R3[key3] || "", Date.now()]; lsSet("qpuc_retry_ts", rts); statePush();
+      countPlayed(1);
       S.one.cnt++; oneNext(); render(); window.scrollTo(0, 0); }
     else if (act === "one-rev") { if (S.one && addToRevision(S.one.q)) render(); }
     else if (act === "play-rev") { if (addToRevision(S.queue[S.i])) render(); }
