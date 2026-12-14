@@ -1056,5 +1056,20 @@
     "TROMPETTE DE LA MORT"
    ]
   }
+ },
+ {
+  "id": "mxn0gd9h",
+  "at": "2026-12-14T08:28:32.933Z",
+  "q": "Quel sens Louis Braille a-t-il perdu à l'âge de trois ans ?",
+  "a": "La vue",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Louis Braille"
+   ],
+   "a": []
+  }
  }
 ]
