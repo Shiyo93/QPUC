@@ -2055,6 +2055,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var q = S.queue[S.i], first = !S.seen.has(q), e = { q: q, ok: ok, first: first, ins: -1, off: -1 };
     if (first) { S.seen.add(q); S.firstOk.set(q, ok); }
     try { masterNote(q, ok); } catch (er) {}
+    try { retryMark(q, ok); } catch (er) {}
     if (!ok) {
       var c = S.missCount.get(q) || 0;
       S.missCount.set(q, c + 1);
@@ -3214,7 +3215,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 53</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 54</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3776,6 +3777,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function originToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-origin"' + (originOn() ? " checked" : "") + '> Afficher la série d’origine de la question <span class="lead" style="font-size:12px">(tous les modes)</span></label>'; }
   function optsHtml() { return '<details class="opts" style="margin:8px 0"><summary class="quiet small" style="cursor:pointer">⚙ Options (ratées, série d’origine, Révision)</summary>' + retryToggleHtml() + originToggleHtml() + revToggleHtml() + '</details>'; }
   function originLine(q) { var d = originOn() && ownerDeck(q); return d ? '<div class="theme"><b>Série</b>' + esc((d.folder ? d.folder.split(FSEP).join(" › ") + " › " : "") + d.name) + '</div>' : ''; }
+  function retryMark(q, ok) {
+    var d = ownerDeck(q); if (!d) return;
+    var R = retryMap(), k = qKey(q); if (ok && !R[k]) return;
+    if (ok) delete R[k]; else R[k] = d.id;
+    lsSet("qpuc_retry", R);
+    var ts = lsGet("qpuc_retry_ts", {}); ts[k] = [R[k] || "", Date.now()]; lsSet("qpuc_retry_ts", ts);
+    try { statePush(); } catch (e) {}
+  }
   function retryMap() { return lsGet("qpuc_retry", {}); }
   function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
   function retryPool(deckId) {
