@@ -3125,7 +3125,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       fs.map(function (f) { return '<option value="f:' + esc(f) + '"' + (!ed.creating && ed.folder === f ? " selected" : "") + ">" + esc(f.split(FSEP).join(" › ")) + "</option>"; }).join("") +
       '<option value="new"' + (ed.creating ? " selected" : "") + ">+ Nouveau dossier…</option></select></label>";
     if (ed.creating) h += '<label class="fld"><span>Nom du nouveau dossier</span><input type="text" id="ed-nf" value="' + esc(ed.nf) + '" maxlength="60" autocomplete="off" placeholder="Ex. Tournoi Lyon"></label>';
-    h += '<button class="primary" data-act="ed-save"' + (ed.st && ed.st.busy ? " disabled" : "") + '>Enregistrer sur mes appareils</button>';
+    h += '<button class="primary" data-act="ed-save"' + (ed.st && ed.st.busy ? " disabled" : "") + '>Enregistrer sur mes appareils</button>' +
+      '<button data-act="browse">Parcourir et modifier les cartes (' + d.questions.length + ")</button>";
     if (ed.st) h += '<div class="msg' + (ed.st.err ? " err" : "") + '" role="status"><p>' + esc(ed.st.t) + "</p></div>";
     if (ed.st && ed.st.local) h += '<button data-act="ed-export">Télécharger la sauvegarde de cette série</button>';
     h += "</div>";
@@ -3213,7 +3214,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 51</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 52</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3769,10 +3770,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return "Aujourd’hui <b>" + st.today + "</b> · 7 jours <b>" + st.week + "</b> · Total <b>" + st.total + "</b>" + (st.streak > 1 ? " · 🔥 <b>" + st.streak + "</b> jours d’affilée" : "");
   }
   function retryOn() { return lsGet("qpuc_retry_on", true) !== false; }
-  function retryToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-keep"' + (retryOn() ? " checked" : "") + '> Faire retomber les questions ratées plus loin dans cette session</label>'; }
+  function retryToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-keep"' + (retryOn() ? " checked" : "") + '> Faire retomber les questions ratées plus loin dans cette session <span class="lead" style="font-size:12px">(mode 🎲 au hasard uniquement ; en jeu dans un deck, les ratées retombent toujours plus loin)</span></label>'; }
   function originOn() { return lsGet("qpuc_show_origin", false) === true; }
   function ownerDeck(q) { for (var i = 0; i < S.decks.length; i++) if (S.decks[i].questions.indexOf(q) >= 0) return S.decks[i]; return null; }
-  function originToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-origin"' + (originOn() ? " checked" : "") + '> Afficher la série d’origine de la question</label>'; }
+  function originToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="one-origin"' + (originOn() ? " checked" : "") + '> Afficher la série d’origine de la question <span class="lead" style="font-size:12px">(mode 🎲 et decks)</span></label>'; }
   function retryMap() { return lsGet("qpuc_retry", {}); }
   function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
   function retryPool(deckId) {
@@ -3786,7 +3787,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   var REVNAME = "Révision";
   function revDeck() { for (var i = 0; i < S.decks.length; i++) if (!S.decks[i].builtin && S.decks[i].name === REVNAME) return S.decks[i]; return null; }
   function revAutoOn() { return lsGet("qpuc_rev_auto", true) !== false; }
-  function revToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="rev-auto"' + (revAutoOn() ? " checked" : "") + '> Ajouter automatiquement mes questions ratées au deck « Révision » et à la file d\'attente du Google Doc « Revision Flo »</label>'; }
+  function revToggleHtml() { return '<label class="chk" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" data-act="rev-auto"' + (revAutoOn() ? " checked" : "") + '> Ajouter automatiquement mes questions ratées au deck « Révision » et à la file d\'attente du Google Doc « Revision Flo » <span class="lead" style="font-size:12px">(mode 🎲 et decks)</span></label>'; }
   function revKey(q) { return norm(q.q) + "|" + norm(q.a) + "|" + (q.qi || "") + "|" + (q.ai || ""); }
   function inRevision(q) {
     var r = revDeck(); if (!r) return false;
