@@ -3126,6 +3126,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (ed.st) h += '<div class="msg' + (ed.st.err ? " err" : "") + '" role="status"><p>' + esc(ed.st.t) + "</p></div>";
     if (ed.st && ed.st.local) h += '<button data-act="ed-export">Télécharger la sauvegarde de cette série</button>';
     h += "</div>";
+    h += '<h2>Ajouter des cartes à cette série</h2><div class="stack">' +
+      '<label class="fld"><span>Question</span><textarea id="ed-aq" rows="2" placeholder="Ex. Quelle est la capitale de l\'Italie ?">' + esc(ed.aq || "") + "</textarea></label>" +
+      '<label class="fld"><span>Réponse</span><input type="text" id="ed-aa" value="' + esc(ed.aa || "") + '" autocomplete="off" placeholder="Rome"></label>' +
+      '<button class="primary" data-act="ed-addq">Ajouter cette carte</button>' +
+      '<label class="fld"><span>Ou plusieurs cartes d\'un coup (un bloc de texte : une question + réponse par ligne, blocs Discord « ||…|| », 4ALS, etc.)</span><textarea id="ed-ab" rows="6" placeholder="Quelle est la capitale de l\'Italie ? Rome">' + esc(ed.ab || "") + "</textarea></label>" +
+      '<button class="primary" data-act="ed-addb">Ajouter ce bloc de texte</button>';
+    if (ed.am) h += '<div class="msg' + (ed.am.err ? " err" : "") + '" role="status"><p>' + esc(ed.am.t) + "</p></div>";
+    h += "</div>";
     h += '<h2>Supprimer</h2><div class="stack">' + (ed.del
       ? '<p class="lead">Supprimer « ' + esc(d.name) + ' » de tous tes appareils ? Ta partie en cours sur cette série sera aussi perdue.</p><button class="danger" data-act="ed-del-ok">Oui, supprimer</button><button class="quiet" data-act="ed-del-no">Annuler</button>'
       : '<button class="quiet" data-act="ed-del">Supprimer cette série</button>') + "</div>";
@@ -3202,7 +3210,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 49</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 50</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -4174,6 +4182,27 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "qe-del-no") { S.qe.del = false; render(); }
     else if (act === "qe-del-ok") { deleteQuestion(); }
     else if (act === "ed-save") { saveEdit(); }
+    else if (act === "ed-addq" || act === "ed-addb") {
+      var ded = S.ed && findDeck(S.ed.id); if (!ded) return;
+      var qsA = [];
+      if (act === "ed-addq") {
+        var aq = (S.ed.aq || "").trim(), aa = (S.ed.aa || "").trim();
+        if (!aq || !aa) { S.ed.am = { err: true, t: "Écris la question et la réponse." }; render(); return; }
+        qsA = [{ s: "libre", p: 0, t: "", q: aq, a: aa, o: "" }];
+      } else {
+        var tx = (S.ed.ab || "").trim();
+        if (!tx) { S.ed.am = { err: true, t: "Colle d'abord un bloc de texte." }; render(); return; }
+        var gA = parseText(tx);
+        if (gA.squiz && !gA.level) { S.ed.am = { err: true, t: "Ce texte vient de sQuiz : choisis d'abord le niveau depuis l'accueil (Coller du texte), ou colle-le là-bas." }; render(); return; }
+        if (!gA.questions.length) { S.ed.am = { err: true, t: "Aucune question reconnue. Écris une question et sa réponse par ligne, séparées par une tabulation, un point-virgule ou un point d'interrogation." }; render(); return; }
+        qsA = toQs(gA.questions);
+      }
+      var rA = appendQuestions(ded, qsA);
+      flushPersist(); pushPending();
+      S.ed.am = { t: (rA.n ? plural(rA.n, "carte ajoutée", "cartes ajoutées") : "Rien de nouveau") + (rA.dup ? " (" + plural(rA.dup, "doublon ignoré", "doublons ignorés") + ")" : "") + (rA.upd ? " ; " + plural(rA.upd, "carte existante mise à jour", "cartes existantes mises à jour") : "") + " dans « " + ded.name + " »." };
+      if (act === "ed-addq") { if (rA.n) { S.ed.aq = ""; S.ed.aa = ""; } } else if (rA.n) S.ed.ab = "";
+      render();
+    }
     else if (act === "ed-export") { exportDecks(S.ed && S.ed.id); }
     else if (act === "ed-del") { S.ed.del = true; render(); }
     else if (act === "ed-del-no") { S.ed.del = false; render(); }
@@ -4353,7 +4382,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   });
   app.addEventListener("input", function (e) {
     var t = e.target;
-    if (t.id === "ed-name" && S.ed) { S.ed.name = t.value; S.ed.st = null; }
+    if (t.id === "ed-aq" && S.ed) { S.ed.aq = t.value; }
+    else if (t.id === "ed-aa" && S.ed) { S.ed.aa = t.value; }
+    else if (t.id === "ed-ab" && S.ed) { S.ed.ab = t.value; }
+    else if (t.id === "ed-name" && S.ed) { S.ed.name = t.value; S.ed.st = null; }
     else if (t.id === "ed-nf" && S.ed) { S.ed.nf = t.value; S.ed.st = null; }
     else if (t.id === "fren" && S.fren) S.fren.v = t.value;
     else if (t.id === "mkf" && S.mkf) S.mkf.v = t.value;
