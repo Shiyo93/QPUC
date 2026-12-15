@@ -1399,7 +1399,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (c === "gh_auth") return "GitHub a refusé ton code de synchronisation. Déconnecte-le dans « Synchronisation » puis colles-en un nouveau.";
     if (c === "gh_gone") return "Le stockage GitHub de l'outil est introuvable. Déconnecte puis reconnecte GitHub.";
     var det = e && !e.status && c && c !== "unavailable" ? " (code : " + c + ")" : e && e.status ? " (GitHub " + e.status + (e.detail ? " : " + e.detail : "") + ")" : e && e.message && c === "unavailable" ? " (" + String(e.message).slice(0, 80) + ")" : "";
-    if (c === "resource_exhausted") return "Trop d'opérations d'un coup. Réessaie dans un instant." + det;
+    if (c === "resource_exhausted") {
+      if (e && e.detail && /pause GitHub/.test(e.detail)) { var mr = Math.max(1, Math.ceil(ghCoolLeft() / 60000)); return "GitHub limite ton compte (trop d'envois). Pause automatique : l'envoi reprend tout seul dans environ " + mr + " min. Tes données restent sur cet appareil."; }
+      return "Trop d'opérations d'un coup. Réessaie dans un instant." + det;
+    }
     if (c === "quota_exceeded" && e.status) return "GitHub refuse un envoi trop gros ou un gist trop plein." + det;
     return "Synchronisation interrompue. Tes séries restent sur cet appareil." + det;
   }
@@ -1430,7 +1433,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
         return r.text().then(function (txt) {
           var m = ""; try { var jj = JSON.parse(txt); m = jj.message || ""; if (jj.errors && jj.errors.length) m += " " + jj.errors.map(function (x) { return typeof x === "string" ? x : (x.field || "") + " " + (x.code || "") + " " + (x.message || ""); }).join("; "); } catch (e) {}
           var er = ghErr(r.status, null, Math.min(w, 180000)); er.status = r.status; er.detail = String(m).slice(0, 220);
-          if (er.code === "resource_exhausted" && /rate limit|abuse|secondary/i.test(m) && !prio) lsSet("qpuc_gh_cool", Date.now() + 8 * 60000);
+          if (er.code === "resource_exhausted" && /rate limit|abuse|secondary/i.test(m) && !prio) { lsSet("qpuc_gh_cool", Date.now() + 8 * 60000); clearTimeout(window.__coolT); window.__coolT = setTimeout(function () { try { pushPending(); } catch (x) {} }, 8 * 60000 + 3000); }
           throw er;
         });
       }
@@ -3210,7 +3213,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 50</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 51</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -4338,6 +4341,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "paste") { var t = document.getElementById("paste"); if (t && t.value.trim()) handleText(t.value); }
     else if (act === "export") { exportDecks(); }
     else if (act === "retry") {
+      if (ghCoolLeft() > 0) { revToast("Pause GitHub : l'envoi reprend tout seul dans environ " + Math.max(1, Math.ceil(ghCoolLeft() / 60000)) + " min."); return; }
       if (DB.coll) pushDecks(S.decks.filter(function (x) { return !x.builtin && !x.synced && !S.up[x.id]; }));
       else { S.sync = { state: "pending", note: "" }; render(); initSync(); }
     }
