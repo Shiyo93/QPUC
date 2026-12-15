@@ -744,3 +744,23 @@
 28/11/2021|Selon l'expression, celui qui vous flatte|RÉPONSE : « dos » (passer la main dans le dos) non entendu clairement (le présentateur semble donner « la Californie » par erreur de transcription) et non retrouvé sur le web
 06/12/2021|Quelle animatrice anime depuis la rentrée|OMISSION : entendu « Quelle animatrice anime depuis la rentrée... est-elle Midi ? on ne va pas se mentir sur RMC... est-ce elle Lefebvre ? est-ce elle Denis ? » entre « l'attraction » et « Au ski », probablement bavardage du présentateur mais peut-être une question
 13/12/2021|Quelle pâte alimentaire porte un nom|LIBELLÉ : voix2 « porte un petit gros tuyau », ancien Whisper « portée à la poudre. Le plus gros tuyau », réponse cannelloni donnée par le présentateur ; formulation exacte incertaine
+12/09/2021|Selon l'expression, quand on a reçu|LIBELLÉ : fin de la question (« œil au beurre ... ») non audible dans la voix2 et absente de l'OCR, reconstituée
+12/09/2021|Qu'est-ce qui est sous le capot|LIBELLÉ : voix2 « sous le capot d'une voiture et de recherche sur internet » (phrase tronquée, réponse moteur)
+20/09/2021|À quelle candidate de Koh-Lanta doit-on|LIBELLÉ : citation « Y a pas de fatigue qui soit » incertaine (voix2 et ancien Whisper concordent mais sans OCR)
+20/09/2021|Selon l'expression, quelle valise garantit l'inviolabilité|LIBELLÉ : voix2 « Selon l'expression Comment est la valise ? qui garantit l'inviolabilité des informations qu'elle contient » reformulé
+22/09/2021|Quelle fête se rapporte au week-end|LIBELLÉ : voix2 « au week-end, dit Pascal » (OCR absent), formulation reconstituée
+22/09/2021|Comment appelait-on la torture que pratiquait|LIBELLÉ : siècle entendu « XIIIe » (voix2 et ancien Whisper) mais OCR illisible, XVe plausible
+23/09/2021|De quelle nationalité sont les Tahitiens|LIBELLÉ : voix2 « Taïciens » (ancien Whisper « taïsciens »), Tahitiens déduit de la réponse Français
+23/09/2021|Quelle arme de jet porte le|LIBELLÉ : voix2 et ancien Whisper « arme de G », « jet » déduit
+04/10/2021|Quel ancien président de la République|LIBELLÉ : voix2 « père de Digy Mosey » (pas d'OCR), nom du DJ Mosey déduit
+05/10/2021|Quel prénom est partagé par les|LIBELLÉ : nom du premier homme politique entendu « Miguel » / « Miguer » (OCR absent), orthographe incertaine
+08/10/2021|De quels personnages de l'Olympe la|LIBELLÉ : voix2 « De quel personnage de l'Olympe la mythologie raconte-t-elle les histoires ? » (singulier incohérent avec la réponse Les dieux)
+08/10/2021|Quelle actrice du cinéma français est|LIBELLÉ : voix2 « Quel membre du cinéma français est à l'affiche » (début de la question reconstitué)
+23/10/2021|Quelle est la couleur du bonnet|LIBELLÉ : voix2 « du bon effet tiche » et ancien Whisper « du bon effet-ti » (objet porté par Slimane incertain, bonnet supposé)
+24/10/2021|Quelle couleur est couramment associée aux|LIBELLÉ : voix2 « fleurs de Jeunet » (OCR absent), genêt supposé (jonquille possible), réponse jaune confirmée
+26/10/2021|Le fleuret et le sabre sont|LIBELLÉ : voix2 « Le sabre, quelle est la troisième arme de l'escrime ? » (début tronqué, fleuret supposé)
+27/10/2021|Le temple romain, encore visible à|LIBELLÉ : voix2 « s'appelle la Maison. Garé ! » (fin de la question coupée, Maison Carrée déduit)
+30/10/2021|Quelle relookeuse du PAF d'origine brésilienne|LIBELLÉ : voix2 « relouqueuse du paf néo brésil » (OCR absent), formulation reconstituée
+30/10/2021|De quel animal la blairelle est-elle|LIBELLÉ : voix2 « blérelle » (OCR illisible), orthographe blairelle supposée
+11/11/2021|Quand on fait tout pour obtenir|LIBELLÉ : voix2 « on dit qu'on fait des pieds et des mains » mêlé à la réponse du présentateur, fin de la question non entendue
+24/11/2021|Quel pain long se situe, au|LIBELLÉ : voix2 « Selon le dictionnaire culinaire. Quel pain long se situe… » (préambule peut-être non lu, écarté)
