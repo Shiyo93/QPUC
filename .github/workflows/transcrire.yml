@@ -1,7 +1,8 @@
 name: Transcrire les vidéos
 on:
-  schedule:
-    - cron: "17 1,7,13,19 * * *"   # 4 fois par jour (heure UTC) : 4 x 10 vidéos = 40 par jour
+  # PAUSE (15/12/2026) : compte Facebook de Flo en vérification, aucune transcription automatique tant qu'il n'a pas dit de reprendre.
+  # schedule:
+  #   - cron: "17 1,7,13,19 * * *"   # 4 fois par jour (heure UTC) : 4 x 10 vidéos = 40 par jour
   push:
     paths: ["videos.txt"]
   workflow_dispatch:
