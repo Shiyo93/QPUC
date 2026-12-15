@@ -3118,6 +3118,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!d) { S.view = "home"; return viewHome(); }
     var h = top('<button class="small quiet" data-act="home">Retour</button>') + "<h1>Modifier la série</h1>" +
       '<p class="lead">' + plural(d.questions.length, "question", "questions") + ".</p>" +
+      '<button class="primary" data-act="browse">📖 Parcourir et modifier les cartes (' + d.questions.length + ")</button>" +
       '<div class="stack"><label class="fld"><span>Nom de la série</span><input type="text" id="ed-name" value="' + esc(ed.name) + '" maxlength="120" autocomplete="off"></label>';
     var fs = folderNames();
     if (ed.folder && fs.indexOf(ed.folder) < 0) fs.push(ed.folder);
@@ -3215,7 +3216,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 54</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 55</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3332,7 +3333,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   function viewSetup() {
     var d = S.deck, total = 0, s = SESS[d.id];
     var h = top('<button class="small quiet" data-act="home">Changer</button>') +
-      '<h1>' + esc(d.name) + '</h1>';
+      '<h1>' + esc(d.name) + '</h1>' +
+      (d.builtin ? "" : '<button class="small" data-act="browse">📖 Parcourir les cartes du deck (' + d.questions.length + ")</button>") + optsHtml();
     if (s && s.tot) h += resumeCard(s, "Partie en cours");
     else { var lk = lsGet("qpuc_last_" + d.id, ""); if (lk && d.questions.some(function (x) { return qKey(x) === lk; })) h += '<div class="resume"><div class="rk">Dernière question ouverte</div><div class="rm">Tu peux la rouvrir, puis continuer au hasard dans ce deck.</div><button class="primary" data-act="one-last" data-id="' + esc(d.id) + '">Rouvrir la dernière question</button></div>'; }
     h += '<p class="lead">' + plural(d.questions.length, "question lue", "questions lues") + '. Coche les manches à travailler. L\'ordre des questions est tiré au sort, toutes manches confondues.' + (s && s.tot ? " Lancer une nouvelle partie remplace la partie en cours." : "") + '</p><div class="chips">';
