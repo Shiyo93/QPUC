@@ -3216,7 +3216,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 56</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 57</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3248,7 +3248,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var slice = res.slice(g.page * PER, g.page * PER + PER), h = "";
     h += '<p class="lead">' + (g.q.trim() ? plural(res.length, "résultat", "résultats") : "Tape un ou plusieurs mots : toutes les cartes qui les contiennent s’affichent.") + "</p>";
     h += '<div class="list">' + slice.map(function (r) {
-      return '<div class="qrow"><div class="qm"><span>' + esc(deckLabel(r.d)) + " · n° " + (r.i + 1) + '</span></div><div class="qt">' + esc(r.x.q || "") + '</div><div class="qa">' + esc(r.x.a || "") + '</div>' +
+      return '<div class="qrow"><div class="qm"><span>' + esc(deckLabel(r.d)) + " · n° " + (r.i + 1) + starsTag(r.x) + '</span></div><div class="qt">' + esc(r.x.q || "") + '</div><div class="qa">' + esc(r.x.a || "") + '</div>' +
         '<div class="qm"><button class="small quiet" data-act="gs-edit" data-d="' + esc(r.d.id) + '" data-k="' + r.i + '">Modifier</button>' + (inRevision(r.x) ? '<button class="small quiet" disabled>✓ Dans Révision</button>' : '<button class="small quiet" data-act="gs-rev" data-d="' + esc(r.d.id) + '" data-k="' + r.i + '">＋ Révision</button>') + '<button class="small quiet" data-act="gs-deck" data-d="' + esc(r.d.id) + '">Ouvrir le deck</button></div></div>';
     }).join("") + "</div>";
     if (pages > 1) h += '<div class="pager"><button class="small quiet" data-act="gs-prev"' + (g.page ? "" : " disabled") + '>Précédent</button><span>' + (g.page + 1) + " / " + pages + '</span><button class="small quiet" data-act="gs-next"' + (g.page < pages - 1 ? "" : " disabled") + '>Suivant</button></div>';
@@ -3276,7 +3276,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += '<div class="list">' + slice.map(function (i) {
       var x = d.questions[i];
       return '<div class="qrow"><div class="qt">' + (x.qi ? imgTag(x.qi, "mini", "Image de la question") : "") + esc(x.q) + '</div><div class="qa">' + (x.ai ? imgTag(x.ai, "mini", "Image de la réponse") : "") + esc(x.a) + '</div>' +
-        '<div class="qm"><span>n° ' + (i + 1) + (rateOf(RD(d), x) != null ? " · note " + rateOf(RD(d), x) : "") + (x.p ? " · " + plural(x.p, "pt", "pts") : "") + '</span><button class="small quiet" data-act="copy" data-s="b" data-w="q" data-k="' + i + '">Copier Q</button><button class="small quiet" data-act="copy" data-s="b" data-w="a" data-k="' + i + '">Copier R</button><button class="small" data-act="qedit" data-i="' + i + '">Modifier</button></div></div>';
+        '<div class="qm"><span>n° ' + (i + 1) + starsTag(x) + (rateOf(RD(d), x) != null ? " · note " + rateOf(RD(d), x) : "") + (x.p ? " · " + plural(x.p, "pt", "pts") : "") + '</span><button class="small quiet" data-act="copy" data-s="b" data-w="q" data-k="' + i + '">Copier Q</button><button class="small quiet" data-act="copy" data-s="b" data-w="a" data-k="' + i + '">Copier R</button><button class="small" data-act="qedit" data-i="' + i + '">Modifier</button></div></div>';
     }).join("") + "</div>";
     if (!slice.length) h += '<p class="lead">Aucune question ne correspond.</p>';
     if (pages > 1) {
@@ -3853,6 +3853,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     return e && e[2] === 1 ? '<div class="badge-again" style="background:#e3f4e8;color:#14683a;border-color:#14683a" role="status">★ Maîtrisée</div>'
       : '<div class="badge-again" style="background:#eef0fb;color:#2340c4;border-color:#2340c4" role="status">' + starsOf(e ? e[0] : 0) + " " + (e ? e[0] : 0) + "/" + MAST_N + "</div>";
   }
+  function starsTag(q) { var e = mastMap()[revKey(q)]; return e ? ' · ' + (e[2] === 1 ? '★★★ maîtrisée' : starsOf(e[0]) + ' ' + e[0] + '/' + MAST_N) : ''; }
   function isMast(q) { var e = mastMap()[revKey(q)]; return !!(e && e[2] === 1); }
   // les cartes maîtrisées retombent rarement : dans le tirage au hasard (1 chance sur 8) et dans une partie du deck Révision (1 sur 5)
   function pickWeighted(pool) {
