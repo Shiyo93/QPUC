@@ -2120,7 +2120,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (c === "1" || c === "0") { S.bm[k] = c === "1" ? 1 : 0; S.bshown[k] = true; }
     }
   }
-  function markCard(k, ok) { S.bm[k] = ok ? 1 : 0; S.bshown[k] = true; saveSession(); render(); }
+  function markCard(k, ok) { try { var q0 = S.queue[S.i + k]; if (q0 && S.bm[k] !== (ok ? 1 : 0)) { var e0 = mastMap()[revKey(q0)], n0 = e0 ? e0[0] : 0; revToast(ok ? (n0 + 1 >= MAST_N ? "★★★ Maîtrisée" : "Trouvé ✓ · " + starsOf(n0 + 1) + " (" + (n0 + 1) + "/" + MAST_N + ")") : "Raté · à retenter"); } } catch (er) {} S.bm[k] = ok ? 1 : 0; S.bshown[k] = true; saveSession(); render(); }
   function revealCard(k) { S.bshown[k] = true; render(); }
   function revealAll() { for (var k = 0; k < pageSize(); k++) S.bshown[k] = true; render(); }
   function validateBatch() {
@@ -3216,7 +3216,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 57</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 58</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3663,7 +3663,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       h += '<div class="mcard' + (missed ? " retry" : "") + (mk === 1 ? " ok" : mk === 0 ? " ko" : "") + '">' +
         '<div class="mhead"><span class="mn">' + (k + 1) + "</span>" +
         (missed ? '<span class="badge-again" role="status"><span aria-hidden="true">↻</span> ' + (missed > 1 ? "Déjà ratée " + missed + " fois" : "Déjà ratée") + "</span>" : "") +
-        mastBadge(q) + '<span class="mk2">' + secLabel(q.s) + "</span>" + (q.p ? '<span class="mp">' + q.p + " pt" + (q.p > 1 ? "s" : "") + "</span>" : "") + "</div>" +
+        mastBadge(q, mk) + (mk === 0 ? '<span class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</span>' : "") + '<span class="mk2">' + secLabel(q.s) + "</span>" + (q.p ? '<span class="mp">' + q.p + " pt" + (q.p > 1 ? "s" : "") + "</span>" : "") + "</div>" +
         originLine(q) + (theme || tlmRank(q) ? '<div class="theme">' + (theme ? "<b>" + (q.s === "quatre" ? "Thème" : "Sujet") + "</b>" + esc(theme) + " " : "") + rankHtml(q) + "</div>" : "") +
         (q.q ? '<div class="mq">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
       if (shown) {
@@ -3846,9 +3846,13 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (!ok && was) revToast("Ratée : elle n'est plus maîtrisée, à retravailler");
   }
   function starsOf(n) { n = Math.max(0, Math.min(MAST_N, n)); return new Array(n + 1).join("★") + new Array(MAST_N - n + 1).join("☆"); }
-  function mastBadge(q) {
+  function mastBadge(q, mk) {
     if (!q || !(q.q || q.qi)) return "";
     var e = mastMap()[revKey(q)];
+    if (mk === 1 || mk === 0) {   // aperçu immédiat d'une note posée sur la page, avant « Page suivante »
+      var n0 = e ? e[0] : 0, n1 = mk === 1 ? Math.min(MAST_N, n0 + 1) : 0;
+      e = [n1, 0, n1 >= MAST_N ? 1 : 0];
+    }
     if (!e && !inRevision(q)) return "";
     return e && e[2] === 1 ? '<div class="badge-again" style="background:#e3f4e8;color:#14683a;border-color:#14683a" role="status">★ Maîtrisée</div>'
       : '<div class="badge-again" style="background:#eef0fb;color:#2340c4;border-color:#2340c4" role="status">' + starsOf(e ? e[0] : 0) + " " + (e ? e[0] : 0) + "/" + MAST_N + "</div>";
