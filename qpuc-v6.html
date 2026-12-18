@@ -2602,6 +2602,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     if (!S.br || S.br.id !== deck.id || !keepQ) S.br = { id: deck.id, q: "", page: 0 };
     render(); window.scrollTo(0, 0);
   }
+  function deckTxt(d) { return d.questions.map(function (x) { return String(x.q || "").replace(/\s+/g, " ").trim() + "\t" + String(x.a || "").replace(/\s+/g, " ").trim(); }).join("\n"); }
+  function saveTxt(name, text) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + text], { type: "text/plain;charset=utf-8" })); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+    revToast("Fichier texte téléchargé");
+  }
   function brFiltered(d) {
     var q = norm(S.br.q).trim(), out = [];
     if (S.br.norev) {   // cartes dont la carte « inverse » (réponse → question) n'existe pas dans le deck
@@ -3114,7 +3122,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += cartePanel();
     h += ghPanel();
     h += '<details id="d-backup"><summary>Sauvegarde</summary><div class="stack"><p class="lead">Enregistre tes séries dans un fichier .json, puis charge ce fichier avec le bouton « Choisir des fichiers » sur un autre appareil ou une autre copie de la page.</p>' +
-      '<button data-act="export">Sauvegarder mes séries</button></div></details>';
+      '<button data-act="export">Sauvegarder mes séries</button><button class="quiet" data-act="txt-all">⬇ Télécharger tous mes decks en texte (.txt)</button></div></details>';
     return h;
   }
 
@@ -3221,7 +3229,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 59</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 60</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3270,6 +3278,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       '<label class="btn quiet addfile">Ajouter des questions depuis un fichier<input type="file" id="file-add" multiple' + (S.busy ? " disabled" : "") + ' hidden></label>' +
       '<details id="d-addp"><summary>Coller des questions</summary><div class="stack"><textarea id="addp" rows="5" placeholder="Une question et sa réponse par ligne">' + esc(S.br.paste || "") + '</textarea>' + sqSelect() + '<button data-act="addp">Ajouter ces questions</button></div></details></div>';
     h += '<label class="fld"><span>Rechercher dans les questions et les réponses</span><input type="text" id="br-q" value="' + esc(S.br.q) + '" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex. héron"></label>';
+    h += '<button class="quiet small" data-act="txt-deck">⬇ Télécharger ce deck en texte (.txt)</button>';
     h += '<button class="quiet small" data-act="br-norev">' + (S.br.norev ? "Afficher toutes les cartes" : "Chercher les cartes sans leur inverse (aller ↔ retour)") + "</button>";
     h += '<div id="br-out">' + brOut(d) + "</div>";
     return h;
@@ -3286,7 +3295,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     }).join("") + "</div>";
     if (!slice.length) h += '<p class="lead">Aucune question ne correspond.</p>';
     if (pages > 1) {
-      h += '<div class="pager"><button class="small quiet" data-act="pg-prev"' + (S.br.page ? "" : " disabled") + '>Précédent</button><span>' + (S.br.page + 1) + " / " + pages + '</span><button class="small quiet" data-act="pg-next"' + (S.br.page < pages - 1 ? "" : " disabled") + '>Suivant</button></div>';
+      h += '<div class="pager"><button class="small quiet" data-act="pg-prev"' + (S.br.page ? "" : " disabled") + '>Précédent</button><span><input type="number" id="br-pg" min="1" max="' + pages + '" value="' + (S.br.page + 1) + '" inputmode="numeric" style="width:64px;text-align:center"> / ' + pages + ' <button class="small quiet" data-act="pg-go">Aller</button></span><button class="small quiet" data-act="pg-next"' + (S.br.page < pages - 1 ? "" : " disabled") + '>Suivant</button></div>';
     }
     return h;
   }
@@ -4200,6 +4209,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       if (di >= 0) { S.notice = ""; openQEdit(S.deck, di, "play"); }
     }
     else if (act === "pg-prev") { S.br.page = Math.max(0, S.br.page - 1); render(); window.scrollTo(0, 0); }
+    else if (act === "pg-go") { var pgi = document.getElementById("br-pg"), pn = pgi ? parseInt(pgi.value, 10) : NaN; if (pn >= 1) { S.br.page = pn - 1; render(); window.scrollTo(0, 0); } }
+    else if (act === "txt-deck") { if (S.deck) saveTxt("QPUC - " + S.deck.name + ".txt", deckTxt(S.deck)); }
+    else if (act === "txt-all") { saveTxt("QPUC - tous mes decks.txt", S.decks.filter(function (d) { return !d.builtin && d.questions.length; }).map(function (d) { return "=== " + d.name + " ===\n" + deckTxt(d); }).join("\n\n")); }
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
     else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
@@ -4378,6 +4390,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var t = e.target;
     if (t.id === "file") { handleFiles(t.files); t.value = ""; }
     else if (t.id === "file-add") { addFromFiles(t.files); t.value = ""; }
+    else if (t.id === "br-pg" && S.br) { var pn2 = parseInt(t.value, 10); if (pn2 >= 1) { S.br.page = pn2 - 1; render(); window.scrollTo(0, 0); } }
     else if (t.getAttribute && t.getAttribute("data-act") === "rev-auto") { lsSet("qpuc_rev_auto", !!t.checked); }
     else if (t.getAttribute && t.getAttribute("data-act") === "one-keep") { lsSet("qpuc_retry_on", !!t.checked); }
     else if (t.getAttribute && t.getAttribute("data-act") === "one-origin") { lsSet("qpuc_show_origin", !!t.checked); render(); }
