@@ -952,5 +952,14 @@
   "id": "mxuuvzdcuv6",
   "at": "2026-12-19T20:14:53.136Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quel homme politique italien, gendre de Mussolini, fut fusillé en 1944?",
+  "a": "Galéazzo Ciano",
+  "from": "Kimchi 2",
+  "s": "neuf",
+  "id": "mxuuwbc05mm",
+  "at": "2026-12-19T20:15:08.640Z",
+  "etat": "a_traiter"
  }
 ]
