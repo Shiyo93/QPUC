@@ -1071,5 +1071,20 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mxv2xuzg",
+  "at": "2026-12-20T00:00:17.692Z",
+  "q": "A quelle guerre antique associe-t-on à ces personnalités Domitien, Trajan et Décébale ?",
+  "a": "Guerres daciques",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Guerres daciques"
+   ]
+  }
  }
 ]
