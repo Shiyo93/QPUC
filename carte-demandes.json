@@ -1116,5 +1116,20 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "my0nd0v8",
+  "at": "2026-12-23T21:30:48.356Z",
+  "q": "Combien de côtés un heptagone possède-t-il ?",
+  "a": "7",
+  "note": "",
+  "frise": false,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "heptagone"
+   ],
+   "a": []
+  }
  }
 ]
