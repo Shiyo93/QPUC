@@ -1101,5 +1101,20 @@
     "Edgar Degas"
    ]
   }
+ },
+ {
+  "id": "my0n9qqv",
+  "at": "2026-12-23T21:28:15.271Z",
+  "q": "Combien de membres composaient le groupe \"Téléphone\" ?",
+  "a": "4",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "groupe \"Téléphone"
+   ],
+   "a": []
+  }
  }
 ]
