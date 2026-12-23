@@ -3229,7 +3229,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   if (window.visualViewport) window.visualViewport.addEventListener("resize", function () { var a = document.activeElement; if (a && a.classList && a.classList.contains("cbi")) cbFit(a); });
   function toolsHtml() {
     if (!S.decks.length) return "";
-    return '<div class="card tools2"><div class="kind">Outils · version 60</div><div class="stack">' + syncDiagHtml() +
+    return '<div class="card tools2"><div class="kind">Outils · version 61</div><div class="stack">' + syncDiagHtml() +
       '<div class="row" style="flex-wrap:wrap"><button class="small" data-act="gs-open">🔎 Rechercher des cartes</button><button class="small" data-act="qa-open">＋ Ajouter une carte</button><button class="small" data-act="prep-import">⬇ Importer les decks préparés</button></div>' +
       '<label class="fld"><span>Étudier un deck</span>' + deckCombo("study-sel", S.lastStudy || "", true, "Écris ou choisis un deck…") + "</label>" + (S.studyMsg ? '<p class="lead">' + esc(S.studyMsg) + "</p>" : "") +
       '<button class="primary" data-act="study-go">Étudier ce deck</button></div></div>';
@@ -3803,7 +3803,14 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     try { statePush(); } catch (e) {}
   }
   function retryMap() { return lsGet("qpuc_retry", {}); }
-  function retryCount(deckId) { var R = retryMap(), n = 0; for (var k in R) if (R[k] === deckId) n++; return n; }
+  function retryCount(deckId) { return retryPool(deckId).length; }
+  function retryPurge() {   // retire les entrées « à retenter » dont la carte n'existe plus dans son deck (modifiée/supprimée)
+    var R = retryMap(), live = {}, ts = lsGet("qpuc_retry_ts", {}), n = 0, have = {};
+    S.decks.forEach(function (d) { have[d.id] = 1; d.questions.forEach(function (q) { live[qKey(q) + "@" + d.id] = 1; }); });
+    for (var k in R) if (have[R[k]] && !live[k + "@" + R[k]]) { delete R[k]; ts[k] = ["", Date.now()]; n++; }
+    if (n) { lsSet("qpuc_retry", R); lsSet("qpuc_retry_ts", ts); try { statePush(); } catch (e) {} }
+    return n;
+  }
   function retryPool(deckId) {
     var R = retryMap(), o = [];
     S.decks.forEach(function (d) { if (deckId && d.id !== deckId) return; d.questions.forEach(function (q) { if (R[qKey(q)] === d.id) o.push(q); }); });
@@ -4313,6 +4320,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "setup") { openSetup(S.deck); }
     else if (act === "go") { startFromSetup(); }
     else if (act === "resume") { resume(id); }
+    else if (act === "one-retry" && !retryPool(b.getAttribute("data-d") || "").length) { var pn3 = retryPurge(); revToast(pn3 ? "Rien à retenter : " + pn3 + " ancienne(s) entrée(s) nettoyée(s) (cartes modifiées ou supprimées)." : "Rien à retenter pour le moment."); render(); }
     else if (act === "one-start" || act === "one-retry") { S.one = { q: null, seen: new Set(), cnt: 1, ok: 0, lap: 0, again: [], retry: act === "one-retry", deck: b.getAttribute("data-d") || "", folder: b.hasAttribute("data-fo") ? b.getAttribute("data-fo") : undefined };
       (function () { var P = lsGet("qpuc_pend", null), o0 = S.one; if (!P || P.sc !== oneScope(o0)) return; var all0 = o0.retry ? retryPool(o0.deck) : oneAll(o0.folder, o0.only), q0 = all0.filter(function (x) { return qKey(x) === P.k; })[0]; if (q0) { o0.q = q0; o0.seen.add(q0); o0.n = all0.length; o0.shown = false; o0.resumed = true; } })();
       if (!S.one.q) oneNext(); S.view = S.one && S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); }
