@@ -988,5 +988,14 @@
   "id": "my0lxjnwkdb",
   "at": "2026-12-23T20:50:46.604Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "Quel nom porte l'opération chirurgicale consistant à remodeler le nez ?",
+  "a": "rhinoplastie",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "my0mpq5leg9",
+  "at": "2026-12-23T21:12:41.386Z",
+  "etat": "a_traiter"
  }
 ]
