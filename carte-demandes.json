@@ -1086,5 +1086,20 @@
     "Guerres daciques"
    ]
   }
+ },
+ {
+  "id": "my0lx0bc",
+  "at": "2026-12-23T20:50:21.528Z",
+  "q": "1830, quel peintre réalise le tableau «danseuses bleues» ?",
+  "a": "Edgar Degas",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [],
+   "a": [
+    "Edgar Degas"
+   ]
+  }
  }
 ]
