@@ -979,5 +979,14 @@
   "id": "my0iug0wri3",
   "at": "2026-12-23T19:24:23.072Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "En 1890, quel peintre réalise le tableau «danseuses bleues» ?",
+  "a": "Edgar Degas",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "my0lxjnwkdb",
+  "at": "2026-12-23T20:50:46.604Z",
+  "etat": "a_traiter"
  }
 ]
