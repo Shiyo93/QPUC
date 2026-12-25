@@ -1,0 +1,2205 @@
+{
+ "coup_fatal": [
+  {
+   "t": 2079,
+   "q": "Quel groupe américain est emmené par William et Fergie ?"
+  },
+  {
+   "t": 2087,
+   "q": "Sur le Tour de France, combien de jours Raymond Poulidor a-t-il porté le maillot jaune ?"
+  },
+  {
+   "t": 2091,
+   "q": "Que mange un animal ruminant ?"
+  },
+  {
+   "t": 2097,
+   "q": "A ee w'}: sb he vu Quel lien Sért-on fortement autour d'un membre pour stopper une hémorragie ?"
+  },
+  {
+   "t": 2111,
+   "q": "Le 4. ANT Er LA AL Quel tonneau pouvant contenir plusieurs milliers de litres a un nom de phénomène météo ?"
+  },
+  {
+   "t": 2119,
+   "q": "Combien de pièces vivre un studio comporte:t-il ?"
+  },
+  {
+   "t": 2131,
+   "q": "En BD, de qui Marie-Lou Dubouchon est-elle là grande soeur ?"
+  }
+ ],
+ "intro": [],
+ "url": "https://www.facebook.com/pascal.aubert.3388/videos/589237859614000/?idorvanity=1544969725524010",
+ "label": "11/09/2022",
+ "titre": "Facebook",
+ "date_emission": "2022-09-11",
+ "mise_en_ligne": "",
+ "voix": [
+  {
+   "t": 1480,
+   "text": "Yaw !"
+  },
+  {
+   "t": 1481,
+   "text": "Elouard Yacquain !"
+  },
+  {
+   "t": 1484,
+   "text": "Stéphane !"
+  },
+  {
+   "t": 1485,
+   "text": "Entresse !"
+  },
+  {
+   "t": 1486,
+   "text": "Entresse, bonne réponse !"
+  },
+  {
+   "t": 1488,
+   "text": "Elyse !"
+  },
+  {
+   "t": 1489,
+   "text": "Elyse !"
+  },
+  {
+   "t": 1493,
+   "text": "Elyse !"
+  },
+  {
+   "t": 1495,
+   "text": "Elisa !"
+  },
+  {
+   "t": 1496,
+   "text": "En boule !"
+  },
+  {
+   "t": 1497,
+   "text": "Oui !"
+  },
+  {
+   "t": 1503,
+   "text": "Vous voyez, je..."
+  },
+  {
+   "t": 1505,
+   "text": "Je vois ça, j'ai envie de peindre de fromage de beurre."
+  },
+  {
+   "t": 1509,
+   "text": "Yannice !"
+  },
+  {
+   "t": 1510,
+   "text": "Je vais dire en épis."
+  },
+  {
+   "t": 1513,
+   "text": "Ben, en épis."
+  },
+  {
+   "t": 1514,
+   "text": "Oui."
+  },
+  {
+   "t": 1521,
+   "text": "Stéphane."
+  },
+  {
+   "t": 1521,
+   "text": "En eau."
+  },
+  {
+   "t": 1523,
+   "text": "En eau."
+  },
+  {
+   "t": 1526,
+   "text": "Oui, Stéphane, comme le bretzel."
+  },
+  {
+   "t": 1528,
+   "text": "Ah ben oui, y a du pas en eau."
+  },
+  {
+   "t": 1530,
+   "text": "Oui."
+  },
+  {
+   "t": 1532,
+   "text": "Elyse Ar."
+  },
+  {
+   "t": 1533,
+   "text": "En chandelle."
+  },
+  {
+   "t": 1535,
+   "text": "En chandelle, ça devient plus compliqué."
+  },
+  {
+   "t": 1539,
+   "text": "Ça n'existe pas."
+  },
+  {
+   "t": 1541,
+   "text": "Aïe, aïe, aïe, aïe, aïe."
+  },
+  {
+   "t": 1543,
+   "text": "En revanche, en marguerite."
+  },
+  {
+   "t": 1545,
+   "text": "Oui, c'est vraiment..."
+  },
+  {
+   "t": 1546,
+   "text": "Pas en fleur."
+  },
+  {
+   "t": 1547,
+   "text": "Voilà, exactement."
+  },
+  {
+   "t": 1548,
+   "text": "Ça, c'est très, très, très joli."
+  },
+  {
+   "t": 1550,
+   "text": "En tourbillon."
+  },
+  {
+   "t": 1551,
+   "text": "En tourbillon, et c'est un pain enroulé."
+  },
+  {
+   "t": 1553,
+   "text": "Oui, de temps en temps, on l'a en tourbillon."
+  },
+  {
+   "t": 1555,
+   "text": "Ou même en pain en raisin."
+  },
+  {
+   "t": 1557,
+   "text": "Elisa, pas de chandelle, c'est vous qui passez à l'orange."
+  },
+  {
+   "t": 1560,
+   "text": "Yannice, on sort bien du côté de la garde, il prend garde."
+  },
+  {
+   "t": 1563,
+   "text": "Vous restez au revoir."
+  },
+  {
+   "t": 1564,
+   "text": "Ça va bien pour vous, hein ?"
+  },
+  {
+   "t": 1565,
+   "text": "Génial."
+  },
+  {
+   "t": 1566,
+   "text": "Votre copine, elle est deux pouces levées."
+  },
+  {
+   "t": 1568,
+   "text": "Oui."
+  },
+  {
+   "t": 1569,
+   "text": "Super mimi."
+  },
+  {
+   "t": 1570,
+   "text": "Et elle, elle est douée en cœur."
+  },
+  {
+   "t": 1572,
+   "text": "Question maintenant,"
+  },
+  {
+   "t": 1573,
+   "text": "quelle fonction a été occupée par une femme"
+  },
+  {
+   "t": 1575,
+   "text": "au moins une fois sous la 5e République ?"
+  },
+  {
+   "t": 1581,
+   "text": "Premier ministre, maire de l'île,"
+  },
+  {
+   "t": 1583,
+   "text": "ministre de la Défense, Gardéso,"
+  },
+  {
+   "t": 1585,
+   "text": "présidente du Sénat,"
+  },
+  {
+   "t": 1586,
+   "text": "porte-parole du gouvernement,"
+  },
+  {
+   "t": 1588,
+   "text": "ministre de l'économie,"
+  },
+  {
+   "t": 1590,
+   "text": "Elisa."
+  },
+  {
+   "t": 1592,
+   "text": "Je dirais porte-parole du gouvernement."
+  },
+  {
+   "t": 1597,
+   "text": "Je pense que vous avez raison."
+  },
+  {
+   "t": 1599,
+   "text": "Oui."
+  },
+  {
+   "t": 1600,
+   "text": "La dernière en date, Olivia Grégoire,"
+  },
+  {
+   "t": 1604,
+   "text": "ici, pour Tendial."
+  },
+  {
+   "t": 1606,
+   "text": "Yannice."
+  },
+  {
+   "t": 1608,
+   "text": "Je vais dire premier ministre."
+  },
+  {
+   "t": 1613,
+   "text": "Évidemment."
+  },
+  {
+   "t": 1615,
+   "text": "Les a bêtes bornes."
+  },
+  {
+   "t": 1617,
+   "text": "Alors, qui est ?"
+  },
+  {
+   "t": 1619,
+   "text": "Stéphane."
+  },
+  {
+   "t": 1620,
+   "text": "ministre de la Défense."
+  },
+  {
+   "t": 1622,
+   "text": "Vous l'avez ?"
+  },
+  {
+   "t": 1623,
+   "text": "Maman."
+  },
+  {
+   "t": 1624,
+   "text": "Michel Alliot-Marie."
+  },
+  {
+   "t": 1626,
+   "text": "Oui, il y en a une autre, je pense."
+  },
+  {
+   "t": 1628,
+   "text": "Oui, il y a aussi eu Florence Marie."
+  },
+  {
+   "t": 1632,
+   "text": "Élise."
+  },
+  {
+   "t": 1634,
+   "text": "Je vais tenter présidente du Sénat."
+  },
+  {
+   "t": 1637,
+   "text": "Alors, effectivement,"
+  },
+  {
+   "t": 1638,
+   "text": "au jeun dernier, Yael Bronpiver"
+  },
+  {
+   "t": 1640,
+   "text": "a été élu présidente"
+  },
+  {
+   "t": 1642,
+   "text": "de l'Assemblée nationale,"
+  },
+  {
+   "t": 1644,
+   "text": "mais là, on parle bien du Sénat."
+  },
+  {
+   "t": 1646,
+   "text": "Là, yai, yai, yai, yai."
+  },
+  {
+   "t": 1648,
+   "text": "N'a pas."
+  },
+  {
+   "t": 1650,
+   "text": "Merde-l'île, Martin Aubry."
+  },
+  {
+   "t": 1652,
+   "text": "Bien oui."
+  },
+  {
+   "t": 1653,
+   "text": "Évidemment, ministre de l'économie,"
+  },
+  {
+   "t": 1655,
+   "text": "Christine Lagarde."
+  },
+  {
+   "t": 1656,
+   "text": "Absolument."
+  },
+  {
+   "t": 1657,
+   "text": "Gardé-saut."
+  },
+  {
+   "t": 1659,
+   "text": "Elisabeth Gigu."
+  },
+  {
+   "t": 1660,
+   "text": "Elisabeth Gigu."
+  },
+  {
+   "t": 1661,
+   "text": "Bien joué, Stéphane, effectivement."
+  },
+  {
+   "t": 1663,
+   "text": "Oui, entre autres."
+  },
+  {
+   "t": 1664,
+   "text": "Je suis désolé,"
+  },
+  {
+   "t": 1665,
+   "text": "pas de présidente du Sénat."
+  },
+  {
+   "t": 1666,
+   "text": "La jolie Elisa,"
+  },
+  {
+   "t": 1668,
+   "text": "la sympathique Elisa,"
+  },
+  {
+   "t": 1670,
+   "text": "était des lindes de Tarnos"
+  },
+  {
+   "t": 1672,
+   "text": "avec toutes les copines"
+  },
+  {
+   "t": 1673,
+   "text": "en passant rouge."
+  },
+  {
+   "t": 1676,
+   "text": "Et malheureusement,"
+  },
+  {
+   "t": 1678,
+   "text": "qui est des rouges, je dis."
+  },
+  {
+   "t": 1680,
+   "text": "Oui."
+  },
+  {
+   "t": 1682,
+   "text": "Elisa,"
+  },
+  {
+   "t": 1684,
+   "text": "Yannis d'un côté,"
+  },
+  {
+   "t": 1686,
+   "text": "fiancé de la semaine dernière,"
+  },
+  {
+   "t": 1688,
+   "text": "où Stéphane de l'autre,"
+  },
+  {
+   "t": 1690,
+   "text": "amoureux depuis 27 ans"
+  },
+  {
+   "t": 1692,
+   "text": "d'un caporal chef"
+  },
+  {
+   "t": 1694,
+   "text": "du côté de Saint-Dizier."
+  },
+  {
+   "t": 1696,
+   "text": "Qui choisissez-vous ?"
+  },
+  {
+   "t": 1698,
+   "text": "Je choisis Stéphane."
+  },
+  {
+   "t": 1700,
+   "text": "Ah bah, c'est bonne journée."
+  },
+  {
+   "t": 1702,
+   "text": "C'est dimanche, on va choisir le roi."
+  },
+  {
+   "t": 1704,
+   "text": "Attention,"
+  },
+  {
+   "t": 1706,
+   "text": "les thèmes tout à l'heure, comme vous le savez,"
+  },
+  {
+   "t": 1708,
+   "text": "étaient"
+  },
+  {
+   "t": 1710,
+   "text": "les petits sushis"
+  },
+  {
+   "t": 1712,
+   "text": "de la vie."
+  },
+  {
+   "t": 1713,
+   "text": "Des petits sushis de la vie."
+  },
+  {
+   "t": 1715,
+   "text": "Les sushis vous ont réussi, d'ailleurs,"
+  },
+  {
+   "t": 1717,
+   "text": "avec Fukushima, c'est ça ?"
+  },
+  {
+   "t": 1718,
+   "text": "C'est ça."
+  },
+  {
+   "t": 1719,
+   "text": "Et vous aviez cette référence culturelle,"
+  },
+  {
+   "t": 1721,
+   "text": "historique."
+  },
+  {
+   "t": 1723,
+   "text": "Oui."
+  },
+  {
+   "t": 1724,
+   "text": "Et maintenant, quand on parle de la vie,"
+  },
+  {
+   "t": 1727,
+   "text": "on va partir"
+  },
+  {
+   "t": 1729,
+   "text": "sur la vie animal."
+  },
+  {
+   "t": 1732,
+   "text": "Je vois des animaux solitaires."
+  },
+  {
+   "t": 1734,
+   "text": "Je vois des animaux"
+  },
+  {
+   "t": 1737,
+   "text": "en colonais."
+  },
+  {
+   "t": 1739,
+   "text": "Je vois des animaux"
+  },
+  {
+   "t": 1743,
+   "text": "en meutes."
+  },
+  {
+   "t": 1745,
+   "text": "Et je vois des animaux"
+  },
+  {
+   "t": 1747,
+   "text": "en familles."
+  },
+  {
+   "t": 1750,
+   "text": "Restez avec nous, Stéphane,"
+  },
+  {
+   "t": 1752,
+   "text": "à votre avis,"
+  },
+  {
+   "t": 1754,
+   "text": "que sont majoritairement"
+  },
+  {
+   "t": 1756,
+   "text": "les chats."
+  },
+  {
+   "t": 1761,
+   "text": "Ce sont des animaux solitaires."
+  },
+  {
+   "t": 1763,
+   "text": "On a toujours peur des petits pièges."
+  },
+  {
+   "t": 1768,
+   "text": "23e participation pour vous."
+  },
+  {
+   "t": 1772,
+   "text": "Est-ce qu'il y a un piège là-dessus"
+  },
+  {
+   "t": 1774,
+   "text": "ou pas ?"
+  },
+  {
+   "t": 1776,
+   "text": "Elisa..."
+  },
+  {
+   "t": 1778,
+   "text": "Ça sent pas bon pour moi, là ?"
+  },
+  {
+   "t": 1780,
+   "text": "Non, je sais pas, je vous demande"
+  },
+  {
+   "t": 1782,
+   "text": "votre avis, parce que c'est vrai que"
+  },
+  {
+   "t": 1784,
+   "text": "ce qui peut paraître évident dans notre"
+  },
+  {
+   "t": 1786,
+   "text": "émission peut être totalement"
+  },
+  {
+   "t": 1788,
+   "text": "désarsonnant quand la réponse s'allume."
+  },
+  {
+   "t": 1790,
+   "text": "Oui, j'aurais dit solitaire, aussi, donc..."
+  },
+  {
+   "t": 1792,
+   "text": "Max."
+  },
+  {
+   "t": 1794,
+   "text": "Yannis."
+  },
+  {
+   "t": 1796,
+   "text": "Moi, j'aurais peut-être hésité, quand même,"
+  },
+  {
+   "t": 1798,
+   "text": "avec des animaux en famille."
+  },
+  {
+   "t": 1800,
+   "text": "Je sais, ouais, je sais pas."
+  },
+  {
+   "t": 1802,
+   "text": "Le coût de la famille, c'est peut-être"
+  },
+  {
+   "t": 1804,
+   "text": "aussi une piste"
+  },
+  {
+   "t": 1806,
+   "text": "avec son bras."
+  },
+  {
+   "t": 1808,
+   "text": "Moi, je voyais bien aussi des animaux en meutes,"
+  },
+  {
+   "t": 1810,
+   "text": "vu que c'est..."
+  },
+  {
+   "t": 1812,
+   "text": "J'en ai plusieurs à la maison, ils sont jamais ensemble."
+  },
+  {
+   "t": 1814,
+   "text": "J'ai 2-3 chats à la maison et..."
+  },
+  {
+   "t": 1816,
+   "text": "Jamais 2 ou 3 ?"
+  },
+  {
+   "t": 1818,
+   "text": "Des fois, j'en ai un 3e qui vient."
+  },
+  {
+   "t": 1820,
+   "text": "Mais j'en ai 2, ils sont"
+  },
+  {
+   "t": 1822,
+   "text": "toujours séparés, là"
+  },
+  {
+   "t": 1824,
+   "text": "dans leur coin."
+  },
+  {
+   "t": 1826,
+   "text": "Et si la petite challe vient"
+  },
+  {
+   "t": 1828,
+   "text": "dans le giron du vieux, il la dégauche,"
+  },
+  {
+   "t": 1830,
+   "text": "quoi."
+  },
+  {
+   "t": 1832,
+   "text": "Là,"
+  },
+  {
+   "t": 1834,
+   "text": "c'est vraiment une question"
+  },
+  {
+   "t": 1836,
+   "text": "un petit peu touchie et délicate."
+  },
+  {
+   "t": 1838,
+   "text": "Est-ce que vous allez rester"
+  },
+  {
+   "t": 1840,
+   "text": "avec nous ? Tout le monde se rue"
+  },
+  {
+   "t": 1842,
+   "text": "sur vous aujourd'hui."
+  },
+  {
+   "t": 1844,
+   "text": "Second duel."
+  },
+  {
+   "t": 1846,
+   "text": "La réponse"
+  },
+  {
+   "t": 1848,
+   "text": "est après ceci."
+  },
+  {
+   "t": 1850,
+   "text": "Bon dimanche à tous, j'espère que vous allez bien."
+  },
+  {
+   "t": 1868,
+   "text": "Nous, on se pose"
+  },
+  {
+   "t": 1870,
+   "text": "des questions."
+  },
+  {
+   "t": 1872,
+   "text": "Est-ce que l'on va perdre Séphane aujourd'hui dimanche ?"
+  },
+  {
+   "t": 1874,
+   "text": "La question était que sont majoritairement"
+  },
+  {
+   "t": 1876,
+   "text": "les chats"
+  },
+  {
+   "t": 1878,
+   "text": "des animaux solitaires ?"
+  },
+  {
+   "t": 1880,
+   "text": "Les enfants se posent la question."
+  },
+  {
+   "t": 1882,
+   "text": "Tous les enfants se posent la question."
+  },
+  {
+   "t": 1884,
+   "text": "Des animaux en colonie, des animaux en meutes,"
+  },
+  {
+   "t": 1886,
+   "text": "des animaux en famille."
+  },
+  {
+   "t": 1888,
+   "text": "Amoureux solitaires."
+  },
+  {
+   "t": 1890,
+   "text": "Est-ce que Stéphane va passer"
+  },
+  {
+   "t": 1892,
+   "text": "ce cap de duel ?"
+  },
+  {
+   "t": 1894,
+   "text": "Élisa, vous avez tenté le tout pour le tout."
+  },
+  {
+   "t": 1896,
+   "text": "Il faut bien jouer."
+  },
+  {
+   "t": 1898,
+   "text": "Stéphane."
+  },
+  {
+   "t": 1900,
+   "text": "La réponse est."
+  },
+  {
+   "t": 1902,
+   "text": "Dignes, notre émission."
+  },
+  {
+   "t": 1904,
+   "text": "Élisa, c'était un plaisir."
+  },
+  {
+   "t": 1912,
+   "text": "J'ai adoré"
+  },
+  {
+   "t": 1914,
+   "text": "jouter avec vous."
+  },
+  {
+   "t": 1916,
+   "text": "Un jour, j'irai boire l'apéro"
+  },
+  {
+   "t": 1918,
+   "text": "avec toutes vos copines et avec vous."
+  },
+  {
+   "t": 1920,
+   "text": "Je viendrai dans les Landes."
+  },
+  {
+   "t": 1922,
+   "text": "Je viendrai à Angleterre."
+  },
+  {
+   "t": 1924,
+   "text": "Je viendrai à Tarnos."
+  },
+  {
+   "t": 1926,
+   "text": "Et on boira l'apéro."
+  },
+  {
+   "t": 1928,
+   "text": "Élisa, pour vos appels en visio,"
+  },
+  {
+   "t": 1932,
+   "text": "pour sortez à GoGo,"
+  },
+  {
+   "t": 1934,
+   "text": "pour jouer et profiter de vos vidéos,"
+  },
+  {
+   "t": 1936,
+   "text": "voici une tablette"
+  },
+  {
+   "t": 1938,
+   "text": "dernier cri avec 64"
+  },
+  {
+   "t": 1940,
+   "text": "et giga d'hommes mémoires."
+  },
+  {
+   "t": 1942,
+   "text": "Et bien sûr pour vous, c'est le thermos collector"
+  },
+  {
+   "t": 1944,
+   "text": "de nos coups."
+  },
+  {
+   "t": 1946,
+   "text": "Le joli précieux,"
+  },
+  {
+   "t": 1948,
+   "text": "de la petite tablette numérique."
+  },
+  {
+   "t": 1950,
+   "text": "Merci, Élisa, de votre sourire."
+  },
+  {
+   "t": 1952,
+   "text": "Nous allons mâquer les pupitres car le grand Yanis,"
+  },
+  {
+   "t": 1954,
+   "text": "19 ans qui s'est fiancé la semaine dernière"
+  },
+  {
+   "t": 1956,
+   "text": "avec sa belle Zoé,"
+  },
+  {
+   "t": 1958,
+   "text": "va se retrouver face à Stéphane"
+  },
+  {
+   "t": 1960,
+   "text": "en couffe, en couffe,"
+  },
+  {
+   "t": 1962,
+   "text": "en couffe fatale."
+  },
+  {
+   "t": 1964,
+   "text": "Amis de Marseille,"
+  },
+  {
+   "t": 1970,
+   "text": "venez tenter votre France."
+  },
+  {
+   "t": 1972,
+   "text": "Mais oui, rejoignez-nous."
+  },
+  {
+   "t": 1974,
+   "text": "Venez vous faire s'alexionner"
+  },
+  {
+   "t": 1976,
+   "text": "par notre équipe de Foufou."
+  },
+  {
+   "t": 1978,
+   "text": "Nous sommes à Marseille samedi prochain,"
+  },
+  {
+   "t": 1980,
+   "text": "ce 17 septembre."
+  },
+  {
+   "t": 1982,
+   "text": "Et puis on est évidemment aussi en visio,"
+  },
+  {
+   "t": 1984,
+   "text": "dans toute la France."
+  },
+  {
+   "t": 1986,
+   "text": "Téléphone 01 49 34 50 20"
+  },
+  {
+   "t": 1988,
+   "text": "pour vous inscrire."
+  },
+  {
+   "t": 1990,
+   "text": "Yannis, c'est la battle maintenant."
+  },
+  {
+   "t": 1992,
+   "text": "Et on adore cet instant."
+  },
+  {
+   "t": 1994,
+   "text": "Stéphane, c'est toutefois."
+  },
+  {
+   "t": 1996,
+   "text": "Vous"
+  },
+  {
+   "t": 1998,
+   "text": "faites un cent faute jusqu'au coude maître."
+  },
+  {
+   "t": 2000,
+   "text": "La Cagnote commune"
+  },
+  {
+   "t": 2002,
+   "text": "avec un téléspectateur"
+  },
+  {
+   "t": 2004,
+   "text": "célévera à 139"
+  },
+  {
+   "t": 2006,
+   "text": "300 euros."
+  },
+  {
+   "t": 2008,
+   "text": "Pour faire partie du tirage au sort,"
+  },
+  {
+   "t": 2010,
+   "text": "pour cette Cagnote commune,"
+  },
+  {
+   "t": 2012,
+   "text": "à 139 300 euros."
+  },
+  {
+   "t": 2014,
+   "text": "36 80, vous envoyez maintenant le téléspectateur."
+  },
+  {
+   "t": 2016,
+   "text": "Et puis,"
+  },
+  {
+   "t": 2018,
+   "text": "36 80, vous envoyez maintenant le mot"
+  },
+  {
+   "t": 2020,
+   "text": "midi au 7"
+  },
+  {
+   "t": 2022,
+   "text": "13 13."
+  },
+  {
+   "t": 2024,
+   "text": "Stéphane, prêt?"
+  },
+  {
+   "t": 2026,
+   "text": "Prêt."
+  },
+  {
+   "t": 2029,
+   "text": "Quel art a fait de Greta Garbo et"
+  },
+  {
+   "t": 2031,
+   "text": "d'Ava Garnerre de véritables légendes?"
+  },
+  {
+   "t": 2033,
+   "text": "Le cinéma."
+  },
+  {
+   "t": 2035,
+   "text": "Bien joué. Yannis."
+  },
+  {
+   "t": 2037,
+   "text": "Au Moyen-Âge, où croyait-on"
+  },
+  {
+   "t": 2039,
+   "text": "que se situait le siège de la pensée?"
+  },
+  {
+   "t": 2041,
+   "text": "Dans le coeur."
+  },
+  {
+   "t": 2043,
+   "text": "A quel roman, si à Française doit-on"
+  },
+  {
+   "t": 2045,
+   "text": "les chiennes savantes?"
+  },
+  {
+   "t": 2047,
+   "text": "Virginie des Panthes."
+  },
+  {
+   "t": 2049,
+   "text": "Quel fruit d'été des cul-curbitacés"
+  },
+  {
+   "t": 2051,
+   "text": "évoquent un couvre-chef britannique?"
+  },
+  {
+   "t": 2053,
+   "text": "Concombre."
+  },
+  {
+   "t": 2057,
+   "text": "Un couvre-chef en forme de concombre?"
+  },
+  {
+   "t": 2059,
+   "text": "Non, c'était le melon."
+  },
+  {
+   "t": 2061,
+   "text": "Il y a le chapeau-melon."
+  },
+  {
+   "t": 2063,
+   "text": "Il y a le chapeau-concombre, mais c'est"
+  },
+  {
+   "t": 2065,
+   "text": "différent."
+  },
+  {
+   "t": 2067,
+   "text": "Je pensais qu'une cul-curbitacée, c'est le seul qui m'est venu tout de suite."
+  },
+  {
+   "t": 2069,
+   "text": "C'est vrai que le cul-concombre,"
+  },
+  {
+   "t": 2071,
+   "text": "il y a du cornichon, du concombre."
+  },
+  {
+   "t": 2073,
+   "text": "Il y a beaucoup de choses en cul-curbitacée."
+  },
+  {
+   "t": 2075,
+   "text": "On continue avec vous donc."
+  },
+  {
+   "t": 2078,
+   "text": "Quel groupe américain est emmené par"
+  },
+  {
+   "t": 2080,
+   "text": "Will I Am et Fergie?"
+  },
+  {
+   "t": 2082,
+   "text": "Les Black Eyed Peas."
+  },
+  {
+   "t": 2084,
+   "text": "Sur le tour de France, combien de jours"
+  },
+  {
+   "t": 2086,
+   "text": "Raymond Poulydore a-t-il porté le maillot jaune?"
+  },
+  {
+   "t": 2088,
+   "text": "30."
+  },
+  {
+   "t": 2090,
+   "text": "0."
+  },
+  {
+   "t": 2092,
+   "text": "Que mange un animal rubinant?"
+  },
+  {
+   "t": 2094,
+   "text": "La viande."
+  },
+  {
+   "t": 2096,
+   "text": "De l'herbe."
+  },
+  {
+   "t": 2098,
+   "text": "Quel lien sert-on fortement autour d'un membre"
+  },
+  {
+   "t": 2100,
+   "text": "pour stopper une hémorragie?"
+  },
+  {
+   "t": 2104,
+   "text": "Pass."
+  },
+  {
+   "t": 2106,
+   "text": "Un garot."
+  },
+  {
+   "t": 2108,
+   "text": "Il va contenir plusieurs milliers de litres"
+  },
+  {
+   "t": 2110,
+   "text": "à un nom de phénomène météo."
+  },
+  {
+   "t": 2112,
+   "text": "Pinot."
+  },
+  {
+   "t": 2116,
+   "text": "Le foudre."
+  },
+  {
+   "t": 2118,
+   "text": "Combien de pièces à vivre?"
+  },
+  {
+   "t": 2120,
+   "text": "Un studio qu'on portait-il?"
+  },
+  {
+   "t": 2122,
+   "text": "Une."
+  },
+  {
+   "t": 2124,
+   "text": "Une est une bonne."
+  },
+  {
+   "t": 2130,
+   "text": "Rêve-en."
+  },
+  {
+   "t": 2132,
+   "text": "Stéphane."
+  },
+  {
+   "t": 2134,
+   "text": "En vente dessinée de qui Marie-Lou du Bouchon"
+  },
+  {
+   "t": 2136,
+   "text": "est-elle la grande-sœur?"
+  },
+  {
+   "t": 2138,
+   "text": "Tom Tom and Anna."
+  },
+  {
+   "t": 2140,
+   "text": "Continuer la chanson en fantine."
+  },
+  {
+   "t": 2142,
+   "text": "Belle-Jer."
+  },
+  {
+   "t": 2144,
+   "text": "Yannis."
+  },
+  {
+   "t": 2147,
+   "text": "Quel type de dent est-il de sagesse?"
+  },
+  {
+   "t": 2149,
+   "text": "J'ai mollère."
+  },
+  {
+   "t": 2154,
+   "text": "Oui, c'était la mollère."
+  },
+  {
+   "t": 2156,
+   "text": "Mesdames et messieurs, avec 30 000 euros"
+  },
+  {
+   "t": 2158,
+   "text": "à son compteur, il va peut-être"
+  },
+  {
+   "t": 2160,
+   "text": "tenter les 139 300 euros"
+  },
+  {
+   "t": 2162,
+   "text": "de Cagnot communes."
+  },
+  {
+   "t": 2164,
+   "text": "Stéphane."
+  },
+  {
+   "t": 2166,
+   "text": "Reste"
+  },
+  {
+   "t": 2168,
+   "text": "Maître Bobbidi."
+  },
+  {
+   "t": 2170,
+   "text": "Le pour Yannis et Savel"
+  },
+  {
+   "t": 2178,
+   "text": "c'est un cadeau de fiança"
+  },
+  {
+   "t": 2180,
+   "text": "et c'est un cadeau de fiançaille."
+  },
+  {
+   "t": 2182,
+   "text": "Mais oui, Yannis"
+  },
+  {
+   "t": 2184,
+   "text": "Côte d'Azur, Côte d'Opal"
+  },
+  {
+   "t": 2186,
+   "text": "ou Paybask."
+  },
+  {
+   "t": 2188,
+   "text": "Pour prolonger vos vacances,"
+  },
+  {
+   "t": 2190,
+   "text": "on partira avec votre amoureuse"
+  },
+  {
+   "t": 2192,
+   "text": "au bord de la mer."
+  },
+  {
+   "t": 2194,
+   "text": "Pour vous des altères à la plage,"
+  },
+  {
+   "t": 2196,
+   "text": "le thermos collecteur des glous de mites-puis."
+  },
+  {
+   "t": 2198,
+   "text": "Yannis Côte d'Azur."
+  },
+  {
+   "t": 2200,
+   "text": "Merci Yannis."
+  },
+  {
+   "t": 2202,
+   "text": "Un gros bisous à Zouet."
+  },
+  {
+   "t": 2204,
+   "text": "Soyez très heureux."
+  },
+  {
+   "t": 2206,
+   "text": "On travaille."
+  },
+  {
+   "t": 2208,
+   "text": "Un gros bisous."
+  },
+  {
+   "t": 2210,
+   "text": "Voici le coup de Maître."
+  },
+  {
+   "t": 2212,
+   "text": "Attention"
+  },
+  {
+   "t": 2218,
+   "text": "Je le dis bien et je le redis bien."
+  },
+  {
+   "t": 2220,
+   "text": "On tente"
+  },
+  {
+   "t": 2222,
+   "text": "139 300 euros"
+  },
+  {
+   "t": 2224,
+   "text": "de Cagnot communes."
+  },
+  {
+   "t": 2226,
+   "text": "Vous appelez le 36 80"
+  },
+  {
+   "t": 2228,
+   "text": "vous envoyez le mot"
+  },
+  {
+   "t": 2230,
+   "text": "midi au 7 13 13"
+  },
+  {
+   "t": 2232,
+   "text": "ça devient énorme"
+  },
+  {
+   "t": 2234,
+   "text": "cette Cagnot commune."
+  },
+  {
+   "t": 2236,
+   "text": "Aujourd'hui effectivement c'est dimanche"
+  },
+  {
+   "t": 2238,
+   "text": "vous savez le temps de vous inscrire"
+  },
+  {
+   "t": 2240,
+   "text": "pour le jour du tirage au sang première question."
+  },
+  {
+   "t": 2244,
+   "text": "Quelle préparation culinaire"
+  },
+  {
+   "t": 2246,
+   "text": "débordant du moule doit être servi chaud"
+  },
+  {
+   "t": 2248,
+   "text": "Sinto sorti du four"
+  },
+  {
+   "t": 2250,
+   "text": "sous peine de retombé"
+  },
+  {
+   "t": 2252,
+   "text": "le gonflant"
+  },
+  {
+   "t": 2254,
+   "text": "le dégonflé"
+  },
+  {
+   "t": 2258,
+   "text": "l'autre"
+  },
+  {
+   "t": 2260,
+   "text": "l'autre"
+  },
+  {
+   "t": 2262,
+   "text": "le soufflé"
+  },
+  {
+   "t": 2265,
+   "text": "Oui mais soufflé n'est pas joué"
+  },
+  {
+   "t": 2267,
+   "text": "le soufflé"
+  },
+  {
+   "t": 2271,
+   "text": "est une bonne réponse"
+  },
+  {
+   "t": 2273,
+   "text": "le soufflé"
+  },
+  {
+   "t": 2278,
+   "text": "en 2021, quel artiste a été récompensé"
+  },
+  {
+   "t": 2280,
+   "text": "de la grande médaille de la chanson française"
+  },
+  {
+   "t": 2282,
+   "text": "de l'académie française"
+  },
+  {
+   "t": 2284,
+   "text": "Bernard Lavilier"
+  },
+  {
+   "t": 2287,
+   "text": "Etienne Dao"
+  },
+  {
+   "t": 2291,
+   "text": "l'autre"
+  },
+  {
+   "t": 2294,
+   "text": "Non je vais partir sur Bernard Lavilier"
+  },
+  {
+   "t": 2296,
+   "text": "D'un à l'autre"
+  },
+  {
+   "t": 2301,
+   "text": "il y a Julien Clair"
+  },
+  {
+   "t": 2303,
+   "text": "Ouais tout est possible"
+  },
+  {
+   "t": 2307,
+   "text": "Ah mais c'est pas réalisable"
+  },
+  {
+   "t": 2309,
+   "text": "C'était Etienne Dao"
+  },
+  {
+   "t": 2311,
+   "text": "Vous étiez présente"
+  },
+  {
+   "t": 2313,
+   "text": "pour ces 40 ans de carrière"
+  },
+  {
+   "t": 2315,
+   "text": "Je l'aime beaucoup"
+  },
+  {
+   "t": 2317,
+   "text": "Alors qu'il fait de ces 40 ans de carrière"
+  },
+  {
+   "t": 2319,
+   "text": "Etienne Dao a été honoré"
+  },
+  {
+   "t": 2321,
+   "text": "par l'académie française"
+  },
+  {
+   "t": 2323,
+   "text": "après Charles Asnavour, Alain Souchon, Barbara"
+  },
+  {
+   "t": 2325,
+   "text": "Et ben voilà Dao est à son tour"
+  },
+  {
+   "t": 2327,
+   "text": "récompensé par la grande médaille"
+  },
+  {
+   "t": 2329,
+   "text": "de la chanson française de l'académie française"
+  },
+  {
+   "t": 2331,
+   "text": "On perd un zéro question suivante"
+  },
+  {
+   "t": 2335,
+   "text": "Traditionnellement quelle chaussure"
+  },
+  {
+   "t": 2337,
+   "text": "associons aux indiens d'Amérique du Nord"
+  },
+  {
+   "t": 2339,
+   "text": "Laisse pas de rire"
+  },
+  {
+   "t": 2343,
+   "text": "Le moca-sain"
+  },
+  {
+   "t": 2347,
+   "text": "L'eau"
+  },
+  {
+   "t": 2350,
+   "text": "Les moca-sains"
+  },
+  {
+   "t": 2352,
+   "text": "Vous l'avez ça ?"
+  },
+  {
+   "t": 2354,
+   "text": "Ouais c'était les chaussures"
+  },
+  {
+   "t": 2356,
+   "text": "en cuir"
+  },
+  {
+   "t": 2358,
+   "text": "D'ailleurs l'eau"
+  },
+  {
+   "t": 2363,
+   "text": "Laisse pas de rire"
+  },
+  {
+   "t": 2365,
+   "text": "On est plus au côté de chez vous Elisabeth"
+  },
+  {
+   "t": 2367,
+   "text": "Oui"
+  },
+  {
+   "t": 2369,
+   "text": "Oui il y en a pas mal à Espelette"
+  },
+  {
+   "t": 2371,
+   "text": "C'est"
+  },
+  {
+   "t": 2373,
+   "text": "Le moca-sain"
+  },
+  {
+   "t": 2375,
+   "text": "Oui, Kian regarde"
+  },
+  {
+   "t": 2377,
+   "text": "Le moca-sain"
+  },
+  {
+   "t": 2379,
+   "text": "L'un de l'anière"
+  },
+  {
+   "t": 2381,
+   "text": "Cuis-R Soup"
+  },
+  {
+   "t": 2383,
+   "text": "Ce mêle fait comment Zet ?"
+  },
+  {
+   "t": 2385,
+   "text": "Ce mêle fait des corse"
+  },
+  {
+   "t": 2387,
+   "text": "Question suivante en grammaire"
+  },
+  {
+   "t": 2389,
+   "text": "Quelle mode utilisent-on pour donner un ordre ?"
+  },
+  {
+   "t": 2391,
+   "text": "C'est"
+  },
+  {
+   "t": 2393,
+   "text": "Tous les enfants le savent"
+  },
+  {
+   "t": 2395,
+   "text": "L'indicatif"
+  },
+  {
+   "t": 2398,
+   "text": "Le conditionnel"
+  },
+  {
+   "t": 2400,
+   "text": "Pour donner un ordre"
+  },
+  {
+   "t": 2402,
+   "text": "C'est peut-être l'autre"
+  },
+  {
+   "t": 2404,
+   "text": "L'apératif"
+  },
+  {
+   "t": 2406,
+   "text": "Les enfants derrière l'autre il y a"
+  },
+  {
+   "t": 2410,
+   "text": "Et"
+  },
+  {
+   "t": 2413,
+   "text": "Et c'est l'apératif"
+  },
+  {
+   "t": 2415,
+   "text": "Bien joué"
+  },
+  {
+   "t": 2420,
+   "text": "Dernière question entre les années 1920 et 1970"
+  },
+  {
+   "t": 2424,
+   "text": "Quelle était la couleur des voitures"
+  },
+  {
+   "t": 2426,
+   "text": "De course"
+  },
+  {
+   "t": 2428,
+   "text": "Française"
+  },
+  {
+   "t": 2432,
+   "text": "Elles étaient bleues"
+  },
+  {
+   "t": 2436,
+   "text": "Elles étaient blanches"
+  },
+  {
+   "t": 2439,
+   "text": "Elles étaient l'osre"
+  },
+  {
+   "t": 2442,
+   "text": "La logique vous voudrez que ça soit bleue"
+  },
+  {
+   "t": 2444,
+   "text": "Parce que bleu France"
+  },
+  {
+   "t": 2446,
+   "text": "Mais je dois voir"
+  },
+  {
+   "t": 2448,
+   "text": "Une vague impression"
+  },
+  {
+   "t": 2450,
+   "text": "Que ça soit le rouge"
+  },
+  {
+   "t": 2452,
+   "text": "Donc je vais partir sur l'autre"
+  },
+  {
+   "t": 2454,
+   "text": "Sur l'autre ?"
+  },
+  {
+   "t": 2456,
+   "text": "Donc hier donc il y avait la poêle"
+  },
+  {
+   "t": 2458,
+   "text": "L'apératif derrière l'autre"
+  },
+  {
+   "t": 2460,
+   "text": "Vous avez dit tiens je vais choisir la casserole"
+  },
+  {
+   "t": 2462,
+   "text": "Oui"
+  },
+  {
+   "t": 2464,
+   "text": "Derrière l'autre il y a"
+  },
+  {
+   "t": 2466,
+   "text": "Rouges"
+  },
+  {
+   "t": 2468,
+   "text": "Hier la logique c'était de partir sur la poêle"
+  },
+  {
+   "t": 2470,
+   "text": "Aujourd'hui la logique c'était de partir sur le bleu"
+  },
+  {
+   "t": 2472,
+   "text": "La réponse est"
+  },
+  {
+   "t": 2474,
+   "text": "Bleu"
+  },
+  {
+   "t": 2478,
+   "text": "Regardez en plus"
+  },
+  {
+   "t": 2480,
+   "text": "Je ne sais pas ce qui se passe dans votre tête"
+  },
+  {
+   "t": 2482,
+   "text": "Depuis hier"
+  },
+  {
+   "t": 2484,
+   "text": "La poêle à la poêle"
+  },
+  {
+   "t": 2486,
+   "text": "Bleu France raté"
+  },
+  {
+   "t": 2488,
+   "text": "Je suis désolé mais une belle canyote a partagé"
+  },
+  {
+   "t": 2490,
+   "text": "Une canyote a partagé de 109 600€"
+  },
+  {
+   "t": 2492,
+   "text": "C'est plutôt sympa"
+  },
+  {
+   "t": 2494,
+   "text": "C'est à partager avec vous"
+  },
+  {
+   "t": 2496,
+   "text": "30 80 envoyez le mot midi au 713"
+  },
+  {
+   "t": 2498,
+   "text": "Vous avez le temps"
+  },
+  {
+   "t": 2500,
+   "text": "Décrocher votre téléphone"
+  },
+  {
+   "t": 2502,
+   "text": "109 600€"
+  },
+  {
+   "t": 2504,
+   "text": "109 600€"
+  },
+  {
+   "t": 2506,
+   "text": "Voilà 109 600€"
+  },
+  {
+   "t": 2508,
+   "text": "A partagé avec vous"
+  },
+  {
+   "t": 2510,
+   "text": "Appelé pendant 2 minutes aujourd'hui"
+  },
+  {
+   "t": 2512,
+   "text": "Parce que c'est dimanche"
+  },
+  {
+   "t": 2514,
+   "text": "La standardis c'est un truc à faire évidemment après"
+  },
+  {
+   "t": 2516,
+   "text": "Alors c'est un petit cadeau sympathique"
+  },
+  {
+   "t": 2523,
+   "text": "Tout petit cadeau sympathique"
+  },
+  {
+   "t": 2525,
+   "text": "C'est le dernier jour vous savez du festival de Dovilles"
+  },
+  {
+   "t": 2527,
+   "text": "Mais oui"
+  },
+  {
+   "t": 2529,
+   "text": "Et nous pour prolonger le bonheur"
+  },
+  {
+   "t": 2531,
+   "text": "De Salles Obscure nous vous offrons un abonnement"
+  },
+  {
+   "t": 2533,
+   "text": "D'un an de cinéma pour 2"
+  },
+  {
+   "t": 2535,
+   "text": "Alors ça c'est vachement sympa"
+  },
+  {
+   "t": 2537,
+   "text": "C'est génial vous y allez quand vous voulez"
+  },
+  {
+   "t": 2539,
+   "text": "Avec qui vous voulez et autant de fois que vous voulez"
+  },
+  {
+   "t": 2541,
+   "text": "Valeur de la belle évasion"
+  },
+  {
+   "t": 2543,
+   "text": "345€"
+  },
+  {
+   "t": 2545,
+   "text": "Alors on a beaucoup beaucoup de cadeaux"
+  },
+  {
+   "t": 2547,
+   "text": "Il conduit cette voiture grise"
+  },
+  {
+   "t": 2549,
+   "text": "C'est un essuie d'effort les cospons"
+  },
+  {
+   "t": 2551,
+   "text": "Valeur de l'étoile totale"
+  },
+  {
+   "t": 2553,
+   "text": "33 769€ total"
+  },
+  {
+   "t": 2555,
+   "text": "Voici maintenant essayez de vous concentrer"
+  },
+  {
+   "t": 2557,
+   "text": "Sur l'étoile puisque ce sont"
+  },
+  {
+   "t": 2559,
+   "text": "Les 12 secondes qui vous sont imparties"
+  },
+  {
+   "t": 2561,
+   "text": "De réflexion"
+  },
+  {
+   "t": 2563,
+   "text": "1"
+  },
+  {
+   "t": 2566,
+   "text": "3"
+  },
+  {
+   "t": 2567,
+   "text": "4"
+  },
+  {
+   "t": 2568,
+   "text": "5"
+  },
+  {
+   "t": 2569,
+   "text": "6"
+  },
+  {
+   "t": 2570,
+   "text": "7"
+  },
+  {
+   "t": 2571,
+   "text": "8"
+  },
+  {
+   "t": 2572,
+   "text": "9"
+  },
+  {
+   "t": 2573,
+   "text": "10"
+  },
+  {
+   "t": 2574,
+   "text": "11"
+  },
+  {
+   "t": 2575,
+   "text": "12"
+  },
+  {
+   "t": 2576,
+   "text": "Après avoir proposé"
+  },
+  {
+   "t": 2578,
+   "text": "Gérard Junio en tôt"
+  },
+  {
+   "t": 2580,
+   "text": "Ariel Dombal, Josiane Balasco"
+  },
+  {
+   "t": 2582,
+   "text": "Aujourd'hui vous nous dites"
+  },
+  {
+   "t": 2584,
+   "text": "Christian Clavier mais je crois que j'ai du blire"
+  },
+  {
+   "t": 2586,
+   "text": "Christian Clavier a dit"
+  },
+  {
+   "t": 2588,
+   "text": "Il était déjà proposé"
+  },
+  {
+   "t": 2590,
+   "text": "Je crois que vous avez raison"
+  },
+  {
+   "t": 2592,
+   "text": "Attention on perd de la concentration"
+  },
+  {
+   "t": 2594,
+   "text": "Stéphane"
+  },
+  {
+   "t": 2596,
+   "text": "Des comptes à"
+  },
+  {
+   "t": 2598,
+   "text": "Je crois qu'il a déjà"
+  },
+  {
+   "t": 2606,
+   "text": "Il a déjà été proposé mais on s'est peut-être trompé nous"
+  },
+  {
+   "t": 2608,
+   "text": "J'ai peut-être de dire non alors que c'était oui"
+  },
+  {
+   "t": 2610,
+   "text": "2 fois non"
+  },
+  {
+   "t": 2612,
+   "text": "On était un petit peu ailleurs"
+  },
+  {
+   "t": 2614,
+   "text": "Aujourd'hui dimanche"
+  },
+  {
+   "t": 2616,
+   "text": "Mais il sera là demain, lundi"
+  },
+  {
+   "t": 2618,
+   "text": "J'espère que vous aussi"
+  },
+  {
+   "t": 2620,
+   "text": "Bon dimanche à tous"
+  },
+  {
+   "t": 2622,
+   "text": "Profitez pour vous reposer comme Stéphane"
+  },
+  {
+   "t": 2624,
+   "text": "Et votre cagnotte Stéphane"
+  },
+  {
+   "t": 2626,
+   "text": "C'est l'avec 82 854 euros"
+  },
+  {
+   "t": 2628,
+   "text": "C'était un bonheur de vous recevoir"
+  },
+  {
+   "t": 2630,
+   "text": "Alexandra Bravo"
+  },
+  {
+   "t": 2632,
+   "text": "Vous embrassez évidemment"
+  },
+  {
+   "t": 2634,
+   "text": "Lund en Lyon"
+  },
+  {
+   "t": 2636,
+   "text": "Avec toute la famille"
+  },
+  {
+   "t": 2638,
+   "text": "Elisa Tarnos"
+  },
+  {
+   "t": 2640,
+   "text": "Vous les embrassez aussi les filles derrière"
+  },
+  {
+   "t": 2642,
+   "text": "Tous les escaliers"
+  },
+  {
+   "t": 2644,
+   "text": "On les appellera les filles de l'escalier"
+  },
+  {
+   "t": 2646,
+   "text": "Vous êtes supermémé toutes les 5"
+  },
+  {
+   "t": 2648,
+   "text": "Et puis merci également"
+  },
+  {
+   "t": 2650,
+   "text": "Yannis de la garde"
+  },
+  {
+   "t": 2652,
+   "text": "Merci Zoé, gros bisous Zoé"
+  },
+  {
+   "t": 2654,
+   "text": "T'as bisous Adonan"
+  },
+  {
+   "t": 2656,
+   "text": "Ah oui, au revoir Zep"
+  },
+  {
+   "t": 2658,
+   "text": "Ah bien vous étiez là ?"
+  },
+  {
+   "t": 2660,
+   "text": "Ah bah oui c'est supermeu"
+  },
+  {
+   "t": 2662,
+   "text": "Je fais les livraisons de Sushi"
+  },
+  {
+   "t": 2664,
+   "text": "Donc je vais à ma livraison classique"
+  },
+  {
+   "t": 2666,
+   "text": "C'était pendant le confinement"
+  },
+  {
+   "t": 2668,
+   "text": "Et la nana m'ouvre la porte"
+  },
+  {
+   "t": 2670,
+   "text": "Complètement nue et elle me regarde et me dit"
+  },
+  {
+   "t": 2672,
+   "text": "Je suis vraiment désolé, j'ai oublié mon masque"
+  }
+ ],
+ "ecran": []
+}
