@@ -55,6 +55,7 @@ jobs:
         run: |
           git config user.name "transcription-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add transcriptions/voix2 transcriptions/ecran2
+          python tools/avancement.py
+          git add transcriptions/voix2 transcriptions/ecran2 transcriptions/avancement.json
           git diff --cached --quiet || git commit -m "Qualité : voix + écran"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done
