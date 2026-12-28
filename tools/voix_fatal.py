@@ -38,12 +38,13 @@ def main():
         e = IDX.get(vid) or {}
         if not e.get("url") or not os.path.exists(os.path.join(TR, vid + ".txt")): print("pas de transcription pour", vid); continue
         a, b = window(vid); tmp = tempfile.mkdtemp(); T1 = time.time(); print("==>", vid, e.get("label"), fmt(a), "->", fmt(b), flush=True)
+        cached = glob.glob(os.path.join(os.environ.get("VCACHE") or "/nonexistent", vid + ".*"))
         ck = []
-        if os.environ.get("FB_COOKIES"):
+        if not cached and os.environ.get("FB_COOKIES"):
             cf = os.path.join(tmp, "cookies.txt"); open(cf, "w").write(os.environ["FB_COOKIES"]); ck = ["--cookies", cf]
-        r = subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "-o", os.path.join(tmp, "v.%(ext)s"), e["url"]], capture_output=True, text=True)
-        files = [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith((".json", ".part"))]
-        if not files: print("téléchargement impossible", r.stderr[-300:]); continue
+        r = None if cached else subprocess.run(["yt-dlp"] + ck + ["-f", "b[height<=480]/b", "--no-playlist", "-o", os.path.join(tmp, "v.%(ext)s"), e["url"]], capture_output=True, text=True)
+        files = cached or [f for f in glob.glob(os.path.join(tmp, "v.*")) if not f.endswith((".json", ".part"))]
+        if not files: print("téléchargement impossible", r.stderr[-300:] if r else ""); continue
         wav = os.path.join(tmp, "a.wav")
         rr = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vn", "-ac", "1", "-ar", "16000", wav])
         if rr.returncode != 0 or not os.path.exists(wav):
