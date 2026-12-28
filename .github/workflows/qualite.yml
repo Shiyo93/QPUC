@@ -1,4 +1,4 @@
-name: Qualité (1 téléchargement par vidéo : voix précise + lecture d'écran)
+name: "Qualité (1 téléchargement par vidéo, voix précise et lecture d'écran)"
 on:
   workflow_dispatch:
     inputs:
