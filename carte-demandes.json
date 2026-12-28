@@ -898,7 +898,7 @@
   "a": "Monique Serf",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Barbara"
@@ -915,7 +915,7 @@
   "a": "Cyril Féraud",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -930,7 +930,7 @@
   "a": "Arthur Conan Doyle",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -945,7 +945,7 @@
   "a": "la reine Victoria",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -960,7 +960,7 @@
   "a": "la reine Victoria",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -975,7 +975,7 @@
   "a": "Hockey sur glace",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -990,7 +990,7 @@
   "a": "Ben",
   "note": "",
   "frise": true,
-  "etat": "a_traiter"
+  "etat": "traite"
  },
  {
   "id": "mxjdrjv4",
@@ -999,7 +999,7 @@
   "a": "Les Bahamas",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Archipel",
@@ -1017,7 +1017,7 @@
   "a": "le cardinal Richelieu",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -1032,7 +1032,7 @@
   "a": "LA NOUILLE",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "l'Art Nouveau"
@@ -1047,7 +1047,7 @@
   "a": "TROMPETTE DE LA MORT",
   "note": "",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "craterelle"
@@ -1064,7 +1064,7 @@
   "a": "La vue",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "Louis Braille"
@@ -1079,7 +1079,7 @@
   "a": "Guerres daciques",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -1094,7 +1094,7 @@
   "a": "Edgar Degas",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [],
    "a": [
@@ -1109,7 +1109,7 @@
   "a": "4",
   "note": "",
   "frise": true,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "groupe \"Téléphone"
@@ -1124,7 +1124,7 @@
   "a": "7",
   "note": "",
   "frise": false,
-  "etat": "a_traiter",
+  "etat": "traite",
   "sel": {
    "q": [
     "heptagone"
