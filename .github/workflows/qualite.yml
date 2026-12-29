@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         shard: [0, 1, 2]
     env:
@@ -42,7 +43,7 @@ jobs:
           pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper pillow
       - name: Télécharger (une seule fois par vidéo)
         env:
-          PAUSE: "75"
+          PAUSE: "100"
         run: python tools/telecharger.py
       - name: Voix précise
         run: python tools/voix_fatal.py
