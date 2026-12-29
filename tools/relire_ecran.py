@@ -23,7 +23,7 @@ def window(vid):
     sp = [(hms(m.group(1)), m.group(2)) for m in re.finditer(r"^\[(\d+:\d\d:\d\d)\]\s*(.*)$", voix, re.M)]
     cf = [t for t, x in sp if re.search(r"coup\s*fa[ts]", x, re.I)]
     if cf:
-        a = cf[0] - 25
+        a = cf[0] - 150
         pq = [t for t, x in sp if t > a + 120 and re.search(r"premi[eè]re\s+question", x, re.I)]
         b = (pq[0] + 10) if pq else a + 900
         return max(0, a), min(b, a + 1100)
