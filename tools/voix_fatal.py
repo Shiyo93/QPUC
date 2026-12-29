@@ -22,7 +22,7 @@ def window0(vid):
     cf = [t for t, x in sp if re.search(r"coup\s*fa[ts]", x, re.I)]
     last = max([t for t, _ in sp] or [1800])
     if cf:
-        a = cf[0] - 40
+        a = cf[0] - 150
         pq = [t for t, x in sp if t > a + 120 and re.search(r"premi[eè]re\s+question", x, re.I)]
         return max(0, a), min((pq[0] + 15) if pq else a + 1000, a + 1200)
     if ocr: return max(0, min(ocr) - 120), max(ocr) + 120
