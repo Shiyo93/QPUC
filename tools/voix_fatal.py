@@ -23,8 +23,9 @@ def window0(vid):
     last = max([t for t, _ in sp] or [1800])
     if cf:
         a = cf[0] - 150
+        if ocr: a = min(a, min(ocr) - 90)   # les questions lues à l'écran en 1re passe peuvent précéder la 1re mention de « coup fatal »
         pq = [t for t, x in sp if t > a + 120 and re.search(r"premi[eè]re\s+question", x, re.I)]
-        return max(0, a), min((pq[0] + 15) if pq else a + 1000, a + 1200)
+        return max(0, a), min((pq[0] + 15) if pq else a + 1000, a + 1500)
     if ocr: return max(0, min(ocr) - 120), max(ocr) + 120
     return max(0, last - 1100), last
 def main():

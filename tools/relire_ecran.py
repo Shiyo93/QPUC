@@ -24,9 +24,10 @@ def window(vid):
     cf = [t for t, x in sp if re.search(r"coup\s*fa[ts]", x, re.I)]
     if cf:
         a = cf[0] - 150
+        if ocr: a = min(a, min(ocr) - 90)   # les questions lues à l'écran en 1re passe peuvent précéder la 1re mention de « coup fatal »
         pq = [t for t, x in sp if t > a + 120 and re.search(r"premi[eè]re\s+question", x, re.I)]
         b = (pq[0] + 10) if pq else a + 900
-        return max(0, a), min(b, a + 1100)
+        return max(0, a), min(b, a + 1400)
     if ocr: return max(0, min(ocr) - 90), max(ocr) + 90
     last = max([t for t, _ in sp] or [1800]); return max(0, last - 1000), last
 
