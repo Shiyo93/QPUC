@@ -1,0 +1,39 @@
+name: "Doutes ciblés (zones autour des doutes, un téléchargement par vidéo)"
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Identifiants de vidéos (séparés par des espaces)"
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: facebook
+  cancel-in-progress: false
+jobs:
+  doutes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      FB_COOKIES: ${{ secrets.FB_COOKIES }}
+      IDS: ${{ github.event.inputs.ids }}
+      PAUSE: "100"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-fra
+          pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper pillow
+      - name: Relecture ciblée
+        run: python tools/cibler.py
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "transcription-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add transcriptions/cibles
+          git diff --cached --quiet || git commit -m "Doutes ciblés : voix + écran"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done
