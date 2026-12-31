@@ -6,7 +6,7 @@ import os, re, sys, json, glob, subprocess, tempfile, time
 os.environ["OMP_THREAD_LIMIT"] = "1"
 from multiprocessing import Pool
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, "ecran2"); os.makedirs(OUT, exist_ok=True)
+TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, os.environ.get("OUTDIR2") or "ecran2"); os.makedirs(OUT, exist_ok=True)
 NS = int(os.environ.get("NSHARDS") or 1); SH = int(os.environ.get("SHARD") or 0)
 CROP = os.environ.get("CROP", "")
 STEP = float(os.environ.get("STEP") or 2)
@@ -17,6 +17,9 @@ def hms(s):
 def fmt(t): t = int(round(t)); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
 
 def window(vid):
+    if os.environ.get("WINFILE"):
+        w = json.load(open(os.environ["WINFILE"])).get(vid)
+        if w: return w[0], w[1]
     txt = open(os.path.join(TR, vid + ".txt"), encoding="utf-8").read()
     ocr_part, _, voix = txt.partition("=== VOIX ===")
     ocr = [hms(m.group(1)) for m in re.finditer(r"^\[(\d+:\d\d:\d\d)\]", ocr_part, re.M)]

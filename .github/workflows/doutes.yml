@@ -18,6 +18,10 @@ jobs:
       FB_COOKIES: ${{ secrets.FB_COOKIES }}
       IDS: ${{ github.event.inputs.ids }}
       PAUSE: "100"
+      FORCE: "1"
+      VCACHE: /tmp/vid
+      WINFILE: transcriptions/cibles_fenetres.json
+      OUTDIR: cibles_voix
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,13 +31,20 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-fra
           pip install -q -U "yt-dlp[default,curl-cffi]" faster-whisper pillow
-      - name: Relecture ciblée
-        run: python tools/cibler.py
+      - name: Télécharger (une seule fois par vidéo)
+        run: python tools/telecharger.py
+      - name: Voix précise (zone des doutes)
+        run: python tools/voix_fatal.py
+      - name: Lecture d'écran (zone des doutes, 1 image par seconde)
+        env:
+          STEP: "1"
+          OUTDIR2: cibles_ecran
+        run: python tools/relire_ecran.py
       - name: Enregistrer
         if: always()
         run: |
           git config user.name "transcription-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add transcriptions/cibles
+          git add transcriptions/cibles_voix transcriptions/cibles_ecran
           git diff --cached --quiet || git commit -m "Doutes ciblés : voix + écran"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done

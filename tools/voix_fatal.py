@@ -4,7 +4,7 @@ Variables : IDS, NSHARDS/SHARD, WHISPER_MODEL (défaut medium), FORCE."""
 import os, re, sys, json, glob, subprocess, tempfile, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, "voix2"); os.makedirs(OUT, exist_ok=True)
+TR = os.path.join(ROOT, "transcriptions"); OUT = os.path.join(TR, os.environ.get("OUTDIR") or "voix2"); os.makedirs(OUT, exist_ok=True)
 NS = int(os.environ.get("NSHARDS") or 1); SH = int(os.environ.get("SHARD") or 0)
 IDX = json.load(open(os.path.join(TR, "index.json")))
 def hms(s):
@@ -12,6 +12,9 @@ def hms(s):
 def fmt(t): t = int(t); return "%d:%02d:%02d" % (t // 3600, t % 3600 // 60, t % 60)
 BACK = int(os.environ.get("BACK") or 0)
 def window(vid):
+    if os.environ.get("WINFILE"):
+        w = json.load(open(os.environ["WINFILE"])).get(vid)
+        if w: return w[0], w[1]
     a, b = window0(vid)
     return max(0, a - BACK), b
 def window0(vid):
