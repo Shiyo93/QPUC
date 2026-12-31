@@ -45,6 +45,14 @@ jobs:
         run: |
           git config user.name "transcription-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add transcriptions/cibles_voix transcriptions/cibles_ecran
+          git add transcriptions/cibles_voix/*.txt transcriptions/cibles_ecran/*.txt
           git diff --cached --quiet || git commit -m "Doutes ciblés : voix + écran"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep 5; }; done
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || { git status | head -5; git rebase --abort 2>/dev/null; sleep 5; }; done
+      - name: Copie en pièce jointe (secours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: doutes-cibles
+          path: |
+            transcriptions/cibles_voix/*.txt
+            transcriptions/cibles_ecran/*.txt
