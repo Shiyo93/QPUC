@@ -1,26 +1,4 @@
 {
-"10213143388992118": [
-{
-"date": "05/05/2018",
-"t": 2024,
-"type": "LIBELLÉ",
-"q": "En 1982, quel duo commence sa chanson par « Cinq heures du mat', des frissons, j"
-},
-{
-"date": "05/05/2018",
-"t": 2057,
-"type": "LIBELLÉ",
-"q": "Selon la formule qui commence par « croix de bois, croix de fer », où vais-je si"
-}
-],
-"10213195263368945": [
-{
-"date": "13/05/2018",
-"t": 1773,
-"type": "LIBELLÉ",
-"q": "Comment appelle-t-on l'ensemble des ustensiles utilisés pour manger et présenter"
-}
-],
 "10213151448433599": [
 {
 "date": "06/05/2018",
@@ -43,38 +21,6 @@
 "t": 1855,
 "type": "LIBELLÉ",
 "q": "Quel mot désigne à la fois un"
-},
-{
-"date": "24/05/2018",
-"t": 1926,
-"type": "OMISSION",
-"q": "Quel cardinal Richard Lueu"
-},
-{
-"date": "24/05/2018",
-"t": 1824,
-"type": "OMISSION",
-"q": "il est Beatles, qui cherche un"
-},
-{
-"date": "24/05/2018",
-"t": 1862,
-"type": "OMISSION",
-"q": "Le poteur est-il une province"
-},
-{
-"date": "24/05/2018",
-"t": 1863,
-"type": "OMISSION",
-"q": "Qu'est-ce qu'il peut être de"
-}
-],
-"10213319543795878": [
-{
-"date": "02/06/2018",
-"t": 2066,
-"type": "LIBELLÉ",
-"q": "Dans un sketch caricaturant des chasseurs, quels comiques sont « brecouilles » ?"
 }
 ],
 "10213459626137849": [
@@ -99,14 +45,6 @@
 "q": "Sous quel sigle connaît-on mieux la Société protectrice des animaux ?"
 }
 ],
-"10213561998777101": [
-{
-"date": "08/07/2018",
-"t": 1957,
-"type": "LIBELLÉ",
-"q": "De quel instrument jouait régulièrement Ian Anderson, le leader de Jethro Tull ?"
-}
-],
 "10213608440098105": [
 {
 "date": "15/07/2018",
@@ -115,44 +53,12 @@
 "q": "Quelle ville d'Europe possède un aéroport autrefois connu sous le nom de Cointri"
 }
 ],
-"10213598941340642": [
-{
-"date": "13/07/2018",
-"t": 7473,
-"type": "OMISSION",
-"q": "Quel écrivain est l'auteur du célèbre"
-}
-],
-"10213650699674568": [
-{
-"date": "21/07/2018",
-"t": 2019,
-"type": "LIBELLÉ",
-"q": "Quelle cabane pour les chiens peut être fiscale pour le contribuable ?"
-}
-],
-"10213657993536910": [
-{
-"date": "22/07/2018",
-"t": 1949,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, la terre ferme, c'est le plancher des... ?"
-}
-],
 "10213678832257865": [
 {
 "date": "25/07/2018",
 "t": 1962,
 "type": "LIBELLÉ",
 "q": "Si le yin représente le féminin, que représente le yang ?"
-}
-],
-"10213644159191060": [
-{
-"date": "20/07/2018",
-"t": 1956,
-"type": "RÉPONSE",
-"q": "De quelle couleur sont les cheveux d'Enora Malagré ?"
 }
 ],
 "10213694132760368": [
@@ -179,36 +85,6 @@
 "q": "Au tout début de la chanson"
 }
 ],
-"10213744891829313": [
-{
-"date": "04/08/2018",
-"t": 2062,
-"type": "LIBELLÉ",
-"q": "À quel chanteur doit-on « Tombé pour elle » ?"
-}
-],
-"10213772318674967": [
-{
-"date": "08/08/2018",
-"t": 1908,
-"type": "LIBELLÉ",
-"q": "De quel fleuve « Lorie » est-elle l'anagramme ?"
-},
-{
-"date": "08/08/2018",
-"t": 2125,
-"type": "LIBELLÉ",
-"q": "Comment appelle-t-on un convoi de wagons tirés par une locomotive ?"
-}
-],
-"10213772413397335": [
-{
-"date": "08/08/2018",
-"t": 2011,
-"type": "LIBELLÉ",
-"q": "Dustin Hoffman a joué dans le film intitulé « Kramer... » ?"
-}
-],
 "10213787003042067": [
 {
 "date": "10/08/2018",
@@ -231,63 +107,17 @@
 "t": 1969,
 "type": "LIBELLÉ",
 "q": "Si on en croit le proverbe, un bon chasseur est un chasseur sachant chasser ... "
-},
-{
-"date": "14/08/2018",
-"t": 2098,
-"type": "LIBELLÉ",
-"q": "Quelle chanson de Léo Ferré débute par « T'es toute nue sous ton pull » ?"
-},
-{
-"date": "14/08/2018",
-"t": 2102,
-"type": "LIBELLÉ",
-"q": "À quel lac la construction du barrage d'Assouan a-t-elle donné naissance en Égyp"
 }
 ],
 "10213843749380690": [
 {
 "date": "18/08/2018",
-"t": 1735,
-"type": "LIBELLÉ",
-"q": "En 1985, Alain Souchon a chanté la ballade de... ?"
-},
-{
-"date": "18/08/2018",
 "t": 1745,
 "type": "LIBELLÉ",
 "q": "Qu'est-ce qu'un « Santiano » dans la chanson d'Hugues Aufray ?"
-},
-{
-"date": "18/08/2018",
-"t": 1836,
-"type": "LIBELLÉ",
-"q": "Quand elles ne sont pas carrées, quelle est la forme des tomettes provençales ?"
-}
-],
-"10213858830997721": [
-{
-"date": "20/08/2018",
-"t": 1988,
-"type": "LIBELLÉ",
-"q": "Dans « Quai des brumes », à quelle actrice Gabin dit-il « T'as de beaux yeux » ?"
-}
-],
-"10213871230787708": [
-{
-"date": "22/08/2018",
-"t": 2042,
-"type": "LIBELLÉ",
-"q": "Dans les années 80, quel chanteur ne sortait jamais sans son bandana rouge ?"
 }
 ],
 "10213877321179964": [
-{
-"date": "23/08/2018",
-"t": 2038,
-"type": "LIBELLÉ",
-"q": "Comment appelle-t-on le bout de crâne rasé des moines ?"
-},
 {
 "date": "23/08/2018",
 "t": 2074,
@@ -323,28 +153,12 @@
 "q": "Dans quel film Brigitte Bardot"
 }
 ],
-"10213976691464159": [
-{
-"date": "07/09/2018",
-"t": 2031,
-"type": "LIBELLÉ",
-"q": "Par définition, une cure thermale utilise les bienfaits de... ?"
-}
-],
 "10213990796056765": [
 {
 "date": "09/09/2018",
 "t": 1922,
 "type": "OMISSION",
 "q": "Qu'appelle-t-on familièrement"
-}
-],
-"10214024319334826": [
-{
-"date": "14/09/2018",
-"t": 1992,
-"type": "LIBELLÉ",
-"q": "L'hymne national britannique s'appelle... ?"
 }
 ],
 "10214160649983007": [
@@ -377,44 +191,12 @@
 "q": "Selon l'expression, il n'est pire aveugle que celui qui ne veut pas… ?"
 }
 ],
-"10214227873223546": [
-{
-"date": "16/10/2018",
-"t": 1957,
-"type": "LIBELLÉ",
-"q": "En 1984, quelle chanteuse était 11e au Top 50 avec le titre « Élémentaire, mon c"
-}
-],
-"10214266130619957": [
-{
-"date": "22/10/2018",
-"t": 1964,
-"type": "LIBELLÉ",
-"q": "Qui a chanté « Message personnel » en 1973 ?"
-}
-],
-"10214272070248444": [
-{
-"date": "23/10/2018",
-"t": 1979,
-"type": "LIBELLÉ",
-"q": "Dans la pièce de Molière, comment se prénomme la femme de Dom Juan ?"
-}
-],
 "10214334875658540": [
 {
 "date": "01/11/2018",
 "t": 2086,
 "type": "OMISSION",
 "q": "Qu'est-ce que les Parisiens appellent le périphérique"
-}
-],
-"10214357044052736": [
-{
-"date": "04/11/2018",
-"t": 1943,
-"type": "LIBELLÉ",
-"q": "En 1987, Maurice Pialat met Depardieu en scène dans « Sous le soleil... » ?"
 }
 ],
 "10214364455118008": [
@@ -425,22 +207,6 @@
 "q": "Dans quel domaine Cyril Lignac excelle-t-il ?"
 }
 ],
-"10214384039807613": [
-{
-"date": "08/11/2018",
-"t": 1971,
-"type": "LIBELLÉ",
-"q": "Dans une entreprise, le DRH est le directeur des ressources... ?"
-}
-],
-"10214399224867230": [
-{
-"date": "10/11/2018",
-"t": 2032,
-"type": "LIBELLÉ",
-"q": "Quel chanteur s'exclamait en 1996 \"Quand je vois tes yeux, je suis amoureux\" ?"
-}
-],
 "10214425259038068": [
 {
 "date": "14/11/2018",
@@ -449,100 +215,12 @@
 "q": "À quel mouvement artistique appartiennent Braque, Picasso, Gris et Léger ?"
 }
 ],
-"10214443476053482": [
-{
-"date": "17/11/2018",
-"t": 2161,
-"type": "LIBELLÉ",
-"q": "Quels monuments de forme géométrique peut-on contempler à côté du sphinx de Gize"
-}
-],
-"10214456228332281": [
-{
-"date": "19/11/2018",
-"t": 1984,
-"type": "LIBELLÉ",
-"q": "Quel prénom ont en commun le chanteur Frérot et le footballeur Ménez ?"
-}
-],
-"10214461954795439": [
-{
-"date": "20/11/2018",
-"t": 2114,
-"type": "LIBELLÉ",
-"q": "De quel film Michael Haneke a-t-il fait le remake plan par plan ?"
-}
-],
-"10214466627912264": [
-{
-"date": "21/11/2018",
-"t": 1801,
-"type": "OMISSION",
-"q": "En quel matériau fait-on une construction"
-},
-{
-"date": "21/11/2018",
-"t": 1922,
-"type": "OMISSION",
-"q": "Quelle escalope de jambon et de fromage fondu est panée ?"
-},
-{
-"date": "21/11/2018",
-"t": 1801,
-"type": "LIBELLÉ",
-"q": "En quel matériau est faite une construction en teck ?"
-},
-{
-"date": "21/11/2018",
-"t": 1930,
-"type": "LIBELLÉ",
-"q": "Dans quel film Gérard Jugnot apprend-il à chanter à Jean-Baptiste Maunier ?"
-}
-],
 "10214478652492871": [
 {
 "date": "23/11/2018",
 "t": 2095,
 "type": "RÉPONSE",
 "q": "De quelle couleur est la moustache d'Obélix ?"
-}
-],
-"10214499826622211": [
-{
-"date": "26/11/2018",
-"t": 1684,
-"type": "LIBELLÉ",
-"q": "Un misogyne est un homme qui méprise... ?"
-}
-],
-"10214506991241322": [
-{
-"date": "27/11/2018",
-"t": 1967,
-"type": "OMISSION",
-"q": "Dans l'aventure c'est l'aventure quel acteur"
-}
-],
-"10214542978380978": [
-{
-"date": "02/12/2018",
-"t": 1789,
-"type": "OMISSION",
-"q": "De quel métal ... la médaille"
-},
-{
-"date": "02/12/2018",
-"t": 1781,
-"type": "LIBELLÉ",
-"q": "Quel journaliste a présenté le 20 heures de France 2 et officie maintenant sur L"
-}
-],
-"10214551378110966": [
-{
-"date": "03/12/2018",
-"t": 1962,
-"type": "LIBELLÉ",
-"q": "Quel participe utilise-t-on dans la construction du passé composé ?"
 }
 ],
 "10214558113279341": [
@@ -559,12 +237,6 @@
 "t": 1858,
 "type": "OMISSION",
 "q": "À quel poil les poux de tête"
-},
-{
-"date": "08/12/2018",
-"t": 2039,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quand on est gêné, on est dans ses petits quoi ?"
 }
 ],
 "10214596142030036": [
@@ -575,29 +247,7 @@
 "q": "À quel ex-membre du groupe Téléphone"
 }
 ],
-"10214622670333227": [
-{
-"date": "13/12/2018",
-"t": 2065,
-"type": "LIBELLÉ",
-"q": "Quelle célèbre marionnette a pour ami Gnafron et pour femme Madelon ?"
-}
-],
-"10214623110064220": [
-{
-"date": "13/12/2018",
-"t": 2128,
-"type": "LIBELLÉ",
-"q": "Quel petit lutin de bande dessinée vit au pays maudit ?"
-}
-],
 "10214628408796685": [
-{
-"date": "14/12/2018",
-"t": 2017,
-"type": "OMISSION",
-"q": "Quel chanteur pour enfants a pour vrai nom Henri Destraz ?"
-},
 {
 "date": "14/12/2018",
 "t": 2215,
@@ -617,38 +267,12 @@
 "q": "Comment appelle-t-on l'ossature d'un pont"
 }
 ],
-"10214634266983136": [
-{
-"date": "15/12/2018",
-"t": 2012,
-"type": "LIBELLÉ",
-"q": "Quel cheval de bande dessinée créé par Morris a un nom qui se traduit par « Joye"
-},
-{
-"date": "15/12/2018",
-"t": 2189,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, lorsqu'on n'a rien à manger, on n'a rien à se mettre sous la"
-},
-{
-"date": "15/12/2018",
-"t": 2249,
-"type": "LIBELLÉ",
-"q": "Quelle langue oppose-t-on à la langue d'oc ?"
-}
-],
 "10214641278958431": [
 {
 "date": "16/12/2018",
 "t": 1763,
 "type": "LIBELLÉ",
 "q": "Pour quelle fête reçoit-on le traditionnel catalogue de jouets dans sa boîte aux"
-},
-{
-"date": "16/12/2018",
-"t": 1942,
-"type": "LIBELLÉ",
-"q": "En 1990, quelle chanteuse interprète la chanson « Au fur et à mesure » ?"
 }
 ],
 "10214649842812522": [
@@ -665,12 +289,6 @@
 "t": 2361,
 "type": "OMISSION",
 "q": "Qu'est-ce qui est dit de faux"
-},
-{
-"date": "17/12/2018",
-"t": 2276,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quand on s'active en tous sens, on fait des pieds et des... "
 },
 {
 "date": "17/12/2018",
@@ -699,78 +317,12 @@
 "q": "Quel mot se terminant par le"
 }
 ],
-"10214691848782645": [
-{
-"date": "20/12/2018",
-"t": 1818,
-"type": "LIBELLÉ",
-"q": "Quelle charcuterie espagnole est appelée « pata negra » ?"
-}
-],
-"10214713354040263": [
-{
-"date": "22/12/2018",
-"t": 2263,
-"type": "OMISSION",
-"q": "En 2004, quelle chanson à succès Calogero et Passi ont-ils chantée en duo ?"
-},
-{
-"date": "22/12/2018",
-"t": 2263,
-"type": "LIBELLÉ",
-"q": "En 2004, quelle chanson à succès Calogero et Passi ont-ils chantée en duo ?"
-}
-],
-"10214691497333859": [
-{
-"date": "23/12/2018",
-"t": 7024,
-"type": "LIBELLÉ",
-"q": "Quel film avec des acteurs atteints de malformations Tod Browning a-t-il réalisé"
-},
-{
-"date": "23/12/2018",
-"t": 7085,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom du psychiatre suisse créateur du test qui consiste à interpré"
-}
-],
 "10214765954995254": [
-{
-"date": "02/01/2019",
-"t": 1893,
-"type": "LIBELLÉ",
-"q": "Où va une personne qui va se faire couper les douilles ?"
-},
 {
 "date": "02/01/2019",
 "t": 2123,
 "type": "LIBELLÉ",
 "q": "Quel est le prénom de la duchesse de Sussex, épouse du prince Harry ?"
-}
-],
-"10214772118789345": [
-{
-"date": "03/01/2019",
-"t": 2259,
-"type": "LIBELLÉ",
-"q": "Quelle voiture de luxe américaine porte le nom d'une race de vaches françaises ?"
-}
-],
-"10214858432547135": [
-{
-"date": "15/01/2019",
-"t": 2030,
-"type": "LIBELLÉ",
-"q": "Les trois neveux de Donald Duck s'appellent... ?"
-}
-],
-"10214886536649720": [
-{
-"date": "19/01/2019",
-"t": 1841,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, que n'y a-t-il pas sans feu ?"
 }
 ],
 "10214894424046900": [
@@ -781,111 +333,7 @@
 "q": "(question non reconstituée)"
 }
 ],
-"10214902433407129": [
-{
-"date": "21/01/2019",
-"t": 2027,
-"type": "LIBELLÉ",
-"q": "Quelle encre d'imprimante évoque par son nom un orage ?"
-}
-],
-"10214950712374073": [
-{
-"date": "27/01/2019",
-"t": 1931,
-"type": "LIBELLÉ",
-"q": "Depuis début novembre, quel duo a été sacré meilleurs artistes français ?"
-}
-],
-"10214963788860977": [
-{
-"date": "29/01/2019",
-"t": 2028,
-"type": "LIBELLÉ",
-"q": "Au XVIIIe siècle, quel parti s'opposait aux Tories au Royaume-Uni ?"
-}
-],
-"10215012502838796": [
-{
-"date": "05/02/2019",
-"t": 1998,
-"type": "LIBELLÉ",
-"q": "Selon le titre d'une œuvre de Shakespeare, comment est la mégère ?"
-}
-],
-"10215035144004811": [
-{
-"date": "08/02/2019",
-"t": 1965,
-"type": "LIBELLÉ",
-"q": "Quelle chanteuse a sorti en 2018 son deuxième album intitulé « Souldier » en por"
-}
-],
-"10215048131329486": [
-{
-"date": "10/02/2019",
-"t": 1711,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, en cas d'échec, on dit que ça se termine en eau... ?"
-},
-{
-"date": "10/02/2019",
-"t": 1729,
-"type": "LIBELLÉ",
-"q": "Quel ami de Tintin est, selon ses propres dires, un peu dur d'oreille ?"
-}
-],
-"10215066737114619": [
-{
-"date": "12/02/2019",
-"t": 2032,
-"type": "LIBELLÉ",
-"q": "Dans le secteur bancaire, un DAB est un distributeur automatique de... ?"
-}
-],
-"10215079768360392": [
-{
-"date": "14/02/2019",
-"t": 2243,
-"type": "OMISSION",
-"q": "Quand les époux s'entendent sur toutes les conditions du divorce, comment est di"
-},
-{
-"date": "14/02/2019",
-"t": 2243,
-"type": "LIBELLÉ",
-"q": "Quand les époux s'entendent sur toutes les conditions du divorce, comment est di"
-}
-],
-"2079808675467047": [
-{
-"date": "16/02/2019",
-"t": 1864,
-"type": "LIBELLÉ",
-"q": "De quelle petite fille de dessins animés disait-on « L'eau, elle aime pas ça » ?"
-},
-{
-"date": "16/02/2019",
-"t": 2092,
-"type": "LIBELLÉ",
-"q": "Dans quelle ville du Danemark se trouve la Petite Sirène ?"
-}
-],
-"10215121565005282": [
-{
-"date": "20/02/2019",
-"t": 1833,
-"type": "OMISSION",
-"q": "Quelle couleur édite Malabar"
-}
-],
 "10215192567140291": [
-{
-"date": "02/03/2019",
-"t": 1784,
-"type": "LIBELLÉ",
-"q": "En 1981, qui chantait « Bambou » ?"
-},
 {
 "date": "02/03/2019",
 "t": 1807,
@@ -893,21 +341,7 @@
 "q": "Qui chantait avec Patrick Topaloff"
 }
 ],
-"10215233271237868": [
-{
-"date": "08/03/2019",
-"t": 1839,
-"type": "LIBELLÉ",
-"q": "Quelle qualité définit la femme incarnée par Corinne Touzet dans la série de TF1"
-}
-],
 "10215304669382777": [
-{
-"date": "19/03/2019",
-"t": 2012,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, une personne très maladroite est comme un éléphant dans un m"
-},
 {
 "date": "19/03/2019",
 "t": 1957,
@@ -919,46 +353,6 @@
 "t": 2035,
 "type": "OMISSION",
 "q": "Dans la série Les Simpson"
-}
-],
-"10215311155064915": [
-{
-"date": "20/03/2019",
-"t": 1847,
-"type": "LIBELLÉ",
-"q": "Quel son strident parasite émanant d'une enceinte a inspiré une chanson à Zazie "
-}
-],
-"10215381809471231": [
-{
-"date": "30/03/2019",
-"t": 1986,
-"type": "LIBELLÉ",
-"q": "En 1993, quelle chanteuse à voix interprétait le tube Ziggy ?"
-}
-],
-"10215401072832803": [
-{
-"date": "02/04/2019",
-"t": 2010,
-"type": "LIBELLÉ",
-"q": "Dans quel trou d'une aiguille fait-on passer le fil de couture ?"
-}
-],
-"10215524649762149": [
-{
-"date": "19/04/2019",
-"t": 1939,
-"type": "LIBELLÉ",
-"q": "Quel fromage persillé français porte un nom qui rime avec Francfort ?"
-}
-],
-"10215532978010350": [
-{
-"date": "20/04/2019",
-"t": 1970,
-"type": "LIBELLÉ",
-"q": "Dans Sex and the City, quel est le nom de famille de Sarah Jessica Parker ?"
 }
 ],
 "10215539677137824": [
@@ -975,12 +369,6 @@
 "t": 2038,
 "type": "LIBELLÉ",
 "q": "Quelle chanson d'Elvis peut se traduire par « Aime-moi tendrement » ?"
-},
-{
-"date": "30/04/2019",
-"t": 1994,
-"type": "OMISSION",
-"q": "Comment dit-on « pâtes » en italien ?"
 }
 ],
 "10215672884227918": [
@@ -1005,20 +393,6 @@
 "t": 1857,
 "type": "LIBELLÉ",
 "q": "Au singulier, quelle est la dernière lettre du mot « pied » ?"
-},
-{
-"date": "21/05/2019",
-"t": 2016,
-"type": "LIBELLÉ",
-"q": "Quelle chanteuse américaine est surnommée J.Lo ?"
-}
-],
-"10215875068042387": [
-{
-"date": "05/06/2019",
-"t": 2018,
-"type": "OMISSION",
-"q": "Un médicament doit obtenir une AMM, c'est-à-dire une autorisation de quoi ?"
 }
 ],
 "10214527245467665": [
@@ -1030,35 +404,9 @@
 },
 {
 "date": "30/11/2018",
-"t": 1795,
-"type": "LIBELLÉ",
-"q": "Combien de minutes y a-t-il dans un quart d'heure ?"
-},
-{
-"date": "30/11/2018",
-"t": 1814,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, de quoi est-on loin quand on est loin des yeux ?"
-},
-{
-"date": "30/11/2018",
 "t": 1803,
 "type": "OMISSION",
 "q": "Dans les aventures d'Astérix, qui est"
-}
-],
-"10214622814376828": [
-{
-"date": "13/12/2018",
-"t": 2099,
-"type": "LIBELLÉ",
-"q": "Qui est le père de Minerve dans la mythologie romaine ?"
-},
-{
-"date": "13/12/2018",
-"t": 1879,
-"type": "OMISSION",
-"q": "En quel animal étaient déguisés les acteurs de la comédie musicale « Cats » ?"
 }
 ],
 "10214748418756859": [
@@ -1067,20 +415,6 @@
 "t": 2045,
 "type": "LIBELLÉ",
 "q": "Quel repas de fête est organisé le soir du 31 décembre ?"
-}
-],
-"10214785357800312": [
-{
-"date": "05/01/2019",
-"t": 1888,
-"type": "LIBELLÉ",
-"q": "De quel liquide les vampires et les sangsues raffolent-ils ?"
-},
-{
-"date": "05/01/2019",
-"t": 2055,
-"type": "LIBELLÉ",
-"q": "Dans la mythologie, qu'a construit Dédale pour enfermer le Minotaure ?"
 }
 ],
 "10215151971805433": [
@@ -1100,29 +434,9 @@
 },
 {
 "date": "31/03/2019",
-"t": 1714,
-"type": "OMISSION",
-"q": "Avec quel titre la chanteuse Aya Nakamura"
-},
-{
-"date": "31/03/2019",
 "t": 1733,
 "type": "OMISSION",
 "q": "Quel est le nom de famille de"
-},
-{
-"date": "31/03/2019",
-"t": 1794,
-"type": "OMISSION",
-"q": "Qu'appelle-t-on l'astre Sédénit"
-}
-],
-"10215868157749634": [
-{
-"date": "04/06/2019",
-"t": 1993,
-"type": "LIBELLÉ",
-"q": "D'après un tube du groupe Eagles, qu'est-ce qui porte le nom californien ?"
 }
 ],
 "10216023641716636": [
@@ -1163,14 +477,6 @@
 "q": "Comment s'appelle la paire de ciseaux munie d'un ressort qui sert à tailler les "
 }
 ],
-"10211430704442355": [
-{
-"date": "06/07/2019",
-"t": 1943,
-"type": "LIBELLÉ",
-"q": "Quel type de potage est fait avec un coulis de homard ou d'écrevisses ?"
-}
-],
 "10211448704852354": [
 {
 "date": "09/07/2019",
@@ -1193,14 +499,6 @@
 "q": "Quel nom de famille est commun à un président américain, un Américain prénommé G"
 }
 ],
-"10216198855856880": [
-{
-"date": "19/07/2019",
-"t": 1983,
-"type": "LIBELLÉ",
-"q": "Dans quel pays vivent les Cardiffois ?"
-}
-],
 "10216221818070921": [
 {
 "date": "22/07/2019",
@@ -1215,14 +513,6 @@
 "q": "Quel est l'ingrédient de base nécessaire à la confection d'un caramel ?"
 }
 ],
-"10216339834541259": [
-{
-"date": "07/08/2019",
-"t": 2157,
-"type": "LIBELLÉ",
-"q": "Quel arbre, dont l'écorce blanche s'exfolie, est appelé « arbre à papier » ?"
-}
-],
 "10216370647511564": [
 {
 "date": "11/08/2019",
@@ -1232,12 +522,6 @@
 }
 ],
 "10216377915093249": [
-{
-"date": "12/08/2019",
-"t": 2067,
-"type": "LIBELLÉ",
-"q": "Dans quel film Bourvil et Belmondo projettent-ils d'attaquer un train ?"
-},
 {
 "date": "12/08/2019",
 "t": 2049,
@@ -1251,28 +535,6 @@
 "t": 2013,
 "type": "LIBELLÉ",
 "q": "Attila, roi des Huns, était surnommé le Fléau de... ?"
-},
-{
-"date": "15/08/2019",
-"t": 1874,
-"type": "LIBELLÉ",
-"q": "De quel mot « mam'zelle » est-il l'abréviation ?"
-}
-],
-"10216408920028353": [
-{
-"date": "16/08/2019",
-"t": 2031,
-"type": "LIBELLÉ",
-"q": "Dans l'œuvre du poète Virgile, quelle ville est le point de départ de l'Énéide ?"
-}
-],
-"2394935167287728": [
-{
-"date": "17/08/2019",
-"t": 1973,
-"type": "LIBELLÉ",
-"q": "Qu'est-ce qui est dit « de Möbius » quand il n'a qu'une seule face ?"
 }
 ],
 "10216452939768819": [
@@ -1291,21 +553,7 @@
 "q": "Au père de quel héros grec « Laïos » fait-il référence ?"
 }
 ],
-"10216474340183816": [
-{
-"date": "25/08/2019",
-"t": 1726,
-"type": "LIBELLÉ",
-"q": "De quel pays est originaire l'humoriste et réalisateur Kyan Khojandi ?"
-}
-],
 "2432347286879849": [
-{
-"date": "31/08/2019",
-"t": 7128,
-"type": "LIBELLÉ",
-"q": "Par définition, que possède un homme moustachu ?"
-},
 {
 "date": "31/08/2019",
 "t": 7252,
@@ -1327,14 +575,6 @@
 "q": "Début du coup fatal"
 }
 ],
-"10216591669836984": [
-{
-"date": "10/09/2019",
-"t": 2072,
-"type": "LIBELLÉ",
-"q": "Quelles excroissances pointues ornent la tête d'un taureau ?"
-}
-],
 "10216615552434034": [
 {
 "date": "12/09/2019",
@@ -1343,44 +583,12 @@
 "q": "Quel fruit mange-t-on quand on croque dans une poire Comice ?"
 }
 ],
-"10213672370296320": [
+"10213772318674967": [
 {
-"date": "24/07/2018",
-"t": 2026,
+"date": "08/08/2018",
+"t": 2125,
 "type": "LIBELLÉ",
-"q": "Quelle couleur a un cachet d'aspirine ?"
-}
-],
-"10214245633747548": [
-{
-"date": "19/10/2018",
-"t": 2110,
-"type": "LIBELLÉ",
-"q": "Quand une chose est habituelle, on dit que c'est « monnaie... » ?"
-}
-],
-"10215185247677309": [
-{
-"date": "01/03/2019",
-"t": 2148,
-"type": "LIBELLÉ",
-"q": "Dans le sigle bancaire RIB, que signifie le R ?"
-}
-],
-"10215325205096157": [
-{
-"date": "22/03/2019",
-"t": 2116,
-"type": "LIBELLÉ",
-"q": "En 1844, Honoré de Balzac fait paraître le roman intitulé \"Splendeurs et misères"
-}
-],
-"10215666628751535": [
-{
-"date": "08/05/2019",
-"t": 1952,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, qui s'y frotte s'y... ?"
+"q": "Comment appelle-t-on un convoi de wagons tirés par une locomotive ?"
 }
 ],
 "10215738298063223": [
@@ -1391,36 +599,12 @@
 "q": "Quelle actrice tient le rôle de « L'Appât » en 1995 ?"
 }
 ],
-"10216432301372872": [
-{
-"date": "19/08/2019",
-"t": 2155,
-"type": "LIBELLÉ",
-"q": "Avec l'essuie-tout, quel autre type de papier est vendu en 2, 3 ou 4 plis ?"
-}
-],
-"10213207318830324": [
-{
-"date": "15/05/2018",
-"t": 1924,
-"type": "LIBELLÉ",
-"q": "Quel mot lié à l'esthétique désigne les produits de beauté ?"
-}
-],
 "10213213196257256": [
 {
 "date": "16/05/2018",
 "t": 1898,
 "type": "LIBELLÉ",
 "q": "Dans une course, quelle est la position de celui qui arrive en tête ?"
-}
-],
-"10213637050613350": [
-{
-"date": "19/07/2018",
-"t": 2122,
-"type": "LIBELLÉ",
-"q": "Quelle partie de leur corps les adeptes du « belfie » affichent-ils sur les rése"
 }
 ],
 "10213507990026916": [
@@ -1455,56 +639,6 @@
 "q": "Quel grand décollage a été"
 }
 ],
-"10214012027107528": [
-{
-"date": "12/09/2018",
-"t": 2065,
-"type": "LIBELLÉ",
-"q": "Quel artiste rousse a chanté « Pourvu qu'elles soient douces » en 1988 ?"
-}
-],
-"10214565627707197": [
-{
-"date": "05/12/2018",
-"t": 2577,
-"type": "LIBELLÉ",
-"q": "Quel saint aimé des petits Alsaciens partage son prénom avec un petit héros de S"
-},
-{
-"date": "05/12/2018",
-"t": 1481,
-"type": "LIBELLÉ",
-"q": "Dans quelle langue chante-t-on ces tubes « Despacito » et « Échame la culpa » ?"
-}
-],
-"10214572783766094": [
-{
-"date": "06/12/2018",
-"t": 1994,
-"type": "LIBELLÉ",
-"q": "Quelles fleurs peuvent être mignardises ?"
-},
-{
-"date": "06/12/2018",
-"t": 2040,
-"type": "LIBELLÉ",
-"q": "De quoi la fleur appelée bleuet tire-t-elle son nom ?"
-},
-{
-"date": "06/12/2018",
-"t": 2064,
-"type": "LIBELLÉ",
-"q": "Qui était surnommé Nabulio par sa maman ?"
-}
-],
-"10214697304879044": [
-{
-"date": "24/12/2018",
-"t": 2298,
-"type": "OMISSION",
-"q": "Qui est loup d'oignons pour Jeter"
-}
-],
 "10214809134554716": [
 {
 "date": "08/01/2019",
@@ -1513,80 +647,12 @@
 "q": "Dans quel pays actuel se situe l'ancienne Babylone ?"
 }
 ],
-"10214829047812535": [
-{
-"date": "11/01/2019",
-"t": 1913,
-"type": "LIBELLÉ",
-"q": "De quelle province française les chiens beaucerons viennent-ils ?"
-}
-],
-"10215178076418032": [
-{
-"date": "28/02/2019",
-"t": 1491,
-"type": "LIBELLÉ",
-"q": "À quelle partie du visage se rapporte le « brow art » ?"
-},
-{
-"date": "28/02/2019",
-"t": 1491,
-"type": "LIBELLÉ",
-"q": "Quelle est la couleur de la carrosserie de Kit dans la série « K2000 » ?"
-},
-{
-"date": "28/02/2019",
-"t": 1929,
-"type": "LIBELLÉ",
-"q": "Quelles boules de nacre noire provenant de Tahiti sont parmi les plus belles du "
-}
-],
 "10215253622746643": [
-{
-"date": "11/03/2019",
-"t": 1813,
-"type": "LIBELLÉ",
-"q": "Quelle célèbre avenue les Niçois appellent-ils « la Prom » ?"
-},
-{
-"date": "11/03/2019",
-"t": 1993,
-"type": "LIBELLÉ",
-"q": "En décembre dernier, sur quel astre les Chinois ont-ils envoyé un robot afin d'e"
-},
-{
-"date": "11/03/2019",
-"t": 1914,
-"type": "LIBELLÉ",
-"q": "Quel os de la jambe situé en avant du péroné sent-on sous la peau ?"
-},
-{
-"date": "11/03/2019",
-"t": 2020,
-"type": "LIBELLÉ",
-"q": "Quel prix Leïla Slimani a-t-elle remporté en novembre 2016 pour son roman « Chan"
-},
 {
 "date": "11/03/2019",
 "t": 2041,
 "type": "OMISSION",
 "q": "Et à quel point je"
-}
-],
-"10215278599931057": [
-{
-"date": "15/03/2019",
-"t": 1931,
-"type": "LIBELLÉ",
-"q": "Dans quel pays se trouve la Pennsylvanie ?"
-}
-],
-"10215502536049320": [
-{
-"date": "16/04/2019",
-"t": 2085,
-"type": "LIBELLÉ",
-"q": "Que dit-on avoir de dur quand on ne mâche pas ses mots ?"
 }
 ],
 "10215659306528484": [
@@ -1605,14 +671,6 @@
 "q": "Quel vêtement peut être à pattes d'éléphant ?"
 }
 ],
-"10215815009860970": [
-{
-"date": "28/05/2019",
-"t": 1923,
-"type": "LIBELLÉ",
-"q": "Quel acteur incarnait Tomasi dans « Le Péril jeune » et Xavier dans « L'Auberge "
-}
-],
 "10215821938834190": [
 {
 "date": "29/05/2019",
@@ -1621,110 +679,12 @@
 "q": "Qu'est-ce qui peut être d'immeuble, à mine ou chocolatée ?"
 }
 ],
-"10216153589765256": [
-{
-"date": "13/07/2019",
-"t": 1793,
-"type": "LIBELLÉ",
-"q": "Quel peintre italien est l'auteur des « Tricheurs » et de « La Mort de la Vierge"
-}
-],
-"10216168658381962": [
-{
-"date": "15/07/2019",
-"t": 2110,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom de romancière de l'écrivain Vargas ?"
-}
-],
-"10216510020275796": [
-{
-"date": "30/08/2019",
-"t": 2220,
-"type": "LIBELLÉ",
-"q": "À quel os l'adjectif fémoral fait-il référence ?"
-}
-],
-"10215991354909486": [
-{
-"date": "21/06/2019",
-"t": 2299,
-"type": "OMISSION",
-"q": "Que signifie la lettre C, compte"
-}
-],
-"10216753196435048": [
-{
-"date": "01/10/2019",
-"t": 1587,
-"type": "LIBELLÉ",
-"q": "Quelle plante dont on mange la racine râpée, de couleur orange, rend aimable ?"
-}
-],
-"10216827208205296": [
-{
-"date": "10/10/2019",
-"t": 1794,
-"type": "LIBELLÉ",
-"q": "Quelle unité de mesure peut être Fahrenheit ou Celsius ?"
-},
-{
-"date": "10/10/2019",
-"t": 2028,
-"type": "LIBELLÉ",
-"q": "Quelle est la traduction française de l'anglais « thank you » ?"
-}
-],
 "10216863870481830": [
 {
 "date": "14/10/2019",
 "t": 1406,
 "type": "LIBELLÉ",
-"q": "La devise de la République française est « Liberté, Égalité, ... » ?"
-},
-{
-"date": "14/10/2019",
-"t": 1406,
-"type": "LIBELLÉ",
 "q": "À quel organe du corps humain s'intéressent les pathologies ... ?"
-}
-],
-"10216880591739851": [
-{
-"date": "16/10/2019",
-"t": 2087,
-"type": "LIBELLÉ",
-"q": "Quel est le nom de famille de la célèbre Nabilla ?"
-},
-{
-"date": "16/10/2019",
-"t": 2094,
-"type": "LIBELLÉ",
-"q": "Complétez cette formule chère à la couronne britannique : « Never explain, never"
-}
-],
-"10216896905507685": [
-{
-"date": "18/10/2019",
-"t": 1942,
-"type": "OMISSION",
-"q": "Quel acteur a dit l'air"
-}
-],
-"10216932361794070": [
-{
-"date": "22/10/2019",
-"t": 2105,
-"type": "LIBELLÉ",
-"q": "À quelle illustratrice doit-on la BD « Les Triplés » ?"
-}
-],
-"10216949011490302": [
-{
-"date": "24/10/2019",
-"t": 1959,
-"type": "LIBELLÉ",
-"q": "Quelle série policière inspirée d'un film des frères Coen porte le même nom que "
 }
 ],
 "10216985337318425": [
@@ -1743,42 +703,12 @@
 "q": "Quel terme désigne la peau du crâne accompagnée de sa chevelure ?"
 }
 ],
-"10217021856871391": [
-{
-"date": "01/11/2019",
-"t": 1579,
-"type": "OMISSION",
-"q": "Quel alcool est le ..."
-}
-],
 "10217068775404325": [
 {
 "date": "06/11/2019",
 "t": 2047,
 "type": "LIBELLÉ",
 "q": "Comment appelle-t-on de façon abrégée une chipolata ?"
-}
-],
-"10216753008150341": [
-{
-"date": "01/10/2019",
-"t": 1851,
-"type": "LIBELLÉ",
-"q": "Quel mot commençant par B désigne familièrement un soldat ?"
-},
-{
-"date": "01/10/2019",
-"t": 1983,
-"type": "LIBELLÉ",
-"q": "Quelle animatrice a présenté « C'est au programme » pendant plus de 20 ans ?"
-}
-],
-"10216761420480644": [
-{
-"date": "02/10/2019",
-"t": 1951,
-"type": "LIBELLÉ",
-"q": "Quelle jeune fille chantait « T'en vas pas » en 1986 ?"
 }
 ],
 "10216835090162340": [
@@ -1789,44 +719,12 @@
 "q": "Quel poisson carnivore a prêté son nom aux as de la finance ?"
 }
 ],
-"10216872117848009": [
-{
-"date": "15/10/2019",
-"t": 1402,
-"type": "LIBELLÉ",
-"q": "Quel est le genre du mot « guillemet » ?"
-}
-],
-"10216888658421513": [
-{
-"date": "17/10/2019",
-"t": 1997,
-"type": "LIBELLÉ",
-"q": "À qui Vanessa Paradis a-t-elle rendu hommage en chantant « Le Tourbillon de la v"
-}
-],
-"10216924371754324": [
-{
-"date": "21/10/2019",
-"t": 1919,
-"type": "LIBELLÉ",
-"q": "En football, de quel club de Ligue 1 Riri le Canari est-il la mascotte ?"
-}
-],
 "10216939871101798": [
 {
 "date": "23/10/2019",
 "t": 2004,
 "type": "RÉPONSE",
 "q": "Quelle est la couleur de la crinière d'un cheval palomino ?"
-}
-],
-"10216974834335857": [
-{
-"date": "27/10/2019",
-"t": 1629,
-"type": "LIBELLÉ",
-"q": "Qui est l'auteur du roman « La Jeune Fille à la perle », le best-seller paru en "
 }
 ],
 "10217076478156889": [
@@ -1837,64 +735,12 @@
 "q": "À quel conquistador espagnol attribue-t-on la destruction de l'Empire aztèque en"
 }
 ],
-"10216615715878120": [
-{
-"date": "13/09/2019",
-"t": 2067,
-"type": "LIBELLÉ",
-"q": "En langue afrikaans, quel mot signifie « séparation » ?"
-}
-],
-"10211874540817987": [
-{
-"date": "20/09/2019",
-"t": 2126,
-"type": "LIBELLÉ",
-"q": "Quel pays se partage avec les États-Unis le désert de Sonora ?"
-}
-],
-"10211875785569105": [
-{
-"date": "20/09/2019",
-"t": 1621,
-"type": "LIBELLÉ",
-"q": "Dans quel jeu télévisé le candidat tapait-il sur sa boîte en disant « 1, 2, 3, j"
-}
-],
 "10211875271916264": [
 {
 "date": "20/09/2019",
 "t": 1847,
 "type": "RÉPONSE",
 "q": "Quelle est la couleur du vin appelé Monbazillac ?"
-}
-],
-"10211881204824583": [
-{
-"date": "21/09/2019",
-"t": 1377,
-"type": "LIBELLÉ",
-"q": "Avec quelle Léa Yann Moix était-il chroniqueur de « On n'est pas couché » ?"
-},
-{
-"date": "21/09/2019",
-"t": 1377,
-"type": "LIBELLÉ",
-"q": "Quel fromage italien appelle-t-on familièrement « mozza » ?"
-},
-{
-"date": "21/09/2019",
-"t": 1377,
-"type": "LIBELLÉ",
-"q": "Dans la police, l'OPJ désigne familièrement l'officier de police ... ?"
-}
-],
-"10211880902977037": [
-{
-"date": "21/09/2019",
-"t": 2100,
-"type": "LIBELLÉ",
-"q": "Dans le dessin animé de Disney, comment s'appelle l'ami de Rouky ?"
 }
 ],
 "10211889911162236": [
@@ -1905,21 +751,7 @@
 "q": "Quel nom donne-t-on au squelette calcaire de certains animaux marins, de couleur"
 }
 ],
-"10217218498627312": [
-{
-"date": "23/11/2019",
-"t": 2147,
-"type": "OMISSION",
-"q": "Qui est le célèbre papa des"
-}
-],
 "10217243467171510": [
-{
-"date": "26/11/2019",
-"t": 2147,
-"type": "LIBELLÉ",
-"q": "Quel chanteur revisite son tube de 1983 « Succès fou » avec de l'autotune ?"
-},
 {
 "date": "26/11/2019",
 "t": 2181,
@@ -1928,12 +760,6 @@
 }
 ],
 "10217267163043892": [
-{
-"date": "29/11/2019",
-"t": 1919,
-"type": "LIBELLÉ",
-"q": "Quel rappeur se confie sur sa vie sentimentale dans les titres Compliqué et Ma v"
-},
 {
 "date": "29/11/2019",
 "t": 1932,
@@ -1945,20 +771,6 @@
 "t": 1990,
 "type": "OMISSION",
 "q": "ce corps avec des aiguilles"
-}
-],
-"10217307609015016": [
-{
-"date": "04/12/2019",
-"t": 2234,
-"type": "LIBELLÉ",
-"q": "Quel homme de télé, as de la clarinette, animait La Roue de la fortune ?"
-},
-{
-"date": "04/12/2019",
-"t": 2243,
-"type": "LIBELLÉ",
-"q": "Qui s'exclame dans une de ses chansons « C'est moi, c'est l'Italien » ?"
 }
 ],
 "10217342704492381": [
@@ -2005,27 +817,7 @@
 "q": "Quel monument, la statue de Rhodes, était une des sept merveilles du monde ?"
 }
 ],
-"10217408051126006": [
-{
-"date": "16/12/2019",
-"t": 2093,
-"type": "LIBELLÉ",
-"q": "Quel établissement public est la Santé ?"
-},
-{
-"date": "16/12/2019",
-"t": 2280,
-"type": "OMISSION",
-"q": "Tu représentes les toits de l'opéra"
-}
-],
 "10217415928562937": [
-{
-"date": "17/12/2019",
-"t": 2073,
-"type": "LIBELLÉ",
-"q": "Quel appareil de cuisine est dit aspirante ?"
-},
 {
 "date": "17/12/2019",
 "t": 2080,
@@ -2045,18 +837,6 @@
 "t": 7366,
 "type": "LIBELLÉ",
 "q": "Quelle conférence a réuni en 1955 29 pays non alignés aux deux grandes puissance"
-},
-{
-"date": "21/12/2019",
-"t": 7624,
-"type": "LIBELLÉ",
-"q": "Quel philosophe né en 1770 a écrit La Phénoménologie de l'esprit ?"
-},
-{
-"date": "21/12/2019",
-"t": 7736,
-"type": "LIBELLÉ",
-"q": "Quelle ville de l'Ain doit la moitié de son nom à l'auteur de Candide ?"
 }
 ],
 "10217473778529150": [
@@ -2065,20 +845,6 @@
 "t": 2318,
 "type": "OMISSION",
 "q": "Quel meuble appelle-t-on souvent"
-}
-],
-"10217510146358323": [
-{
-"date": "28/12/2019",
-"t": 2042,
-"type": "OMISSION",
-"q": "Qu'est-ce qui est dit de salon"
-},
-{
-"date": "28/12/2019",
-"t": 1992,
-"type": "LIBELLÉ",
-"q": "À quel génie ailé des légendes celtes compare-t-on une femme mince et élancée ?"
 }
 ],
 "10217629331137868": [
@@ -2097,28 +863,12 @@
 "q": "Quel mot désigne à la fois la partie charnue du doigt et la partie juteuse d'un "
 }
 ],
-"10217655251705866": [
-{
-"date": "14/01/2020",
-"t": 2095,
-"type": "LIBELLÉ",
-"q": "Quel aviateur français a réalisé la première traversée de la Méditerranée Saint-"
-}
-],
 "10217727859401013": [
 {
 "date": "23/01/2020",
 "t": 1952,
 "type": "LIBELLÉ",
 "q": "Dans le sketch des Inconnus Télémagouille, Véronique est une grande fan de Stéph"
-}
-],
-"10217834395264343": [
-{
-"date": "04/02/2020",
-"t": 1921,
-"type": "LIBELLÉ",
-"q": "Quel dieu scandinave est servi par les Walkyries ?"
 }
 ],
 "10216628925288347": [
@@ -2135,35 +885,15 @@
 "q": "Le 9 mars 1796, Napoléon Bonaparte épousait Joséphine de ... ?"
 }
 ],
-"10211875249675708": [
+"10211881204824583": [
 {
-"date": "20/09/2019",
-"t": 1849,
+"date": "21/09/2019",
+"t": 1377,
 "type": "LIBELLÉ",
-"q": "Avant d'être reine de France puis d'Angleterre, de quel duché Aliénor était-elle"
-},
-{
-"date": "20/09/2019",
-"t": 1859,
-"type": "LIBELLÉ",
-"q": "Quel chiffre désigne un manège lorsqu'il est grand et une durée de travail lorsq"
-}
-],
-"10211875470801236": [
-{
-"date": "20/09/2019",
-"t": 1926,
-"type": "LIBELLÉ",
-"q": "Certains cognacs de qualité supérieure sont appelés « fines » ... ?"
+"q": "Dans la police, l'OPJ désigne familièrement l'officier de police ... ?"
 }
 ],
 "10211889908162161": [
-{
-"date": "23/09/2019",
-"t": 1834,
-"type": "LIBELLÉ",
-"q": "Quels animaux Baudelaire qualifie-t-il de vastes oiseaux des mers ?"
-},
 {
 "date": "23/09/2019",
 "t": 1821,
@@ -2193,14 +923,6 @@
 "t": 1918,
 "type": "LIBELLÉ",
 "q": "Quelle actrice est surnommée BB ?"
-}
-],
-"10217148858966364": [
-{
-"date": "15/11/2019",
-"t": 2112,
-"type": "LIBELLÉ",
-"q": "Pour l'Éducation nationale, une ZEP est une zone ... ?"
 }
 ],
 "10217251719577815": [
@@ -2272,29 +994,9 @@
 "10217597544743228": [
 {
 "date": "07/01/2020",
-"t": 1860,
-"type": "OMISSION",
-"q": "En langue doc, comment appelle-t-on l'embouchure"
-},
-{
-"date": "07/01/2020",
 "t": 1991,
 "type": "OMISSION",
 "q": "La suite du mystère de la"
-}
-],
-"10217670454605929": [
-{
-"date": "16/01/2020",
-"t": 1903,
-"type": "LIBELLÉ",
-"q": "Dans une arme à feu, quel mécanisme actionne la gâchette ?"
-},
-{
-"date": "16/01/2020",
-"t": 1909,
-"type": "LIBELLÉ",
-"q": "Quel est le féminin de Simon ?"
 }
 ],
 "10217743867041194": [
@@ -2311,12 +1013,6 @@
 "t": 1808,
 "type": "LIBELLÉ",
 "q": "Au cinéma, comment qualifie-t-on un métrage ni moyen ni long ?"
-},
-{
-"date": "31/01/2020",
-"t": 1863,
-"type": "LIBELLÉ",
-"q": "En 2002, quel ex de Britney Spears chantait « Cry Me a River » ?"
 }
 ],
 "10212798251710182": [
@@ -2327,32 +1023,12 @@
 "q": "Quelle star de la télé-réalité a déclaré « Non mais allô, t'es une fille, t'as p"
 }
 ],
-"10217851698616916": [
-{
-"date": "06/02/2020",
-"t": 1909,
-"type": "LIBELLÉ",
-"q": "Quels monstres Max rencontre-t-il dans un classique du livre pour enfants de Mau"
-}
-],
 "10217901092291727": [
-{
-"date": "12/02/2020",
-"t": 1800,
-"type": "LIBELLÉ",
-"q": "Quelle troupe chantait « Macao » et « La Salsa du démon » ?"
-},
 {
 "date": "12/02/2020",
 "t": 1806,
 "type": "LIBELLÉ",
 "q": "Dans quel film découvre-t-on un adorable petit animal appelé Mogwaï ?"
-},
-{
-"date": "12/02/2020",
-"t": 1827,
-"type": "LIBELLÉ",
-"q": "Quel bagnard évadé apparaît dans plusieurs romans d'Honoré de Balzac ?"
 },
 {
 "date": "12/02/2020",
@@ -2365,14 +1041,6 @@
 "t": 1959,
 "type": "OMISSION",
 "q": "Qui reprend son rôle"
-}
-],
-"10217909097291847": [
-{
-"date": "13/02/2020",
-"t": 2160,
-"type": "LIBELLÉ",
-"q": "Dans quel pays se situe le Vésuve ?"
 }
 ],
 "10217917882591474": [
@@ -2399,53 +1067,15 @@
 "q": "Ophélie Winter chante-t-elle « J'en ai"
 }
 ],
-"10217980270871142": [
-{
-"date": "21/02/2020",
-"t": 2080,
-"type": "LIBELLÉ",
-"q": "Comment sont les illusions d'Honoré de Balzac ?"
-}
-],
 "10217990043075441": [
-{
-"date": "22/02/2020",
-"t": 1882,
-"type": "LIBELLÉ",
-"q": "Dans « Les Valseuses », quelle actrice s'intercale entre Depardieu et Dewaere ?"
-},
 {
 "date": "22/02/2020",
 "t": 1777,
 "type": "LIBELLÉ",
 "q": "Selon l'expression, comme quel bovin espagnol peut-on parler français ?"
-},
-{
-"date": "22/02/2020",
-"t": 1914,
-"type": "LIBELLÉ",
-"q": "Selon le proverbe, l'argent n'a pas quoi ?"
-},
-{
-"date": "22/02/2020",
-"t": 1952,
-"type": "LIBELLÉ",
-"q": "Quel est l'équivalent littéral espagnol du prénom celte Deirdre ?"
 }
 ],
 "10218023620834864": [
-{
-"date": "26/02/2020",
-"t": 1906,
-"type": "LIBELLÉ",
-"q": "Quelle comédienne a longtemps été surnommée « la Grande Sauterelle » ?"
-},
-{
-"date": "26/02/2020",
-"t": 1908,
-"type": "LIBELLÉ",
-"q": "Familièrement, que ressent-on quand on se caille ?"
-},
 {
 "date": "26/02/2020",
 "t": 1944,
@@ -2469,50 +1099,12 @@
 "q": "Quel mode de paiement peut être"
 }
 ],
-"10218049874331185": [
-{
-"date": "29/02/2020",
-"t": 2036,
-"type": "LIBELLÉ",
-"q": "Dans quel département se situe la station de ski des Gets ?"
-}
-],
-"10218059928622536": [
-{
-"date": "01/03/2020",
-"t": 1780,
-"type": "LIBELLÉ",
-"q": "De quel chanteur les Beliebers sont-ils les fans ?"
-}
-],
 "10218078862375868": [
 {
 "date": "03/03/2020",
 "t": 2115,
 "type": "LIBELLÉ",
 "q": "À quelle créature le Chat botté de Perrault veut-il ravir le château ?"
-}
-],
-"10218102910937067": [
-{
-"date": "06/03/2020",
-"t": 2085,
-"type": "LIBELLÉ",
-"q": "Sous quel nom est plus connue Maria Kalogeropoulos ?"
-},
-{
-"date": "06/03/2020",
-"t": 2138,
-"type": "LIBELLÉ",
-"q": "Quel est l'équivalent vinyle d'un CD deux titres ?"
-}
-],
-"10218111190144042": [
-{
-"date": "07/03/2020",
-"t": 1654,
-"type": "LIBELLÉ",
-"q": "L'alphabet français commence par une voyelle et finit par une quoi ?"
 }
 ],
 "10218129238115230": [
@@ -2543,22 +1135,6 @@
 "q": "Que tue le vaillant petit tailleur des frères Grimm « sept d'un coup » ?"
 }
 ],
-"10218205223294812": [
-{
-"date": "17/03/2020",
-"t": 1949,
-"type": "LIBELLÉ",
-"q": "On dit d'une personne habillée avec un soin méticuleux qu'elle est tirée à quatr"
-}
-],
-"10218215892201528": [
-{
-"date": "18/03/2020",
-"t": 2049,
-"type": "LIBELLÉ",
-"q": "À lequel de nos cinq sens l'adjectif « auditif » se rapporte-t-il ?"
-}
-],
 "10218251906461862": [
 {
 "date": "21/03/2020",
@@ -2573,85 +1149,15 @@
 "q": "Que signifie la lettre B du sigle MBA, formation en management ?"
 }
 ],
-"10218265224394802": [
-{
-"date": "22/03/2020",
-"t": 1871,
-"type": "LIBELLÉ",
-"q": "Quel célèbre plat du Sud-Ouest est un ragoût de haricots blancs, d'oie ou de can"
-}
-],
-"10218299681336204": [
-{
-"date": "25/03/2020",
-"t": 2069,
-"type": "LIBELLÉ",
-"q": "Dans « Starsky et Hutch », de quelle couleur est la bande qui décore leur voitur"
-},
-{
-"date": "25/03/2020",
-"t": 2112,
-"type": "LIBELLÉ",
-"q": "Quel quignon de pain désigne l'extrémité d'une baguette ?"
-},
-{
-"date": "25/03/2020",
-"t": 2118,
-"type": "LIBELLÉ",
-"q": "Dans quelle capitale européenne la place d'Espagne est-elle une attraction touri"
-}
-],
-"10218309085091292": [
-{
-"date": "26/03/2020",
-"t": 1912,
-"type": "LIBELLÉ",
-"q": "Quel groupe de cinq garçons à la coupe afro Diana Ross a-t-elle révélé au grand "
-}
-],
-"10218331499251632": [
-{
-"date": "28/03/2020",
-"t": 2018,
-"type": "LIBELLÉ",
-"q": "Sous quel pseudonyme est mieux connue la blogueuse et jurée d'émissions culinair"
-}
-],
 "10218386942877688": [
 {
 "date": "02/04/2020",
 "t": 1808,
 "type": "LIBELLÉ",
 "q": "Quel grand fauve est le titre d'un roman de Joseph Kessel ?"
-},
-{
-"date": "02/04/2020",
-"t": 1834,
-"type": "LIBELLÉ",
-"q": "Quel roi a été couronné en présence de Jeanne d'Arc ?"
-}
-],
-"10218418067415782": [
-{
-"date": "05/04/2020",
-"t": 2167,
-"type": "LIBELLÉ",
-"q": "Quel organe en forme de poire est accolé au foie ?"
 }
 ],
 "10218447879041054": [
-{
-"date": "08/04/2020",
-"t": 2143,
-"type": "LIBELLÉ",
-"q": "Quelle est la profession de Renzo Piano ?"
-},
-{
-"date": "08/04/2020",
-"t": 2352,
-"type": "LIBELLÉ",
-"q": "En 1991, qui chante « Qui sème le vent récolte le tempo » ?"
-},
 {
 "date": "08/04/2020",
 "t": 2135,
@@ -2667,54 +1173,12 @@
 "q": "Il y a-t-il de bandesons à"
 }
 ],
-"10218489654525415": [
-{
-"date": "12/04/2020",
-"t": 1973,
-"type": "OMISSION",
-"q": "Dans une expression, à quelle confiserie orientale"
-},
-{
-"date": "12/04/2020",
-"t": 1984,
-"type": "LIBELLÉ",
-"q": "Qu'élève-t-on grâce à la pisciculture ?"
-}
-],
-"10218574625009624": [
-{
-"date": "20/04/2020",
-"t": 1955,
-"type": "LIBELLÉ",
-"q": "Quel animateur, marié un temps à Danièle Évenou, fit « Le Petit Rapporteur » ava"
-},
-{
-"date": "20/04/2020",
-"t": 1962,
-"type": "LIBELLÉ",
-"q": "Quel ex-top model a publié le livre « La méthode Orahe » ?"
-},
-{
-"date": "20/04/2020",
-"t": 2126,
-"type": "LIBELLÉ",
-"q": "Quelle créature à sept têtes Hercule a-t-il affrontée ?"
-}
-],
 "10218629147892662": [
 {
 "date": "25/04/2020",
 "t": 2473,
 "type": "OMISSION",
 "q": "Quel animal à poil"
-}
-],
-"10218640662980532": [
-{
-"date": "26/04/2020",
-"t": 2171,
-"type": "LIBELLÉ",
-"q": "Quel site classé à l'Unesco est une partie de l'aqueduc romain de Nîmes ?"
 }
 ],
 "908273016314275": [
@@ -2725,34 +1189,6 @@
 "q": "Marcher dans les rues peut"
 }
 ],
-"912561425885434": [
-{
-"date": "08/05/2020",
-"t": 2045,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, qui s'y frotte s'y... ?"
-}
-],
-"917001275441449": [
-{
-"date": "14/05/2020",
-"t": 2016,
-"type": "LIBELLÉ",
-"q": "Quel mot désigne un vendeur de rue ?"
-},
-{
-"date": "14/05/2020",
-"t": 2185,
-"type": "LIBELLÉ",
-"q": "Dans quel film un flic fait-il tourner en bourrique ses collègues Taggart et Ros"
-},
-{
-"date": "14/05/2020",
-"t": 2193,
-"type": "OMISSION",
-"q": "Pour quel club de Ligue 1"
-}
-],
 "917576312050612": [
 {
 "date": "15/05/2020",
@@ -2761,28 +1197,12 @@
 "q": "Quel signe du zodiaque"
 }
 ],
-"918297085311868": [
-{
-"date": "16/05/2020",
-"t": 2140,
-"type": "LIBELLÉ",
-"q": "Dans le droit français, tout accusé non encore condamné bénéficie de la présompt"
-}
-],
 "920380921770151": [
 {
 "date": "19/05/2020",
 "t": 2156,
 "type": "LIBELLÉ",
 "q": "Dans le conte des frères Grimm, à combien d'années de sommeil la Belle au bois d"
-}
-],
-"921810018293908": [
-{
-"date": "21/05/2020",
-"t": 2071,
-"type": "LIBELLÉ",
-"q": "Quel médicament provoque l'expulsion des vers intestinaux ?"
 }
 ],
 "932845740523669": [
@@ -2805,20 +1225,6 @@
 "q": "Quel mot désignant le rhum rime"
 }
 ],
-"10213706289370556": [
-{
-"date": "09/06/2020",
-"t": 2097,
-"type": "OMISSION",
-"q": "Comment se prénomme la fille d'Alexandre"
-},
-{
-"date": "09/06/2020",
-"t": 2105,
-"type": "OMISSION",
-"q": "Comment s'appelle le marin Beg"
-}
-],
 "10213719883350397": [
 {
 "date": "11/06/2020",
@@ -2830,24 +1236,6 @@
 "10213741363847396": [
 {
 "date": "14/06/2020",
-"t": 1853,
-"type": "LIBELLÉ",
-"q": "De quel groupe des années 80 Boy George est-il le chanteur ?"
-},
-{
-"date": "14/06/2020",
-"t": 1866,
-"type": "LIBELLÉ",
-"q": "Quel humoriste natif d'Abidjan participe régulièrement à l'émission Vendredi tou"
-},
-{
-"date": "14/06/2020",
-"t": 1410,
-"type": "OMISSION",
-"q": "Quelle chanteuse a chanté Boys"
-},
-{
-"date": "14/06/2020",
 "t": 1878,
 "type": "OMISSION",
 "q": "Quel rockeur des années 50"
@@ -2857,26 +1245,6 @@
 "t": 1955,
 "type": "OMISSION",
 "q": "Au singulier, quelle est la dernière"
-}
-],
-"10213797650614530": [
-{
-"date": "22/06/2020",
-"t": 2066,
-"type": "OMISSION",
-"q": "Quel fromage est un peu"
-},
-{
-"date": "22/06/2020",
-"t": 2062,
-"type": "LIBELLÉ",
-"q": "Comment est un œil dont le globe est très saillant ?"
-},
-{
-"date": "22/06/2020",
-"t": 2090,
-"type": "LIBELLÉ",
-"q": "Quelle option d'un téléphone portable peut faire trembler les poches ?"
 }
 ],
 "10213804743391845": [
@@ -2925,14 +1293,6 @@
 "q": "Que signifie « mon reup » en verlan ?"
 }
 ],
-"10213754617858738": [
-{
-"date": "16/06/2020",
-"t": 2014,
-"type": "LIBELLÉ",
-"q": "Que signifient les lettres B et A lorsqu'on fait ça ?"
-}
-],
 "10213851741166760": [
 {
 "date": "30/06/2020",
@@ -2955,12 +1315,6 @@
 "t": 2433,
 "type": "LIBELLÉ",
 "q": "Dans quelle série de BD un pirate dit-il souvent « Les Gaulois, les Gaulois » ?"
-},
-{
-"date": "12/07/2020",
-"t": 1900,
-"type": "LIBELLÉ",
-"q": "Avec Pascal Obispo et Florent Pagny, qui chante « Pour les gens du secours » ?"
 }
 ],
 "10213937602633243": [
@@ -2969,14 +1323,6 @@
 "t": 1911,
 "type": "LIBELLÉ",
 "q": "Quand on ferme les yeux, quelle membrane les recouvre ?"
-}
-],
-"3234203339964812": [
-{
-"date": "15/07/2020",
-"t": 1958,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quel cheval est fait de mistral, de sel et de courage ?"
 }
 ],
 "3240920689293077": [
@@ -2998,12 +1344,6 @@
 "3249515191766960": [
 {
 "date": "20/07/2020",
-"t": 2044,
-"type": "LIBELLÉ",
-"q": "Quel alcool appelle-t-on familièrement du « sky » ?"
-},
-{
-"date": "20/07/2020",
 "t": 2121,
 "type": "OMISSION",
 "q": "Dans le film Cybris et Denise"
@@ -3015,12 +1355,6 @@
 "t": 1886,
 "type": "LIBELLÉ",
 "q": "En skeleton, dans quelle position l'athlète dévale-t-il la piste ?"
-},
-{
-"date": "22/07/2020",
-"t": 1915,
-"type": "LIBELLÉ",
-"q": "Dans une grotte, comment s'appelle le pic de glace qui descend d'une paroi ?"
 },
 {
 "date": "22/07/2020",
@@ -3037,14 +1371,6 @@
 "q": "Dans quel manga le héros Luffy est-il à la poursuite du trésor du pirate Gol D. "
 }
 ],
-"971479969993579": [
-{
-"date": "30/07/2020",
-"t": 1934,
-"type": "LIBELLÉ",
-"q": "Quel médecin est spécialiste du cœur ?"
-}
-],
 "972232449918331": [
 {
 "date": "31/07/2020",
@@ -3053,40 +1379,12 @@
 "q": "En mathématiques, qu'appelle-t-on la trigo ?"
 }
 ],
-"972921326516110": [
-{
-"date": "01/08/2020",
-"t": 2208,
-"type": "LIBELLÉ",
-"q": "Dans quel jeu vidéo mobile fait-on des razzias de gemmes avec les personnages El"
-},
-{
-"date": "01/08/2020",
-"t": 2236,
-"type": "LIBELLÉ",
-"q": "De quel continent est originaire la langue hindi ?"
-},
-{
-"date": "01/08/2020",
-"t": 2252,
-"type": "LIBELLÉ",
-"q": "Qu'attend une femme ayant une grossesse gémellaire ?"
-}
-],
 "975761539565422": [
 {
 "date": "05/08/2020",
 "t": 1884,
 "type": "LIBELLÉ",
 "q": "Quel animateur de jeu télé stimulait son public en lançant « De l'énergie ! Bip "
-}
-],
-"985704008571175": [
-{
-"date": "18/08/2020",
-"t": 2032,
-"type": "LIBELLÉ",
-"q": "Pour attraper des poissons, à quoi le moulinet est-il fixé ?"
 }
 ],
 "986477915160451": [
@@ -3159,14 +1457,6 @@
 "q": "Quel rugbyman est surnommé « Bastard Rocket » ?"
 }
 ],
-"1003820960092813": [
-{
-"date": "10/09/2020",
-"t": 1886,
-"type": "LIBELLÉ",
-"q": "Quel oiseau peut être voyageur, d'argile ou « vole » ?"
-}
-],
 "1010206016120974": [
 {
 "date": "18/09/2020",
@@ -3181,14 +1471,6 @@
 "t": 2106,
 "type": "OMISSION",
 "q": "En quelle matière sont faites les"
-}
-],
-"10214495752586643": [
-{
-"date": "08/10/2020",
-"t": 2055,
-"type": "LIBELLÉ",
-"q": "Quel baroudeur français a chanté « Melody Tempo Harmony » avec Jimmy Cliff ?"
 }
 ],
 "10214507781447357": [
@@ -3213,12 +1495,6 @@
 "t": 1995,
 "type": "LIBELLÉ",
 "q": "Sur quel outil le maréchal-ferrant forge-t-il le fer ?"
-},
-{
-"date": "15/10/2020",
-"t": 2016,
-"type": "LIBELLÉ",
-"q": "Quel philosophe a écrit « Le Banquet » et « La République » ?"
 }
 ],
 "1044759092665666": [
@@ -3227,22 +1503,6 @@
 "t": 1950,
 "type": "LIBELLÉ",
 "q": "Pour quelle équipe nationale jouait Diego Maradona ?"
-}
-],
-"1048136885661220": [
-{
-"date": "03/11/2020",
-"t": 2174,
-"type": "OMISSION",
-"q": "Comment appelle-t-on les petits carrés qui composent une image numérique ?"
-}
-],
-"1060883021053273": [
-{
-"date": "18/11/2020",
-"t": 2045,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom français du petit garçon copain de Willy Lourson ?"
 }
 ],
 "1053282208480021": [
@@ -3259,12 +1519,6 @@
 "t": 2000,
 "type": "LIBELLÉ",
 "q": "De quel industriel du pneu, natif de Clermont-Ferrand, le stade de rugby porte-t"
-},
-{
-"date": "10/07/2020",
-"t": 2042,
-"type": "LIBELLÉ",
-"q": "Selon le proverbe, rira bien, qui rira ?"
 }
 ],
 "1011945122613730": [
@@ -3275,29 +1529,7 @@
 "q": "À la fin d'une rencontre de tennis, l'arbitre a l'habitude de dire « jeu, set et"
 }
 ],
-"1033120630496179": [
-{
-"date": "17/10/2020",
-"t": 1888,
-"type": "LIBELLÉ",
-"q": "Que forment François, Mick, Annie, Claude et Dagobert dans la Bibliothèque rose "
-}
-],
-"1035718010236441": [
-{
-"date": "20/10/2020",
-"t": 1934,
-"type": "LIBELLÉ",
-"q": "Quel acteur comique a fait découvrir « Mon cul » avant d'être contrôleur fiscal "
-}
-],
 "1037609323380643": [
-{
-"date": "22/10/2020",
-"t": 1723,
-"type": "LIBELLÉ",
-"q": "À quel groupe doit-on les tubes « We Will Rock You » et « The Show Must Go On » "
-},
 {
 "date": "22/10/2020",
 "t": 1737,
@@ -3318,12 +1550,6 @@
 },
 {
 "date": "22/10/2020",
-"t": 1876,
-"type": "LIBELLÉ",
-"q": "Dans la mythologie grecque, quelle nymphe marine est connue pour avoir la peau b"
-},
-{
-"date": "22/10/2020",
 "t": 1890,
 "type": "RÉPONSE",
 "q": "Quel est le prénom du tennisman écossais Murray ?"
@@ -3333,20 +1559,6 @@
 "t": 1756,
 "type": "OMISSION",
 "q": "Dans quel sport Kiki,"
-}
-],
-"10218585419719485": [
-{
-"date": "21/04/2020",
-"t": 1970,
-"type": "LIBELLÉ",
-"q": "Quelle actrice est l'héroïne du film « Gilda » ?"
-},
-{
-"date": "21/04/2020",
-"t": 1923,
-"type": "OMISSION",
-"q": "Selon l'expression, on peut obéir"
 }
 ],
 "10214375773987253": [
@@ -3363,14 +1575,6 @@
 "t": 1986,
 "type": "LIBELLÉ",
 "q": "Quand une boisson est qualifiée de « soft », c'est qu'elle est sans quoi ?"
-}
-],
-"1038433816631527": [
-{
-"date": "23/10/2020",
-"t": 2023,
-"type": "LIBELLÉ",
-"q": "Les quatre éléments sont dans le désordre : l'eau, l'air, le feu et ... ?"
 }
 ],
 "1043849009423341": [
@@ -3405,65 +1609,7 @@
 "q": "En conjugaison, quel est le contraire du singulier ?"
 }
 ],
-"1064610287347213": [
-{
-"date": "23/11/2020",
-"t": 1930,
-"type": "LIBELLÉ",
-"q": "Dans une série télé, quel nom la jeune Miley Cyrus porte-t-elle quand elle devie"
-}
-],
-"1068293563645552": [
-{
-"date": "28/11/2020",
-"t": 2052,
-"type": "LIBELLÉ",
-"q": "Comment sont les choses selon le titre du Goncourt des lycéens 2019 ?"
-}
-],
-"1069765810164994": [
-{
-"date": "30/11/2020",
-"t": 1996,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom du mari de Jazz de la GLC Family ?"
-},
-{
-"date": "30/11/2020",
-"t": 2141,
-"type": "LIBELLÉ",
-"q": "Quelle articulation de la jambe est l'anagramme de « loutre » ?"
-}
-],
-"1070546306753611": [
-{
-"date": "01/12/2020",
-"t": 1892,
-"type": "LIBELLÉ",
-"q": "Quelle race de poney au nom basque est élevée en semi-liberté dans les Pyrénées "
-}
-],
-"1072705356537706": [
-{
-"date": "04/12/2020",
-"t": 2089,
-"type": "LIBELLÉ",
-"q": "Quel oiseau domestique est dans l'expression « en pâte » ou cuisiné au vin ?"
-},
-{
-"date": "04/12/2020",
-"t": 2061,
-"type": "OMISSION",
-"q": "Quelle couleur peut être azur"
-}
-],
 "1074150576393184": [
-{
-"date": "06/12/2020",
-"t": 1509,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, être d'humeur morose, c'est broyer… ?"
-},
 {
 "date": "06/12/2020",
 "t": 1709,
@@ -3493,42 +1639,12 @@
 "q": "Quelle légende du XV de France des années 90 et 2000 était surnommée « Domi » ?"
 }
 ],
-"1076455692829339": [
-{
-"date": "09/12/2020",
-"t": 1993,
-"type": "LIBELLÉ",
-"q": "Quel type de pantalon Lucky Luke porte-t-il ?"
-},
-{
-"date": "09/12/2020",
-"t": 2111,
-"type": "LIBELLÉ",
-"q": "À quel compositeur doit-on l'opéra « Tannhäuser » ?"
-}
-],
 "1078598039281771": [
 {
 "date": "12/12/2020",
 "t": 2263,
 "type": "LIBELLÉ",
 "q": "Quel instrument de musique place-t-on entre le menton et la clavicule pour le fr"
-}
-],
-"1079266599214915": [
-{
-"date": "13/12/2020",
-"t": 1879,
-"type": "LIBELLÉ",
-"q": "Quel fromage est de Rochefort ou d'Ambert ?"
-}
-],
-"1080029919138583": [
-{
-"date": "14/12/2020",
-"t": 2171,
-"type": "LIBELLÉ",
-"q": "À quel peintre espagnol doit-on le diptyque formé par « Dos de Mayo » et « Tres "
 }
 ],
 "1069100400231535": [
@@ -3539,41 +1655,15 @@
 "q": "Quel est l'autre nom du robot"
 }
 ],
-"1080774865730755": [
+"1072705356537706": [
 {
-"date": "15/12/2020",
-"t": 1948,
-"type": "LIBELLÉ",
-"q": "De quel instrument William Sheller joue-t-il quand il chante « Un homme heureux "
-},
-{
-"date": "15/12/2020",
-"t": 1948,
+"date": "04/12/2020",
+"t": 2061,
 "type": "OMISSION",
-"q": "Pourquoi des gens qui s'aiment sont-ils"
-}
-],
-"1082962962178612": [
-{
-"date": "18/12/2020",
-"t": 2160,
-"type": "LIBELLÉ",
-"q": "Quand on rêvasse, que fait-on aux corneilles ?"
-},
-{
-"date": "18/12/2020",
-"t": 2069,
-"type": "LIBELLÉ",
-"q": "Que produisent Brad Pitt et Angelina Jolie sous l'appellation Château de Miraval"
+"q": "Quelle couleur peut être azur"
 }
 ],
 "1083117055496536": [
-{
-"date": "19/12/2020",
-"t": 2024,
-"type": "LIBELLÉ",
-"q": "Quel tube de rock commence par « Tu bosses toute ta vie pour payer ta pierre tom"
-},
 {
 "date": "19/12/2020",
 "t": 2097,
@@ -3595,40 +1685,12 @@
 "q": "Quel animal est Pif, le"
 }
 ],
-"1086242818517293": [
-{
-"date": "23/12/2020",
-"t": 2106,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom de la journaliste Polony ?"
-}
-],
-"1086836498457925": [
-{
-"date": "24/12/2020",
-"t": 2056,
-"type": "LIBELLÉ",
-"q": "D'après le titre du film tourné par François Truffaut en 1973, comment est la nu"
-}
-],
 "1089014648240110": [
-{
-"date": "27/12/2020",
-"t": 1881,
-"type": "LIBELLÉ",
-"q": "Que saupoudre-t-on sur du pain lorsqu'on le fleure ?"
-},
 {
 "date": "27/12/2020",
 "t": 1971,
 "type": "LIBELLÉ",
 "q": "Quel vêtement dépourvu de manches assure l'invisibilité à Harry Potter ?"
-},
-{
-"date": "27/12/2020",
-"t": 2008,
-"type": "LIBELLÉ",
-"q": "Quel organe porte le même nom que la femelle d'un rongeur ?"
 }
 ],
 "1089730771501831": [
@@ -3639,46 +1701,28 @@
 "q": "Quelle Susan a été découverte grâce à l'émission de télécrochets « Britain's Got"
 }
 ],
-"1091037451371163": [
-{
-"date": "30/12/2020",
-"t": 2101,
-"type": "RÉPONSE",
-"q": "En langage familier, quel mot désignant une personne gay est aussi le nom d'un c"
-},
-{
-"date": "30/12/2020",
-"t": 2142,
-"type": "LIBELLÉ",
-"q": "Que veut dire « Breizh » en breton ?"
-}
-],
 "1092362061238702": [
 {
 "date": "01/01/2021",
 "t": 2015,
 "type": "LIBELLÉ",
 "q": "Quelle baguette de pain porte le même nom qu'un instrument de musique ?"
-},
-{
-"date": "01/01/2021",
-"t": 2146,
-"type": "LIBELLÉ",
-"q": "Quel mot anglais signifiant « sang séché » désigne un film qui privilégie les sc"
 }
 ],
 "1093070857834489": [
 {
 "date": "02/01/2021",
-"t": 1845,
-"type": "LIBELLÉ",
-"q": "Quelle petite cochonne de dessin animé a Suzy Sheep comme copine ?"
-},
-{
-"date": "02/01/2021",
 "t": 2039,
 "type": "LIBELLÉ",
 "q": "Traditionnellement, que cuit-on dans une crêpière ?"
+}
+],
+"1080774865730755": [
+{
+"date": "15/12/2020",
+"t": 1948,
+"type": "OMISSION",
+"q": "Pourquoi des gens qui s'aiment sont-ils"
 }
 ],
 "1088411318300443": [
@@ -3697,28 +1741,12 @@
 "q": "En conjugaison, le contraire de"
 }
 ],
-"3762581280465385": [
-{
-"date": "06/01/2021",
-"t": 1890,
-"type": "LIBELLÉ",
-"q": "Françoise Hardy chantait « Le temps de l'amour, le temps des copains et de... » "
-}
-],
 "3770754139648099": [
 {
 "date": "09/01/2021",
 "t": 2062,
 "type": "LIBELLÉ",
 "q": "Quels jumeaux de la télé se prénomment Igor et Grichka ?"
-}
-],
-"3757626190960894": [
-{
-"date": "04/01/2021",
-"t": 1956,
-"type": "LIBELLÉ",
-"q": "Quel fruit de couleur rouge, poussant parfois en grappe, a pour variétés la Roma"
 }
 ],
 "3765216483535198": [
@@ -3732,46 +1760,12 @@
 "3776063539117159": [
 {
 "date": "11/01/2021",
-"t": 1814,
-"type": "LIBELLÉ",
-"q": "Lequel de ces ingrédients a donné son nom au milkshake ?"
-},
-{
-"date": "11/01/2021",
 "t": 2047,
 "type": "LIBELLÉ",
 "q": "De quelle langue est originaire l'expression « commedia dell'arte » ?"
 }
 ],
-"3786991801357666": [
-{
-"date": "15/01/2021",
-"t": 1947,
-"type": "LIBELLÉ",
-"q": "Qu'est-ce qui peut être de verglas, dentaire ou d'égout ?"
-}
-],
-"3792404257483087": [
-{
-"date": "17/01/2021",
-"t": 1664,
-"type": "LIBELLÉ",
-"q": "Quel personnage était tout-puissant dans un film avec Jim Carrey ?"
-},
-{
-"date": "17/01/2021",
-"t": 1788,
-"type": "LIBELLÉ",
-"q": "Dans quel album de Tintin Zorrino dit-il « Quand Inca fâché, lui toujours faire "
-}
-],
 "3798842406839272": [
-{
-"date": "19/01/2021",
-"t": 1943,
-"type": "LIBELLÉ",
-"q": "Dans la mini-série Scènes de ménages, avec quelle comédienne Loup-Denis Elion fo"
-},
 {
 "date": "19/01/2021",
 "t": 2157,
@@ -3787,26 +1781,12 @@
 "q": "Familièrement, l'ensemble des conquêtes d'un don Juan est son tableau de... ?"
 }
 ],
-"3804032192986960": [
-{
-"date": "21/01/2021",
-"t": 1928,
-"type": "LIBELLÉ",
-"q": "À qui le dernier prix Nobel français a-t-il été remis ?"
-}
-],
 "3820546011335578": [
 {
 "date": "27/01/2021",
 "t": 1988,
 "type": "LIBELLÉ",
 "q": "Contre quelle maladie le vaccin BCG protège-t-il ?"
-},
-{
-"date": "27/01/2021",
-"t": 1954,
-"type": "LIBELLÉ",
-"q": "Si les Jeux olympiques n'ont pas lieu en hiver, en quelle saison se déroulent-il"
 }
 ],
 "3828561883867324": [
@@ -3827,20 +1807,6 @@
 "t": 1947,
 "type": "OMISSION",
 "q": "Quel est le prénom de Bardot dans Et Dieu créa la femme"
-},
-{
-"date": "30/01/2021",
-"t": 1981,
-"type": "OMISSION",
-"q": "Le prénom que porte la fille de Cécile Duflot"
-}
-],
-"3831104136946432": [
-{
-"date": "31/01/2021",
-"t": 1985,
-"type": "LIBELLÉ",
-"q": "Outre l'œuf, quel est l'ingrédient principal du steak à cheval ?"
 }
 ],
 "3833680196688826": [
@@ -3852,12 +1818,6 @@
 }
 ],
 "3841492465907599": [
-{
-"date": "04/02/2021",
-"t": 1963,
-"type": "LIBELLÉ",
-"q": "Quel prénom est commun aux héroïnes des romans Madame Desqueyroux et Mademoisell"
-},
 {
 "date": "04/02/2021",
 "t": 2041,
@@ -3879,14 +1839,6 @@
 "q": "Le mulet est le petit né de l'union d'une jument et de quel animal ?"
 }
 ],
-"3864630136927165": [
-{
-"date": "13/02/2021",
-"t": 1813,
-"type": "LIBELLÉ",
-"q": "Trente ans après Take That, quel chanteur reforme un groupe avec deux compositeu"
-}
-],
 "3867268826663296": [
 {
 "date": "14/02/2021",
@@ -3901,65 +1853,7 @@
 "q": "Dans Lucky Luke, les cousins"
 }
 ],
-"3874788932577952": [
-{
-"date": "17/02/2021",
-"t": 2029,
-"type": "LIBELLÉ",
-"q": "Quel animal de Gaston Lagaffe s'appelle « Qui s'y frotte » ?"
-}
-],
-"3879880258735486": [
-{
-"date": "19/02/2021",
-"t": 1981,
-"type": "LIBELLÉ",
-"q": "Quelle partie du corps est aussi appelée gargamelle ?"
-},
-{
-"date": "19/02/2021",
-"t": 1887,
-"type": "OMISSION",
-"q": "Selon l'expression, quand on renonce"
-}
-],
-"3887617047961807": [
-{
-"date": "22/02/2021",
-"t": 2070,
-"type": "LIBELLÉ",
-"q": "Dans quel film Marie-Anne Chazel est-elle Zézette épouse X ?"
-}
-],
-"3904138746309637": [
-{
-"date": "26/02/2021",
-"t": 1940,
-"type": "LIBELLÉ",
-"q": "Quand on parle du mythe BB, de quelle actrice parle-t-on ?"
-}
-],
-"3911465468910298": [
-{
-"date": "28/02/2021",
-"t": 1730,
-"type": "LIBELLÉ",
-"q": "En 2005, le protocole de Kyoto visait à réduire l'émission des gaz à effet de qu"
-},
-{
-"date": "28/02/2021",
-"t": 1739,
-"type": "LIBELLÉ",
-"q": "Si on tire la chevillette, la bobinette ... ?"
-}
-],
 "3921834394540072": [
-{
-"date": "04/03/2021",
-"t": 1912,
-"type": "LIBELLÉ",
-"q": "À quel type de spectacle est associé le nom Pinder ?"
-},
 {
 "date": "04/03/2021",
 "t": 2000,
@@ -3975,20 +1869,12 @@
 "q": "Quel type de plantes cultive un arboriculteur ?"
 }
 ],
-"3926968327360012": [
+"3879880258735486": [
 {
-"date": "06/03/2021",
-"t": 1912,
-"type": "LIBELLÉ",
-"q": "Quel vinaigre a un nom signifiant « comparable à du baume » ?"
-}
-],
-"3950791054977739": [
-{
-"date": "15/03/2021",
-"t": 2014,
-"type": "LIBELLÉ",
-"q": "Quelle partie du corps s'appelle « hallux », « secundus », « tertius », « quartu"
+"date": "19/02/2021",
+"t": 1887,
+"type": "OMISSION",
+"q": "Selon l'expression, quand on renonce"
 }
 ],
 "3953967724660072": [
@@ -4005,76 +1891,12 @@
 "q": "Quel instrument servant à tailler la barbe"
 }
 ],
-"3956570207733157": [
-{
-"date": "17/03/2021",
-"t": 2015,
-"type": "LIBELLÉ",
-"q": "En 1986, qui chantait « Djemila des lilas » ?"
-}
-],
-"3959398844116960": [
-{
-"date": "18/03/2021",
-"t": 2037,
-"type": "LIBELLÉ",
-"q": "La course cycliste Paris-Roubaix est surnommée « l'Enfer » de quoi ?"
-}
-],
-"3962033920520119": [
-{
-"date": "19/03/2021",
-"t": 2183,
-"type": "LIBELLÉ",
-"q": "De quelle île de Méditerranée la réserve naturelle de Scandola dépend-elle ?"
-},
-{
-"date": "19/03/2021",
-"t": 2146,
-"type": "OMISSION",
-"q": "Qu'est-ce qui est de départ"
-}
-],
-"3964644856925692": [
-{
-"date": "20/03/2021",
-"t": 2091,
-"type": "LIBELLÉ",
-"q": "Quel journaliste et écrivain a créé le personnage de « Fonelle » pour un magazin"
-},
-{
-"date": "20/03/2021",
-"t": 2167,
-"type": "LIBELLÉ",
-"q": "Quel dessinateur est évoqué dans le livre « Georges, si tu savais » ?"
-}
-],
 "3967087666681411": [
-{
-"date": "21/03/2021",
-"t": 1827,
-"type": "LIBELLÉ",
-"q": "En optique, quelle unité de mesure de symbole D utilise-t-on pour évaluer la myo"
-},
 {
 "date": "21/03/2021",
 "t": 1895,
 "type": "LIBELLÉ",
 "q": "Qui interprète le personnage humoristique Manitas de la Bitasse ?"
-}
-],
-"3978038792252965": [
-{
-"date": "25/03/2021",
-"t": 2137,
-"type": "LIBELLÉ",
-"q": "Quel surnom portait la reine que Patrice Chéreau sublima au cinéma ?"
-},
-{
-"date": "25/03/2021",
-"t": 2174,
-"type": "LIBELLÉ",
-"q": "Dans quel album d'Astérix Abraracourcix, le chef du village, doit-il suivre une "
 }
 ],
 "3986242874765890": [
@@ -4083,24 +1905,6 @@
 "t": 1643,
 "type": "LIBELLÉ",
 "q": "Dans quel club allemand le footballeur Benjamin Pavard évolue-t-il depuis 2019 ?"
-},
-{
-"date": "28/03/2021",
-"t": 1684,
-"type": "LIBELLÉ",
-"q": "Quel outil destiné à étendre l'enduit désigne familièrement une gifle ?"
-},
-{
-"date": "28/03/2021",
-"t": 1893,
-"type": "LIBELLÉ",
-"q": "Comment est l'onde chantée par Mathieu Chedid ?"
-},
-{
-"date": "28/03/2021",
-"t": 1632,
-"type": "OMISSION",
-"q": "Quel est le prénom de l'ancien"
 },
 {
 "date": "28/03/2021",
@@ -4154,32 +1958,12 @@
 },
 {
 "date": "02/05/2021",
-"t": 1770,
-"type": "LIBELLÉ",
-"q": "Dans Le Bébête Show, quel homme politique était transformé en Fafa l'écureuil ?"
-},
-{
-"date": "02/05/2021",
 "t": 1722,
 "type": "OMISSION",
 "q": "Qui doit-on le titre"
 }
 ],
-"4124590547597788": [
-{
-"date": "12/05/2021",
-"t": 1960,
-"type": "LIBELLÉ",
-"q": "Quelle région française bordant une frontière accueille sur ses toits des cigogn"
-}
-],
 "4165557433501099": [
-{
-"date": "25/05/2021",
-"t": 1831,
-"type": "LIBELLÉ",
-"q": "Si l'on traduisait son nom en français, quel pirate des Caraïbes s'appellerait J"
-},
 {
 "date": "25/05/2021",
 "t": 1839,
@@ -4235,22 +2019,6 @@
 "q": "Selon l'expression, de quelle couleur est la ligne qu'on ne doit pas franchir ?"
 }
 ],
-"498678798031847": [
-{
-"date": "04/07/2021",
-"t": 1750,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quand on accorde à quelqu'un les moyens d'agir, on dit qu'on"
-}
-],
-"925452934854670": [
-{
-"date": "05/07/2021",
-"t": 2678,
-"type": "LIBELLÉ",
-"q": "Un vendeur ambulant de fruits et légumes est aussi appelé marchand des quatre qu"
-}
-],
 "991884231375748": [
 {
 "date": "06/07/2021",
@@ -4268,23 +2036,9 @@
 "297607882100880": [
 {
 "date": "10/07/2021",
-"t": 2480,
-"type": "LIBELLÉ",
-"q": "Avant Catherine Frot, quelle actrice avait incarné Folcoche à la télévision en 1"
-},
-{
-"date": "10/07/2021",
 "t": 2672,
 "type": "LIBELLÉ",
 "q": "Quel auteur de science-fiction a écrit le cycle de Fondation, commencé en 1951 ?"
-}
-],
-"212362364112084": [
-{
-"date": "12/07/2021",
-"t": 1824,
-"type": "LIBELLÉ",
-"q": "Depuis la Coupe du monde 98, les fans de foot scandent « Et 1, et 2, et 3... » ?"
 }
 ],
 "353991212925349": [
@@ -4296,30 +2050,6 @@
 }
 ],
 "226853596000309": [
-{
-"date": "12/08/2021",
-"t": 1768,
-"type": "LIBELLÉ",
-"q": "Quel petit accessoire vestimentaire se noue autour du cou quand on porte un smok"
-},
-{
-"date": "12/08/2021",
-"t": 1793,
-"type": "LIBELLÉ",
-"q": "Quel ensemble de petits cailloux répand-on notamment devant une maison ?"
-},
-{
-"date": "12/08/2021",
-"t": 1847,
-"type": "LIBELLÉ",
-"q": "De quel dramaturge Charlotte Corday était-elle l'arrière-arrière-petite-fille ?"
-},
-{
-"date": "12/08/2021",
-"t": 1855,
-"type": "LIBELLÉ",
-"q": "Comment qualifie-t-on le saule lorsque ses branches retombent vers le sol ?"
-},
 {
 "date": "12/08/2021",
 "t": 2039,
@@ -4336,36 +2066,6 @@
 }
 ],
 "135292505428474": [
-{
-"date": "18/08/2021",
-"t": 1832,
-"type": "LIBELLÉ",
-"q": "D'après une expression, de quelle boisson dit-on que c'est un peu fort quand c'e"
-},
-{
-"date": "18/08/2021",
-"t": 1876,
-"type": "LIBELLÉ",
-"q": "À la radio, qui animait l'émission « Ça se bouffe pas, ça se mange » ?"
-},
-{
-"date": "18/08/2021",
-"t": 1895,
-"type": "LIBELLÉ",
-"q": "Dans quelle ville habite le personnage de Quasimodo ?"
-},
-{
-"date": "18/08/2021",
-"t": 1960,
-"type": "LIBELLÉ",
-"q": "Quel Alphonse de la littérature a écrit « Tartarin de Tarascon » ?"
-},
-{
-"date": "18/08/2021",
-"t": 1992,
-"type": "LIBELLÉ",
-"q": "Quel acte manqué consiste à dire un mot à la place d'un autre ?"
-},
 {
 "date": "18/08/2021",
 "t": 1886,
@@ -4400,18 +2100,6 @@
 },
 {
 "date": "20/08/2021",
-"t": 1906,
-"type": "LIBELLÉ",
-"q": "Quel véhicule les héros de la saga « Akira » conduisent-ils ?"
-},
-{
-"date": "20/08/2021",
-"t": 1963,
-"type": "LIBELLÉ",
-"q": "Comment appelle-t-on le point qui finit une dictée ?"
-},
-{
-"date": "20/08/2021",
 "t": 1673,
 "type": "OMISSION",
 "q": "Dans un tube de 1998"
@@ -4421,30 +2109,6 @@
 "t": 1923,
 "type": "OMISSION",
 "q": "De quel pays européen a-t-elle"
-}
-],
-"166937465547376": [
-{
-"date": "22/08/2021",
-"t": 1757,
-"type": "LIBELLÉ",
-"q": "Dans quel sport évoque-t-on la phrase « plaqueur plaqué » ?"
-}
-],
-"850020798977035": [
-{
-"date": "03/09/2021",
-"t": 2198,
-"type": "LIBELLÉ",
-"q": "Quel écrivain fut accusé dans une chanson d'avoir fait tomber Gavroche par terre"
-}
-],
-"284507419774111": [
-{
-"date": "09/09/2021",
-"t": 1909,
-"type": "LIBELLÉ",
-"q": "Elle boit pas, elle fume pas, elle drague pas, mais elle... ?"
 }
 ],
 "559083615334170": [
@@ -4463,14 +2127,6 @@
 "q": "Quel fromage de chèvre rime avec « lardon » ?"
 }
 ],
-"4033201990069978": [
-{
-"date": "11/04/2021",
-"t": 1649,
-"type": "LIBELLÉ",
-"q": "Pour quel artisanat la ville de Baccarat est-elle connue ?"
-}
-],
 "4050803044976539": [
 {
 "date": "17/04/2021",
@@ -4480,12 +2136,6 @@
 }
 ],
 "4073750836015093": [
-{
-"date": "25/04/2021",
-"t": 1829,
-"type": "LIBELLÉ",
-"q": "Dans quel pays se trouve la Ruhr ?"
-},
 {
 "date": "25/04/2021",
 "t": 1987,
@@ -4509,38 +2159,12 @@
 "q": "Combien y a-t-il de haut dans"
 }
 ],
-"4162414050482104": [
-{
-"date": "24/05/2021",
-"t": 1952,
-"type": "LIBELLÉ",
-"q": "Qui a écrit « Han d'Islande » ?"
-}
-],
 "4168717743185068": [
 {
 "date": "26/05/2021",
 "t": 1863,
 "type": "LIBELLÉ",
 "q": "Selon la coutume aux Pays-Bas, de quelle couleur s'habille-t-on le jour de l'ann"
-},
-{
-"date": "26/05/2021",
-"t": 1882,
-"type": "LIBELLÉ",
-"q": "Sous quel nom connaît-on l'oiseau appelé grand tétras ?"
-},
-{
-"date": "26/05/2021",
-"t": 1853,
-"type": "LIBELLÉ",
-"q": "Quel équipement de fenêtre peut être bateau, enrouleur ou vénitien ?"
-},
-{
-"date": "26/05/2021",
-"t": 1977,
-"type": "LIBELLÉ",
-"q": "Quel est l'autre nom du couteau éplucheur de légumes ?"
 },
 {
 "date": "26/05/2021",
@@ -4571,27 +2195,7 @@
 "q": "Quand deux personnes s'entendent très bien, elles s'entendent comme larrons en q"
 }
 ],
-"4229821403741368": [
-{
-"date": "16/06/2021",
-"t": 2055,
-"type": "LIBELLÉ",
-"q": "Quel arbre trouve-t-on dans une plantation appelée boulaie ?"
-},
-{
-"date": "16/06/2021",
-"t": 2078,
-"type": "LIBELLÉ",
-"q": "À quelle famille d'instruments appartiennent les agogos ?"
-}
-],
 "4235389069851268": [
-{
-"date": "18/06/2021",
-"t": 2047,
-"type": "LIBELLÉ",
-"q": "Que signifie le A de ENA, l'école qui formait les hauts fonctionnaires de l'État"
-},
 {
 "date": "18/06/2021",
 "t": 2115,
@@ -4620,12 +2224,6 @@
 },
 {
 "date": "21/06/2021",
-"t": 1751,
-"type": "LIBELLÉ",
-"q": "Quand on est le seul enfant de la famille, on dit qu'on est enfant... ?"
-},
-{
-"date": "21/06/2021",
 "t": 1825,
 "type": "LIBELLÉ",
 "q": "Dans le Sahara, comment s'appelle une vaste étendue de sable où le vent a modelé"
@@ -4648,52 +2246,12 @@
 "840529473234458": [
 {
 "date": "30/06/2021",
-"t": 2028,
-"type": "LIBELLÉ",
-"q": "Combien de dents compte une fourchette de type diapason ?"
-},
-{
-"date": "30/06/2021",
 "t": 2071,
 "type": "LIBELLÉ",
 "q": "Quel dispositif composé de deux montants et de barreaux servant de marches perme"
 }
 ],
-"545265143318999": [
-{
-"date": "02/07/2021",
-"t": 2243,
-"type": "LIBELLÉ",
-"q": "Quelle substance recouvre l'ivoire et protège la dent ?"
-},
-{
-"date": "02/07/2021",
-"t": 2196,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, dans quel organe a-t-on un petit coup ?"
-}
-],
-"2106911246113266": [
-{
-"date": "08/07/2021",
-"t": 2490,
-"type": "LIBELLÉ",
-"q": "Selon la fameuse blague enfantine, Pince-mi et Pince-moi sont sur un... ?"
-},
-{
-"date": "08/07/2021",
-"t": 2252,
-"type": "LIBELLÉ",
-"q": "Avec quel groupe de rock Jim Morrison s'est-il ouvert les portes de la gloire ?"
-}
-],
 "307710137706182": [
-{
-"date": "10/07/2021",
-"t": 6997,
-"type": "LIBELLÉ",
-"q": "Quel animal de basse-cour est censé faire « cot-cot » ?"
-},
 {
 "date": "10/07/2021",
 "t": 7127,
@@ -4705,26 +2263,6 @@
 "t": 7252,
 "type": "LIBELLÉ",
 "q": "Quel est le nom complet du boys band américain des années 80-90 appelé NKOTB ?"
-},
-{
-"date": "10/07/2021",
-"t": 7202,
-"type": "LIBELLÉ",
-"q": "Quelle chanteuse australienne était jurée dans la saison 2 de « The Voice UK » ?"
-},
-{
-"date": "10/07/2021",
-"t": 7182,
-"type": "LIBELLÉ",
-"q": "Quel est le seul Emir à avoir remporté deux Palmes d'or au Festival de Cannes ?"
-}
-],
-"2634338933378634": [
-{
-"date": "23/07/2021",
-"t": 2048,
-"type": "LIBELLÉ",
-"q": "Quel groupe a chanté « Ameno », repris par Vincent Niclo et les Chœurs de l'Armé"
 }
 ],
 "1961183554028757": [
@@ -4733,21 +2271,9 @@
 "t": 1886,
 "type": "LIBELLÉ",
 "q": "Sous quel nom est mieux connue Martha Jane Canary, héroïne du Far West ?"
-},
-{
-"date": "28/07/2021",
-"t": 1970,
-"type": "LIBELLÉ",
-"q": "Quel anglicisme désigne un poulain né dans l'année ?"
 }
 ],
 "923301598218645": [
-{
-"date": "29/07/2021",
-"t": 1941,
-"type": "LIBELLÉ",
-"q": "Dans un de ses succès, Édith Piaf chante « Mon manège à moi, c'est... » ?"
-},
 {
 "date": "29/07/2021",
 "t": 1957,
@@ -4769,27 +2295,29 @@
 "q": "Selon l'expression, quand on n'a plus un radis, on n'a plus d'quoi ?"
 }
 ],
-"2964888423759024": [
+"432775594735317": [
 {
-"date": "21/08/2021",
-"t": 1814,
+"date": "30/08/2021",
+"t": 1933,
 "type": "LIBELLÉ",
-"q": "Quelle chanteuse rousse a lancé la carrière d'Alizée ?"
+"q": "Selon le tube qui a révélé Anggun en 1997, sur quel désert y a-t-il de la neige "
+},
+{
+"date": "30/08/2021",
+"t": 1705,
+"type": "OMISSION",
+"q": "Quel duo de youtubeurs organise sur sa chaîne"
+}
+],
+"4643745008977083": [
+{
+"date": "02/09/2021",
+"t": 1980,
+"type": "LIBELLÉ",
+"q": "À quel siècle appartient l'année 1653 ?"
 }
 ],
 "1441314026269322": [
-{
-"date": "28/08/2021",
-"t": 7714,
-"type": "LIBELLÉ",
-"q": "Quelle romancière prénommée Cécile a écrit « Belle et Sébastien » ?"
-},
-{
-"date": "28/08/2021",
-"t": 7815,
-"type": "LIBELLÉ",
-"q": "Quel pays emmené par Bruny Surin et Donovan Bailey a remporté le 4 x 100 mètres "
-},
 {
 "date": "28/08/2021",
 "t": 7444,
@@ -4821,76 +2349,12 @@
 "q": "Qui ne veut pas qu'elle m'aurie ment"
 }
 ],
-"432775594735317": [
-{
-"date": "30/08/2021",
-"t": 1727,
-"type": "LIBELLÉ",
-"q": "Quelle ville du nord-ouest de la Corse est surplombée par une immense cité médié"
-},
-{
-"date": "30/08/2021",
-"t": 1933,
-"type": "LIBELLÉ",
-"q": "Selon le tube qui a révélé Anggun en 1997, sur quel désert y a-t-il de la neige "
-},
-{
-"date": "30/08/2021",
-"t": 1705,
-"type": "OMISSION",
-"q": "Quel duo de youtubeurs organise sur sa chaîne"
-}
-],
-"1278053799301406": [
-{
-"date": "01/09/2021",
-"t": 1895,
-"type": "LIBELLÉ",
-"q": "Quel tennisman français porte un nom qui pourrait faire croire qu'il est de votr"
-},
-{
-"date": "01/09/2021",
-"t": 1928,
-"type": "LIBELLÉ",
-"q": "En musique, quel mot est abrégé par le terme « compile » ?"
-},
-{
-"date": "01/09/2021",
-"t": 2007,
-"type": "LIBELLÉ",
-"q": "Quand on riposte à une attaque, on dit qu'on répond du tac... ?"
-}
-],
-"4643745008977083": [
-{
-"date": "02/09/2021",
-"t": 1980,
-"type": "LIBELLÉ",
-"q": "À quel siècle appartient l'année 1653 ?"
-}
-],
-"4126344607493731": [
-{
-"date": "04/09/2021",
-"t": 1841,
-"type": "LIBELLÉ",
-"q": "Que possède en grande quantité quelqu'un qui a une forte pilosité ?"
-}
-],
 "3916626501727528": [
 {
 "date": "02/03/2021",
 "t": 2001,
 "type": "RÉPONSE",
 "q": "Sur un toit, comment appelle-t-on une lucarne évoquant un œil mi-clos ?"
-}
-],
-"4010646958992148": [
-{
-"date": "04/04/2021",
-"t": 1845,
-"type": "LIBELLÉ",
-"q": "Quel est le prénom du coureur automobile Räikkönen ?"
 }
 ],
 "4021095957947248": [
@@ -4901,28 +2365,12 @@
 "q": "Qui chantait, oui Jérôme c'est moi"
 }
 ],
-"4047937288596448": [
-{
-"date": "16/04/2021",
-"t": 2110,
-"type": "LIBELLÉ",
-"q": "Sous quel nom Enes Bilalović signe-t-il ses BD ?"
-}
-],
 "4056490027741174": [
 {
 "date": "19/04/2021",
 "t": 2040,
 "type": "LIBELLÉ",
 "q": "D'après l'expression, on dit de quelqu'un qui est trop poli pour être... quoi ?"
-}
-],
-"4062244837165693": [
-{
-"date": "21/04/2021",
-"t": 2026,
-"type": "LIBELLÉ",
-"q": "Quel écran à panneaux articulés est destiné à s'isoler des regards ?"
 }
 ],
 "4070821612974682": [
@@ -4941,42 +2389,12 @@
 "q": "Quel petit fruit noir a sa place sur une pizza reine ?"
 }
 ],
-"4088457581211085": [
-{
-"date": "30/04/2021",
-"t": 1814,
-"type": "LIBELLÉ",
-"q": "Comment la communauté de fans du youtubeur Hugo Posay s'appelle-t-elle ?"
-}
-],
 "4099500230106820": [
-{
-"date": "04/05/2021",
-"t": 1851,
-"type": "OMISSION",
-"q": "Comment le commerçant récurrent des aventures d'Achille Talon"
-},
 {
 "date": "04/05/2021",
 "t": 1978,
 "type": "OMISSION",
 "q": "Combien y a-t-il de A dans"
-}
-],
-"4135573179832858": [
-{
-"date": "15/05/2021",
-"t": 2030,
-"type": "LIBELLÉ",
-"q": "Dans quel sport de balle Kaká s'est-il illustré ?"
-}
-],
-"4192803344109841": [
-{
-"date": "03/06/2021",
-"t": 2022,
-"type": "LIBELLÉ",
-"q": "Quel titre informel est donné à l'épouse du président des États-Unis ?"
 }
 ],
 "4240622505994591": [
@@ -5010,23 +2428,9 @@
 },
 {
 "date": "07/07/2021",
-"t": 2666,
-"type": "LIBELLÉ",
-"q": "Dans quel film David Niven joue-t-il un homme à la tête qui penche sous son poid"
-},
-{
-"date": "07/07/2021",
 "t": 2552,
 "type": "OMISSION",
 "q": "Qu'obtient-on si l'on multiplie des degrés Celsius"
-}
-],
-"152442806870554": [
-{
-"date": "09/07/2021",
-"t": 2542,
-"type": "LIBELLÉ",
-"q": "De quelle chanteuse Serge Gainsbourg disait-il « Paradis c'est l'enfer » ?"
 }
 ],
 "337941127791722": [
@@ -5035,22 +2439,6 @@
 "t": 1895,
 "type": "LIBELLÉ",
 "q": "Quel plat à base de pâtes est le plat préféré de Garfield ?"
-}
-],
-"416721679582280": [
-{
-"date": "21/07/2021",
-"t": 1868,
-"type": "LIBELLÉ",
-"q": "Quel verbe emprunté au poker signifie « intimider pour faire illusion » ?"
-}
-],
-"824423918211335": [
-{
-"date": "02/08/2021",
-"t": 1866,
-"type": "LIBELLÉ",
-"q": "Gainsbourg chantait « Ne vous déplaise, en dansant la... » quoi ?"
 }
 ],
 "367801018385338": [
@@ -5062,18 +2450,6 @@
 }
 ],
 "3049785928677477": [
-{
-"date": "31/08/2021",
-"t": 1678,
-"type": "LIBELLÉ",
-"q": "Dans quel film Julia Roberts fait-elle les boutiques sur une musique de Roy Orbi"
-},
-{
-"date": "31/08/2021",
-"t": 1995,
-"type": "LIBELLÉ",
-"q": "Quelle huile est issue d'une plante qui s'oriente en direction du soleil ?"
-},
 {
 "date": "31/08/2021",
 "t": 1687,
@@ -5111,27 +2487,7 @@
 "q": "Quelle pâte alimentaire porte un nom signifiant « gros tuyau » ?"
 }
 ],
-"265881722025607": [
-{
-"date": "12/09/2021",
-"t": 1844,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quand on a reçu un coup, on peut avoir un œil au beurre de q"
-},
-{
-"date": "12/09/2021",
-"t": 1945,
-"type": "LIBELLÉ",
-"q": "Qu'est-ce qui est sous le capot d'une voiture et de recherche sur internet ?"
-}
-],
 "153060393641875": [
-{
-"date": "20/09/2021",
-"t": 1957,
-"type": "LIBELLÉ",
-"q": "À quelle candidate de Koh-Lanta doit-on la phrase culte « Y a pas de fatigue qui"
-},
 {
 "date": "20/09/2021",
 "t": 1972,
@@ -5142,37 +2498,9 @@
 "1090107308413826": [
 {
 "date": "22/09/2021",
-"t": 2049,
-"type": "LIBELLÉ",
-"q": "Quelle fête se rapporte au week-end dit pascal ?"
-},
-{
-"date": "22/09/2021",
 "t": 2109,
 "type": "LIBELLÉ",
 "q": "Comment appelait-on la torture que pratiquait l'Inquisition espagnole au XIIIe s"
-}
-],
-"2101531103330015": [
-{
-"date": "23/09/2021",
-"t": 1793,
-"type": "LIBELLÉ",
-"q": "De quelle nationalité sont les Tahitiens ?"
-},
-{
-"date": "23/09/2021",
-"t": 1852,
-"type": "LIBELLÉ",
-"q": "Quelle arme de jet porte le même nom qu'une révolte en 1648 contre Mazarin et la"
-}
-],
-"1046668889443163": [
-{
-"date": "04/10/2021",
-"t": 2019,
-"type": "LIBELLÉ",
-"q": "Quel ancien président de la République est le père de DJ Mosey ?"
 }
 ],
 "146389204355649": [
@@ -5186,77 +2514,9 @@
 "1167755780412091": [
 {
 "date": "08/10/2021",
-"t": 1983,
-"type": "LIBELLÉ",
-"q": "De quels personnages de l'Olympe la mythologie raconte-t-elle les histoires ?"
-},
-{
-"date": "08/10/2021",
 "t": 2097,
 "type": "LIBELLÉ",
 "q": "Quelle actrice du cinéma français est à l'affiche du film De rouille et d'os ?"
-}
-],
-"2119353941547063": [
-{
-"date": "23/10/2021",
-"t": 2062,
-"type": "LIBELLÉ",
-"q": "Quelle est la couleur du bonnet porté par le chanteur Slimane ?"
-}
-],
-"1418994391829286": [
-{
-"date": "24/10/2021",
-"t": 1631,
-"type": "LIBELLÉ",
-"q": "Quelle couleur est couramment associée aux fleurs de genêt ?"
-}
-],
-"1251141122056957": [
-{
-"date": "26/10/2021",
-"t": 2067,
-"type": "LIBELLÉ",
-"q": "Le fleuret et le sabre sont deux armes de l'escrime : quelle est la troisième ?"
-}
-],
-"1077202373041703": [
-{
-"date": "27/10/2021",
-"t": 2134,
-"type": "LIBELLÉ",
-"q": "Le temple romain, encore visible à Nîmes, s'appelle la Maison quoi ?"
-}
-],
-"1189860451508109": [
-{
-"date": "30/10/2021",
-"t": 1776,
-"type": "LIBELLÉ",
-"q": "Quelle relookeuse du PAF d'origine brésilienne a déposé comme marque l'expressio"
-},
-{
-"date": "30/10/2021",
-"t": 1958,
-"type": "LIBELLÉ",
-"q": "De quel animal la blairelle est-elle la femelle ?"
-}
-],
-"1063291764481413": [
-{
-"date": "11/11/2021",
-"t": 1890,
-"type": "LIBELLÉ",
-"q": "Quand on fait tout pour obtenir quelque chose, on dit qu'on fait des pieds et de"
-}
-],
-"1268120287038324": [
-{
-"date": "24/11/2021",
-"t": 2075,
-"type": "LIBELLÉ",
-"q": "Quel pain long se situe, au niveau du poids, entre la baguette et la ficelle ?"
 }
 ],
 "988887375015108": [
@@ -5267,36 +2527,6 @@
 "q": "En origami, que fait-on avec le papier ?"
 }
 ],
-"399205761847331": [
-{
-"date": "06/10/2021",
-"t": 1946,
-"type": "LIBELLÉ",
-"q": "Que veut dire le mot allemand « Ja » ?"
-}
-],
-"386881639809591": [
-{
-"date": "11/10/2021",
-"t": 2051,
-"type": "LIBELLÉ",
-"q": "Quel est le nom de jeune fille d'Adeline, ex-Madame Hallyday ?"
-}
-],
-"995018488015381": [
-{
-"date": "16/10/2021",
-"t": 1958,
-"type": "LIBELLÉ",
-"q": "Quel mot désigne le lieu où sont placés les animaux errants ou les véhicules sai"
-},
-{
-"date": "16/10/2021",
-"t": 2111,
-"type": "LIBELLÉ",
-"q": "Grâce à quel objet circulaire capte-t-on les chaînes de télévision par satellite"
-}
-],
 "972179040315271": [
 {
 "date": "28/10/2021",
@@ -5305,108 +2535,12 @@
 "q": "À l'origine, quel professionnel portait des"
 }
 ],
-"445920447237325": [
-{
-"date": "13/11/2021",
-"t": 1836,
-"type": "LIBELLÉ",
-"q": "Quels minuscules personnages de bande dessinée sont bleus ?"
-}
-],
 "592745045394161": [
 {
 "date": "21/11/2021",
 "t": 2076,
 "type": "RÉPONSE",
 "q": "De quelle forme est généralement un rouleau adhésif ?"
-}
-],
-"353937389874643": [
-{
-"date": "10/12/2021",
-"t": 2063,
-"type": "RÉPONSE",
-"q": "Quelle est la forme d'une équerre ?"
-}
-],
-"466235888189864": [
-{
-"date": "24/12/2021",
-"t": 1825,
-"type": "LIBELLÉ",
-"q": "Quel prénom féminin complète le tube de Ricky Martin « Un, dos, tres » ?"
-},
-{
-"date": "24/12/2021",
-"t": 1843,
-"type": "RÉPONSE",
-"q": "Quel nom de fleur rimant avec son prénom Camille Claudel signait-elle parfois se"
-},
-{
-"date": "24/12/2021",
-"t": 1879,
-"type": "LIBELLÉ",
-"q": "Comment qualifie-t-on une voiture propulsée par un moteur thermique associé à un"
-}
-],
-"5210085012348764": [
-{
-"date": "28/12/2021",
-"t": 1891,
-"type": "LIBELLÉ",
-"q": "Qu'est-ce qui peut se déguster « Suzette » au dessert ?"
-},
-{
-"date": "28/12/2021",
-"t": 2079,
-"type": "LIBELLÉ",
-"q": "En 1991, Mary Higgins Clark a publié le best-seller intitulé « Recherche jeune f"
-}
-],
-"4682855345164624": [
-{
-"date": "01/01/2022",
-"t": 1927,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, quand il y a des tensions et des désaccords, où y a-t-il de "
-}
-],
-"307155497850771": [
-{
-"date": "04/01/2022",
-"t": 1820,
-"type": "LIBELLÉ",
-"q": "Selon le titre d'une chanson d'Aladdin, de quelle couleur est le rêve ?"
-},
-{
-"date": "04/01/2022",
-"t": 1880,
-"type": "LIBELLÉ",
-"q": "Quel mot formé à partir de « vache » désigne une méchanceté ?"
-},
-{
-"date": "04/01/2022",
-"t": 1923,
-"type": "LIBELLÉ",
-"q": "Quelle chanson de Daniel Guichard débute par « Il a le rire d'un voyou » ?"
-},
-{
-"date": "04/01/2022",
-"t": 1969,
-"type": "LIBELLÉ",
-"q": "Selon l'expression, que soulève ou déplace une personne qui accomplit une tâche "
-},
-{
-"date": "04/01/2022",
-"t": 1838,
-"type": "OMISSION",
-"q": "Donc elle compte, suivant les aventures"
-},
-{
-"date": "04/01/2022",
-"t": 1983,
-"type": "OMISSION",
-"q": "Quelle acteur réunionnais porte un nom"
 }
 ],
 "896378154314247": [
@@ -5421,14 +2555,6 @@
 "t": 1945,
 "type": "OMISSION",
 "q": "Quel agresse à l'aspect pot d'orange"
-}
-],
-"884100962106065": [
-{
-"date": "27/11/2021",
-"t": 2004,
-"type": "RÉPONSE",
-"q": "En 1984, qui fut la première femme jockey à remporter une course de tiercé en Fr"
 }
 ],
 "978609769531710": [
@@ -5446,85 +2572,9 @@
 },
 {
 "date": "02/12/2021",
-"t": 1831,
-"type": "LIBELLÉ",
-"q": "Dans quelle émission peut-on voir danser Candice Pascal ?"
-},
-{
-"date": "02/12/2021",
 "t": 1857,
 "type": "LIBELLÉ",
 "q": "Dans quel département a eu lieu la bataille d'Azincourt ?"
-},
-{
-"date": "02/12/2021",
-"t": 1865,
-"type": "LIBELLÉ",
-"q": "Quel site de Normandie est surmonté d'un archange de plus de 500 kilos ?"
-},
-{
-"date": "02/12/2021",
-"t": 1875,
-"type": "LIBELLÉ",
-"q": "Comment appelle-t-on les assemblages de verres colorés décorant les églises ?"
-},
-{
-"date": "02/12/2021",
-"t": 1886,
-"type": "LIBELLÉ",
-"q": "De quelle ville un barcelonista supporte-t-il l'équipe de foot ?"
-},
-{
-"date": "02/12/2021",
-"t": 1958,
-"type": "LIBELLÉ",
-"q": "Qu'a-t-on fait avec excès quand on a fait bombance ?"
-}
-],
-"658063551903425": [
-{
-"date": "10/01/2022",
-"t": 1946,
-"type": "LIBELLÉ",
-"q": "Quel mot portugais évoque la destruction de livres par le feu ?"
-},
-{
-"date": "10/01/2022",
-"t": 1942,
-"type": "LIBELLÉ",
-"q": "Quelle partie de son corps est à l'honneur dans « Pourvu qu'elles soient douces "
-}
-],
-"652787482515904": [
-{
-"date": "11/01/2022",
-"t": 2161,
-"type": "LIBELLÉ",
-"q": "Que met sur son crâne pour le protéger un joueur de football américain ?"
-}
-],
-"1143430976462796": [
-{
-"date": "12/01/2022",
-"t": 1913,
-"type": "LIBELLÉ",
-"q": "Quel point de la rose des vents est à l'exact opposé du sud-est ?"
-}
-],
-"3055622041366594": [
-{
-"date": "14/01/2022",
-"t": 2280,
-"type": "LIBELLÉ",
-"q": "Le nom officiel de la carte grise est « certificat... » ?"
-}
-],
-"1619630675041308": [
-{
-"date": "15/01/2022",
-"t": 2245,
-"type": "LIBELLÉ",
-"q": "Dans « Les Sept Mercenaires », qui joue le rôle de Calvera, le chef des bandits "
 }
 ],
 "278837087487515": [
@@ -5535,24 +2585,40 @@
 "q": "Quel film sorti en 2006 réunit Mathilde Seigner et Franck Dubosc ?"
 }
 ],
-"474720667377478": [
+"466235888189864": [
 {
-"date": "18/01/2022",
-"t": 2171,
-"type": "LIBELLÉ",
-"q": "Pour avoir fait connaître la ville, quel chanteur belge a sa statue en bronze à "
+"date": "24/12/2021",
+"t": 1843,
+"type": "RÉPONSE",
+"q": "Quel nom de fleur rimant avec son prénom Camille Claudel signait-elle parfois se"
 },
 {
-"date": "18/01/2022",
-"t": 2181,
+"date": "24/12/2021",
+"t": 1879,
 "type": "LIBELLÉ",
-"q": "Dans une boîte mail ouverte sur un site français, les spams sont plutôt appelés "
+"q": "Comment qualifie-t-on une voiture propulsée par un moteur thermique associé à un"
+}
+],
+"307155497850771": [
+{
+"date": "04/01/2022",
+"t": 1838,
+"type": "OMISSION",
+"q": "Donc elle compte, suivant les aventures"
 },
 {
-"date": "18/01/2022",
-"t": 2191,
-"type": "LIBELLÉ",
-"q": "Quel Max moustachu est le premier animateur du Juste Prix en France ?"
+"date": "04/01/2022",
+"t": 1983,
+"type": "OMISSION",
+"q": "Quelle acteur réunionnais porte un nom"
+}
+],
+"1313902475744293": [
+{
+"date": "29/01/2022",
+"t": 2128,
+"type": "OMISSION",
+"q": "Comme son nom l'indique, activité chaussons"
 }
 ]
 }
