@@ -4181,6 +4181,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       h += "</div></details>";
     }
     h += '<button class="primary" data-act="defi-replay">↻ Rejouer ' + DEFI_N + " autres questions</button>";
+    if (D.official) h += '<button data-act="defi-copy">📋 Copier pour le suivi</button>';
     h += '<div class="row"><button data-act="defi-stats">📊 Statistiques</button><button data-act="ai-open">💬 En parler à l\'assistant</button></div>';
     return h;
   }
@@ -4296,6 +4297,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "defi-replay") { defiNew(false); render(); window.scrollTo(0, 0); }
     else if (act === "defi-quit") { dfStop(); S.defi = { phase: "intro" }; S.one = null; render(); window.scrollTo(0, 0); }
     else if (act === "defi-stats") { dfStop(); S.defi = { phase: "stats" }; S.one = null; S.view = "defi"; render(); window.scrollTo(0, 0); }
+    else if (act === "defi-copy") { var sm = D && D.sum; if (sm) copyText("DEFI-QPUC;" + D.day + ";" + sm.ok + ";" + sm.n + ";" + (Math.round(sm.secs / Math.max(1, sm.n) * 10) / 10) + ";" + sm.to + ";" + (D.official ? 1 : 0), b, "Copié ✓"); }
     else if (act === "defi-reveal") { if (D && !D.shown) { dfStop(); D.shown = true; D.secs = Math.min(DEFI_T, D.elapsed); dfSetOne(); render(); } }
     else if (act === "defi-hit" || act === "defi-miss") { if (D && D.shown && !D.timedOut) { defiRecord(act === "defi-hit", D.secs, false); D.i++; if (D.i >= D.qs.length) defiFinish(); else dfStart(); render(); window.scrollTo(0, 0); } }
     else if (act === "defi-next") { if (D && D.timedOut) { D.i++; if (D.i >= D.qs.length) defiFinish(); else dfStart(); render(); window.scrollTo(0, 0); } }
