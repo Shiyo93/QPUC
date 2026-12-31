@@ -269,6 +269,22 @@ label.btn.addfile { width: 100%; }
 .stack .lead { font-size: 15px; }
 textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.4; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; min-height: 120px; }
 textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.top .tnav { flex-basis: 100%; display: flex; gap: 8px; }
+.top .tnav .small { flex: 1; }
+.big-go { font-size: 22px; padding: 16px; }
+.dftrack { position: relative; height: 22px; border-radius: 11px; background: var(--line); overflow: hidden; }
+.dfbar { height: 100%; background: var(--accent); transition: width .2s linear; }
+.dfbar.low { background: var(--bad); }
+.dfsec { position: absolute; right: 10px; top: 0; line-height: 22px; font-family: var(--f-label); font-weight: 800; font-size: 16px; color: var(--ink); mix-blend-mode: normal; }
+.mv { font-family: var(--f-label); font-size: 20px; }
+.mv small.up { color: var(--good); font-weight: 700; }
+.mv small.down { color: var(--bad); font-weight: 700; }
+.aichat { display: flex; flex-direction: column; gap: 10px; }
+.aib { padding: 10px 14px; border-radius: 14px; max-width: 92%; overflow-wrap: anywhere; line-height: 1.45; }
+.aib.me { align-self: flex-end; background: var(--accent); color: var(--accent-ink); }
+.aib.bot { align-self: flex-start; background: var(--surface); border: 1px solid var(--line); }
+#ai-in { width: 100%; box-sizing: border-box; }
 </style>
 
 <div class="wrap" id="app"></div>
@@ -2770,6 +2786,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     S.qe = null;
     if (qe.from === "search") { S.view = "search"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "home") { S.view = "home"; render(); window.scrollTo(0, 0); return; }
+    if (qe.from === "defi" && S.defi && S.defi.qs) { var dq0 = S.defi.qs[S.defi.i]; if (dq0 && (!d || d.questions.indexOf(dq0) < 0)) { var dq1 = d && d.questions[qe.idx]; if (dq1) S.defi.qs[S.defi.i] = dq1; } dfSetOne(); S.view = "defi"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "one" && S.one) { if (!S.one.q || !d || d.questions.indexOf(S.one.q) < 0) oneNext(); S.view = S.one.q ? "one" : "home"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play" && !structural && S.queue.length) { S.view = "play"; render(); window.scrollTo(0, 0); return; }
     if (qe.from === "play") { S.view = "setup"; S.deck = d; S.picked = {}; SECTIONS.forEach(function (sec) { S.picked[sec.key] = countOf(d, sec.key) > 0; }); render(); window.scrollTo(0, 0); return; }
@@ -2888,7 +2905,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   }
 
   /* ---------- Vues ---------- */
-  function top(extra) { return '<div class="top"><div class="brand">Entraînement <span>QPUC</span></div>' + (extra || "") + "</div>"; }
+  function top(extra) { return '<div class="top"><div class="brand">Entraînement <span>QPUC</span></div>' + (extra || "") + '<div class="tnav"><button class="small" data-act="defi-open">🎯 Défi du jour</button><button class="small" data-act="ai-open">💬 Assistant</button></div></div>'; }
 
   // espace du navigateur : liste des plus gros éléments, et nettoyage de ce qui n'est plus utilisé
   function lsUsage() {
@@ -3418,7 +3435,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
   /* ---------- Copier pour Discord : « Question ? ||Réponse|| » ---------- */
   function copySource(b) {
     var w = b.getAttribute("data-w"), src = b.getAttribute("data-s"), k = +b.getAttribute("data-k"), q;
-    if (src === "p") q = S.queue[S.i + k]; else if (src === "b") q = S.deck && S.deck.questions[k];
+    if (src === "d") q = S.one && S.one.q; else if (src === "p") q = S.queue[S.i + k]; else if (src === "b") q = S.deck && S.deck.questions[k];
     if (q) copyText(w === "q" ? q.q : q.a, b);
   }
   /* ---------- Copier pour Discord : « Question ? ||Réponse|| », un message par question ---------- */
@@ -3712,7 +3729,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     stTimer = setTimeout(function () {
       if (!ST.coll || !ST.ready) { stTimer = setTimeout(function () { statePush(0); }, 8000); return; }
       var data = { k: "state", t: Date.now(), dev: devId(), played: lsGet("qpuc_played", { total: 0, days: {} }), playedRem: lsGet("qpuc_played_rem", {}), retry: lsGet("qpuc_retry_ts", {}),
-        last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}), mast: lsGet("qpuc_mast", {}) };
+        last: lsGet("qpuc_last_ts", {}), lastr: lsGet("qpuc_lastr_ts", {}), mast: lsGet("qpuc_mast", {}), defi: lsGet("qpuc_defi", {}) };
       ST.chain = ST.chain.then(function () { return retry(function () { return ST.coll.doc("state").set(data); }); }).then(function () { stDiag.sent = Date.now(); stDiag.err = ""; }, function (e) { stDiag.err = (e && (e.detail || e.message || e.code)) || "échec"; statePush(30000); });
     }, delay == null ? 5000 : delay);
   }
@@ -3751,6 +3768,8 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     Object.keys(rmm).forEach(function (k) { if (!mm[k] || rmm[k][1] > mm[k][1]) { mm[k] = rmm[k]; changed = true; } });
     Object.keys(mm).forEach(function (k) { if (!rmm[k] || rmm[k][1] < mm[k][1]) push = true; });
     lsSet("qpuc_mast", mm);
+    if (defiMerge(r.defi)) changed = true;
+    (function () { var ld = defiData(), rd = r.defi || {}; Object.keys(ld).forEach(function (d) { if (!rd[d] || rd[d].t0 > ld[d].t0) push = true; }); })();
     // dernières questions ouvertes
     [["last", "qpuc_last_", "qpuc_last_ts", "qpuc_last_any"], ["lastr", "qpuc_lastr_", "qpuc_lastr_ts", "qpuc_lastr_any"]].forEach(function (c) {
       var lt = lsGet(c[2], {}), rt = r[c[0]] || {};
@@ -4032,6 +4051,265 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     h += sideHtml(o);
     return h;
   }
+  /* ---------- Défi du jour : 20 questions au hasard, 20 s par question, stats (seul le 1er défi du jour compte) + assistant ---------- */
+  var DEFI_N = 20, DEFI_T = 20, dfTimer = null, dfLast = 0;
+  function defiData() { return lsGet("qpuc_defi", {}); }                 // { "AAAA-MM-JJ": { t0, n, ok, secs, to } } : le 1er défi de chaque jour
+  function defiRun() { return lsGet("qpuc_defi_run", null); }            // défi officiel du jour en cours (pas fini)
+  function fmtS(x) { return x == null || isNaN(x) ? "–" : (Math.round(x * 10) / 10).toFixed(1).replace(".", ",") + " s"; }
+  function fmtN(x) { return x == null || isNaN(x) ? "–" : (Math.round(x * 10) / 10).toFixed(1).replace(".", ","); }
+  function defiPool() { return oneAll(); }
+  function defiPick(day, avoid) {
+    var pool = defiPool(); if (!pool.length) return [];
+    if (day) {   // tirage du jour : le même sur tous tes appareils (même date, mêmes séries)
+      var arr = pool.map(function (q) { return [qKey(q), q]; }).sort(function (a, b) { return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0; }).map(function (x) { return x[1]; });
+      return seededShuffle(arr, cyrb53("defi|" + day) >>> 0).slice(0, DEFI_N);
+    }
+    var av = {}; (avoid || []).forEach(function (q) { av[qKey(q)] = 1; });
+    var fresh = pool.filter(function (q) { return !av[qKey(q)]; }); if (fresh.length < DEFI_N) fresh = pool;
+    return shuffle(fresh).slice(0, DEFI_N);
+  }
+  function defiTop(extra) { return '<div class="top"><div class="brand">Défi <span>du jour</span></div>' + (extra || "") + "</div>"; }
+  function dfStop() { if (dfTimer) { clearInterval(dfTimer); dfTimer = null; } }
+  function dfSetOne() { var D = S.defi, q = D && D.qs[D.i]; if (!q) return; S.one = { q: q, seen: new Set(), cnt: D.i + 1, ok: D.res.filter(function (r) { return r.ok; }).length, lap: 0, again: [], retry: false, deck: "", n: D.qs.length, shown: !!D.shown }; }
+  function dfStart() {
+    dfStop(); var D = S.defi; D.elapsed = 0; D.shown = false; D.timedOut = false; D.secs = 0; dfLast = Date.now(); dfSetOne();
+    dfTimer = setInterval(function () {
+      var D2 = S.defi; if (!D2 || S.view !== "defi" || D2.shown || D2.phase !== "play") { dfStop(); return; }
+      var now = Date.now(), dt = now - dfLast; dfLast = now; if (document.hidden) return;   // le chrono s'arrête si tu quittes l'onglet
+      D2.elapsed += Math.min(dt, 1000) / 1000;
+      var left = Math.max(0, DEFI_T - D2.elapsed), bar = document.getElementById("df-bar"), sec = document.getElementById("df-sec");
+      if (bar) { bar.style.width = (left / DEFI_T * 100) + "%"; bar.className = "dfbar" + (left <= 5 ? " low" : ""); }
+      if (sec) sec.textContent = Math.ceil(left) + " s";
+      if (left <= 0) { dfStop(); D2.shown = true; D2.timedOut = true; D2.secs = DEFI_T; defiRecord(false, DEFI_T, true); dfSetOne(); render(); }
+    }, 200);
+  }
+  function defiRecord(ok, secs, to) {
+    var D = S.defi, q = D.qs[D.i]; if (!q) return;
+    D.res.push({ k: qKey(q), ok: !!ok, s: Math.round(secs * 10) / 10, to: !!to });
+    var dk = ownerDeck(q), R = retryMap(), key = qKey(q);
+    masterNote(q, ok);
+    if (ok) { delete R[key]; } else { revAuto(q); if (dk) R[key] = dk.id; }
+    lsSet("qpuc_retry", R); var ts = lsGet("qpuc_retry_ts", {}); ts[key] = [R[key] || "", Date.now()]; lsSet("qpuc_retry_ts", ts); statePush();
+    countPlayed(1);
+    if (D.official) lsSet("qpuc_defi_run", { day: D.day, t0: D.t0, keys: D.qs.map(qKey), res: D.res });
+  }
+  function defiFinish() {
+    var D = S.defi; dfStop(); D.phase = "end"; D.shown = false; S.one = null;
+    var ok = D.res.filter(function (r) { return r.ok; }).length, secs = D.res.reduce(function (a, r) { return a + r.s; }, 0), to = D.res.filter(function (r) { return r.to; }).length;
+    D.sum = { ok: ok, n: D.res.length, secs: secs, to: to };
+    if (D.official) {
+      var all = defiData(); if (!all[D.day] || all[D.day].t0 > D.t0) all[D.day] = { t0: D.t0, n: D.res.length, ok: ok, secs: Math.round(secs * 10) / 10, to: to };
+      lsSet("qpuc_defi", all); lsSet("qpuc_defi_run", null); statePush(1500);
+    }
+  }
+  function defiNew(official) {
+    var day = dayKey(), qs;
+    if (official) { var run = defiRun(); qs = []; var byKey = {}; defiPool().forEach(function (q) { byKey[qKey(q)] = q; });
+      if (run && run.day === day) { run.keys.forEach(function (k) { if (byKey[k]) qs.push(byKey[k]); }); if (qs.length === run.keys.length) { S.defi = { official: true, day: day, t0: run.t0, qs: qs, i: run.res.length, res: run.res.slice(), phase: "play" }; if (S.defi.i >= qs.length) { defiFinish(); return; } dfStart(); return; } }
+      qs = defiPick(day); }
+    else qs = defiPick(null, S.defi && S.defi.qs);
+    if (!qs.length) { S.msg = { err: true, t: "Aucune question disponible : charge d'abord une série." }; S.view = "home"; return; }
+    S.defi = { official: !!official, day: day, t0: Date.now(), qs: qs, i: 0, res: [], phase: "play" };
+    if (official) lsSet("qpuc_defi_run", { day: day, t0: S.defi.t0, keys: qs.map(qKey), res: [] });
+    dfStart();
+  }
+  function dfRateHtml(q) {
+    var dk = ownerDeck(q); if (!dk) return "";
+    var cur = rateOf(RD(dk), q), h = '<div class="rate" role="group" aria-label="Note de 0 à 10"><div class="rl">Ta note <small>10 = trouvée très facilement et très vite</small>' + (cur != null ? '<b class="rv">' + cur + " / 10</b>" : "") + '</div><div class="rg">';
+    for (var n = 0; n <= 10; n++) h += '<button class="rb' + (cur === n ? " on" : "") + '" data-act="defi-rate" data-n="' + n + '" aria-pressed="' + (cur === n) + '">' + n + "</button>";
+    return h + "</div></div>";
+  }
+  /* --- accueil du défi --- */
+  function defiMonthStats(data) {
+    var m = {}; Object.keys(data).forEach(function (d) { var e = data[d]; if (!e || !e.n) return; var k = d.slice(0, 7); var x = m[k] = m[k] || { days: 0, sc: 0, tm: 0, ok: 0, n: 0 }; x.days++; x.sc += e.ok / e.n * DEFI_N; x.tm += e.secs / e.n; x.ok += e.ok; x.n += e.n; });
+    return m;
+  }
+  function defiStreak(data) { var s = 0, t = Date.now(), i = data[dayKey(t)] ? 0 : 1; for (; i < 800; i++) { if (data[dayKey(t - i * 86400000)]) s++; else break; } return s; }
+  function viewDefi() {
+    var D = S.defi, data = defiData(), day = dayKey(), today = data[day], run = defiRun();
+    if (!D || D.phase === "intro") {
+      var ms = defiMonthStats(data), mk = day.slice(0, 7), cur = ms[mk], st = defiStreak(data);
+      var h = defiTop('<button class="small quiet" data-act="home">Accueil</button>') + "<h1>Défi du jour</h1>";
+      h += '<p class="lead">' + DEFI_N + " questions tirées au hasard dans tous tes decks, " + DEFI_T + " secondes pour chacune. Tu te notes toi-même (Trouvé / Raté) après la réponse : pas de propositions, donc pas de réponse trouvée par élimination. <b>Seul le premier défi de la journée compte dans les statistiques</b> ; ensuite tu peux rejouer autant que tu veux pour t'entraîner.</p>";
+      if (today) {
+        h += '<div class="resume"><div class="rk">✓ Défi d\'aujourd\'hui joué</div><div class="rn">' + today.ok + " / " + today.n + " · " + fmtS(today.secs / today.n) + " par question" + (today.to ? " · " + today.to + " hors temps" : "") + "</div>" +
+          '<button class="primary" data-act="defi-replay">↻ Rejouer ' + DEFI_N + " autres questions</button></div>";
+      } else if (run && run.day === day && run.res.length) {
+        h += '<div class="resume"><div class="rk">Défi du jour en cours</div><div class="rn">Question ' + (run.res.length + 1) + " / " + run.keys.length + '</div><button class="primary" data-act="defi-start">Reprendre le défi du jour</button></div>';
+      } else {
+        h += '<button class="primary big-go" data-act="defi-start">🎯 Lancer le défi du jour</button>';
+      }
+      h += '<div class="stack">' + (cur ? '<div class="res"><span class="k">Ce mois-ci</span><span class="v">' + fmtN(cur.sc / cur.days) + " / " + DEFI_N + " <small>· " + fmtS(cur.tm / cur.days) + " · " + cur.days + " défi" + (cur.days > 1 ? "s" : "") + "</small></span></div>" : "") + (st > 1 ? '<div class="res"><span class="k">Série</span><span class="v">🔥 ' + st + " jours d'affilée</span></div>" : "") + "</div>";
+      h += '<div class="row"><button data-act="defi-stats">📊 Statistiques</button><button data-act="ai-open">💬 Assistant</button></div>';
+      h += optsHtml();
+      return h;
+    }
+    if (D.phase === "stats") return viewDefiStats();
+    if (D.phase === "end") return viewDefiEnd();
+    var q = D.qs[D.i]; if (!q) { defiFinish(); return viewDefiEnd(); }
+    var left = Math.max(0, DEFI_T - (D.shown ? D.secs : D.elapsed)), rc = retryMap()[qKey(q)];
+    var h2 = defiTop('<button class="small quiet" data-act="defi-quit">Quitter</button>') +
+      '<div class="bar"><div class="stats"><span>Question <b>' + (D.i + 1) + "</b> / " + D.qs.length + '</span><span>Trouvées <b>' + D.res.filter(function (r) { return r.ok; }).length + "</b></span>" + '<span>' + (D.official ? "Défi du jour" : "Rejeu · hors stats") + "</span></div>" +
+      '<div class="dftrack"><div id="df-bar" class="dfbar' + (left <= 5 ? " low" : "") + '" style="width:' + (D.shown ? 0 : left / DEFI_T * 100) + '%"></div><span id="df-sec" class="dfsec">' + (D.shown ? "" : Math.ceil(left) + " s") + "</span></div></div>" +
+      '<div class="card' + (rc ? " retry" : "") + '"><div class="head"><div>' + (rc ? '<div class="badge-again" role="status"><span aria-hidden="true">↻</span> À retenter</div>' : "") + mastBadge(q) + '<div class="kind">' + secLabel(q.s) + "</div>" + originLine(q) + (q.t ? '<div class="theme"><b>Sujet</b>' + esc(q.t) + "</div>" : "") + "</div>" +
+      (q.p ? '<div class="pts"><span class="v">' + q.p + '</span><span class="u">pt' + (q.p > 1 ? "s" : "") + "</span></div>" : "") + "</div>" +
+      (q.q ? '<div class="q' + (q.q.length > 220 ? " long" : "") + '">' + esc(q.q) + "</div>" : "") + (q.qi ? imgTag(q.qi, "pic", "Image de la question") : "");
+    if (D.shown) h2 += (D.timedOut ? '<div class="badge-again" role="status">⏱ Temps écoulé : comptée ratée</div>' : "") + '<div class="answer"><span class="tag">Réponse</span>' + (q.a ? '<span class="a">' + esc(q.a) + "</span>" : "") + (q.ai ? imgTag(q.ai, "pic", "Image de la réponse") : "") + "</div>" + (q.o ? '<div class="src">' + esc(q.o) + "</div>" : "");
+    h2 += "</div>";
+    if (D.shown) h2 += dfRateHtml(q);
+    if (!D.shown) h2 += '<button class="primary" data-act="defi-reveal">Voir la réponse</button>';
+    else if (D.timedOut) h2 += '<button class="primary" data-act="defi-next">' + (D.i + 1 >= D.qs.length ? "Voir le résultat" : "Question suivante →") + "</button>";
+    else h2 += '<div class="row"><button class="bad" data-act="defi-miss">Raté</button><button class="good" data-act="defi-hit">Trouvé</button></div>';
+    h2 += '<div class="tools"><button class="quiet small" data-act="one-carte">＋ Carte</button>' + revBtn(q, "one-rev") + '<button class="quiet small" data-act="copy" data-s="d" data-w="q">Copier la question</button>' + (D.shown ? '<button class="quiet small" data-act="copy" data-s="d" data-w="a">Copier la réponse</button>' : "") + (dcDeck(q) ? '<button class="quiet small" data-act="one-edit">Corriger cette question</button>' : "") + "</div>";
+    h2 += ncHtml(q) + infoBtnsHtml() + optsHtml();
+    h2 += '<p class="saved">' + (D.official ? "Ta progression du défi est enregistrée à chaque réponse." : "Rejeu : ces réponses ne comptent pas dans les statistiques du défi.") + "</p>";
+    return h2;
+  }
+  function viewDefiEnd() {
+    var D = S.defi, sm = D.sum || { ok: 0, n: 0, secs: 0, to: 0 }, data = defiData(), ms = defiMonthStats(data), mk = D.day.slice(0, 7), cur = ms[mk];
+    var h = defiTop('<button class="small quiet" data-act="home">Accueil</button>') + "<h1>" + (D.official ? "Défi du jour terminé" : "Rejeu terminé") + '</h1><div class="big">' + sm.ok + "<small> / " + sm.n + "</small></div>" +
+      '<p class="lead">' + fmtS(sm.secs / Math.max(1, sm.n)) + " en moyenne par question" + (sm.to ? " · " + sm.to + " hors temps" : "") + (D.official ? ". <b>Ce défi compte dans tes statistiques.</b>" : ". Ce rejeu ne compte pas dans les statistiques (seul le premier défi du jour compte).") + "</p>";
+    if (D.official && cur) {
+      var prevK = Object.keys(ms).sort().filter(function (k) { return k < mk; }).pop(), pv = prevK && ms[prevK], sc = cur.sc / cur.days;
+      h += '<div class="res"><span class="k">Moyenne du mois</span><span class="v">' + fmtN(sc) + " / " + DEFI_N + " <small>· " + cur.days + " défi" + (cur.days > 1 ? "s" : "") + "</small></span></div>";
+      if (pv) { var dl = sc - pv.sc / pv.days; h += '<div class="res"><span class="k">Mois précédent</span><span class="v">' + fmtN(pv.sc / pv.days) + " / " + DEFI_N + " <small>· " + (dl >= 0 ? "▲ +" : "▼ ") + fmtN(dl) + "</small></span></div>"; }
+    }
+    var missed = D.qs.filter(function (q, i) { return D.res[i] && !D.res[i].ok; });
+    if (missed.length) {
+      h += "<details><summary>Questions ratées (" + missed.length + ')</summary><div class="missed">';
+      missed.forEach(function (q) { h += '<div><span class="mk">' + secLabel(q.s) + "</span>" + esc(q.q || "(image)") + '<br><span class="ma">' + esc(q.a || "(image)") + "</span></div>"; });
+      h += "</div></details>";
+    }
+    h += '<button class="primary" data-act="defi-replay">↻ Rejouer ' + DEFI_N + " autres questions</button>";
+    h += '<div class="row"><button data-act="defi-stats">📊 Statistiques</button><button data-act="ai-open">💬 En parler à l\'assistant</button></div>';
+    return h;
+  }
+  function svgLine(vals, max, color, avg) {
+    var W = 320, H = 110, pl = 26, pr = 6, pt = 8, pb = 16, n = vals.length;
+    if (n < 2) return '<p class="lead">Pas encore assez de défis pour tracer une courbe (il en faut au moins 2).</p>';
+    function X(i) { return pl + (W - pl - pr) * i / (n - 1); } function Y(v) { return pt + (H - pt - pb) * (1 - v / max); }
+    var pts = vals.map(function (v, i) { return X(i).toFixed(1) + "," + Y(v).toFixed(1); }).join(" ");
+    var s = '<svg viewBox="0 0 ' + W + " " + H + '" width="100%" role="img" aria-label="Évolution" style="max-width:520px">';
+    [0, 0.5, 1].forEach(function (f) { var y = Y(max * f); s += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '" stroke="#CBD3E3" stroke-width="1"/><text x="2" y="' + (y + 3).toFixed(1) + '" font-size="9" fill="#5B6783">' + Math.round(max * f) + "</text>"; });
+    if (avg != null) { var ya = Y(avg); s += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + ya.toFixed(1) + '" y2="' + ya.toFixed(1) + '" stroke="' + color + '" stroke-width="1" stroke-dasharray="4 3" opacity=".6"/>'; }
+    s += '<polyline fill="none" stroke="' + color + '" stroke-width="2" points="' + pts + '"/>';
+    vals.forEach(function (v, i) { s += '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(v).toFixed(1) + '" r="2.6" fill="' + color + '"/>'; });
+    return s + "</svg>";
+  }
+  function viewDefiStats() {
+    var data = defiData(), days = Object.keys(data).filter(function (d) { return data[d] && data[d].n; }).sort(), ms = defiMonthStats(data), mks = Object.keys(ms).sort().reverse();
+    var h = defiTop('<button class="small quiet" data-act="defi-open">← Défi</button>') + "<h1>Statistiques du défi</h1>";
+    if (!days.length) return h + '<p class="lead">Aucun défi terminé pour l\'instant. Joue le défi du jour : seul le premier de chaque journée compte.</p><button class="primary" data-act="defi-open">🎯 Aller au défi</button>';
+    var sc = days.map(function (d) { return data[d].ok / data[d].n * DEFI_N; }), tm = days.map(function (d) { return data[d].secs / data[d].n; });
+    var avgS = sc.reduce(function (a, b) { return a + b; }, 0) / sc.length, avgT = tm.reduce(function (a, b) { return a + b; }, 0) / tm.length, best = Math.max.apply(null, sc);
+    var l30 = days.slice(-30), s30 = l30.map(function (d) { return data[d].ok / data[d].n * DEFI_N; }), t30 = l30.map(function (d) { return data[d].secs / data[d].n; });
+    h += '<div class="res"><span class="k">Défis joués</span><span class="v">' + days.length + "</span></div>" +
+      '<div class="res"><span class="k">Moyenne générale</span><span class="v">' + fmtN(avgS) + " / " + DEFI_N + "</span></div>" +
+      '<div class="res"><span class="k">Chrono moyen</span><span class="v">' + fmtS(avgT) + " <small>par question</small></span></div>" +
+      '<div class="res"><span class="k">Meilleur score</span><span class="v">' + fmtN(best) + " / " + DEFI_N + "</span></div>" +
+      '<div class="res"><span class="k">Série en cours</span><span class="v">' + defiStreak(data) + " jour(s)</span></div>";
+    h += "<h2>Score (" + l30.length + " derniers défis)</h2>" + svgLine(s30, DEFI_N, "#2443C4", avgS);
+    h += "<h2>Chrono moyen par question</h2>" + svgLine(t30, DEFI_T, "#B7371F", avgT);
+    h += "<h2>Moyennes par mois</h2><div class=\"list\">";
+    mks.forEach(function (k, i) {
+      var x = ms[k], sc2 = x.sc / x.days, nxt = mks[i + 1], dl = nxt ? sc2 - ms[nxt].sc / ms[nxt].days : null, mo = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"][+k.slice(5) - 1] + " " + k.slice(0, 4);
+      h += '<div class="deck"><div class="info"><div class="name">' + mo + (i === 0 ? " (en cours)" : "") + '</div><div class="meta">' + x.days + " défi" + (x.days > 1 ? "s" : "") + " · chrono " + fmtS(x.tm / x.days) + " · réussite " + Math.round(x.ok / x.n * 100) + " %</div></div><div class=\"mv\"><b>" + fmtN(sc2) + "</b> / " + DEFI_N + (dl != null ? ' <small class="' + (dl >= 0 ? "up" : "down") + '">' + (dl >= 0 ? "▲ +" : "▼ ") + fmtN(dl) + "</small>" : "") + "</div></div>";
+    });
+    h += "</div><h2>Derniers jours</h2><div class=\"list\">";
+    days.slice(-14).reverse().forEach(function (d) { var e = data[d], p = d.split("-"); h += '<div class="deck"><div class="info"><div class="name">' + p[2] + "/" + p[1] + "/" + p[0] + '</div><div class="meta">' + fmtS(e.secs / e.n) + " par question" + (e.to ? " · " + e.to + " hors temps" : "") + '</div></div><div class="mv"><b>' + e.ok + "</b> / " + e.n + "</div></div>"; });
+    return h + "</div>";
+  }
+  /* --- fusion entre appareils : pour chaque jour, le défi le plus ancien (le 1er) est celui qui compte --- */
+  function defiMerge(rd) {
+    if (!rd) return false; var all = defiData(), ch = false;
+    Object.keys(rd).forEach(function (d) { var e = rd[d]; if (e && e.n && (!all[d] || e.t0 < all[d].t0)) { all[d] = e; ch = true; } });
+    if (ch) lsSet("qpuc_defi", all); return ch;
+  }
+  /* --- assistant intégré (Claude via ta propre clé d'API, ou contexte à copier dans Claude) --- */
+  var AI_MODEL = "claude-sonnet-5-5", aiBusy = false, aiErr = "";
+  function aiCfg() { return lsGet("qpuc_ai", { key: "", model: AI_MODEL, notes: [], msgs: [] }); }
+  function aiSave(c) { lsSet("qpuc_ai", c); }
+  function aiContext() {
+    var data = defiData(), days = Object.keys(data).filter(function (d) { return data[d] && data[d].n; }).sort(), ms = defiMonthStats(data), c = aiCfg(), pl = playedStats(), t = [];
+    t.push("Date du jour : " + dayKey() + ".");
+    t.push("Questions jouées : aujourd'hui " + pl.today + ", 7 jours " + pl.week + ", total " + pl.total + ", série " + pl.streak + " jour(s).");
+    var tot = 0; S.decks.forEach(function (d) { tot += d.questions.length; }); t.push("Decks : " + S.decks.length + " séries, " + tot + " questions. Questions à retenter : " + Object.keys(retryMap()).length + ".");
+    var byDeck = []; S.decks.forEach(function (d) { var n = retryCount(d.id); if (n) byDeck.push([n, d.name]); }); byDeck.sort(function (a, b) { return b[0] - a[0]; });
+    if (byDeck.length) t.push("Decks avec le plus de questions à retenter : " + byDeck.slice(0, 6).map(function (x) { return x[1] + " (" + x[0] + ")"; }).join(", ") + ".");
+    if (days.length) {
+      t.push("Défi du jour (20 questions, 20 s chacune, seul le 1er défi du jour compte) : " + days.length + " défis joués.");
+      t.push("Moyennes par mois (score /20, chrono moyen) : " + Object.keys(ms).sort().map(function (k) { var x = ms[k]; return k + " : " + fmtN(x.sc / x.days) + "/20, " + fmtS(x.tm / x.days) + ", " + x.days + " défis"; }).join(" ; ") + ".");
+      t.push("14 derniers défis (date : score/20, s par question) : " + days.slice(-14).map(function (d) { var e = data[d]; return d + " : " + e.ok + "/" + e.n + ", " + (Math.round(e.secs / e.n * 10) / 10) + " s"; }).join(" ; ") + ".");
+    } else t.push("Aucun défi du jour terminé pour l'instant.");
+    if (c.notes && c.notes.length) t.push("Ce que Flo m'a demandé de retenir (objectifs, parties sur d'autres sites…) :\n- " + c.notes.map(function (n) { return n.t; }).join("\n- "));
+    return t.join("\n");
+  }
+  function aiSystem() {
+    return "Tu es l'assistant intégré à l'outil d'entraînement QPUC (Questions pour un champion) de Flo. Tu parles français, tu tutoies Flo, de façon directe et chaleureuse, sans flatterie. Tu es son coach : tu l'aides à fixer des objectifs, à suivre ses progrès, à analyser ses parties jouées sur d'autres sites (qu'il te décrit à la main), à choisir quoi réviser et à organiser ses séances. Appuie-toi sur les statistiques ci-dessous ; si une donnée manque, dis-le plutôt que d'inventer. Réponses courtes et concrètes (quelques phrases ou une courte liste), adaptées à une lecture sur téléphone. Tu ne peux pas modifier l'outil ni ses decks, mais tu peux proposer des actions que Flo fera lui-même.\n" +
+      "Quand Flo donne une information durable (objectif, résultat d'une partie ailleurs, préférence de travail), termine ta réponse par une ligne `[[RETENIR: texte court]]` (une ligne par information) : l'outil la mémorise et te la rappellera. N'en ajoute pas pour une simple remarque passagère.\n\nDONNÉES DE L'OUTIL :\n" + aiContext();
+  }
+  function aiHtmlText(s) { return esc(s).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>"); }
+  function aiSend(text) {
+    var c = aiCfg(); text = String(text || "").trim(); if (!text || aiBusy) return;
+    c.msgs = c.msgs || []; c.msgs.push({ r: "user", t: text, ts: Date.now() }); aiSave(c); aiBusy = true; aiErr = ""; render(); aiScroll();
+    var msgs = c.msgs.slice(-20).map(function (m) { return { role: m.r === "user" ? "user" : "assistant", content: m.t }; });
+    while (msgs.length && msgs[0].role !== "user") msgs.shift();
+    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null, to = setTimeout(function () { if (ctl) ctl.abort(); }, 90000);
+    fetch("https://api.anthropic.com/v1/messages", { method: "POST", signal: ctl ? ctl.signal : undefined,
+      headers: { "content-type": "application/json", "x-api-key": c.key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
+      body: JSON.stringify({ model: c.model || AI_MODEL, max_tokens: 1200, system: aiSystem(), messages: msgs }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, st: r.status, j: j }; }); })
+      .then(function (r) {
+        clearTimeout(to); aiBusy = false; var c2 = aiCfg();
+        if (!r.ok) { aiErr = r.st === 401 ? "Clé d'API refusée (401). Vérifie-la dans les réglages ci-dessous." : r.st === 429 ? "Trop de demandes ou crédit épuisé (429)." : r.st === 404 ? "Modèle introuvable : change le nom du modèle dans les réglages." : ((r.j && r.j.error && r.j.error.message) || "Erreur " + r.st); render(); return; }
+        var out = (r.j.content || []).map(function (b) { return b.text || ""; }).join("").trim(), notes = c2.notes || [];
+        out = out.replace(/\[\[RETENIR:\s*([^\]]+)\]\]/gi, function (_, n) { n = n.trim(); if (n && !notes.some(function (x) { return x.t === n; })) notes.push({ t: n, ts: Date.now() }); return ""; }).trim();
+        c2.notes = notes.slice(-60); c2.msgs = (c2.msgs || []).concat([{ r: "ai", t: out || "(réponse vide)", ts: Date.now() }]).slice(-60); aiSave(c2); render(); aiScroll();
+      }, function (e) { clearTimeout(to); aiBusy = false; aiErr = e && e.name === "AbortError" ? "Pas de réponse au bout de 90 s." : "Connexion impossible (réseau ou navigateur qui bloque l'appel). Tu peux utiliser « Copier mon contexte » pour en parler dans l'appli Claude."; render(); });
+  }
+  function aiScroll() { setTimeout(function () { var e = document.getElementById("ai-end"); if (e && e.scrollIntoView) e.scrollIntoView({ block: "end" }); }, 50); }
+  function viewAi() {
+    var c = aiCfg(), h = defiTop('<button class="small quiet" data-act="home">Accueil</button>').replace("Défi <span>du jour</span>", "Assistant <span>QPUC</span>") + "<h1>Assistant</h1>";
+    if (!c.key) {
+      h += '<p class="lead">Ton assistant connaît tes statistiques (défi du jour, questions jouées, decks à retenter) et retient tes objectifs et tes parties jouées ailleurs. Il utilise Claude via <b>ta propre clé d\'API Anthropic</b> (console.anthropic.com, facturation à l\'usage : quelques centimes par échange). La clé reste uniquement sur cet appareil et n\'est jamais synchronisée.</p>' +
+        '<label class="fld"><span>Clé d\'API (commence par sk-ant-…)</span><input type="password" id="ai-key" autocomplete="off" placeholder="sk-ant-…"></label><button class="primary" data-act="ai-savekey">Enregistrer la clé</button>' +
+        '<p class="lead">Pas de clé ? Copie ton contexte et colle-le dans une conversation avec Claude :</p><button data-act="ai-ctx">📋 Copier mon contexte pour Claude</button>';
+      return h;
+    }
+    h += '<div class="aichat">';
+    if (!(c.msgs || []).length) h += '<p class="lead">Dis-lui par exemple : « Mon objectif est 16/20 au défi d\'ici fin janvier », « J\'ai fait 14/20 à un quiz sur un autre site, surtout nul en géographie », ou « Que dois-je réviser cette semaine ? ».</p>';
+    (c.msgs || []).forEach(function (m) { h += '<div class="aib ' + (m.r === "user" ? "me" : "bot") + '">' + aiHtmlText(m.t) + "</div>"; });
+    if (aiBusy) h += '<div class="aib bot"><i>…</i></div>';
+    if (aiErr) h += '<div class="msg err" role="alert"><p>' + esc(aiErr) + "</p></div>";
+    h += '<div id="ai-end"></div></div>';
+    h += '<textarea id="ai-in" rows="3" placeholder="Écris à ton assistant…"' + (aiBusy ? " disabled" : "") + '></textarea><div class="row"><button class="primary" data-act="ai-send"' + (aiBusy ? " disabled" : "") + '>Envoyer</button><button class="quiet" data-act="ai-ctx">📋 Copier mon contexte</button></div>';
+    h += '<details id="d-ai"><summary>Ce que l\'assistant a retenu (' + (c.notes || []).length + ')</summary><div class="stack">' + ((c.notes || []).length ? c.notes.map(function (n, i) { return '<div class="row" style="align-items:center"><span style="flex:1">• ' + esc(n.t) + '</span><button class="small quiet" style="flex:0 0 auto" data-act="ai-delnote" data-i="' + i + '">✕</button></div>'; }).join("") : '<p class="lead">Rien pour l\'instant.</p>') +
+      '<label class="fld"><span>Ajouter une note à la main</span><input type="text" id="ai-note" placeholder="Ex. objectif : 17/20 au défi en mars"></label><button class="small" data-act="ai-addnote">Ajouter</button></div></details>';
+    h += '<details id="d-ai2"><summary>Réglages</summary><div class="stack"><label class="fld"><span>Modèle</span><input type="text" id="ai-model" value="' + esc(c.model || AI_MODEL) + '"></label><button class="small" data-act="ai-savemodel">Enregistrer le modèle</button>' +
+      '<button class="small quiet" data-act="ai-clear">Effacer la conversation</button><button class="small quiet" data-act="ai-chgkey">Retirer la clé de cet appareil</button></div></details>';
+    return h;
+  }
+  function defiAct(act, b) {
+    var D = S.defi;
+    if (act === "defi-open") { dfStop(); S.defi = { phase: "intro" }; S.one = null; S.view = "defi"; render(); window.scrollTo(0, 0); }
+    else if (act === "defi-start") { defiNew(true); render(); window.scrollTo(0, 0); }
+    else if (act === "defi-replay") { defiNew(false); render(); window.scrollTo(0, 0); }
+    else if (act === "defi-quit") { dfStop(); S.defi = { phase: "intro" }; S.one = null; render(); window.scrollTo(0, 0); }
+    else if (act === "defi-stats") { dfStop(); S.defi = { phase: "stats" }; S.one = null; S.view = "defi"; render(); window.scrollTo(0, 0); }
+    else if (act === "defi-reveal") { if (D && !D.shown) { dfStop(); D.shown = true; D.secs = Math.min(DEFI_T, D.elapsed); dfSetOne(); render(); } }
+    else if (act === "defi-hit" || act === "defi-miss") { if (D && D.shown && !D.timedOut) { defiRecord(act === "defi-hit", D.secs, false); D.i++; if (D.i >= D.qs.length) defiFinish(); else dfStart(); render(); window.scrollTo(0, 0); } }
+    else if (act === "defi-next") { if (D && D.timedOut) { D.i++; if (D.i >= D.qs.length) defiFinish(); else dfStart(); render(); window.scrollTo(0, 0); } }
+    else if (act === "defi-rate") { var q = D && D.qs[D.i], dk = q && ownerDeck(q), n = +b.getAttribute("data-n"); if (dk) { setRate(RD(dk), q, rateOf(RD(dk), q) === n ? null : n); render(); } }
+    else if (act === "ai-open") { dfStop(); S.one = null; S.defi = { phase: "ai" }; S.view = "ai"; render(); window.scrollTo(0, 0); aiScroll(); }
+    else if (act === "ai-savekey") { var k = ((document.getElementById("ai-key") || {}).value || "").trim(); if (k) { var c = aiCfg(); c.key = k; aiSave(c); aiErr = ""; render(); } }
+    else if (act === "ai-send") { var ta = document.getElementById("ai-in"); if (ta && ta.value.trim()) aiSend(ta.value); }
+    else if (act === "ai-ctx") { copyText("Contexte de mon outil QPUC (à coller dans une conversation avec Claude) :\n\n" + aiContext(), b); }
+    else if (act === "ai-delnote") { var c1 = aiCfg(); c1.notes.splice(+b.getAttribute("data-i"), 1); aiSave(c1); render(); }
+    else if (act === "ai-addnote") { var v = ((document.getElementById("ai-note") || {}).value || "").trim(); if (v) { var c2 = aiCfg(); c2.notes = (c2.notes || []).concat([{ t: v, ts: Date.now() }]); aiSave(c2); render(); } }
+    else if (act === "ai-savemodel") { var m = ((document.getElementById("ai-model") || {}).value || "").trim(); var c3 = aiCfg(); c3.model = m || AI_MODEL; aiSave(c3); revToast("Modèle enregistré"); }
+    else if (act === "ai-clear") { var c4 = aiCfg(); c4.msgs = []; aiSave(c4); aiErr = ""; render(); }
+    else if (act === "ai-chgkey") { var c5 = aiCfg(); c5.key = ""; aiSave(c5); render(); }
+  }
   function viewPlay() {
     if (S.sess && (S.sess.m || 1) > 1) return viewMulti();
     var q = S.queue[S.i]; noteOpen(q);
@@ -4100,7 +4378,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     var keepInputs = ["file", "file-add"].map(function (id) { return document.getElementById(id); }).filter(Boolean);
     var open = {};
     Array.prototype.forEach.call(app.querySelectorAll("details[id]"), function (d) { open[d.id] = d.open; });
-    app.innerHTML = (S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "one" ? viewOne() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "search" ? viewSearch() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
+    app.innerHTML = (S.view === "defi" ? viewDefi() : S.view === "ai" ? viewAi() : S.view === "home" ? viewHome() : S.view === "setup" ? viewSetup() : S.view === "stats" ? viewStats() : S.view === "auto" ? viewAuto() : S.view === "discord" ? viewDiscord() : S.view === "one" ? viewOne() : S.view === "edit" ? viewEdit() : S.view === "browse" ? viewBrowse() : S.view === "search" ? viewSearch() : S.view === "qedit" ? viewQEdit() : S.view === "play" ? viewPlay() : viewEnd()) + (S.zoom && imgSrc(S.zoom) ? '<div class="zoom" data-act="unzoom" role="dialog" aria-label="Image en grand"><img src="' + imgSrc(S.zoom) + '" alt=""><span>Touche pour fermer</span></div>' : "");
     Object.keys(open).forEach(function (id) { var d = document.getElementById(id); if (d) d.open = open[id]; });
     var nta = document.getElementById("paste");
     if (nta && keep) { nta.value = keep.v; if (keep.f) { nta.focus(); try { nta.setSelectionRange(keep.s, keep.e); } catch (e) {} } }
@@ -4220,7 +4498,7 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "txt-deck") { if (S.deck) saveTxt("QPUC - " + S.deck.name + ".txt", deckTxt(S.deck)); }
     else if (act === "txt-all") { saveTxt("QPUC - tous mes decks.txt", S.decks.filter(function (d) { return !d.builtin && d.questions.length; }).map(function (d) { return "=== " + d.name + " ===\n" + deckTxt(d); }).join("\n\n")); }
     else if (act === "pg-next") { S.br.page++; render(); window.scrollTo(0, 0); }
-    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
+    else if (act === "qe-cancel") { var q0 = S.qe; S.qe = null; if (q0 && q0.from === "search") { S.view = "search"; render(); } else if (q0 && q0.from === "home") { S.view = "home"; render(); } else if (q0 && q0.from === "defi" && S.defi) { S.view = "defi"; render(); } else if (q0 && q0.from === "one" && S.one) { S.view = "one"; render(); } else if (q0 && q0.from === "play") { S.view = "play"; render(); } else openBrowse(S.deck, true); }
     else if (act === "qe-save") { saveQEdit(); }
     else if (act === "prep-import") { prepImport(); }
     else if (act === "ls-free") { var rr = lsFree(); var nst = S.decks.filter(function (d) { return !d.builtin && !d._stored; }).map(function (d) { return d.name + " (" + d.questions.length + " q.)"; });
@@ -4343,10 +4621,10 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
     else if (act === "play-rev") { if (addToRevision(S.queue[S.i])) render(); }
     else if (act === "m-rev") { if (addToRevision(S.queue[S.i + (+b.getAttribute("data-k") || 0)])) render(); }
     else if (act === "dc-revision") { if (S.dc && addToRevision(S.dc.list[+b.getAttribute("data-k")])) render(); }
-    else if (act === "nc-toggle") { var nq = S.view === "one" && S.one ? S.one.q : S.queue[S.i]; var ncs = ncState(nq); ncs.open = !ncs.open; ncs.keep = ncs.open; render(); if (ncs.open) { var qi2 = document.getElementById("nc-q"); if (qi2) qi2.focus(); } }
-    else if (act === "nc-take") { var nq2 = S.view === "one" && S.one ? S.one.q : S.queue[S.i], ncs2 = ncState(nq2), w2 = b.getAttribute("data-w"); ncs2[w2] = (w2 === "q" ? nq2.q : nq2.a) || ""; render(); }
+    else if (act === "nc-toggle") { var nq = (S.view === "one" || S.view === "defi") && S.one ? S.one.q : S.queue[S.i]; var ncs = ncState(nq); ncs.open = !ncs.open; ncs.keep = ncs.open; render(); if (ncs.open) { var qi2 = document.getElementById("nc-q"); if (qi2) qi2.focus(); } }
+    else if (act === "nc-take") { var nq2 = (S.view === "one" || S.view === "defi") && S.one ? S.one.q : S.queue[S.i], ncs2 = ncState(nq2), w2 = b.getAttribute("data-w"); ncs2[w2] = (w2 === "q" ? nq2.q : nq2.a) || ""; render(); }
     else if (act === "nc-add") {
-      var nq3 = S.view === "one" && S.one ? S.one.q : S.queue[S.i], nc3 = ncState(nq3);
+      var nq3 = (S.view === "one" || S.view === "defi") && S.one ? S.one.q : S.queue[S.i], nc3 = ncState(nq3);
       var vq = (document.getElementById("nc-q") || {}).value || "", va = (document.getElementById("nc-a") || {}).value || "", vd = ((document.getElementById("nc-deck") || {}).value || "").replace(/\s+/g, " ").trim();
       vq = vq.trim(); va = va.trim();
       if (!vq || !va) { revToast("Écris la question et la réponse."); }
@@ -4363,8 +4641,9 @@ if (typeof module !== "undefined") module.exports = { sqliteRows: sqliteRows, an
       render(); var qi3 = document.getElementById("nc-q"); if (qi3) qi3.focus();
     }
     else if (act === "one-carte") { var oq = S.one && S.one.q; if (oq && window.carteOpen) window.carteOpen(oq.q || "", oq.a || ""); }
-    else if (act === "one-edit") { var oq2 = S.one && S.one.q, od = oq2 && dcDeck(oq2); if (od) openQEdit(od, od.questions.indexOf(oq2), "one"); }
+    else if (act === "one-edit") { var oq2 = S.one && S.one.q, od = oq2 && dcDeck(oq2); if (od) openQEdit(od, od.questions.indexOf(oq2), S.view === "defi" ? "defi" : "one"); }
     else if (act === "one-quit") { S.view = "home"; S.one = null; render(); window.scrollTo(0, 0); }
+    else if (/^(defi|ai)-/.test(act)) { defiAct(act, b); }
     else if (act === "reveal") { S.shown = true; render(); }
     else if (act === "skip") { skipPage(); }
     else if (act === "play-next") {
