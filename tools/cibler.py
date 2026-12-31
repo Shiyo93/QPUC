@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Relecture ciblée des doutes : pour chaque vidéo de transcriptions/cibles.json, retraite seulement les zones autour des heures des doutes
-(voix Whisper medium + lecture d'écran 1 image / 0,5 s) et écrit transcriptions/cibles/<id>.txt. Une seule téléchargement par vidéo.
+(voix Whisper medium + lecture d'écran 1 image / s) et écrit transcriptions/cibles/<id>.txt. Une seule téléchargement par vidéo.
 Variables : IDS, NSHARDS/SHARD, FB_COOKIES, AVANT (défaut 40 s), APRES (défaut 70 s)."""
 import os, re, sys, json, glob, subprocess, tempfile, time
 os.environ["OMP_THREAD_LIMIT"] = "1"
@@ -58,12 +58,18 @@ def main():
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vn", "-ac", "1", "-ar", "16000", wav])
             out.append("## VOIX %s -> %s" % (fmt(a), fmt(b)))
             if os.path.exists(wav):
-                segs, _ = model.transcribe(wav, language="fr", beam_size=5, vad_filter=True, condition_on_previous_text=False,
-                    initial_prompt="Les 12 coups de midi, le coup fatal. Top ! Jean-Luc Reichmann pose des questions rapides : Quel, Quelle, Qui, Dans quel film, En quelle année.")
-                for s in segs: out.append("[%s] %s" % (fmt(a + s.start), s.text.strip()))
+                def trans(prompt):
+                    segs, _ = model.transcribe(wav, language="fr", beam_size=5, vad_filter=True, condition_on_previous_text=False, initial_prompt=prompt,
+                        temperature=[0.0, 0.2, 0.4], compression_ratio_threshold=2.0)
+                    return [(a + s.start, s.text.strip()) for s in segs]
+                res_v = trans("Les 12 coups de midi, le coup fatal. Top ! Jean-Luc Reichmann pose des questions rapides : Quel, Quelle, Qui, Dans quel film, En quelle année.")
+                if sum(len(t) for _, t in res_v if t.count(")") > 20) > 0.5 * max(1, sum(len(t) for _, t in res_v)):   # sortie dégénérée « ))))) » : on recommence sans amorce
+                    print("voix dégénérée, nouvel essai sans amorce", flush=True); res_v = trans(None)
+                for t, x in res_v:
+                    if x.count(")") <= 20: out.append("[%s] %s" % (fmt(t), x))
             fr = os.path.join(tmp, "f"); subprocess.run(["rm", "-rf", fr]); os.makedirs(fr)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=2", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
-            frames = [(a + i * 0.5, p) for i, p in enumerate(sorted(glob.glob(os.path.join(fr, "*.jpg"))))]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-t", str(b - a), "-i", files[0], "-vf", "fps=1", "-q:v", "2", os.path.join(fr, "%05d.jpg")])
+            frames = [(a + i * 1.0, p) for i, p in enumerate(sorted(glob.glob(os.path.join(fr, "*.jpg"))))]
             out.append("## ECRAN %s -> %s" % (fmt(a), fmt(b)))
             if frames:
                 with Pool(4) as pool: res = pool.map(ocr_one, changed(frames), chunksize=4)
