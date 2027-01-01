@@ -1146,5 +1146,20 @@
    ],
    "a": []
   }
+ },
+ {
+  "id": "mydkawl7",
+  "at": "2027-01-01T22:26:10.939Z",
+  "q": "En quelle année, la ville de Rochefort, fut-elle dotée dune corderie royale et dun port de guerre, dont Colbert confia les fortifications, à Vauban ?",
+  "a": "1666",
+  "note": "",
+  "frise": true,
+  "etat": "a_traiter",
+  "sel": {
+   "q": [
+    "Vauban"
+   ],
+   "a": []
+  }
  }
 ]
