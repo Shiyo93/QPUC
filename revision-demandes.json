@@ -1069,5 +1069,14 @@
   "id": "mydjg9dl6n5",
   "at": "2027-01-01T22:02:21.177Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "En 2007, quel écrivain français publie le roman intitulé « Prédateurs » ?",
+  "a": "Maxime Chattam",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mydjk41guiu",
+  "at": "2027-01-01T22:05:20.885Z",
+  "etat": "a_traiter"
  }
 ]
