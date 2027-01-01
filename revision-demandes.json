@@ -1051,5 +1051,14 @@
   "id": "myd4ducaxx7",
   "at": "2027-01-01T15:00:34.138Z",
   "etat": "a_traiter"
+ },
+ {
+  "q": "En quel siècle l'abbaye de Cluny fut-elle fondée ?",
+  "a": "Xe siècle(au) / (en 910)",
+  "from": "Jeudmo",
+  "s": "libre",
+  "id": "mydjekk4xi5",
+  "at": "2027-01-01T22:01:02.356Z",
+  "etat": "a_traiter"
  }
 ]
