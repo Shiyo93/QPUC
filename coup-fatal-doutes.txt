@@ -198,11 +198,7 @@
 09/11/2020|Selon l'expression, quand on entreprend une|LIBELLÉ : entendu « on dit que c'est une autre paire » puis le candidat répond « de manches » ; fin de la question reformulée (« de quoi ») ; réponse De manches confirmée
 10/07/2020|De quel industriel du pneu, natif|LIBELLÉ : formulation entendue confuse (« natif de la ville du stade de rugby de Clermont-Ferrand porte-t-il le nom »), reconstituée ; réponse Michelin (Marcel Michelin) confirmée par le présentateur
 20/09/2020|À la fin d'une rencontre de|LIBELLÉ : début entendu « À la fin d'avance de tennis, l'arbitre a l'habitude de dire Jeu, set et… » (Whisper déformé), reconstitué ; réponse Match donnée par le candidat
-22/10/2020|Quel maréchal de Napoléon Ier était|LIBELLÉ : voix2 absente, ancienne voix très déformée (« Quel main et Charle-François-Napoléon Premier était le fils d'un gentillum écossais ») ; réponse Macdonald donnée par le présentateur
-22/10/2020|Quel petit poisson de pizza est|LIBELLÉ : voix2 absente, ancienne voix « Quel petit poisson à pizza et la spécialité de Collure » ; réponse « mon choix » = anchois
-22/10/2020|Quel réalisateur français est souvent surnommé|LIBELLÉ : voix2 absente, ancienne voix « souvent surnommé Kassot » ; surnom Kasso restitué ; réponse Kassovitz confirmée
-22/10/2020|Quel est le prénom du tennisman|RÉPONSE : voix2 absente, ancienne voix « le prénom du ténisme à Nécossez, Meuret » (tennisman écossais Murray) ; réponse du candidat inaudible (« Pondime »), Andy supposé (Jamie Murray possible), non confirmée
-22/10/2020|Dans quel sport Kiki,|OMISSION : voix2 absente, ancienne voix « Dans quel sport Kiki, Flotoff et Grizy ont-ils remporté la Coupe du Monde ? » puis réponse « Football » ; noms des joueurs méconnaissables
+22/10/2020|Dans quel sport Kiki,|LIBELLÉ : noms des joueurs incertains (voix : « Kiki, Flotoff et Grisi »), réponse Football confirmée
 25/09/2020|Quel prénom Deneuve et Zeta-Jones ont-elles|LIBELLÉ : voix2 « Quels prénoms de neuf et état de jaune sont-elles en commun » et ancien Whisper « premier nom de neuve ... états de jaune », absente de l'OCR ; reconstitué en Deneuve et Zeta-Jones (réponse Catherine confirmée par « Oui »)
 14/10/2020|Quand une boisson est qualifiée de|LIBELLÉ : fin de question reconstituée (voix2 fusionne question et réponse « c'est qu'elle est sans alcool » ; ancien Whisper « c'est quel est Saint ? Zalcol »), absente de l'OCR
 29/10/2020|À table, quel mot oppose-t-on communément|LIBELLÉ : le mot après « quel » est entendu « haut » (probablement « mot » ou « adjectif »), le reste de la phrase et la réponse « l'eau plate » sont confirmés
@@ -272,11 +268,7 @@
 14/08/2021|Le temps de faire le tour|OMISSION : entre Mogadiscio et Jeanne d'Arc, une question à Teddy, mots entendus « le temps de faire le tour de Dakar » et « et en Andorre » (ancien Whisper), énoncé et réponse non reconstituables
 18/08/2021|En 1998 le tube de NTM|OMISSION : mots entendus « en 1998, donc, il y a le tube d'NTM ... évoque-t-il ... » (réponse du candidat « La fièvre »), énoncé non reconstituable
 18/08/2021|Quel est le féminin de|OMISSION : mots entendus « quel est le féminin de Minion ? » entre la réponse « Le KGB » et la question suivante, réponse et contexte inintelligibles
-20/08/2021|Qu'est-ce qui est ferrée pour le|LIBELLÉ : début du coup fatal hors fenêtre voix2 et hors OCR (ancien Whisper seul), « Qu'est-ce qui est ferré pour le train et l'astre » reconstitué en « ferrée / lactée », réponse La voie épelée par le présentateur
-20/08/2021|En classe, que lève un élève|RÉPONSE : le candidat répond « l'index », le présentateur réagit « alors là non » sans que la bonne réponse soit audible ; « la main » non confirmée
-20/08/2021|Quelle matière Nicole Ferroni enseignait-elle au|LIBELLÉ : début de la question inaudible dans l'ancien Whisper (« Nicole Ferrony enseignait-elle au lycée avant de devenir humoriste »)
-20/08/2021|Dans un tube de 1998|OMISSION : mots entendus « dans un tube de 1998, où vous voulez aller Tina Arena pour se rapprocher de l'avenir » (réponse du candidat inaudible), énoncé non reconstituable
-20/08/2021|De quel pays européen a-t-elle|OMISSION : mots entendus « de quel pays européen a-t-elle été député » (réponse Italie, le présentateur dit « la Cicciolina »), début de la question inaudible
+20/08/2021|Dans un tube de 1998|LIBELLÉ : question entendue « Dans un tube de 1998, où vous voulez aller Tina Arena pour se rapprocher de l'avenir », réponse « Plus haut » entendue déformée (« Priot »)
 14/09/2021|Quel liquide appelle-t-on familièrement la flotte|LIBELLÉ : voix2 donne « quel liquide appelle-t-on familièrement ? » puis « flotte ! », fin de la question absente de l'OCR, reconstituée
 08/04/2021|Quel fromage de chèvre rime avec|LIBELLÉ : mots entre « chèvre » et « rime » mal transcrits (voix2 « 7-0 », ancien Whisper « s'est venu en la rime avec l'ardon »), absents de l'OCR ; réponse Pélardon donnée par le présentateur
 17/04/2021|Comme son nom l'indique, l'estouffade est|OMISSION : question coupée par la fin du temps, mots entendus « comme son nom l'indique » puis le présentateur explique « l'estouffade est un plat cuit à l'étouffée » ; énoncé exact non reconstituable
@@ -289,11 +281,6 @@
 07/06/2021|D'après un tube de Jean-Jacques Goldman,|LIBELLÉ : fin de la question inaudible, entendu « elle a fait un bébé... » puis « toute seule » ; pas d'OCR
 04/06/2021|Quand deux personnes s'entendent très bien,|LIBELLÉ : entendu « elles s'entendent comme l'aron ? » puis « en foire » ; pas d'OCR, formulation reconstituée
 18/06/2021|Mis à part le cheval, quel|OMISSION : entendu « Mis à part le cheval, quel animal élit » ; réponse donnée : le zèbre ; formulation complète impossible à reconstituer
-21/06/2021|Quel boy band est surnommé Wandy|OMISSION : entendu « Quel boy band est surnommé Wandy par ses fans ? » puis « Wandy Reaction » (probablement One Direction) ; libellé incertain, fenêtre voix2 absente de ce passage (ancien Whisper seul)
-21/06/2021|Quel autoroute français appelle-t-on aussi la|OMISSION : entendu « Quel autoroute français appelle-t-on aussi la Kitten ... la Disse » ; question et réponse impossibles à reconstituer
-21/06/2021|Qu'est-ce qui arrive avec Chattouille et|OMISSION : entendu « Qu'est-ce qui arrive avec Chattouille et des signaux de fête de ne pas faire grand chose ? » puis « Glodouille » ; question incompréhensible
-21/06/2021|Dans le Sahara, comment s'appelle une|LIBELLÉ : entendu « Dans le sard » (ancien Whisper seul) ; « Sahara » est une reconstitution
-21/06/2021|De quel groupe le guitariste Ritchie|LIBELLÉ : entendu « Les Zeppelin / Superpull » comme réponse ; « Deep Purple » déduit, Blackmore ayant quitté le groupe en 1993-1994 (ancien Whisper seul)
 27/06/2021|Quand quelqu'un s'évade, on dit qu'il|LIBELLÉ : entendu « quand quelqu'un s'évade on dit qu'elle joue la fille la fille de l'air » ; formulation exacte incertaine, pas d'OCR
 30/06/2021|Quel dispositif composé de deux montants|LIBELLÉ : entendu « deux montants et deux barreaux servant de marche se permet de s'élever » (pas d'OCR) ; reformulé
 10/07/2021|Dans quel film d'Hitchcock le meilleur|LIBELLÉ : entendu « Dans quel film Gitchcock entend-on le meilleur ami d'un garçon et sa mère ? » ; reformulé, pas d'OCR
@@ -346,3 +333,5 @@
 04/01/2022|Donc elle compte, suivant les aventures|OMISSION : entendu « Donc elle compte, suivant les aventures de Delfine et Marinette » (réponse donnée par le présentateur : Les contes du chat perché) ; question non reconstituable (hors fenêtre voix2/ecran2)
 04/01/2022|Quelle acteur réunionnais porte un nom|OMISSION : entendu « Quel acteur réunionnais porte un nom qui, grâce à sa prononciation, signifie la mêle brillante » ; candidat « Anupayette » (Manu Payet ?) ; question non reconstituable (hors fenêtre voix2/ecran2)
 29/01/2022|Comme son nom l'indique, activité chaussons|OMISSION : question sur les chaussons d'après-ski, entendu « Comme son nom l'indique, … activité chaussons des après-ski » puis réponse « A. A. » et « Après le ski on met les après-ski » (ancien Whisper seul, phrase non reconstituable)
+
+22/10/2020|Généralement, que lève un chien|RÉPONSE : réponse du candidat inaudible (« Normalement c'est ça »), « La patte » déduite
